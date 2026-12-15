@@ -46,6 +46,17 @@ stopifnot(file.exists(file.path(dir_unify, "01_unify_done.txt")))
 samples_md <- fread(file.path(dir_unify, "samples_recount3.tsv"), header = FALSE)[[2]]
 
 recount3_url <- "http://duffel.rail.bio/recount3/mouse/data_sources/sra"
+## duffel.rail.bio sometimes answers 404 for files that exist (for example
+## sra.gene_sums.SRP045223.ERCC.gz on 2026-12-15), so downloads are retried
+download_retry <- function(url, destfile, tries = 5) {
+    for (i in seq_len(tries)) {
+        ok <- tryCatch(download.file(url, destfile, mode = "wb", quiet = TRUE) == 0, error = function(e) FALSE, warning = function(w) FALSE)
+        if (ok) return(invisible(destfile))
+        message(Sys.time(), " Download failed (try ", i, " of ", tries, "): ", url)
+        Sys.sleep(30 * i)
+    }
+    stop("Could not download ", url)
+}
 n_threads <- as.integer(Sys.getenv("SLURM_CPUS_PER_TASK", "1"))
 setDTthreads(n_threads)
 
@@ -221,11 +232,9 @@ sync_one <- function(type, annotation) {
     ## Published recount3 file
     old_file <- file.path(tempdir(), file_name)
     on.exit(unlink(old_file), add = TRUE)
-    download.file(
+    download_retry(
         paste(recount3_url, paste0(type, "_sums"), lo, project, file_name, sep = "/"),
-        old_file,
-        mode = "wb",
-        quiet = TRUE
+        old_file
     )
     old <- read_header(old_file)
 
