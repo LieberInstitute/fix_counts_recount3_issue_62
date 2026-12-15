@@ -1,0 +1,23 @@
+**** Job starts ****
+Mon Dec 14 07:12:08 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38287122
+Job name: 01_get_unify_image
+Node name: compute-178
+Task id: 
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/4.5.1
+
+ 
+
+INFO:    Converting OCI blobs to SIF format
+INFO:    Starting build...
+INFO:    Fetching OCI image...
+INFO:    Extracting OCI image...
+2026/12/14 19:12:27  warn rootless{usr/local/man} ignoring (usually) harmless EPERM on setxattr "user.rootlesscontainers"
+INFO:    Inserting Singularity configuration...
+INFO:    Creating SIF file...
+[91mERROR  : No setuid installation found, for unprivileged installation use: ./mconfig --without-suid
+[0m

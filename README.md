@@ -1,72 +1,46 @@
-# template_project
+# fix_counts_recount3_issue_62
 
+Re-compute the gene and exon counts of the recount3 mouse projects affected by [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), where the published counts of some samples belong to other samples. The list of the 1,843 affected projects is at [`recount3/inst/extdata/wrong_counts_projects.csv`](https://github.com/LieberInstitute/recount3/blob/devel/inst/extdata/wrong_counts_projects.csv), and the recount3 documentation explains the issue at <https://rna.recount.bio/docs/raw-files.html#wrong-counts>.
 
-This is a template project following the guidelines from [organizing-your-work](https://lcolladotor.github.io/bioc_team_ds/organizing-your-work.html#.YzL43uzMKX0).
+The approach follows the suggestions from Chris Wilks: re-run the latest Monorail unifier ([recount-unify](https://github.com/langmead-lab/recount-unify)) with the latest annotation files, one project at a time, starting from the per-run [recount-pump](https://github.com/langmead-lab/recount-pump) outputs. Then re-order the rows of the new files to match the published recount3 files.
+
+## JHPCE location
+
+`/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62`
+
+The per-run recount-pump outputs are at `/dcs04/hansen/data/recount3/mouse_tranche_backups`, linked from [`raw-data`](raw-data).
+
+## Steps
+
+[`code/run_all.sh`](code/run_all.sh) submits all the steps as SLURM jobs on the `katun` partition.
+
+* [`code/01_setup`](code/01_setup)
+  * [`01_get_unify_image.sh`](code/01_setup/01_get_unify_image.sh): downloads the recount-unify 1.1.1 image (pinned by digest) and the `run_recount_unify.sh` runner from [monorail-external](https://github.com/langmead-lab/monorail-external) (pinned by commit).
+  * [`02_get_unify_refs.sh`](code/01_setup/02_get_unify_refs.sh): downloads the GRCm38 reference files for the unifier with the official `get_unify_refs.sh`. The older copies at `/dcs04/hansen/data/recount3/monorail-external/grcm38_unify` predate unifier 1.0.4 and lack the files that unifier 1.1.0 needs.
+* [`code/02_unify`](code/02_unify)
+  * [`00_make_project_lists.sh`](code/02_unify/00_make_project_lists.sh): lists all the affected projects (`projects_all.txt`) and the test project SRP170963 (`projects_test.txt`).
+  * [`01_unify.sh`](code/02_unify/01_unify.sh): SLURM array job with one project per task. It reads the samples from the recount3 metadata, links their recount-pump outputs on the node's local disk with the layout the unifier expects, runs the unifier (gene and exon sums only), and copies the results to `processed-data/02_unify/01_unify/<loworder>/<project>`.
+* [`code/03_sync`](code/03_sync)
+  * [`01_sync_to_recount3.R`](code/03_sync/01_sync_to_recount3.R): for each project, matches the new gene and exon sums (M023, ERCC and SIRV) to the rows, columns and header lines of the published recount3 files, checks that `recount3:::read_counts()` reads them, and compares them with the published counts. The output files are at `processed-data/03_sync/01_sync_to_recount3/<loworder>/<project>`.
+
+## Test with SRP170963
+
+We first ran the steps on SRP170963, the project reported in the issue (SLURM jobs 38287782 and 38287783, about 4 and 6 minutes on `katun`).
+
+* recount3 lists 369 samples for SRP170963, but the published counts files have only 368: SRR8249435 is missing, so `recount3::create_rse()` currently fails for this project with `Invalid sample name: "SRR8249435"`.
+* The backed-up `exon_bw_count` files of SRR8249435 are truncated: they stop in the middle of chrY (710,020 and 709,950 rows instead of 710,078). The unifier pastes the per-run files side by side without checking their lengths, so a truncated file shifts the counts of the samples that follow it from the row where the file ends. The unifier's own check against the BigWig files (`check_against_megadepth_resum.sh`) caught it on chrY. [`01_unify.sh`](code/02_unify/01_unify.sh) now checks every run's files first and leaves out runs with incomplete files, listing them in `excluded_runs.tsv`. A truncated per-run file is a likely cause of the wrong counts in the published files.
+* With the other 368 samples, the unifier's checks passed, including the BigWig re-sum check.
+* The new gene counts are identical to the published ones for all 368 samples on chr1, chr10 to chr15, and the unplaced contigs. They differ from chr16 onward (in alphabetical order: chr16 to chr19, chr2 to chr9, chrM, chrX and chrY), where the published totals are 1.5 to 40 times larger. ERCC and SIRV gene and exon counts are identical to the published ones.
+* See `processed-data/03_sync/01_sync_to_recount3/63/SRP170963/comparison_summary.tsv` and `comparison_with_published.tsv`.
+
+The 1,843 affected projects have 104,312 samples. SRP170963 used about 0.5 MB per sample on `/dcs07/lieber` (`02_unify` and `03_sync` outputs), so all projects should need roughly 55 to 150 GB. `df -h /dcs07/lieber/` showed 255 TB available on 2026-12-14.
+
+## Open questions
+
+* How to handle runs with incomplete `exon_bw_count` files, such as SRR8249435. Their BigWig files might let us re-compute their counts with megadepth, like Chris Wilks did for the 2022 human fix ([`recount-unify/rejoin/fix`](https://github.com/langmead-lab/recount-unify/tree/master/rejoin/fix)).
+* Whether the junction files are affected (we skip junctions for now).
 
 ## Internal
 
-* JHPCE location: `/dcs04/lieber/yourTeam/someProject_LIBDcode/yourRepository` such as `/dcs04/lieber/lcolladotor/spatialDLPFC_LIBD4035/spatialDLPFC`. This template is located at `/dcs04/lieber/lcolladotor/_jhpce_org_LIBD001/template_project`.
-
-
-## Examples
-
-For realistic examples, check:
-
-* [LieberInstitute/ranger_metrics](https://github.com/LieberInstitute/ranger_metrics)
-* [LieberInstitute/Visium_IF_AD](https://github.com/LieberInstitute/Visium_IF_AD)
-* [LieberInstitute/DLPFC_snRNAseq](https://github.com/LieberInstitute/DLPFC_snRNAseq)
-* [LieberInstitute/spatialDLPFC](https://github.com/LieberInstitute/spatialDLPFC)
-
-## Contents
-
-* [`template_project.Rproj`](https://github.com/LieberInstitute/template_project/blob/devel/template_project.Rproj): an RStudio project file with some non-default settings that we use frequently. They protect us from making some hard to reproduce errors (involving `.RData` files) as well as ensure that we can work from winOS (Microsoft Windows) and macOS (Apple) without issues. These are:
-  * Restore .RData into workspace at startup: `No`
-  * Save workspace to .RData on exit: `No`
-  * Always save history (even if not saving .RData): `No`
-    * These 3 options help prevent some irreproducible results/errors.
-  * Tab width: `4`
-    * Default tab width used in Bioconductor projects.
-  * Line ending conversion: `Posix (LF)`.
-    * Selecting this option makes it easy to work with the same repo on both winOS and linux/macOS.
-* [`raw-data`](https://github.com/LieberInstitute/template_project/blob/devel/raw-data): example organization for the `raw-data` files.
-  * This is data that is not produced by any code in this repository and that we should back up. Using the same `raw-data` location in every project makes it easy for us to identify directories we need to back up across all projects.
-  * Contains example `.gitignore` and `README.md` files.
-* [`code`](https://github.com/LieberInstitute/template_project/blob/devel/code): example organization for the `code` files.
-  * Contains example files for 2 analysis steps and 3 example R scripts.
-  * [`code/run_all.sh`](https://github.com/LieberInstitute/template_project/blob/devel/code/run_all.sh): example bash script for re-running all analyses in this project.
-  * [`code/update_style.R`](https://github.com/LieberInstitute/template_project/blob/devel/code/update_style.R): common R script we use for automatically styling all code we write, which makes it easier to read across projects. It uses [`styler`](https://styler.r-lib.org/) and [`biocthis`](https://lcolladotor.github.io/biocthis/) to accomplish this.
-* [`processed-data`](https://github.com/LieberInstitute/template_project/blob/devel/processed-data): example organization for the `processed-data` files.
-  * Any data that can be recreated with the contents from `code` (which are version controlled) and `raw-data` (which ideally should be backed up). It might take some time to recreate this data, but in theory we should have the resources to do this.
-  * We version control small output summary files (typically < 25 MB), such as files that end up being supplementary files of a paper.
-* [`plots`](https://github.com/LieberInstitute/template_project/blob/devel/plots): example organization for the `plots` files.
-  * We typically only version control small plot files (about < 25 MB). We can then share the specific plot links on Slack or elsewhere, such that if we later update the plot(s), the links will still work. We can also see how they changed over time thanks to having version controlled them.
-
-## Other conventions this template follows
-
-* Each conceptually separate analysis involves a matching directory under `code`, `processed-data`, and `plots`. Individual steps for that analysis typically have a numbered R and shell script with the same base name within that analysis directory. For example, the script `code/02_explore_data/01_ggpairs.R` is the first step involved in exploring the data, and plots for the `02_explore_data` analysis live in a corresponding `plots/02_explore_data` directory.
-* Each script pair in `code` generates its own `processed-data` and `plots` directories (whenever the code actually writes data or plots, respectively). For example, `code/02_explore_data/01_ggpairs.R` writes plots to its own dedicated directory: `plots/02_explore_data/01_ggpairs` (if it also produced other data, that would go under `processed-data/02_explore_data/01_ggpairs`).
-  
-## How to use this template
-
-* Create a new repository (`yourRepository`) following the instructions from GitHub on [creating a repository from a template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
-* Rename [`template_project.Rproj`](https://github.com/LieberInstitute/template_project/blob/devel/template_project.Rproj) to match the name of the new repository you created (`yourRepository.Rproj` for `yourRepository`)
-* Update the JHPCE location of the clone you made of `yourRepository`
-  * The `yourTeam` portion will likely be `lcolladotor` or `marmaypag` or some other LIBD team.
-  * Ask which LIBD code this project belongs to in order to figure out the `someProject_LIBDcode`
-* Update the JHPCE permissions of your user group. For example, by following the instructions on the [`#libd_jhu_spatial`](https://jhu-genomics.slack.com/archives/CR9NYA0BF/p1639091722135100) Slack private channel or [`organizing-your-work.html#dcs04-scripts`](https://lcolladotor.github.io/bioc_team_ds/organizing-your-work.html#dcs04-scripts) (public).
-  * Summary: `sh /dcs04/lieber/lcolladotor/_jhpce_org_LIBD001/update_permissions_spatialteam.sh /dcs04/lieber/yourTeam/someProject_LIBDcode/yourRepository`
-* Add any `raw-data` related to your project.
-  * See [`raw-data/FASTQ/README.md`](https://github.com/LieberInstitute/template_project/blob/devel/raw-data/FASTQ/README.md) for information about creating [soft links](https://www.cyberciti.biz/faq/creating-soft-link-or-symbolic-link/) (symbolic links) for external raw-data files.
-  * See [`raw-data/FASTQ/.gitignore`](https://github.com/LieberInstitute/template_project/blob/devel/raw-data/FASTQ/.gitignore) for information about making very specific `.gitignore` files.
-  * See [`raw-data/sample_info/README.md`](https://github.com/LieberInstitute/template_project/blob/devel/raw-data/sample_info/README.md) about where to document sample sheets (typically Excel files) we use for sequencing orders with the JHU Single Cell & Transcriptomics Core.
-* Start your first code directory, like `code/01_something`. Typically this first step reads in data from `raw-data` and imports it into R.
-  * See [`code/01_read_data_to_r/01_read_data_to_r.R`](https://github.com/LieberInstitute/template_project/blob/devel/code/01_read_data_to_r/01_read_data_to_r.R) as an example R script.
-* Use [`slurmjobs::job_single()`](https://research.libd.org/slurmjobs/reference/job_single.html) to create a companion shell script for your R script, such that you can use `sbatch` to run it at [JHPCE](http://www.jhpce.jhu.edu/).
-  * See [`code/01_read_data_to_r/01_read_data_to_r.sh`](https://github.com/LieberInstitute/template_project/blob/devel/code/01_read_data_to_r/01_read_data_to_r.sh) as an example bash script created with `slurmjobs::job_single()`.
-* Edit the [`code/run_all.sh`](https://github.com/LieberInstitute/template_project/blob/devel/code/run_all.sh) script that specifies how you can re-run all analyses.
-  * This file is useful for reproducibility and for cases when we do need to re-run all or part of the analyses. For example, after a bug fix in a package the analysis depends on.
-  * This file also acts as a detailed `README.md`.
-* Once you have read your data into R, you will start having scripts that depend on the output of previous ones. See [`code/02_explore_data`](https://github.com/LieberInstitute/template_project/blob/devel/code/02_explore_data) for an example of this case.
-  * [`code/02_explore_data/01_ggpairs.R`](https://github.com/LieberInstitute/template_project/blob/devel/code/02_explore_data/01_ggpairs.R) uses the data created in the previous step. Note how `01_ggpairs.R` starts again at `01` since this is the first script on this second analysis code step (`02_explore_data`).
-  
-Good luck!! If you have any questions about how to organize files, feel free to schedule a [Data Science guidance session (DSgs)](https://lcolladotor.github.io/bioc_team_ds/data-science-guidance-sessions.html#.YzMSS-zMKX0) with any team member.
+* JHPCE permissions follow the `lieber_lcolladotor` group of `/dcs07/lieber/lcolladotor/recount3_LIBD001`.
+* This repository follows the structure of [LieberInstitute/template_project](https://github.com/LieberInstitute/template_project).

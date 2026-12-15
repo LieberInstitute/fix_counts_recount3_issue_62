@@ -1,0 +1,18 @@
+**** Job starts ****
+Mon Dec 14 07:11:13 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38287105
+Job name: 01_get_unify_image
+Node name: compute-178
+Task id: 
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/4.5.1
+
+ 
+
+INFO:    Converting OCI blobs to SIF format
+INFO:    Starting build...
+INFO:    Fetching OCI image...
+FATAL:   While making image from oci registry: error fetching image: while building SIF from layers: conveyor failed to get: error writing layer: unexpected EOF

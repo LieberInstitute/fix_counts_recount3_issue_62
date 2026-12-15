@@ -1,0 +1,6 @@
+project: SRP170963
+samples unified: 368
+samples excluded: 1
+image: quay.io/broadsword/recount-unify:1.1.1@sha256:77629bce33301768f67a361ff562739951e7e6340344dc37ca4d005ecec9bc4d
+job: 38287782 task 1 on compute-175
+date: Mon Dec 14 07:43:21 PM EST 2026

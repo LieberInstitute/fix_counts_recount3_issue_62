@@ -1,53 +1,36 @@
 #!/bin/bash
-#SBATCH -p katun
-#SBATCH --mem=5G
-#SBATCH --job-name=run_all_template_project
-#SBATCH -c 1
-#SBATCH -t 1-00:00:00
-#SBATCH -o logs/run_all_template_project.txt
-#SBATCH -e logs/run_all_template_project.txt
-#SBATCH --mail-type=ALL
 
+## Re-run all the steps of this project. Run it from the code directory on a
+## JHPCE login node: bash run_all.sh
+##
+## By default it uses the test project list (SRP170963). To run all the
+## affected projects: PROJECTS_FILE=projects_all.txt bash run_all.sh
 set -e
-
-echo "**** Job starts ****"
-date
-
-echo "**** JHPCE info ****"
-echo "User: ${USER}"
-echo "Job id: ${SLURM_JOB_ID}"
-echo "Job name: ${SLURM_JOB_NAME}"
-echo "Node name: ${HOSTNAME}"
-echo "Task id: ${SLURM_ARRAY_TASK_ID}"
-
-module load conda_R/4.6
-
-## List current modules for reproducibility
-module list
 
 MAINDIR=$(git rev-parse --show-toplevel)
 CODEDIR="${MAINDIR}/code"
+export PROJECTS_FILE="${PROJECTS_FILE:-projects_test.txt}"
 
-## Update code style
-cd ${CODEDIR}
-Rscript update_style.R
-
-## Read in some raw-data into R
-cd ${CODEDIR}/01_read_data_to_r
+## Download the recount-unify image and its reference files
+cd "${CODEDIR}/01_setup"
 mkdir -p logs ## Create the logs directory if it doesn't exist
-id1=$(sbatch --parsable 01_read_data_to_r.sh)
+id1=$(sbatch --parsable 01_get_unify_image.sh)
+id2=$(sbatch --parsable 02_get_unify_refs.sh)
 
-## Explore the data
-cd ${CODEDIR}/02_explore_data
-mkdir -p logs ## Create the logs directory if it doesn't exist
-id2=$(sbatch --parsable --dependency=afterok:$id1 01_ggpairs.sh)
-sbatch --dependency=afterok:$id2 02_boxplots.sh
+## Make the lists of projects (quick, no need for a job)
+cd "${CODEDIR}/02_unify"
+mkdir -p logs
+bash 00_make_project_lists.sh
+N=$(wc -l < "${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE}")
 
+## Re-unify one project at a time (%1) to keep the IO on the shared file
+## systems low
+id3=$(sbatch --parsable --array=1-${N}%1 --export=ALL,PROJECTS_FILE="${PROJECTS_FILE}" \
+    --dependency=afterok:${id1}:${id2} 01_unify.sh)
 
-## Add future steps here
-
-echo "**** Job ends ****"
-date
-
-## This script was made using slurmjobs version 1.3.0
-## available from http://research.libd.org/slurmjobs/
+## Sync each project with the published recount3 files as soon as its
+## 01_unify.sh task is done
+cd "${CODEDIR}/03_sync"
+mkdir -p logs
+sbatch --array=1-${N}%1 --export=ALL,PROJECTS_FILE="${PROJECTS_FILE}" \
+    --dependency=aftercorr:${id3} 01_sync_to_recount3.sh

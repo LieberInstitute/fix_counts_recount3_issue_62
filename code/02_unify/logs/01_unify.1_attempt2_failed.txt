@@ -1,0 +1,51 @@
+**** Job starts ****
+Mon Dec 14 07:27:58 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38287609
+Job name: 01_unify
+Node name: compute-168
+Task id: 1
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP170963
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       345G  3.7G  342G   2% /tmp
+Samples in recount3: 369
+run_recount_unify.sh exit status: 255
++ perl /recount-unify/scripts/check_unifier_outputs.pl gene_sums_per_study/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz /container-mounts/working/ids.tsv.num_samples_per_study.tsv gene /container-mounts/ref/gene_exon_annotation_row_counts.tsv
++ fgrep -v '##'
+++ fgrep NUM_ROWS_COLUMNS_AND_NO_BLANKS_CHECKS_PASSED gene_checks.tsv
+++ wc -l
++ num_passed=3
++ [[ 3 -ne 3 ]]
+++ find exon_sums_per_study -name '*.gz' -size +0c
++ for f in `find exon_sums_per_study -name "*.gz" -size +0c`
++ pcat exon_sums_per_study/63/SRP170963/sra.exon_sums.SRP170963.M023.gz
++ fgrep -v '##'
++ perl /recount-unify/scripts/check_unifier_outputs.pl exon_sums_per_study/63/SRP170963/sra.exon_sums.SRP170963.M023.gz /container-mounts/working/ids.tsv.num_samples_per_study.tsv exon /container-mounts/ref/gene_exon_annotation_row_counts.tsv
++ for f in `find exon_sums_per_study -name "*.gz" -size +0c`
++ pcat exon_sums_per_study/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz
++ fgrep -v '##'
++ perl /recount-unify/scripts/check_unifier_outputs.pl exon_sums_per_study/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz /container-mounts/working/ids.tsv.num_samples_per_study.tsv exon /container-mounts/ref/gene_exon_annotation_row_counts.tsv
++ for f in `find exon_sums_per_study -name "*.gz" -size +0c`
++ pcat exon_sums_per_study/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz
++ fgrep -v '##'
++ perl /recount-unify/scripts/check_unifier_outputs.pl exon_sums_per_study/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz /container-mounts/working/ids.tsv.num_samples_per_study.tsv exon /container-mounts/ref/gene_exon_annotation_row_counts.tsv
+++ fgrep NUM_ROWS_COLUMNS_AND_NO_BLANKS_CHECKS_PASSED exon_checks.tsv
+++ wc -l
++ num_passed=3
++ [[ 3 -ne 3 ]]
+++ echo M023,ERCC,SIRV
+++ cut -d, -f 1
++ annotation2check=M023
+++ cat /container-mounts/working/ids.tsv.studies
++ for study_ in `cat ${SAMPLE_ID_MANIFEST}.studies`
+++ pwd
++ /recount-unify/rejoin/check_against_megadepth_resum.sh sra SRP170963 /container-mounts/input /container-mounts/working 8 8 M023
+The unifier did not finish
+Failed with status 1, logs copied to /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/63/SRP170963/failed_38287609

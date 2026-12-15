@@ -1,0 +1,52 @@
+**** Job starts ****
+Mon Dec 14 07:43:30 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38287783
+Job name: 01_sync_to_recount3
+Node name: compute-175
+Task id: 1
+Loading conda_R/4.6
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   3) conda/3-24.3.0
+  2) JHPCE_tools/3.0            4) conda_R/4.6
+
+ 
+
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+********************************************************
+R-core is collecting use cases for 64-bit integers as they explore native support for these vectors.
+
+See https://stat.ethz.ch/pipermail/r-devel/2026-July/084631.html and reach out to Luke Tierney (luke-tierney@uiowa.edu).
+********************************************************
+
+
+Attaching package: ‘bit64’
+
+The following object is masked from ‘package:utils’:
+
+    hashtab
+
+The following objects are masked from ‘package:base’:
+
+    :, %in%, array, as.factor, as.ordered, colSums, factor, intersect,
+    is.double, is.element, match, matrix, order, rank, rowSums,
+    setdiff, setequal, table, union
+
+2026-12-14 19:43:31.171103 Project: SRP170963
+2026-12-14 19:43:31.233384 Syncing sra.gene_sums.SRP170963.M023.gz
+2026-12-14 19:43:47.236773 Syncing sra.gene_sums.SRP170963.ERCC.gz
+2026-12-14 19:43:47.846205 Syncing sra.gene_sums.SRP170963.SIRV.gz
+2026-12-14 19:43:48.355194 Syncing sra.exon_sums.SRP170963.M023.gz
+Error in sync_one(type, annotation) : 
+  Duplicated row ids in the published file
+Calls: rbindlist ... rbindlist -> lapply -> FUN -> sync_one -> stopifnot
+Execution halted

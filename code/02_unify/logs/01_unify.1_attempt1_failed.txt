@@ -1,0 +1,51 @@
+**** Job starts ****
+Mon Dec 14 07:25:54 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38287205
+Job name: 01_unify
+Node name: compute-169
+Task id: 1
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP170963
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       345G  3.6G  342G   2% /tmp
+Samples in recount3: 369
+run_recount_unify.sh exit status: 1
++ echo 'Exon Bitmasks Path: /container-mounts/ref/exon_bitmasks.tsv'
+Exon Bitmasks Path: /container-mounts/ref/exon_bitmasks.tsv
++ test -n /container-mounts/ref/exon_bitmasks.tsv
++ test -s /container-mounts/ref/exon_bitmasks.tsv
++ echo 'Exon Bitmask Coordinates Path: /container-mounts/ref/exon_bitmask_coords.tsv'
+Exon Bitmask Coordinates Path: /container-mounts/ref/exon_bitmask_coords.tsv
++ test -n /container-mounts/ref/exon_bitmask_coords.tsv
++ test -s /container-mounts/ref/exon_bitmask_coords.tsv
++ echo 'Annotation List: M023,ERCC,SIRV'
+Annotation List: M023,ERCC,SIRV
++ test -n M023,ERCC,SIRV
++ echo 'Organism reference short name: grcm38'
+Organism reference short name: grcm38
++ test -n grcm38
++ [[ -z 101 ]]
++ [[ -z sra ]]
++ echo 'Sample ID manifest: /container-mounts/working/ids.input'
+Sample ID manifest: /container-mounts/working/ids.input
++ test -n /container-mounts/working/ids.input
++ test -e /container-mounts/working/ids.input
+++ head -1 /container-mounts/working/ids.input
+++ tr '\t' '\n'
+++ wc -l
++ num_cols=2
++ [[ -z '' ]]
++ [[ 2 -ne 3 ]]
++ [[ 2 -ne 2 ]]
++ pushd /recount-unify/sample_ids
+/recount-unify/sample_ids /container-mounts/working /tmp/lcollado_01_unify_SRP170963_qEQ2CT/working
++ /usr/bin/python2.7 assign_compilation_ids.py --accessions-file /container-mounts/working/ids.input --acc-col 1 --compilation-code 101 --no-header
+The unifier did not finish
+Failed with status 1, logs copied to /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/63/SRP170963/failed_38287205
