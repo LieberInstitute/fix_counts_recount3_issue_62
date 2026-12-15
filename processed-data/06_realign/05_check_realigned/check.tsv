@@ -19,7 +19,11 @@ ERP017365	ERR1663802	sra_mouse_v1_51_in1574_att0	unique.exon_bw_count.zst	matche
 ERP017365	ERR1663802	sra_mouse_v1_51_in1574_att0	sjout.zst	identical	84671	84671	84671	0	0
 ERP017365	ERR1663802	sra_mouse_v1_51_in1574_att0	bamcount_auc.tsv	identical	4	4	4	0	0
 ERP017365	ERR1663802	sra_mouse_v1_51_in1574_att0	bamcount_frag.tsv	identical	6	6	6	0	0
-SRP095033	SRR6237211			not realigned					
+SRP095033	SRR6237211	sra_mouse_v1_31_in29226_att3	all.exon_bw_count.zst	matches	580231	710078	580228	3	0
+SRP095033	SRR6237211	sra_mouse_v1_31_in29226_att3	unique.exon_bw_count.zst	matches	579764	710078	579761	3	0
+SRP095033	SRR6237211	sra_mouse_v1_31_in29226_att3	sjout.zst	identical	65944	65944	65944	0	0
+SRP095033	SRR6237211	sra_mouse_v1_31_in29226_att3	bamcount_auc.tsv	matches	0	4	0	0	0
+SRP095033	SRR6237211	sra_mouse_v1_31_in29226_att3	bamcount_frag.tsv	identical	6	6	6	0	0
 SRP113763	SRR5877841	sra_mouse_v1_31_in25801_att0	all.exon_bw_count.zst	matches	423451	710078	423450	1	0
 SRP113763	SRR5877841	sra_mouse_v1_31_in25801_att0	unique.exon_bw_count.zst	matches	423309	710078	423307	2	0
 SRP113763	SRR5877841	sra_mouse_v1_31_in25801_att0	sjout.zst	identical	77045	77045	77045	0	0

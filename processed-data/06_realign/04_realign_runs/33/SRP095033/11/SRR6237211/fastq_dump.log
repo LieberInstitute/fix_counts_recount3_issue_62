@@ -1,364 +1,485 @@
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
-2026-12-15T20:05:16 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 err: connection failed while opening file within cryptographic module - failed /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 info: KConfig(repository) found: using VResolver
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.168'
-2026-12-15T20:05:16 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.168'
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-
-SRR ids: ['/tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra']
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T21:07:00 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:00 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:08 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:12 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:21 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:32 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:38 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:38 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:38 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:38 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:39 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:45 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:07:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:02 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:04 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:11 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:23 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:25 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:31 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+Read 15681647 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681647 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681647 spots
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:35 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:39 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:39 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:46 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:47 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - mbedtls_ssl_handshake returned -9984 ( X509 - Certificate verification failed, e.g. CRL, CA or signature check failed )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: mbedtls_ssl_get_verify_result returned 0x8 (  !! The certificate is not correctly signed by the trusted CA  )
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - ktls_handshake failed while accessing '34.107.134.59' from '192.168.11.166'
+2026-12-15T21:08:47 fastq-dump.2.9.1 sys: connection failed while opening file within cryptographic module - Failed to create TLS stream for 'www.ncbi.nlm.nih.gov' (34.107.134.59) from '192.168.11.166'
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:48 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:49 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+Read 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+Written 15681641 spots for /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra
+2026-12-15T21:08:53 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra 15681641 spots
+SRR ids: ['/tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra']
 extra args: ['-L', 'info', '--split-3', '--skip-technical']
-tempdir: /tmp/lcollado_pump_SRR6237211_DaLzVM/sra/pfd_177npdcc
-/tmp/lcollado_pump_SRR6237211_DaLzVM/sra/SRR6237211.sra spots: 125453134
+tempdir: /tmp/lcollado_pump_SRR6237211_BRkOwj/sra/pfd_8lr8cjt5
+/tmp/lcollado_pump_SRR6237211_BRkOwj/sra/SRR6237211.sra spots: 125453134
 blocks: [[1, 15681641], [15681642, 31363282], [31363283, 47044923], [47044924, 62726564], [62726565, 78408205], [78408206, 94089846], [94089847, 109771487], [109771488, 125453134]]
-fastq-dump error! exit code: 3
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-
-
-=============================================================
-An error occurred during processing.
-A report was generated into the file '/users/lcollado/ncbi_error_report.xml'.
-If the problem persists, you may consider sending the file
-to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
-=============================================================
-

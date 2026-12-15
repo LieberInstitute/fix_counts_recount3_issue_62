@@ -85,6 +85,14 @@ mkdir -p "input/${RUN}_att0" "output/${RUN}_att0" "temp/${RUN}_att0/input"
 
 ## Download the .sra file and extract the reads as /download.sh does
 FQDIR="${SCRATCH}/temp/${RUN}_att0/input"
+## Reference sequences for .sra files that store alignments (see
+## 07_get_refseq.sh): fastq-dump finds them in its working directory
+REFSEQ="${MAINDIR}/processed-data/06_realign/07_get_refseq/refseq"
+if [[ -d "${REFSEQ}" ]]; then
+    mkdir -p "${FQDIR}"
+    cp "${REFSEQ}"/* "${FQDIR}/"
+    echo "Copied $(ls "${REFSEQ}" | wc -l) reference sequences from ${REFSEQ}"
+fi
 mkdir -p "${SCRATCH}/sra"
 curl -sSfL --retry 5 -o "${SCRATCH}/sra/${RUN}.sra" "https://sra-pub-run-odp.s3.amazonaws.com/sra/${RUN}/${RUN}"
 echo "Downloaded ${RUN}.sra: $(stat -c %s "${SCRATCH}/sra/${RUN}.sra") bytes, md5 $(md5sum < "${SCRATCH}/sra/${RUN}.sra" | cut -d ' ' -f 1)"
@@ -92,6 +100,9 @@ singularity exec -B "${SCRATCH}" --pwd "${FQDIR}" "${SIF}" /bin/bash -c "source 
     parallel-fastq-dump --sra-id ${SCRATCH}/sra/${RUN}.sra --threads ${SLURM_CPUS_PER_TASK} --tmpdir ${SCRATCH}/sra -L info --split-3 --skip-technical --outdir ." \
     > "${RUNDIR}/fastq_dump.log" 2>&1
 cd "${FQDIR}"
+if [[ -d "${REFSEQ}" ]]; then
+    for f in "${REFSEQ}"/*; do rm "${FQDIR}/$(basename "${f}")"; done
+fi
 test -f ${RUN}_2.fastq || \
     (test -f ${RUN}_1.fastq && mv ${RUN}_1.fastq ${RUN}_0.fastq) || \
     (test -f ${RUN}.fastq && mv ${RUN}.fastq ${RUN}_0.fastq)
