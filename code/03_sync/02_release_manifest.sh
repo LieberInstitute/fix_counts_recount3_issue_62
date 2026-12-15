@@ -23,6 +23,10 @@
 ##   processed-data/03_sync/01_sync_to_recount3/complete, which has all 6 files
 ##   of each project: the new files plus copies of the unchanged published ones.
 ##
+## The 3 junction files (ALL.ID, ALL.RR and ALL.MM) of the projects remade by
+## ../05_junctions/01_sync_junctions.R (release_files_junctions.tsv) are
+## included in both lists.
+##
 ## The upload itself is done by the recount3 maintainers, for example with
 ##   cd processed-data/03_sync/01_sync_to_recount3/release
 ##   aws s3 sync --dryrun . s3://recount-opendata/recount3/release/
@@ -48,7 +52,7 @@ while IFS= read -r f; do
     else
         tail -n +2 "${f}" >> "${OUTDIR}/release_files.tsv"
     fi
-done < <(find "${SYNCDIR}/comparisons" -name release_files.tsv | sort)
+done < <(find "${SYNCDIR}/comparisons" -name 'release_files*.tsv' | sort)
 
 ## md5 list of the written files (columns: file, written, md5)
 awk -F'\t' 'NR == 1 { for (i = 1; i <= NF; i++) col[$i] = i; next }
@@ -73,19 +77,22 @@ echo "All md5 sums match in release/"
 awk -F'\t' 'NR == 1 { for (i = 1; i <= NF; i++) col[$i] = i; next }
     { print $col["complete_md5"] "  " $col["file"] }' \
     "${OUTDIR}/release_files.tsv" > "${OUTDIR}/complete_md5sums.txt"
-n_projects=$(awk -F'\t' 'NR > 1 { print $1 }' "${OUTDIR}/release_files.tsv" | sort -u | wc -l)
-echo "Projects: ${n_projects}"
+n_projects=$(awk -F'\t' 'NR > 1 && $2 != "junctions" { print $1 }' "${OUTDIR}/release_files.tsv" | sort -u | wc -l)
+n_jx_projects=$(awk -F'\t' 'NR > 1 && $2 == "junctions" { print $1 }' "${OUTDIR}/release_files.tsv" | sort -u | wc -l)
+n_expected=$((6 * n_projects + 3 * n_jx_projects))
+echo "Projects: ${n_projects}, with junction files: ${n_jx_projects}"
 echo "Files in complete/: $(wc -l < "${OUTDIR}/complete_md5sums.txt")"
 echo "Total size of complete/: $(awk -F'\t' 'NR == 1 { for (i = 1; i <= NF; i++) col[$i] = i; next }
     { s += $col["complete_bytes"] } END { printf "%.2f GB", s / 1e9 }' "${OUTDIR}/release_files.tsv")"
 
-## complete/ has to have 6 files per project, all listed, and match their md5
-## sums. A missing complete_md5 (from a run before complete/ existed) fails here.
+## complete/ has to have 6 files per project plus 3 per junction project, all
+## listed, and match their md5 sums. A missing complete_md5 (from a run before
+## complete/ existed) fails here.
 cd "${SYNCDIR}/complete"
 n_files=$(find . -type f | wc -l)
 n_listed=$(awk 'NF == 2' "${OUTDIR}/complete_md5sums.txt" | wc -l)
-if [[ ${n_files} -ne $((6 * n_projects)) || ${n_listed} -ne ${n_files} ]]; then
-    echo "complete/ has ${n_files} files, ${n_listed} are listed, and ${n_projects} projects need $((6 * n_projects))"
+if [[ ${n_files} -ne ${n_expected} || ${n_listed} -ne ${n_files} ]]; then
+    echo "complete/ has ${n_files} files, ${n_listed} are listed, and ${n_expected} are expected"
     exit 1
 fi
 md5sum -c --quiet "${OUTDIR}/complete_md5sums.txt"

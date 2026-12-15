@@ -41,7 +41,11 @@ module load singularity/3.11.4
 module list
 
 MAINDIR=$(git rev-parse --show-toplevel)
-PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE:-projects_test.txt}"
+## A file name in processed-data/02_unify/00_make_project_lists, or a full path
+PROJECTS_FILE="${PROJECTS_FILE:-projects_test.txt}"
+if [[ "${PROJECTS_FILE}" != /* ]]; then
+    PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE}"
+fi
 PROJECT=$(awk -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i' "${PROJECTS_FILE}")
 if [[ -z "${PROJECT}" ]]; then
     echo "No project for task ${SLURM_ARRAY_TASK_ID} in ${PROJECTS_FILE}"
@@ -51,6 +55,11 @@ LO=${PROJECT: -2}
 echo "Project: ${PROJECT}"
 
 OUTDIR="${MAINDIR}/processed-data/02_unify/01_unify/${LO}/${PROJECT}"
+## WITH_JUNCTIONS=1 also runs the unifier's junction step, and writes
+## everything to processed-data/05_junctions/01_unify_junctions instead
+if [[ -n "${WITH_JUNCTIONS}" ]]; then
+    OUTDIR="${MAINDIR}/processed-data/05_junctions/01_unify_junctions/${LO}/${PROJECT}"
+fi
 if [[ -f "${OUTDIR}/01_unify_done.txt" ]]; then
     echo "Already done: ${OUTDIR}/01_unify_done.txt exists"
     exit 0
@@ -334,6 +343,54 @@ NUM_REBUILT=$(tail -n +2 "${SCRATCH}/rebuilt_runs.tsv" | cut -f 1 | sort -u | wc
 echo "Samples rebuilt from BigWig files: ${NUM_REBUILT}"
 cat "${SCRATCH}/rebuilt_runs.tsv"
 
+## With WITH_JUNCTIONS=1, check every STAR junction file (sjout): 9 tab
+## separated fields per line, with numbers in all but the first. The sjout
+## file of SRR6378535 (SRP126833) is truncated in chr1, and its last line is
+## the first 6 fields of a record followed by the whole record:
+##   chr1 133294088 133294562 1 1 0 chr1 133294088 133294562 1 1 0 27 0 63
+## The 2020 unifier read 133294088 as its count; unifier 1.1.1 stops on it.
+## Such lines (15 fields, where fields 1-6 equal fields 7-12) are replaced by
+## their last 9 fields, in a copy of the file, and listed in
+## repaired_sjout.tsv. Any other malformed line stops the job.
+echo -e "run\tline\toriginal\trepaired" > "${SCRATCH}/repaired_sjout.tsv"
+if [[ -n "${WITH_JUNCTIONS}" ]]; then
+    while IFS=$'\t' read -r study run; do
+        rlo=${run: -2}
+        sj=$(find "${WORKDIR}/input_from_pump/${LO}/${study}/${rlo}/${run}" -name "${run}!${study}!grcm38!sra.sjout.zst")
+        [[ -n "${sj}" ]] || continue
+        set +e
+        ## zstd ignores symbolic links, so give it the file they point to
+        zstd -dc "$(readlink -f "${sj}")" | awk -F'\t' -v run="${run}" -v logf="${SCRATCH}/repaired_sjout.tsv" -v out="${SCRATCH}/sjout_repaired" '
+            function numeric(from, to,   i) { for (i = from; i <= to; i++) if ($i !~ /^[0-9]+$/) return 0; return 1 }
+            NF == 9 && numeric(2, 9) { print > out; next }
+            NF == 15 && numeric(2, 6) && numeric(8, 15) && $1 == $7 && $2 == $8 && $3 == $9 && $4 == $10 && $5 == $11 && $6 == $12 {
+                fixed = $7; for (i = 8; i <= 15; i++) fixed = fixed "\t" $i
+                print fixed > out
+                gsub(/\t/, " ", fixed); line = $0; gsub(/\t/, " ", line)
+                print run "\t" NR "\t" line "\t" fixed >> logf
+                n++; next
+            }
+            { print "Malformed sjout line " NR " of " run ": " $0 > "/dev/stderr"; bad = 1; exit 1 }
+            END { if (bad) exit 1; exit (n > 0 ? 2 : 0) }'
+        status=("${PIPESTATUS[@]}")
+        set -e
+        if [[ ${status[0]} -ne 0 ]]; then
+            echo "Stopping: could not decompress the sjout file of ${run}"
+            exit 1
+        elif [[ ${status[1]} -eq 2 ]]; then
+            ## Replace the link with the repaired copy
+            rm "${sj}"
+            zstd -q -o "${sj}" "${SCRATCH}/sjout_repaired"
+            echo "Repaired the sjout file of ${run}"
+        elif [[ ${status[1]} -ne 0 ]]; then
+            echo "Stopping: the sjout file of ${run} has lines that cannot be repaired"
+            exit 1
+        fi
+        rm -f "${SCRATCH}/sjout_repaired"
+    done < <(tail -n +2 "${SCRATCH}/manifest.tsv")
+    cat "${SCRATCH}/repaired_sjout.tsv"
+fi
+
 NUM_SAMPLES=$(($(wc -l < "${SCRATCH}/manifest.tsv") - 1))
 NUM_EXCLUDED=$(($(wc -l < "${SCRATCH}/excluded_runs.tsv") - 1))
 echo "Samples to unify: ${NUM_SAMPLES}"
@@ -350,7 +407,9 @@ fi
 ## made the links above. The links point to /dcs04, which we bind into the
 ## container at the same path.
 export SKIP_FIND=1
-export SKIP_JUNCTIONS=1
+if [[ -z "${WITH_JUNCTIONS}" ]]; then
+    export SKIP_JUNCTIONS=1
+fi
 export SINGULARITY_BIND="${BACKUPS}"
 export APPTAINER_BIND="${BACKUPS}"
 ## Singularity mounts our home directory: ignore any Python packages installed
@@ -367,6 +426,19 @@ set -e
 echo "run_recount_unify.sh exit status: ${runner_status}"
 tail -n 30 "${SCRATCH}/run_recount_unify.log"
 
+## Keep the junction files and logs, even if a later step failed
+if [[ -n "${WITH_JUNCTIONS}" ]]; then
+    mkdir -p "${OUTDIR}/junctions"
+    for d in "${WORKDIR}" "${WORKDIR}/run_files"; do
+        if [[ -d "${d}/junction_counts_per_study/${LO}/${PROJECT}" ]]; then
+            rsync -rlt "${d}/junction_counts_per_study/${LO}/${PROJECT}/" "${OUTDIR}/junctions/"
+        fi
+        for f in ids.tsv recount-unify.output.jxs.txt samples.tsv; do
+            [[ -f "${d}/${f}" ]] && cp "${d}/${f}" "${OUTDIR}/junctions/"
+        done
+    done
+    ls -lh "${OUTDIR}/junctions"
+fi
 
 ## The unifier's last check (check_against_megadepth_resum.sh) compares the
 ## total gene counts of some samples with the total coverage of their BigWig
@@ -431,7 +503,7 @@ fi
 ## Copy the results: the per-study gene and exon sums, the sample ids, and
 ## the unifier logs and checks (without the large intermediate files)
 mkdir -p "${OUTDIR}"
-cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,float_rounding_rows.tsv,duplicate_backups.tsv,run_recount_unify.log} "${OUTDIR}/"
+cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,float_rounding_rows.tsv,duplicate_backups.tsv,repaired_sjout.tsv,run_recount_unify.log} "${OUTDIR}/"
 ## Keep the per-run files rebuilt from BigWig files (about 10 MB per run)
 if [[ ${NUM_REBUILT} -gt 0 ]]; then
     rsync -rlt --include "*/" --include "*.exon_bw_count.zst" --include "*.bamcount_auc.tsv" --include "rebuilt_runs_row.tsv" \

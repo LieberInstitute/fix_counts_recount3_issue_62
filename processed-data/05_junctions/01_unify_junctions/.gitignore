@@ -1,0 +1,7 @@
+## Large files made by ../../../code/02_unify/01_unify.sh with WITH_JUNCTIONS=1
+*.gz
+run_files/
+run_recount_unify.log
+recount-unify.output.jxs.txt
+## Per-run files rebuilt from BigWig files
+rebuilt_from_bigwig/
