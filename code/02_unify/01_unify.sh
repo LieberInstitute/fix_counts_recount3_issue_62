@@ -120,7 +120,8 @@ shopt -u nullglob
 ## the per-run files side by side without checking their lengths, so a
 ## truncated file shifts the counts of the samples that follow it, from the row
 ## where the file ends. We found this for SRR8249435 in SRP170963, whose files
-## end in the middle of chrY.
+## end in the middle of chrY. Such runs are rebuilt from their BigWig files
+## below.
 NUM_EXONS=$(zcat "${REFS}/grcm38_unify/exons.w_header.bed.gz" | tail -n +2 | wc -l)
 echo "Exons per run: ${NUM_EXONS}"
 check_exon_file() {
@@ -135,29 +136,160 @@ awk -F'\t' '{ print $3 "/" $2 "!" $1 "!grcm38!sra.all.exon_bw_count.zst";
     print $3 "/" $2 "!" $1 "!grcm38!sra.unique.exon_bw_count.zst" }' "${SCRATCH}/candidates.tsv" |
     xargs -d '\n' -P "${SLURM_CPUS_PER_TASK}" -I {} bash -c 'check_exon_file "$1"' _ {} > "${SCRATCH}/exon_file_checks.tsv"
 
-## Keep the runs whose 2 exon sums files are complete, and link their
-## recount-pump outputs with the directory layout the unifier expects:
-## study_loworder/study/run_loworder/run/<attempt directory>
+## Rebuild the exon sums files of a run from its BigWig coverage files, with
+## the same megadepth version that the unifier uses for its own checks. The
+## exon_bw_count files have the coverage sums over the disjoint exons in
+## exons.w_header.bed.gz, and the BigWig files have the same coverage, so
+## megadepth reproduces them exactly: we checked this on 5 complete runs of
+## SRP170963 (all 710,078 rows, all and unique), and bigwig_controls.tsv checks
+## it again on complete runs of each project. Genes that overlap each other are
+## handled later by the unifier (rejoin), exactly as for the other runs, since
+## the rebuilt files have the same disjoint exon rows.
+##
+## Usage: rebuild_run study run attempt_dir output_dir
+## Writes <run>!<study>!grcm38!sra.{all,unique}.exon_bw_count.zst (and
+## bamcount_auc.tsv if the original is empty) plus rebuilt.tsv to output_dir.
+## Intermediate files stay there too, and are deleted with ${SCRATCH}. Returns
+## 1 and prints the reason if the rebuild is not possible or does not match
+## the rows that the original (truncated) file has.
+EXONS_BED="${SCRATCH}/exons.bed"
+zcat "${REFS}/grcm38_unify/exons.w_header.bed.gz" | tail -n +2 | cut -f 1-3 > "${EXONS_BED}"
+MEGADEPTH=(singularity exec -B "${BACKUPS}" "${SIF}" /recount-unify/rejoin/megadepth120)
+echo "megadepth version: $("${MEGADEPTH[@]}" --version 2>&1 | head -n 1)"
+rebuild_run() {
+    local study=$1 run=$2 attempt_dir=$3 out=$4
+    local prefix="${run}!${study}!grcm38!sra"
+    local type bw orig new n_orig n_new all_annotated unique_annotated all_auc unique_auc auc_rebuilt=no
+    mkdir -p "${out}"
+    : > "${out}/rebuilt.tsv"
+    for type in all unique; do
+        bw="${attempt_dir}/${prefix}.${type}.bw"
+        orig="${attempt_dir}/${prefix}.${type}.exon_bw_count.zst"
+        new="${out}/${prefix}.${type}.exon_bw_count"
+        if [[ ! -s "${bw}" ]]; then
+            echo "no ${type} BigWig file to rebuild from"
+            return 1
+        fi
+        if ! "${MEGADEPTH[@]}" "${bw}" --annotation "${EXONS_BED}" --op sum \
+            --no-annotation-stdout --prefix "${out}/${type}" > "${out}/${type}.megadepth.log" 2>&1; then
+            echo "megadepth failed on the ${type} BigWig file"
+            return 1
+        fi
+        ## Same exons in the same order as the BED file
+        if ! cut -f 1-3 "${out}/${type}.annotation.tsv" | cmp -s - "${EXONS_BED}"; then
+            echo "megadepth rows differ from the exons BED file (${type})"
+            return 1
+        fi
+        ## megadepth writes sums like 123.00: they have to be whole numbers
+        if ! awk -F'\t' 'BEGIN { OFS = "\t" }
+            $4 !~ /^[0-9]+(\.0+)?$/ { exit 1 }
+            { sub(/\.0+$/, "", $4); print $1, $2, $3, $4 }' "${out}/${type}.annotation.tsv" > "${new}"; then
+            echo "megadepth sums are not whole numbers (${type})"
+            return 1
+        fi
+        ## The complete rows of the original file have to match exactly
+        n_orig=$( (zstd -dc "${orig}" 2> /dev/null || true) | wc -l)
+        n_new=$(wc -l < "${new}")
+        if ! cmp -s <( (zstd -dc "${orig}" 2> /dev/null || true) | head -n "${n_orig}") <(head -n "${n_orig}" "${new}"); then
+            echo "rebuilt ${type} rows differ from the ${n_orig} rows of the original file"
+            return 1
+        fi
+        zstd -q -f --rm "${new}"
+        echo -e "${run}\t${type}\t${n_orig}\t${n_orig}\t${n_new}" >> "${out}/rebuilt.tsv"
+    done
+    ## The unifier QC reads the AUC file. If it is empty (as for SRR8249435),
+    ## rebuild it: for complete runs, ALL_READS_ALL_BASES and
+    ## UNIQUE_READS_ALL_BASES equal the BigWig AUCs, and the ANNOTATED_BASES
+    ## lines equal the exon sums totals (checked on SRR8249414).
+    if [[ ! -s "${attempt_dir}/${prefix}.bamcount_auc.tsv" ]]; then
+        all_annotated=$(zstd -dc "${out}/${prefix}.all.exon_bw_count.zst" | awk '{ s += $4 } END { printf "%.0f", s }')
+        unique_annotated=$(zstd -dc "${out}/${prefix}.unique.exon_bw_count.zst" | awk '{ s += $4 } END { printf "%.0f", s }')
+        all_auc=$("${MEGADEPTH[@]}" "${attempt_dir}/${prefix}.all.bw" 2> /dev/null | awk -F'\t' '$1 == "AUC_ALL_BASES" { printf "%.0f", $2 }')
+        unique_auc=$("${MEGADEPTH[@]}" "${attempt_dir}/${prefix}.unique.bw" 2> /dev/null | awk -F'\t' '$1 == "AUC_ALL_BASES" { printf "%.0f", $2 }')
+        if [[ -z "${all_auc}" || -z "${unique_auc}" ]]; then
+            echo "could not compute the BigWig AUCs"
+            return 1
+        fi
+        printf "ALL_READS_ANNOTATED_BASES\t%s\nUNIQUE_READS_ANNOTATED_BASES\t%s\nALL_READS_ALL_BASES\t%s\nUNIQUE_READS_ALL_BASES\t%s\n" \
+            "${all_annotated}" "${unique_annotated}" "${all_auc}" "${unique_auc}" > "${out}/${prefix}.bamcount_auc.tsv"
+        auc_rebuilt=yes
+    fi
+    awk -v a="${auc_rebuilt}" 'BEGIN { OFS = "\t" } { print $0, a }' "${out}/rebuilt.tsv" > "${out}/rebuilt_runs_row.tsv"
+}
+
+## Check that megadepth reproduces the exon sums files of a few complete runs
+## of this project exactly, before trusting it for the incomplete ones
+N_BIGWIG_CONTROLS=${N_BIGWIG_CONTROLS:-2}
+echo -e "run\ttype\trows\tidentical_to_original" > "${SCRATCH}/bigwig_controls.tsv"
+complete_runs=$(awk -F'\t' -v n="${NUM_EXONS}" '$2 == n { k = split($1, p, "/"); split(p[k], q, "!"); c[q[1]]++ }
+    END { for (r in c) if (c[r] == 2) print r }' "${SCRATCH}/exon_file_checks.tsv" | sort)
+for run in $(echo "${complete_runs}" | shuf -n "${N_BIGWIG_CONTROLS}" --random-source=<(yes)); do
+    read -r study attempt_dir < <(awk -F'\t' -v r="${run}" '$2 == r { print $1 "\t" $3 }' "${SCRATCH}/candidates.tsv")
+    prefix="${run}!${study}!grcm38!sra"
+    if [[ ! -s "${attempt_dir}/${prefix}.all.bw" || ! -s "${attempt_dir}/${prefix}.unique.bw" ]]; then
+        echo -e "${run}\tall,unique\tNA\tno BigWig files" >> "${SCRATCH}/bigwig_controls.tsv"
+        continue
+    fi
+    if ! reason=$(rebuild_run "${study}" "${run}" "${attempt_dir}" "${SCRATCH}/controls/${run}"); then
+        echo "BigWig control ${run} failed: ${reason}"
+        exit 1
+    fi
+    for type in all unique; do
+        if cmp -s <(zstd -dc "${attempt_dir}/${prefix}.${type}.exon_bw_count.zst") \
+            <(zstd -dc "${SCRATCH}/controls/${run}/${prefix}.${type}.exon_bw_count.zst"); then
+            echo -e "${run}\t${type}\t${NUM_EXONS}\tyes" >> "${SCRATCH}/bigwig_controls.tsv"
+        else
+            echo -e "${run}\t${type}\t${NUM_EXONS}\tno" >> "${SCRATCH}/bigwig_controls.tsv"
+            echo "BigWig control ${run} ${type}: megadepth does not reproduce the exon sums file"
+            exit 1
+        fi
+    done
+done
+cat "${SCRATCH}/bigwig_controls.tsv"
+
+## Link the recount-pump outputs of each run with the directory layout the
+## unifier expects: study_loworder/study/run_loworder/run/<attempt directory>
 ## We make real directories and link each file: some unifier steps use "find"
-## without -L, which would not enter linked directories.
+## without -L, which would not enter linked directories. Runs with incomplete
+## exon sums files use the files rebuilt from their BigWig files instead.
 echo -e "study_id\tsample_id" > "${SCRATCH}/manifest.tsv"
+echo -e "run\ttype\trows_in_original\trows_matching_original\trows_rebuilt\tauc_file_rebuilt" > "${SCRATCH}/rebuilt_runs.tsv"
 while IFS=$'\t' read -r study run attempt_dir; do
     bad=$(awk -F'\t' -v prefix="${attempt_dir}/${run}!" -v n="${NUM_EXONS}" \
         'index($1, prefix) == 1 && $2 != n { split($1, p, "!"); printf "%s %s rows; ", p[4], $2 }' \
         "${SCRATCH}/exon_file_checks.tsv")
     good=$(awk -F'\t' -v prefix="${attempt_dir}/${run}!" -v n="${NUM_EXONS}" \
         'index($1, prefix) == 1 && $2 == n' "${SCRATCH}/exon_file_checks.tsv" | wc -l)
-    if [[ -n "${bad}" || ${good} -ne 2 ]]; then
-        echo -e "${run}\tincomplete exon_bw_count files: ${bad}" >> "${SCRATCH}/excluded_runs.tsv"
-        continue
-    fi
     rlo=${run: -2}
     linkdir="${WORKDIR}/input_from_pump/${LO}/${study}/${rlo}/${run}/$(basename "${attempt_dir}")"
-    mkdir -p "${linkdir}"
-    ln -s "${attempt_dir}"/* "${linkdir}/"
+    if [[ -n "${bad}" || ${good} -ne 2 ]]; then
+        echo "Rebuilding the exon sums of ${run} from its BigWig files (${bad})"
+        rebuilt="${SCRATCH}/rebuilt/${run}"
+        if ! reason=$(rebuild_run "${study}" "${run}" "${attempt_dir}" "${rebuilt}"); then
+            echo -e "${run}\tincomplete exon_bw_count files: ${bad}and ${reason}" >> "${SCRATCH}/excluded_runs.tsv"
+            continue
+        fi
+        cat "${rebuilt}/rebuilt_runs_row.tsv" >> "${SCRATCH}/rebuilt_runs.tsv"
+        prefix="${run}!${study}!grcm38!sra"
+        mkdir -p "${linkdir}"
+        for f in "${attempt_dir}"/*; do
+            [[ -e "${rebuilt}/$(basename "${f}")" ]] || ln -s "${f}" "${linkdir}/"
+        done
+        ## Copies, not links: the container sees the working directory, but
+        ## maybe not the rest of ${SCRATCH}
+        for f in "${rebuilt}/${prefix}".{all,unique}.exon_bw_count.zst "${rebuilt}/${prefix}.bamcount_auc.tsv"; do
+            if [[ -e "${f}" ]]; then cp "${f}" "${linkdir}/"; fi
+        done
+    else
+        mkdir -p "${linkdir}"
+        ln -s "${attempt_dir}"/* "${linkdir}/"
+    fi
     touch "${linkdir}.done"
     echo -e "${study}\t${run}" >> "${SCRATCH}/manifest.tsv"
 done < "${SCRATCH}/candidates.tsv"
+NUM_REBUILT=$(tail -n +2 "${SCRATCH}/rebuilt_runs.tsv" | cut -f 1 | sort -u | wc -l)
+echo "Samples rebuilt from BigWig files: ${NUM_REBUILT}"
+cat "${SCRATCH}/rebuilt_runs.tsv"
 
 NUM_SAMPLES=$(($(wc -l < "${SCRATCH}/manifest.tsv") - 1))
 NUM_EXCLUDED=$(($(wc -l < "${SCRATCH}/excluded_runs.tsv") - 1))
@@ -200,7 +332,12 @@ fi
 ## Copy the results: the per-study gene and exon sums, the sample ids, and
 ## the unifier logs and checks (without the large intermediate files)
 mkdir -p "${OUTDIR}"
-cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,run_recount_unify.log} "${OUTDIR}/"
+cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,run_recount_unify.log} "${OUTDIR}/"
+## Keep the per-run files rebuilt from BigWig files (about 10 MB per run)
+if [[ ${NUM_REBUILT} -gt 0 ]]; then
+    rsync -rlt --include "*/" --include "*.exon_bw_count.zst" --include "*.bamcount_auc.tsv" --include "rebuilt_runs_row.tsv" \
+        --exclude "*" "${SCRATCH}/rebuilt/" "${OUTDIR}/rebuilt_from_bigwig/"
+fi
 rsync -rlt "${WORKDIR}/gene_sums_per_study/${LO}/${PROJECT}/" "${OUTDIR}/gene_sums/"
 rsync -rlt "${WORKDIR}/exon_sums_per_study/${LO}/${PROJECT}/" "${OUTDIR}/exon_sums/"
 rsync -rlt --exclude "staging/" --exclude "input_from_pump/" --exclude "links/" \
@@ -215,6 +352,7 @@ du -sh "${OUTDIR}"
     echo "project: ${PROJECT}"
     echo "samples unified: ${NUM_SAMPLES}"
     echo "samples excluded: ${NUM_EXCLUDED}"
+    echo "samples rebuilt from BigWig files: ${NUM_REBUILT}"
     echo "image: $(cat "${MAINDIR}/processed-data/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.source.txt")"
     echo "job: ${SLURM_JOB_ID} task ${SLURM_ARRAY_TASK_ID} on ${HOSTNAME}"
     echo "date: $(date)"

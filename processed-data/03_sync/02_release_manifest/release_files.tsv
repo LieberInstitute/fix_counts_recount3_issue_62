@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5
+SRP170963	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.M023.gz	TRUE	369	1	368	5963435	55207d1c20d5a2a71d0f90e922d93879
+SRP170963	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.ERCC.gz	TRUE	369	1	0	31877	52b31348fd532261485dd23a3b6a3741
+SRP170963	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz	TRUE	369	1	0	748	a7dd3308e43bed491ce1ad8f7c51f3b3
+SRP170963	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.M023.gz	TRUE	369	1	368	46474602	05b04375c74ab792a2701a1fccfc5c36
+SRP170963	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz	TRUE	369	1	0	32262	c5c22b513561c7e38627506830490833
+SRP170963	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz	TRUE	369	1	0	3212	917f3e75e77c391e3f9bfa83f3e3eae3

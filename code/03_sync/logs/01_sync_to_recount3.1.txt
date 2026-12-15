@@ -1,8 +1,8 @@
 **** Job starts ****
-Mon Dec 14 07:47:39 PM EST 2026
+Mon Dec 14 08:32:12 PM EST 2026
 **** JHPCE info ****
 User: lcollado
-Job id: 38288238
+Job id: 38288717
 Job name: 01_sync_to_recount3
 Node name: compute-168
 Task id: 1
@@ -41,23 +41,69 @@ The following objects are masked from ‘package:base’:
     is.double, is.element, match, matrix, order, rank, rowSums,
     setdiff, setequal, table, union
 
-2026-12-14 19:47:40.289264 Project: SRP170963
-2026-12-14 19:47:40.352711 Syncing sra.gene_sums.SRP170963.M023.gz
-2026-12-14 19:47:55.913033 Syncing sra.gene_sums.SRP170963.ERCC.gz
-2026-12-14 19:47:56.44117 Syncing sra.gene_sums.SRP170963.SIRV.gz
-2026-12-14 19:47:56.820093 Syncing sra.exon_sums.SRP170963.M023.gz
-2026-12-14 19:48:32.354948 150752 row ids appear more than once, with identical counts
-2026-12-14 19:50:17.330667 Syncing sra.exon_sums.SRP170963.ERCC.gz
-2026-12-14 19:50:17.904593 Syncing sra.exon_sums.SRP170963.SIRV.gz
-2026-12-14 19:50:18.339661 65 row ids appear more than once, with identical counts
-     project   type annotation n_samples n_samples_changed
-      <char> <char>     <char>     <int>             <int>
-1: SRP170963   gene       M023       368               368
-2: SRP170963   gene       ERCC       368                 0
-3: SRP170963   gene       SIRV       368                 0
-4: SRP170963   exon       M023       368               368
-5: SRP170963   exon       ERCC       368                 0
-6: SRP170963   exon       SIRV       368                 0
+2026-12-14 20:32:13.70323 Project: SRP170963
+2026-12-14 20:32:13.786741 Syncing sra.gene_sums.SRP170963.M023.gz
+2026-12-14 20:32:16.050292 Samples added back: SRR8249435
+2026-12-14 20:32:28.034575 Syncing sra.gene_sums.SRP170963.ERCC.gz
+2026-12-14 20:32:28.643035 Samples added back: SRR8249435
+2026-12-14 20:32:28.726072 Syncing sra.gene_sums.SRP170963.SIRV.gz
+2026-12-14 20:32:29.14622 Samples added back: SRR8249435
+2026-12-14 20:32:29.208615 Syncing sra.exon_sums.SRP170963.M023.gz
+2026-12-14 20:33:02.736431 150752 row ids appear more than once, with identical counts
+2026-12-14 20:33:02.778881 Samples added back: SRR8249435
+2026-12-14 20:34:32.509116 Syncing sra.exon_sums.SRP170963.ERCC.gz
+2026-12-14 20:34:33.273007 Samples added back: SRR8249435
+2026-12-14 20:34:33.380169 Syncing sra.exon_sums.SRP170963.SIRV.gz
+2026-12-14 20:34:33.844777 65 row ids appear more than once, with identical counts
+2026-12-14 20:34:33.845304 Samples added back: SRR8249435
+     project   type annotation
+      <char> <char>     <char>
+1: SRP170963   gene       M023
+2: SRP170963   gene       ERCC
+3: SRP170963   gene       SIRV
+4: SRP170963   exon       M023
+5: SRP170963   exon       ERCC
+6: SRP170963   exon       SIRV
+                                                                            file
+                                                                          <char>
+1: mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.M023.gz
+2: mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.ERCC.gz
+3: mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz
+4: mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.M023.gz
+5: mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz
+6: mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz
+   written n_samples n_samples_added n_samples_changed    bytes
+    <lgcl>     <int>           <int>             <int>    <num>
+1:    TRUE       369               1               368  5963435
+2:    TRUE       369               1                 0    31877
+3:    TRUE       369               1                 0      748
+4:    TRUE       369               1               368 46474602
+5:    TRUE       369               1                 0    32262
+6:    TRUE       369               1                 0     3212
+                                md5
+                             <char>
+1: 55207d1c20d5a2a71d0f90e922d93879
+2: 52b31348fd532261485dd23a3b6a3741
+3: a7dd3308e43bed491ce1ad8f7c51f3b3
+4: 05b04375c74ab792a2701a1fccfc5c36
+5: c5c22b513561c7e38627506830490833
+6: 917f3e75e77c391e3f9bfa83f3e3eae3
+     project   type annotation n_samples n_samples_added
+      <char> <char>     <char>     <int>           <int>
+1: SRP170963   gene       M023       369               1
+2: SRP170963   gene       ERCC       369               1
+3: SRP170963   gene       SIRV       369               1
+4: SRP170963   exon       M023       369               1
+5: SRP170963   exon       ERCC       369               1
+6: SRP170963   exon       SIRV       369               1
+   all_metadata_samples_present n_samples_changed
+                         <lgcl>             <int>
+1:                         TRUE               368
+2:                         TRUE                 0
+3:                         TRUE                 0
+4:                         TRUE               368
+5:                         TRUE                 0
+6:                         TRUE                 0
    n_samples_published_matches_other_sample
                                       <int>
 1:                                        0
@@ -75,9 +121,9 @@ The following objects are masked from ‘package:base’:
 5:                                     0
 6:                                     0
 [1] "Reproducibility information:"
-[1] "2026-12-14 19:50:18 EST"
+[1] "2026-12-14 20:34:33 EST"
    user  system elapsed 
-158.942   9.267 158.526 
+137.932   5.897 140.565 
 ─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
  setting  value
  version  R version 4.6.1 Patched (2026-08-26 r90448)
@@ -169,4 +215,4 @@ The following objects are masked from ‘package:base’:
 
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 **** Job ends ****
-Mon Dec 14 07:50:19 PM EST 2026
+Mon Dec 14 08:34:34 PM EST 2026

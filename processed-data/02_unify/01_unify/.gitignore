@@ -2,3 +2,5 @@
 *.gz
 run_files/
 run_recount_unify.log
+## Per-run files rebuilt from BigWig files
+rebuilt_from_bigwig/

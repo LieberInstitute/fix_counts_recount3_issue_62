@@ -32,5 +32,9 @@ id3=$(sbatch --parsable --array=1-${N}%1 --export=ALL,PROJECTS_FILE="${PROJECTS_
 ## 01_unify.sh task is done
 cd "${CODEDIR}/03_sync"
 mkdir -p logs
-sbatch --array=1-${N}%1 --export=ALL,PROJECTS_FILE="${PROJECTS_FILE}" \
-    --dependency=aftercorr:${id3} 01_sync_to_recount3.sh
+id4=$(sbatch --parsable --array=1-${N}%1 --export=ALL,PROJECTS_FILE="${PROJECTS_FILE}" \
+    --dependency=aftercorr:${id3} 01_sync_to_recount3.sh)
+
+## List the files to upload to the recount3 mirrors, with their md5 sums,
+## once all projects are synced (whether or not some failed)
+sbatch --dependency=afterany:${id4} 02_release_manifest.sh
