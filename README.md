@@ -70,7 +70,7 @@ For SRP170963, the 6 files take 50 MB. ERCC and SIRV files are included because 
 
 ### Space
 
-The 1,843 affected projects have 104,312 samples. SRP170963 used about 0.5 MB per sample on `/dcs07/lieber` (153 MB for `02_unify` and 51 MB for `03_sync`), so all projects should need roughly 55 to 150 GB. `df -h /dcs07/lieber/` showed 255 TB available on 2026-12-14.
+The 1,843 affected projects have 104,294 samples in their recount3 metadata (`recount3::available_projects()` lists 104,312: see [Exon-exon junctions](#exon-exon-junctions)). The pilot and SRP170963 (6,798 samples) used 5.7 GB for `02_unify` and 4.4 GB for `03_sync` (half in `release/`, half in `complete/`), about 1.5 MB per sample, so all projects should need roughly 160 GB. `df -h /dcs07/lieber/` showed 255 TB available on 2026-12-14.
 
 ## Pilot run
 
@@ -86,6 +86,19 @@ mkdir -p logs/pilot
 sbatch --array=1-38%1 -o logs/pilot/01_sync_to_recount3.%a.txt -e logs/pilot/01_sync_to_recount3.%a.txt \
     --export=ALL,PROJECTS_FILE=projects_pilot.txt --dependency=aftercorr:${id_unify} 01_sync_to_recount3.sh
 ```
+
+### Pilot results
+
+The pilot ran on 2026-12-15 (SLURM jobs 38293209 and 38293210, logs in `code/02_unify/logs/pilot` and `code/03_sync/logs/pilot`). We re-ran the sync step after adding the Qser1 rule (`logs/pilot_resync`), the `complete/` folder (`logs/pilot_complete`) and the processing in blocks of rows (`logs/pilot_stream`). Each re-run gave the same comparisons and the same counts. The per-project results are in `processed-data/03_sync/01_sync_to_recount3/comparisons/<loworder>/<project>`.
+
+* All 38 projects finished, with no runs excluded.
+* The 2 control projects (SRP071205 and DRP002705) have the same counts as the published files in all 6 files, so nothing was written to `release/` for them.
+* In all 36 affected projects, the M023 gene and exon counts changed. The ERCC and SIRV counts are the same as the published ones in every project.
+  * Every sample changed in 33 projects. In the other 3, 4 of 83 samples changed in SRP107205, 42 of 146 in SRP154905, and 2,276 of 2,290 in SRP159855.
+  * The changed samples have different counts for thousands of genes: the median per project ranges from 4,268 to 23,149 of the 55,421 genes.
+  * As in SRP170963, the published counts are correct up to some chromosome (in alphabetical order) and wrong from there on. Where the wrong counts start depends on the project: for example chr16 in SRP001983, and chr5 in SRP107205 and SRP063455.
+* Only 2 projects had runs with incomplete `exon_bw_count` files, rebuilt from their BigWig files: SRP150783 (1 run, SRR7358614, which was missing from the published files and was added back) and SRP159855 (5 runs). So in the other 34 projects, the wrong counts don't come from a truncated file of their own runs. A possible explanation is that the 2020 unifier pasted the per-run files of many projects together, so that a truncated file in one project shifted the counts of the runs that came after it in other projects. We have not confirmed this.
+* Time and memory: the unifier took 42 seconds to 17 minutes per project (SRP159855, with 2,290 samples, took the longest) and used at most 1.6 GB of memory. All 38 projects took about 100 minutes for `01_unify.sh` and 50 minutes for `01_sync_to_recount3.R`, one at a time. The first version of `01_sync_to_recount3.R` read whole files into memory and used 44 GB for SRP159855, which would not work for SRP150473 (28,650 samples) or ERP112843 (6,614 samples). It now reads the published and new files in blocks of rows (about 5e7 counts at a time): SRP159855 used 4.0 GB in the same time (12 minutes), and no pilot project used more than 5.5 GB.
 
 ## Qser1 and BX908741.1
 
@@ -104,6 +117,14 @@ Our runs of the unifier only make the gene and exon sums, not the junction files
 
 [`code/04_explore/02_junction_samples.sh`](code/04_explore/02_junction_samples.sh) checks this for all 1,843 projects: for each sample in the recount3 metadata that is missing from the junction ID file, whether its STAR junction file has junctions. [`02_junction_samples_combine.sh`](code/04_explore/02_junction_samples_combine.sh) collects the results into `processed-data/04_explore/02_junction_samples/summary.tsv` (one row per project) and `missing_samples.tsv` (one row per missing sample). Fixing the junction files of the projects with missing samples would need the unifier's junction step, using the recount3 `rail_id`s: the `ids.tsv` files written by [`01_unify.sh`](code/02_unify/01_unify.sh) have different `rail_id`s (for example 829440 instead of 12189760 for SRR8249400), which does not matter for the gene and exon sums since they use the run names.
 
+Results for the 1,843 projects (104,294 samples in the recount3 metadata):
+
+* 767 samples are missing from the junction ID files. 729 of them have no junctions in their STAR files, which is expected.
+* 38 samples in 28 projects have junctions in their STAR files (from 1,629 to 191,251 junctions) but are missing from the junction files. Most of these projects miss 1 sample; SRP126053 misses 4, ERP017365, SRP113763 and SRP216863 miss 3, and SRP192713 misses 2.
+* These are the same samples that `recount3::available_projects()` leaves out of its sample counts: for each of the 28 projects, it lists exactly as many fewer samples as are missing from the junction files. So they are probably also missing from the published gene and exon files, as SRR8249435 (SRP170963) and SRR7358614 (SRP150783) are, and our runs add them back.
+* SRP150473 is the exception the other way: `available_projects()` lists 28,706 samples, while its metadata and its published files both have 28,650. The number in `available_projects()` seems to be out of date.
+* Once the new files are uploaded, the sample counts of these 29 projects in the recount3 project list should be updated.
+
 ## Are the published counts inflated or scrambled?
 
 Andrew Jaffe asked whether the published counts of the affected genes are uniformly inflated, so that log fold changes would be the same as with the correct counts, or scrambled. [`code/04_explore/01_published_vs_new.R`](code/04_explore/01_published_vs_new.R) compares the published and new gene counts of SRP170963 for its 368 published samples. They are scrambled:
@@ -118,7 +139,8 @@ The tables are in `processed-data/04_explore/01_published_vs_new` and the plots 
 ## Open questions
 
 * Runs without BigWig files cannot be rebuilt. For example, the backup folder of SRR8249377 (SRP170963) has no `all.bw` file; its `exon_bw_count` files are complete, so it does not need a rebuild. Such runs are left out and listed in `excluded_runs.tsv`, which would leave their projects unloadable by `create_rse()` (see `all_metadata_samples_present` in `comparison_summary.tsv`).
-* How many projects have samples missing from their junction files (see [Exon-exon junctions](#exon-exon-junctions)), and whether to re-make their junction files.
+* Whether to re-make the junction files of the 28 projects with samples missing from them (see [Exon-exon junctions](#exon-exon-junctions)).
+* How the 2020 unifier grouped projects, to confirm why projects without truncated files of their own have wrong counts (see [Pilot results](#pilot-results)).
 
 ## Internal
 

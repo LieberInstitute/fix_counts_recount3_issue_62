@@ -1,7 +1,7 @@
 project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
-SRP125665	gene	M023	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.M023.gz	TRUE	14	0	14	1604623	4be50861eb138e786d0d0daf8a9cd8bc	new	1604623	4be50861eb138e786d0d0daf8a9cd8bc
+SRP125665	gene	M023	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.M023.gz	TRUE	14	0	14	1604594	1831c47dd22bb1a45d37b91c73a32758	new	1604594	1831c47dd22bb1a45d37b91c73a32758
 SRP125665	gene	ERCC	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.ERCC.gz	FALSE	14	0	0			published	3437	f0a99845b182dbb7fdf7421ee6f160b2
 SRP125665	gene	SIRV	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.SIRV.gz	FALSE	14	0	0			published	156	0b3e19938da1b96aad7b61324a48e7b4
-SRP125665	exon	M023	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.M023.gz	TRUE	14	0	14	17106267	cd3b21ba0ab236eb9d411018f9128fc5	new	17106267	cd3b21ba0ab236eb9d411018f9128fc5
+SRP125665	exon	M023	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.M023.gz	TRUE	14	0	14	17106238	ebe2baca2c5449654d9ec7c575b48ff0	new	17106238	ebe2baca2c5449654d9ec7c575b48ff0
 SRP125665	exon	ERCC	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.ERCC.gz	FALSE	14	0	0			published	3859	6d5f6e7175cd44958601198993c55642
 SRP125665	exon	SIRV	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.SIRV.gz	FALSE	14	0	0			published	1667	1f1e170ecc74c8d96f71a7bddb79eac4

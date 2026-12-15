@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH -p katun
-#SBATCH --mem=40G
+#SBATCH --mem=16G
 #SBATCH --job-name=01_sync_to_recount3
 #SBATCH -c 4
 #SBATCH -t 1-00:00:00
