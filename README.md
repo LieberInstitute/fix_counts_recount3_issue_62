@@ -133,6 +133,14 @@ Results for the 1,843 projects (104,294 samples in the recount3 metadata):
 * SRP150473 is the exception the other way: `available_projects()` lists 28,706 samples, while its metadata and its published files both have 28,650. The number in `available_projects()` seems to be out of date.
 * Once the new files are uploaded, the sample counts of these 29 projects in the recount3 project list should be updated.
 
+## Realigning runs with incomplete per-run files
+
+29 samples in 20 projects cannot be unified from the backups: their per-run `exon_bw_count` files are truncated, and their BigWig files do not reproduce the rows those files have (for example, the BigWig header of ERR1512979 in ERP016305 was never finished, and its copies on S3 and IDIES are identical to the backup). They are listed in the `excluded_runs.tsv` files of `02_unify/01_unify.sh`, and they are the same samples that are missing from the published gene, exon and junction files. All 29 are still in SRA (24 GB in total), so they could be realigned with recount-pump, the per-run step of recount3.
+
+The 2020 mouse runs were aligned on 2020-02-20 and 21 (STAR 2.7.3a, prefetch 2.9.1), before the recount-rs5 1.0.3 image of 2020-02-24. [`code/06_realign/01_test_pump_controls.sh`](code/06_realign/01_test_pump_controls.sh) tests whether the recount-rs5 1.0.2 image and the GRCm38 references for recount-pump, both at JHPCE in `/dcs04/hansen/data/recount3`, reproduce the 2020 outputs of 2 complete runs: SRR6691420 (SRP132493, single-end) and SRR6340820 (SRP126053, paired-end). The image's own download (prefetch 2.9.1) no longer works, since it cannot verify NCBI's current TLS certificate, so the `.sra` files are downloaded with curl from SRA's public AWS bucket, and the reads are extracted inside the image with its own `parallel-fastq-dump`, with the same options as its download script, and given to it as local input.
+
+[`02_compare_pump_controls.sh`](code/06_realign/02_compare_pump_controls.sh) compares the outputs with the backups (`processed-data/06_realign/02_compare_pump_controls/comparison.tsv`). For both runs, all the files that the unifier uses for the counts are identical: `all.exon_bw_count`, `unique.exon_bw_count`, `sjout`, `bamcount_auc.tsv` and `bamcount_frag.tsv`. So are the BigWig files, the featureCounts outputs and 14 other files, and STAR ran with the same options as in 2020 (`--runThreadN 8`). The only differences are in files the counts do not use: file paths in the featureCounts summaries and in the STAR command line saved in `Chimeric.out.*`, Salmon's estimates (which vary between multi-threaded runs), and the random sample of unmapped reads that recount-pump keeps.
+
 ## Are the published counts inflated or scrambled?
 
 Andrew Jaffe asked whether the published counts of the affected genes are uniformly inflated, so that log fold changes would be the same as with the correct counts, or scrambled. [`code/04_explore/01_published_vs_new.R`](code/04_explore/01_published_vs_new.R) compares the published and new gene counts of SRP170963 for its 368 published samples. They are scrambled:
@@ -146,6 +154,7 @@ The tables are in `processed-data/04_explore/01_published_vs_new` and the plots 
 
 ## Open questions
 
+* Whether to realign the 29 samples that cannot be unified from the backups (see [Realigning runs with incomplete per-run files](#realigning-runs-with-incomplete-per-run-files)).
 * Runs without BigWig files cannot be rebuilt. For example, the backup folder of SRR8249377 (SRP170963) has no `all.bw` file; its `exon_bw_count` files are complete, so it does not need a rebuild. Such runs are left out and listed in `excluded_runs.tsv`, which would leave their projects unloadable by `create_rse()` (see `all_metadata_samples_present` in `comparison_summary.tsv`).
 * How the 2020 unifier grouped projects, to confirm why projects without truncated files of their own have wrong counts (see [Pilot results](#pilot-results)).
 

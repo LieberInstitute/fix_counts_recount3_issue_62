@@ -1,0 +1,73 @@
+run	file	used_for_counts	status	lines_2020	lines_new	lines_differing
+SRR6691420	all.bw	no	identical			
+SRR6691420	all.exon_bw_count.zst	yes	identical	710078	710078	0
+SRR6691420	all.exon_fc_count.summary	no	different	13	13	2
+SRR6691420	all.exon_fc_count.zst	no	identical			
+SRR6691420	all.gene_fc_count.summary	no	different	13	13	2
+SRR6691420	all.gene_fc_count.zst	no	identical			
+SRR6691420	bamcount_auc.tsv	yes	identical	4	4	0
+SRR6691420	bamcount_frag.tsv	yes	identical	6	6	0
+SRR6691420	bamcount_jx.tsv.zst	no	identical			
+SRR6691420	bamcount_nonref.csv.zst	no	identical			
+SRR6691420	bamcount_unmapped_jx.tsv.zst	no	identical			
+SRR6691420	bamcount_unmapped_nonref.csv.zst	no	identical			
+SRR6691420	Chimeric.out.junction.zst	no	different	4660	4660	2
+SRR6691420	Chimeric.out.sam.zst	no	different	9484	9484	4
+SRR6691420	fastq_check.tsv.zst	no	identical			
+SRR6691420	idxstats	no	identical			
+SRR6691420	jx_bed.zst	no	identical			
+SRR6691420	salmon_split3.tsv.zst	no	identical			
+SRR6691420	salmon.tsv.zst	no	different	140925	140925	11706
+SRR6691420	sjout.zst	yes	identical	1744	1744	0
+SRR6691420	unique.bw	no	identical			
+SRR6691420	unique.exon_bw_count.zst	yes	identical	710078	710078	0
+SRR6691420	unique.exon_fc_count.summary	no	different	13	13	2
+SRR6691420	unique.exon_fc_count.zst	no	identical			
+SRR6691420	unique.gene_fc_count.summary	no	different	13	13	2
+SRR6691420	unique.gene_fc_count.zst	no	identical			
+SRR6691420	unmapped_all.bw	no	identical			
+SRR6691420	unmapped.fastq.zst	no	different	67948	67948	40790
+SRR6691420	unmapped.idxstats	no	identical			
+SRR6691420	unmapped.jx_bed.zst	no	identical			
+SRR6691420	unmapped~sorted.bam	no	different			
+SRR6691420	unmapped~sorted.bam.bai	no	different			
+SRR6691420	unmapped_split3.fastq.zst	no	identical			
+SRR6691420	unmapped_unique.bw	no	identical			
+SRR6691420	unmapped.extract_jx.log	no	new only			
+SRR6691420	unmapped.sort.log	no	new only			
+SRR6340820	all.bw	no	identical			
+SRR6340820	all.exon_bw_count.zst	yes	identical	710078	710078	0
+SRR6340820	all.exon_fc_count.summary	no	different	13	13	2
+SRR6340820	all.exon_fc_count.zst	no	identical			
+SRR6340820	all.gene_fc_count.summary	no	different	13	13	2
+SRR6340820	all.gene_fc_count.zst	no	identical			
+SRR6340820	bamcount_auc.tsv	yes	identical	4	4	0
+SRR6340820	bamcount_frag.tsv	yes	identical	12599	12599	0
+SRR6340820	bamcount_jx.tsv.zst	no	identical			
+SRR6340820	bamcount_nonref.csv.zst	no	identical			
+SRR6340820	bamcount_unmapped_jx.tsv.zst	no	identical			
+SRR6340820	bamcount_unmapped_nonref.csv.zst	no	identical			
+SRR6340820	Chimeric.out.junction.zst	no	different	5741	5741	2
+SRR6340820	Chimeric.out.sam.zst	no	different	14539	14539	4
+SRR6340820	fastq_check.tsv.zst	no	identical			
+SRR6340820	idxstats	no	identical			
+SRR6340820	jx_bed.zst	no	identical			
+SRR6340820	salmon_split3.tsv.zst	no	identical			
+SRR6340820	salmon.tsv.zst	no	different	140925	140925	281848
+SRR6340820	sjout.zst	yes	identical	8167	8167	0
+SRR6340820	unique.bw	no	identical			
+SRR6340820	unique.exon_bw_count.zst	yes	identical	710078	710078	0
+SRR6340820	unique.exon_fc_count.summary	no	different	13	13	2
+SRR6340820	unique.exon_fc_count.zst	no	identical			
+SRR6340820	unique.gene_fc_count.summary	no	different	13	13	2
+SRR6340820	unique.gene_fc_count.zst	no	identical			
+SRR6340820	unmapped_all.bw	no	identical			
+SRR6340820	unmapped.fastq.zst	no	different	181288	181288	114668
+SRR6340820	unmapped.idxstats	no	identical			
+SRR6340820	unmapped.jx_bed.zst	no	identical			
+SRR6340820	unmapped~sorted.bam	no	different			
+SRR6340820	unmapped~sorted.bam.bai	no	different			
+SRR6340820	unmapped_split3.fastq.zst	no	identical			
+SRR6340820	unmapped_unique.bw	no	identical			
+SRR6340820	unmapped.extract_jx.log	no	new only			
+SRR6340820	unmapped.sort.log	no	new only			
