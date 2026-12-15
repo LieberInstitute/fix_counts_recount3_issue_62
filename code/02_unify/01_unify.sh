@@ -329,7 +329,15 @@ while IFS=$'\t' read -r study run attempt_dir; do
     good=$(awk -F'\t' -v prefix="${attempt_dir}/${run}!" -v n="${NUM_EXONS}" \
         'index($1, prefix) == 1 && $2 == n' "${SCRATCH}/exon_file_checks.tsv" | wc -l)
     rlo=${run: -2}
-    linkdir="${WORKDIR}/input_from_pump/${LO}/${study}/${rlo}/${run}/$(basename "${attempt_dir}")"
+    ## The unifier keeps one attempt directory per study and directory name
+    ## without its trailing attempt number (sra_mouse_v1_31_in67177_att for
+    ## sra_mouse_v1_31_in67177_att3), so each realigned run (realigned_att0)
+    ## gets a name of its own
+    attempt_name=$(basename "${attempt_dir}")
+    if [[ "${attempt_dir}" == "${REALIGNED_DIR}/"* ]]; then
+        attempt_name="realigned_${run}_att0"
+    fi
+    linkdir="${WORKDIR}/input_from_pump/${LO}/${study}/${rlo}/${run}/${attempt_name}"
     if [[ -n "${bad}" || ${good} -ne 2 ]]; then
         echo "Rebuilding the exon sums of ${run} from its BigWig files (${bad})"
         rebuilt="${SCRATCH}/rebuilt/${run}"
