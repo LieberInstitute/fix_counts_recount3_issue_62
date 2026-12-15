@@ -1,0 +1,165 @@
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 info: STableCompare: table 'INSDC:SRA:tbl:sra#1.0.3' differs in parent hierarchy - latest declaration chosen automatically.
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_START
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+2026-12-15T20:13:26 fastq-dump.2.9.1 warn: column not found while opening table within short read archive module - column LABEL_LEN
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:47 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:47 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:47 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:48 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:48 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+Rejected 6527239 READS because of filtering out non-biological READS
+Read 6527239 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527239 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:48 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527239 spots
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:48 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+Rejected 6527234 READS because of filtering out non-biological READS
+Read 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+Written 6527234 spots for /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra
+2026-12-15T20:13:48 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra 6527234 spots
+SRR ids: ['/tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_SRR8066677_2x8PXL/sra/pfd_d4kj8n95
+/tmp/lcollado_pump_SRR8066677_2x8PXL/sra/SRR8066677.sra spots: 52217877
+blocks: [[1, 6527234], [6527235, 13054468], [13054469, 19581702], [19581703, 26108936], [26108937, 32636170], [32636171, 39163404], [39163405, 45690638], [45690639, 52217877]]

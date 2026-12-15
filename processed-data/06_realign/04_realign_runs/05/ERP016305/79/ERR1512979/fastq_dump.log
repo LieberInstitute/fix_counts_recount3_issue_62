@@ -1,0 +1,29 @@
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:50 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+Read 5305765 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305765 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305765 spots
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+Read 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+Written 5305758 spots for /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra
+2026-12-15T20:04:51 fastq-dump.2.9.1 info: /tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra 5305758 spots
+SRR ids: ['/tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_ERR1512979_kti91D/sra/pfd_ihlwolrv
+/tmp/lcollado_pump_ERR1512979_kti91D/sra/ERR1512979.sra spots: 42446071
+blocks: [[1, 5305758], [5305759, 10611516], [10611517, 15917274], [15917275, 21223032], [21223033, 26528790], [26528791, 31834548], [31834549, 37140306], [37140307, 42446071]]

@@ -1,0 +1,107 @@
+**** Job starts ****
+Tue Dec 15 03:19:23 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38324644
+Job name: 04_realign_runs
+Node name: compute-178
+Task id: 25
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Run: SRR8992415 (SRP194283)
+Image: /dcs04/hansen/data/recount3/refs/recount-rs5_1.0.2.sif
+Image md5: 7dff11ba23fd0a78b0e4500ecd25a524
+Downloaded SRR8992415.sra: 1787838395 bytes, md5 508bd50a923b15d2d1bda4d21fe5b06a
+total 14594544
+-rw-rw---- 1 lcollado lieber_jaffe 14944810752 Dec 15 15:20 SRR8992415_0.fastq
+SRR8992415,SRP194283,grcm38,local,/container-mounts/recount/temp/input/SRR8992415_0.fastq
+recount-pump exit status: 0
+15 of 17 steps (88%) done
+
+[Tue Dec 15 15:34:12 2026]
+rule make_manifest:
+    input: /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local~sorted.bam, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local~sorted.bam.bai, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped~sorted.bam.bai, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.idxstats, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped.idxstats, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.salmon.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.salmon_split3.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.sjout.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.jx_bed.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped.jx_bed.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.Chimeric.out.junction.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.Chimeric.out.sam.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped.fastq.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped_split3.fastq.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_nonref.csv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_auc.tsv, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_frag.tsv, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_unmapped_nonref.csv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped_all.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped_unique.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.fastq_check.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.gene_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.exon_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.gene_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.exon_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.gene_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.exon_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.gene_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.exon_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.exon_bw_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.exon_bw_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.align.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.extract_jx.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_unmapped.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_unmapped_jx.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.align_unmapped.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.download.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.fastq_check.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.sort.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.salmon.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.gene_fc_count_all.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.gene_fc_count_unique.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.exon_fc_count_all.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.exon_fc_count_unique.log
+    output: /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.manifest
+    jobid: 15
+    wildcards: quad=SRR8992415!SRP194283!grcm38!local
+
+[33mJob counts:
+	count	jobs
+	1	make_manifest
+	1[0m
+[Tue Dec 15 15:34:13 2026]
+Finished job 15.
+16 of 17 steps (94%) done
+
+[Tue Dec 15 15:34:13 2026]
+localrule all:
+    input: /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.sjout.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.fastq_check.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped.fastq.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped_split3.fastq.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_nonref.csv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_auc.tsv, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_frag.tsv, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_jx.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_unmapped_jx.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_unmapped_nonref.csv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped_all.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped_unique.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.Chimeric.out.junction.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.gene_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.gene_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.exon_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.exon_fc_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.gene_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.gene_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.exon_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.exon_fc_count.summary, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.Chimeric.out.sam.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.exon_bw_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.exon_bw_count.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.all.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unique.bw.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.salmon.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.salmon_split3.tsv.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.jx_bed.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped.jx_bed.zst, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.idxstats, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped.idxstats, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.unmapped~sorted.bam.bai, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.manifest, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.download.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.fastq_check.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.align.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.sort.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.bamcount_unmapped.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.salmon.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.align_unmapped.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.extract_jx.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.gene_fc_count_all.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.gene_fc_count_unique.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.exon_fc_count_all.log, /container-mounts/recount/output/SRR8992415!SRP194283!grcm38!local.exon_fc_count_unique.log
+    jobid: 0
+
+[Tue Dec 15 15:34:13 2026]
+Finished job 0.
+17 of 17 steps (100%) done
+Complete log: /container-mounts/recount/temp/snakemake-wd/.snakemake/log/2026-12-15T152056.311289.snakemake.log
++ popd
+/tmp/lcollado_pump_SRR8992415_B0ivYX
++ echo SUCCESS
+SUCCESS
+rcm38!sra.all.bw.zst : 0 B...     rcm38!sra.all.bw.zst : 69.2 MiB...     rcm38!sra.all.bw.zst : 138 MiB...     38!sra.unique.bw.zst : 0 B...     38!sra.unique.bw.zst : 65.4 MiB...     38!sra.unique.bw.zst : 132 MiB...     .unmapped_all.bw.zst : 0 B...     mapped_unique.bw.zst : 0 B...     total 265616
+-rw-rw----+ 1 lcollado lieber_jaffe     17656 Dec 15 15:26 SRR8992415!SRP194283!grcm38!sra.align.log
+-rw-rw----+ 1 lcollado lieber_jaffe       646 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.align_unmapped.log
+-rw-rw----+ 1 lcollado lieber_jaffe 151626946 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.all.bw
+-rw-rw----+ 1 lcollado lieber_jaffe   5699593 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.all.exon_bw_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       383 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.all.exon_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe   4013765 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.all.exon_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       389 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.all.gene_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe   3039035 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.all.gene_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       142 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.bamcount_auc.tsv
+-rw-rw----+ 1 lcollado lieber_jaffe       132 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.bamcount_frag.tsv
+-rw-rw----+ 1 lcollado lieber_jaffe    333066 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.bamcount_jx.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe      2370 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.bamcount.log
+-rw-rw----+ 1 lcollado lieber_jaffe  46963692 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.bamcount_nonref.csv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe        13 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.bamcount_unmapped_jx.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe      1411 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.bamcount_unmapped.log
+-rw-rw----+ 1 lcollado lieber_jaffe       453 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.bamcount_unmapped_nonref.csv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe  40259914 Dec 15 15:26 SRR8992415!SRP194283!grcm38!sra.Chimeric.out.junction.zst
+-rw-rw----+ 1 lcollado lieber_jaffe 171338984 Dec 15 15:26 SRR8992415!SRP194283!grcm38!sra.Chimeric.out.sam.zst
+-rw-rw----+ 1 lcollado lieber_jaffe         0 Dec 15 15:21 SRR8992415!SRP194283!grcm38!sra.download.log
+-rw-rw----+ 1 lcollado lieber_jaffe      4045 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.exon_fc_count_all.log
+-rw-rw----+ 1 lcollado lieber_jaffe      4051 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.exon_fc_count_unique.log
+-rw-rw----+ 1 lcollado lieber_jaffe       576 Dec 15 15:32 SRR8992415!SRP194283!grcm38!sra.extract_jx.log
+-rw-rw----+ 1 lcollado lieber_jaffe       264 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.fastq_check.log
+-rw-rw----+ 1 lcollado lieber_jaffe      1735 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.fastq_check.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe      4126 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.gene_fc_count_all.log
+-rw-rw----+ 1 lcollado lieber_jaffe      4132 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.gene_fc_count_unique.log
+-rw-rw----+ 1 lcollado lieber_jaffe      3458 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.idxstats
+-rw-rw----+ 1 lcollado lieber_jaffe   8097087 Dec 15 15:32 SRR8992415!SRP194283!grcm38!sra.jx_bed.zst
+-rw-rw----+ 1 lcollado lieber_jaffe      2584 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.manifest
+-rw-rw----+ 1 lcollado lieber_jaffe       366 Dec 15 15:28 SRR8992415!SRP194283!grcm38!sra.salmon.log
+-rw-rw----+ 1 lcollado lieber_jaffe         0 Dec 15 15:28 SRR8992415!SRP194283!grcm38!sra.salmon_split3.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe   1765008 Dec 15 15:28 SRR8992415!SRP194283!grcm38!sra.salmon.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe   1725627 Dec 15 15:26 SRR8992415!SRP194283!grcm38!sra.sjout.zst
+-rw-rw----+ 1 lcollado lieber_jaffe        65 Dec 15 15:30 SRR8992415!SRP194283!grcm38!sra.sort.log
+-rw-rw----+ 1 lcollado lieber_jaffe 145175037 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.unique.bw
+-rw-rw----+ 1 lcollado lieber_jaffe   5677272 Dec 15 15:33 SRR8992415!SRP194283!grcm38!sra.unique.exon_bw_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       383 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.unique.exon_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe   4013765 Dec 15 15:31 SRR8992415!SRP194283!grcm38!sra.unique.exon_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       389 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.unique.gene_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe   2974777 Dec 15 15:29 SRR8992415!SRP194283!grcm38!sra.unique.gene_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe      2920 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped_all.bw
+-rw-rw----+ 1 lcollado lieber_jaffe       563 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped.extract_jx.log
+-rw-------+ 1 lcollado lieber_jaffe   3760398 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped.fastq.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       511 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped.idxstats
+-rw-rw----+ 1 lcollado lieber_jaffe        13 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped.jx_bed.zst
+-rw-rw----+ 1 lcollado lieber_jaffe    757491 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped~sorted.bam
+-rw-rw----+ 1 lcollado lieber_jaffe       504 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped~sorted.bam.bai
+-rw-rw----+ 1 lcollado lieber_jaffe        63 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped.sort.log
+-rw-rw----+ 1 lcollado lieber_jaffe         0 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped_split3.fastq.zst
+-rw-rw----+ 1 lcollado lieber_jaffe      2791 Dec 15 15:34 SRR8992415!SRP194283!grcm38!sra.unmapped_unique.bw
+-rw-rw----+ 1 lcollado lieber_jaffe     20090 Dec 15 15:34 stats.json
+-rw-rw----+ 1 lcollado lieber_jaffe     51027 Dec 15 15:34 std.out
+**** Job ends ****
+Tue Dec 15 03:34:21 PM EST 2026
