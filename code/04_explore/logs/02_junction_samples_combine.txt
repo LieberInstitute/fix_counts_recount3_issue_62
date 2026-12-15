@@ -1,0 +1,14 @@
+**** Job starts ****
+Tue Dec 15 02:03:42 AM EST 2026
+Projects in the list: 1843
+Projects checked: 1843
+Samples: 104294
+Samples missing from the junction ID files: 767
+  with junctions in their STAR file: 38 (in 28 projects)
+  without junctions in their STAR file: 729
+  STAR file not found or unreadable: 0 (in 0 projects)
+junction ID rail_ids not in the metadata: 0
+Status of the missing samples:
+    767 sjout
+**** Job ends ****
+Tue Dec 15 02:03:43 AM EST 2026

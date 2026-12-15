@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP004533	gene	M023	120	0	TRUE	120	0	120
+ERP004533	gene	ERCC	120	0	TRUE	0	0	0
+ERP004533	gene	SIRV	120	0	TRUE	0	0	0
+ERP004533	exon	M023	120	0	TRUE	120	0	120
+ERP004533	exon	ERCC	120	0	TRUE	0	0	0
+ERP004533	exon	SIRV	120	0	TRUE	0	0	0

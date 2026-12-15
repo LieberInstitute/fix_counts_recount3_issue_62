@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP154905	gene	M023	146	0	TRUE	42	0	42
+SRP154905	gene	ERCC	146	0	TRUE	0	0	0
+SRP154905	gene	SIRV	146	0	TRUE	0	0	0
+SRP154905	exon	M023	146	0	TRUE	42	0	42
+SRP154905	exon	ERCC	146	0	TRUE	0	0	0
+SRP154905	exon	SIRV	146	0	TRUE	0	0	0

@@ -1,7 +1,235 @@
-project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5
-SRP170963	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.M023.gz	TRUE	369	1	368	5963435	55207d1c20d5a2a71d0f90e922d93879
-SRP170963	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.ERCC.gz	TRUE	369	1	0	31877	52b31348fd532261485dd23a3b6a3741
-SRP170963	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz	TRUE	369	1	0	748	a7dd3308e43bed491ce1ad8f7c51f3b3
-SRP170963	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.M023.gz	TRUE	369	1	368	46474602	05b04375c74ab792a2701a1fccfc5c36
-SRP170963	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz	TRUE	369	1	0	32262	c5c22b513561c7e38627506830490833
-SRP170963	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz	TRUE	369	1	0	3212	917f3e75e77c391e3f9bfa83f3e3eae3
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+DRP002705	gene	M023	mouse/data_sources/sra/gene_sums/05/DRP002705/sra.gene_sums.DRP002705.M023.gz	FALSE	20	0	0			published	1906163	bcc82428cd6839025c69b8823a2d485d
+DRP002705	gene	ERCC	mouse/data_sources/sra/gene_sums/05/DRP002705/sra.gene_sums.DRP002705.ERCC.gz	FALSE	20	0	0			published	453	56a8791eb325b91db93a7fc70d6f1c91
+DRP002705	gene	SIRV	mouse/data_sources/sra/gene_sums/05/DRP002705/sra.gene_sums.DRP002705.SIRV.gz	FALSE	20	0	0			published	166	6adbe10cb7e88c0a2df33da4cb8f3c28
+DRP002705	exon	M023	mouse/data_sources/sra/exon_sums/05/DRP002705/sra.exon_sums.DRP002705.M023.gz	FALSE	20	0	0			published	19024029	8a071412adcc275fe4f6251bc9f230e6
+DRP002705	exon	ERCC	mouse/data_sources/sra/exon_sums/05/DRP002705/sra.exon_sums.DRP002705.ERCC.gz	FALSE	20	0	0			published	732	f1022ddf55e4e52a83839588f13851f9
+DRP002705	exon	SIRV	mouse/data_sources/sra/exon_sums/05/DRP002705/sra.exon_sums.DRP002705.SIRV.gz	FALSE	20	0	0			published	1740	33bf6fa45442861735daf86ba1c8edb6
+SRP071205	gene	M023	mouse/data_sources/sra/gene_sums/05/SRP071205/sra.gene_sums.SRP071205.M023.gz	FALSE	16	0	0			published	1762121	d301b9369be9ca47fe991b0c38a3e13b
+SRP071205	gene	ERCC	mouse/data_sources/sra/gene_sums/05/SRP071205/sra.gene_sums.SRP071205.ERCC.gz	FALSE	16	0	0			published	413	5a9287202be160072e15f47d507f0939
+SRP071205	gene	SIRV	mouse/data_sources/sra/gene_sums/05/SRP071205/sra.gene_sums.SRP071205.SIRV.gz	FALSE	16	0	0			published	160	bdcdefa1f14c355f227039d5ddb09e33
+SRP071205	exon	M023	mouse/data_sources/sra/exon_sums/05/SRP071205/sra.exon_sums.SRP071205.M023.gz	FALSE	16	0	0			published	17917987	fd91e25f14827e4bb6165c15f2e0a87c
+SRP071205	exon	ERCC	mouse/data_sources/sra/exon_sums/05/SRP071205/sra.exon_sums.SRP071205.ERCC.gz	FALSE	16	0	0			published	693	8f13bf50688c9a1c9807cdfb31cf571d
+SRP071205	exon	SIRV	mouse/data_sources/sra/exon_sums/05/SRP071205/sra.exon_sums.SRP071205.SIRV.gz	FALSE	16	0	0			published	1675	0e8a417891bb70ae4c973f81551dbd1e
+SRP107205	gene	M023	mouse/data_sources/sra/gene_sums/05/SRP107205/sra.gene_sums.SRP107205.M023.gz	TRUE	83	0	4	5769307	e35fc585a78884defc80539f125811c0	new	5769307	e35fc585a78884defc80539f125811c0
+SRP107205	gene	ERCC	mouse/data_sources/sra/gene_sums/05/SRP107205/sra.gene_sums.SRP107205.ERCC.gz	FALSE	83	0	0			published	3190	8d2534ef192876b5122574c4a4b9d1fb
+SRP107205	gene	SIRV	mouse/data_sources/sra/gene_sums/05/SRP107205/sra.gene_sums.SRP107205.SIRV.gz	FALSE	83	0	0			published	278	cc189ae66ad1180576ba7ea05eebbfe0
+SRP107205	exon	M023	mouse/data_sources/sra/exon_sums/05/SRP107205/sra.exon_sums.SRP107205.M023.gz	TRUE	83	0	4	44371143	93b7190472b0bad4dcd68bbaad2d7b08	new	44371143	93b7190472b0bad4dcd68bbaad2d7b08
+SRP107205	exon	ERCC	mouse/data_sources/sra/exon_sums/05/SRP107205/sra.exon_sums.SRP107205.ERCC.gz	FALSE	83	0	0			published	3384	cd3d526ce9d52044f78a74a8a5053c74
+SRP107205	exon	SIRV	mouse/data_sources/sra/exon_sums/05/SRP107205/sra.exon_sums.SRP107205.SIRV.gz	FALSE	83	0	0			published	2439	4d18d75a6da4c0d98fd611b1f503842d
+SRP154905	gene	M023	mouse/data_sources/sra/gene_sums/05/SRP154905/sra.gene_sums.SRP154905.M023.gz	TRUE	146	0	42	8222929	d6e52d29bedaed4d970bec3a120039b5	new	8222929	d6e52d29bedaed4d970bec3a120039b5
+SRP154905	gene	ERCC	mouse/data_sources/sra/gene_sums/05/SRP154905/sra.gene_sums.SRP154905.ERCC.gz	FALSE	146	0	0			published	1320	2314e1a9343cc78591c5bf81c4e79e3c
+SRP154905	gene	SIRV	mouse/data_sources/sra/gene_sums/05/SRP154905/sra.gene_sums.SRP154905.SIRV.gz	FALSE	146	0	0			published	463	624a59090c9fe97199843e1821c4e88c
+SRP154905	exon	M023	mouse/data_sources/sra/exon_sums/05/SRP154905/sra.exon_sums.SRP154905.M023.gz	TRUE	146	0	42	68102230	f99c259879e2ca3ce6c6b171b637ea5f	new	68102230	f99c259879e2ca3ce6c6b171b637ea5f
+SRP154905	exon	ERCC	mouse/data_sources/sra/exon_sums/05/SRP154905/sra.exon_sums.SRP154905.ERCC.gz	FALSE	146	0	0			published	1666	62ed5119694b7730ef2dbe08f46f187a
+SRP154905	exon	SIRV	mouse/data_sources/sra/exon_sums/05/SRP154905/sra.exon_sums.SRP154905.SIRV.gz	FALSE	146	0	0			published	3575	a27497b4c3dc6f25efcde76898418ea3
+SRP219913	gene	M023	mouse/data_sources/sra/gene_sums/13/SRP219913/sra.gene_sums.SRP219913.M023.gz	TRUE	12	0	12	1037588	a58dc3f11b71044bd7d81e2909a33e94	new	1037588	a58dc3f11b71044bd7d81e2909a33e94
+SRP219913	gene	ERCC	mouse/data_sources/sra/gene_sums/13/SRP219913/sra.gene_sums.SRP219913.ERCC.gz	FALSE	12	0	0			published	397	bd05b2f0afacc2d4bc51b051c51339e6
+SRP219913	gene	SIRV	mouse/data_sources/sra/gene_sums/13/SRP219913/sra.gene_sums.SRP219913.SIRV.gz	FALSE	12	0	0			published	152	d57a3a65818903fe3f708baa99dbba6f
+SRP219913	exon	M023	mouse/data_sources/sra/exon_sums/13/SRP219913/sra.exon_sums.SRP219913.M023.gz	TRUE	12	0	12	10827915	f976cfb818457f847f896e6303716952	new	10827915	f976cfb818457f847f896e6303716952
+SRP219913	exon	ERCC	mouse/data_sources/sra/exon_sums/13/SRP219913/sra.exon_sums.SRP219913.ERCC.gz	FALSE	12	0	0			published	682	02773d4efd2c17487d137c87247ffbb3
+SRP219913	exon	SIRV	mouse/data_sources/sra/exon_sums/13/SRP219913/sra.exon_sums.SRP219913.SIRV.gz	FALSE	12	0	0			published	1629	520c5d5393ea44186f3fce6290e88b5d
+ERP013315	gene	M023	mouse/data_sources/sra/gene_sums/15/ERP013315/sra.gene_sums.ERP013315.M023.gz	TRUE	12	0	12	1135913	608fabfa817cacc3628a460a5b4b07d8	new	1135913	608fabfa817cacc3628a460a5b4b07d8
+ERP013315	gene	ERCC	mouse/data_sources/sra/gene_sums/15/ERP013315/sra.gene_sums.ERP013315.ERCC.gz	FALSE	12	0	0			published	378	8a40d3af4dd65434ea9e14f016e088ec
+ERP013315	gene	SIRV	mouse/data_sources/sra/gene_sums/15/ERP013315/sra.gene_sums.ERP013315.SIRV.gz	FALSE	12	0	0			published	151	38291440390d58736030848fc5a34c96
+ERP013315	exon	M023	mouse/data_sources/sra/exon_sums/15/ERP013315/sra.exon_sums.ERP013315.M023.gz	TRUE	12	0	12	11739578	3e5dca06305d30a50b72b5d0dc2312d8	new	11739578	3e5dca06305d30a50b72b5d0dc2312d8
+ERP013315	exon	ERCC	mouse/data_sources/sra/exon_sums/15/ERP013315/sra.exon_sums.ERP013315.ERCC.gz	FALSE	12	0	0			published	678	cdebf3f63eac393f99150d922cb45fd5
+ERP013315	exon	SIRV	mouse/data_sources/sra/exon_sums/15/ERP013315/sra.exon_sums.ERP013315.SIRV.gz	FALSE	12	0	0			published	1630	dc0f835c821808c1cba850dd2563644a
+SRP059915	gene	M023	mouse/data_sources/sra/gene_sums/15/SRP059915/sra.gene_sums.SRP059915.M023.gz	TRUE	8	0	8	987329	b91d133d7995a0f940b9f7926574788d	new	987329	b91d133d7995a0f940b9f7926574788d
+SRP059915	gene	ERCC	mouse/data_sources/sra/gene_sums/15/SRP059915/sra.gene_sums.SRP059915.ERCC.gz	FALSE	8	0	0			published	379	d9248fffbcc664bf83e986d88c5e349f
+SRP059915	gene	SIRV	mouse/data_sources/sra/gene_sums/15/SRP059915/sra.gene_sums.SRP059915.SIRV.gz	FALSE	8	0	0			published	143	3f409b498480ab9fc29e40fa869af273
+SRP059915	exon	M023	mouse/data_sources/sra/exon_sums/15/SRP059915/sra.exon_sums.SRP059915.M023.gz	TRUE	8	0	8	10612715	81a2f47748ca67046adba23be4eb501a	new	10612715	81a2f47748ca67046adba23be4eb501a
+SRP059915	exon	ERCC	mouse/data_sources/sra/exon_sums/15/SRP059915/sra.exon_sums.SRP059915.ERCC.gz	FALSE	8	0	0			published	657	8b4124df2fa5f1dd9839a35045de56df
+SRP059915	exon	SIRV	mouse/data_sources/sra/exon_sums/15/SRP059915/sra.exon_sums.SRP059915.SIRV.gz	FALSE	8	0	0			published	1597	49923b2832c96a89482cb1e526b6d10a
+SRP048523	gene	M023	mouse/data_sources/sra/gene_sums/23/SRP048523/sra.gene_sums.SRP048523.M023.gz	TRUE	15	0	15	1428452	a8b99e0eb5d5bfda169c06bf2421b6c8	new	1428452	a8b99e0eb5d5bfda169c06bf2421b6c8
+SRP048523	gene	ERCC	mouse/data_sources/sra/gene_sums/23/SRP048523/sra.gene_sums.SRP048523.ERCC.gz	FALSE	15	0	0			published	416	ca301e90fa27e3ef776c1817b46eeabc
+SRP048523	gene	SIRV	mouse/data_sources/sra/gene_sums/23/SRP048523/sra.gene_sums.SRP048523.SIRV.gz	FALSE	15	0	0			published	159	f3514f6fb672d0f9a232e496f31976ea
+SRP048523	exon	M023	mouse/data_sources/sra/exon_sums/23/SRP048523/sra.exon_sums.SRP048523.M023.gz	TRUE	15	0	15	14707661	d6146790e098923dcc239ed10ea96bb6	new	14707661	d6146790e098923dcc239ed10ea96bb6
+SRP048523	exon	ERCC	mouse/data_sources/sra/exon_sums/23/SRP048523/sra.exon_sums.SRP048523.ERCC.gz	FALSE	15	0	0			published	693	9ce38d6ccccc4132a4bc259ac484b6c7
+SRP048523	exon	SIRV	mouse/data_sources/sra/exon_sums/23/SRP048523/sra.exon_sums.SRP048523.SIRV.gz	FALSE	15	0	0			published	1689	7365777ac9e6a6f3fc1804f8877d5144
+SRP075923	gene	M023	mouse/data_sources/sra/gene_sums/23/SRP075923/sra.gene_sums.SRP075923.M023.gz	TRUE	112	0	112	7166853	2d341ef0fa0262aabe5331448bccfcec	new	7166853	2d341ef0fa0262aabe5331448bccfcec
+SRP075923	gene	ERCC	mouse/data_sources/sra/gene_sums/23/SRP075923/sra.gene_sums.SRP075923.ERCC.gz	FALSE	112	0	0			published	945	5563a6bc83ad4eedabbe559ab6a45b0d
+SRP075923	gene	SIRV	mouse/data_sources/sra/gene_sums/23/SRP075923/sra.gene_sums.SRP075923.SIRV.gz	FALSE	112	0	0			published	354	a107c8453e3207196e682ed07fe7cf85
+SRP075923	exon	M023	mouse/data_sources/sra/exon_sums/23/SRP075923/sra.exon_sums.SRP075923.M023.gz	TRUE	112	0	112	60925984	bfef57d477daa68422dda9c940cc916d	new	60925984	bfef57d477daa68422dda9c940cc916d
+SRP075923	exon	ERCC	mouse/data_sources/sra/exon_sums/23/SRP075923/sra.exon_sums.SRP075923.ERCC.gz	FALSE	112	0	0			published	1217	cc2ba3e0daf6b077bad9f7e7c51ec1c6
+SRP075923	exon	SIRV	mouse/data_sources/sra/exon_sums/23/SRP075923/sra.exon_sums.SRP075923.SIRV.gz	FALSE	112	0	0			published	2482	fae3ae97f5bbf89a771de244bf0500f7
+ERP004533	gene	M023	mouse/data_sources/sra/gene_sums/33/ERP004533/sra.gene_sums.ERP004533.M023.gz	TRUE	120	0	120	8577321	c26f08c8cc62a4566b015675f0f98e37	new	8577321	c26f08c8cc62a4566b015675f0f98e37
+ERP004533	gene	ERCC	mouse/data_sources/sra/gene_sums/33/ERP004533/sra.gene_sums.ERP004533.ERCC.gz	FALSE	120	0	0			published	743	9773bfdfa9b75d553e36caf0dfe849d1
+ERP004533	gene	SIRV	mouse/data_sources/sra/gene_sums/33/ERP004533/sra.gene_sums.ERP004533.SIRV.gz	FALSE	120	0	0			published	359	88efe0b6ee5b687c74970a32dba3e29a
+ERP004533	exon	M023	mouse/data_sources/sra/exon_sums/33/ERP004533/sra.exon_sums.ERP004533.M023.gz	TRUE	120	0	120	86137329	eab3cca486a4428e8a96f854dcfee670	new	86137329	eab3cca486a4428e8a96f854dcfee670
+ERP004533	exon	ERCC	mouse/data_sources/sra/exon_sums/33/ERP004533/sra.exon_sums.ERP004533.ERCC.gz	FALSE	120	0	0			published	1014	c8d6c5568c4011f8c48633f184b062dd
+ERP004533	exon	SIRV	mouse/data_sources/sra/exon_sums/33/ERP004533/sra.exon_sums.ERP004533.SIRV.gz	FALSE	120	0	0			published	2213	81a1b5c24c2b686292eff5c3e720660a
+SRP075833	gene	M023	mouse/data_sources/sra/gene_sums/33/SRP075833/sra.gene_sums.SRP075833.M023.gz	TRUE	19	0	19	1515160	ae1ca0f7d8b23278e21ff0e149582178	new	1515160	ae1ca0f7d8b23278e21ff0e149582178
+SRP075833	gene	ERCC	mouse/data_sources/sra/gene_sums/33/SRP075833/sra.gene_sums.SRP075833.ERCC.gz	FALSE	19	0	0			published	3470	37f6e1e13ce5bd06ea28a7a81c74840c
+SRP075833	gene	SIRV	mouse/data_sources/sra/gene_sums/33/SRP075833/sra.gene_sums.SRP075833.SIRV.gz	FALSE	19	0	0			published	166	f038e38a969e845f1a0e314412822f3b
+SRP075833	exon	M023	mouse/data_sources/sra/exon_sums/33/SRP075833/sra.exon_sums.SRP075833.M023.gz	TRUE	19	0	19	15722146	bbf8021f83ee4bece888044d377477b4	new	15722146	bbf8021f83ee4bece888044d377477b4
+SRP075833	exon	ERCC	mouse/data_sources/sra/exon_sums/33/SRP075833/sra.exon_sums.SRP075833.ERCC.gz	FALSE	19	0	0			published	3852	9e3a8d959d311c93f9cc2ea44e083c0c
+SRP075833	exon	SIRV	mouse/data_sources/sra/exon_sums/33/SRP075833/sra.exon_sums.SRP075833.SIRV.gz	FALSE	19	0	0			published	1718	a6fe4fbfac0aacab9e248e76bbee2ac5
+SRP129935	gene	M023	mouse/data_sources/sra/gene_sums/35/SRP129935/sra.gene_sums.SRP129935.M023.gz	TRUE	14	0	14	1477220	343df08f9f3b53aa57de70ff1baba8b1	new	1477220	343df08f9f3b53aa57de70ff1baba8b1
+SRP129935	gene	ERCC	mouse/data_sources/sra/gene_sums/35/SRP129935/sra.gene_sums.SRP129935.ERCC.gz	FALSE	14	0	0			published	410	3401b95c624e67e171a60d252f43f118
+SRP129935	gene	SIRV	mouse/data_sources/sra/gene_sums/35/SRP129935/sra.gene_sums.SRP129935.SIRV.gz	FALSE	14	0	0			published	157	cd475407fa525b442e5d91015b5e43cb
+SRP129935	exon	M023	mouse/data_sources/sra/exon_sums/35/SRP129935/sra.exon_sums.SRP129935.M023.gz	TRUE	14	0	14	15036793	298ecc2eb669f288b40043744bd53019	new	15036793	298ecc2eb669f288b40043744bd53019
+SRP129935	exon	ERCC	mouse/data_sources/sra/exon_sums/35/SRP129935/sra.exon_sums.SRP129935.ERCC.gz	FALSE	14	0	0			published	686	7e1dc390bcb1cfcd41cc1ff67752b947
+SRP129935	exon	SIRV	mouse/data_sources/sra/exon_sums/35/SRP129935/sra.exon_sums.SRP129935.SIRV.gz	FALSE	14	0	0			published	1667	160beeefb14fb652af8723cb458450e5
+SRP192735	gene	M023	mouse/data_sources/sra/gene_sums/35/SRP192735/sra.gene_sums.SRP192735.M023.gz	TRUE	154	0	154	11870176	a4bf19774059355b93432d3a62457096	new	11870176	a4bf19774059355b93432d3a62457096
+SRP192735	gene	ERCC	mouse/data_sources/sra/gene_sums/35/SRP192735/sra.gene_sums.SRP192735.ERCC.gz	FALSE	154	0	0			published	1129	9ca58689876e1272bb80aa953aa14f9b
+SRP192735	gene	SIRV	mouse/data_sources/sra/gene_sums/35/SRP192735/sra.gene_sums.SRP192735.SIRV.gz	FALSE	154	0	0			published	472	81522f6dc9324c8c2a983d3c24373a8d
+SRP192735	exon	M023	mouse/data_sources/sra/exon_sums/35/SRP192735/sra.exon_sums.SRP192735.M023.gz	TRUE	154	0	154	110665067	175ffcf586f33cfbb7a0ae4051e52473	new	110665067	175ffcf586f33cfbb7a0ae4051e52473
+SRP192735	exon	ERCC	mouse/data_sources/sra/exon_sums/35/SRP192735/sra.exon_sums.SRP192735.ERCC.gz	FALSE	154	0	0			published	1489	67cdcc764145c99f8c19b6a2ae0b0dbe
+SRP192735	exon	SIRV	mouse/data_sources/sra/exon_sums/35/SRP192735/sra.exon_sums.SRP192735.SIRV.gz	FALSE	154	0	0			published	3671	6d98e3a7029ac31f40f994a6c2392a07
+SRP058443	gene	M023	mouse/data_sources/sra/gene_sums/43/SRP058443/sra.gene_sums.SRP058443.M023.gz	TRUE	804	0	804	10947376	fe320e884a7e01e609216675ab81b72b	new	10947376	fe320e884a7e01e609216675ab81b72b
+SRP058443	gene	ERCC	mouse/data_sources/sra/gene_sums/43/SRP058443/sra.gene_sums.SRP058443.ERCC.gz	FALSE	804	0	0			published	3604	56c06bce9a677c65add63f7ff282d67b
+SRP058443	gene	SIRV	mouse/data_sources/sra/gene_sums/43/SRP058443/sra.gene_sums.SRP058443.SIRV.gz	FALSE	804	0	0			published	2097	c6f0dabdf3599bafc191f574c2b6fcee
+SRP058443	exon	M023	mouse/data_sources/sra/exon_sums/43/SRP058443/sra.exon_sums.SRP058443.M023.gz	TRUE	804	0	804	66877688	99598e37d4ae66bf5717e5c9d678c8af	new	66877688	99598e37d4ae66bf5717e5c9d678c8af
+SRP058443	exon	ERCC	mouse/data_sources/sra/exon_sums/43/SRP058443/sra.exon_sums.SRP058443.ERCC.gz	FALSE	804	0	0			published	4066	34c56823156a9e1233c52d7f5e6aa342
+SRP058443	exon	SIRV	mouse/data_sources/sra/exon_sums/43/SRP058443/sra.exon_sums.SRP058443.SIRV.gz	FALSE	804	0	0			published	8044	ff552f213e15e1693a0ad04e9bf42064
+ERP014045	gene	M023	mouse/data_sources/sra/gene_sums/45/ERP014045/sra.gene_sums.ERP014045.M023.gz	TRUE	8	0	8	924937	c40c90eeaea25317108187e86e6411b6	new	924937	c40c90eeaea25317108187e86e6411b6
+ERP014045	gene	ERCC	mouse/data_sources/sra/gene_sums/45/ERP014045/sra.gene_sums.ERP014045.ERCC.gz	FALSE	8	0	0			published	367	4a2e606fd55612983ac06166b91f13d3
+ERP014045	gene	SIRV	mouse/data_sources/sra/gene_sums/45/ERP014045/sra.gene_sums.ERP014045.SIRV.gz	FALSE	8	0	0			published	142	5b870581e1cbacd1ea04a0310d993b24
+ERP014045	exon	M023	mouse/data_sources/sra/exon_sums/45/ERP014045/sra.exon_sums.ERP014045.M023.gz	TRUE	8	0	8	10323596	cee34633e53b7294645a52c3167054b8	new	10323596	cee34633e53b7294645a52c3167054b8
+ERP014045	exon	ERCC	mouse/data_sources/sra/exon_sums/45/ERP014045/sra.exon_sums.ERP014045.ERCC.gz	FALSE	8	0	0			published	655	fbc6dd8970c2f4b5cbb307cd009e1c3b
+ERP014045	exon	SIRV	mouse/data_sources/sra/exon_sums/45/ERP014045/sra.exon_sums.ERP014045.SIRV.gz	FALSE	8	0	0			published	1597	b7227da17ed15f6b5829a4f2ea884be8
+SRP188945	gene	M023	mouse/data_sources/sra/gene_sums/45/SRP188945/sra.gene_sums.SRP188945.M023.gz	TRUE	6	0	6	781668	39c48984556c40a9c481ee740d5d8c53	new	781668	39c48984556c40a9c481ee740d5d8c53
+SRP188945	gene	ERCC	mouse/data_sources/sra/gene_sums/45/SRP188945/sra.gene_sums.SRP188945.ERCC.gz	FALSE	6	0	0			published	365	7ec56c1a23c7812e4feb67da06b8d4b3
+SRP188945	gene	SIRV	mouse/data_sources/sra/gene_sums/45/SRP188945/sra.gene_sums.SRP188945.SIRV.gz	FALSE	6	0	0			published	139	02f1a127fdd7671626b0056fd32b443d
+SRP188945	exon	M023	mouse/data_sources/sra/exon_sums/45/SRP188945/sra.exon_sums.SRP188945.M023.gz	TRUE	6	0	6	8421014	1e4b93fea893d6001d8c0b07ee5750bf	new	8421014	1e4b93fea893d6001d8c0b07ee5750bf
+SRP188945	exon	ERCC	mouse/data_sources/sra/exon_sums/45/SRP188945/sra.exon_sums.SRP188945.ERCC.gz	FALSE	6	0	0			published	643	a87bb847d92904b51dfca9c06ed5d653
+SRP188945	exon	SIRV	mouse/data_sources/sra/exon_sums/45/SRP188945/sra.exon_sums.SRP188945.SIRV.gz	FALSE	6	0	0			published	1558	fb69eac6501408689393329988be194a
+SRP075653	gene	M023	mouse/data_sources/sra/gene_sums/53/SRP075653/sra.gene_sums.SRP075653.M023.gz	TRUE	8	0	8	745267	a19ee3b5e0a575ec0f5d58a719baf2e1	new	745267	a19ee3b5e0a575ec0f5d58a719baf2e1
+SRP075653	gene	ERCC	mouse/data_sources/sra/gene_sums/53/SRP075653/sra.gene_sums.SRP075653.ERCC.gz	FALSE	8	0	0			published	422	6f99e38b2ba6bacec3a50e5ffade0be7
+SRP075653	gene	SIRV	mouse/data_sources/sra/gene_sums/53/SRP075653/sra.gene_sums.SRP075653.SIRV.gz	FALSE	8	0	0			published	142	192da51755eb5f9f29d46e6dd3d9c2ad
+SRP075653	exon	M023	mouse/data_sources/sra/exon_sums/53/SRP075653/sra.exon_sums.SRP075653.M023.gz	TRUE	8	0	8	7523775	8593c2a0b911c8c91e6592805934b5bc	new	7523775	8593c2a0b911c8c91e6592805934b5bc
+SRP075653	exon	ERCC	mouse/data_sources/sra/exon_sums/53/SRP075653/sra.exon_sums.SRP075653.ERCC.gz	FALSE	8	0	0			published	696	fd5bca46d1230b25b3c1463bd3f0333f
+SRP075653	exon	SIRV	mouse/data_sources/sra/exon_sums/53/SRP075653/sra.exon_sums.SRP075653.SIRV.gz	FALSE	8	0	0			published	1596	384f2d53b61d84f02aeafad8acf818a8
+SRP095953	gene	M023	mouse/data_sources/sra/gene_sums/53/SRP095953/sra.gene_sums.SRP095953.M023.gz	TRUE	5	0	5	650086	851fcc5d10335bfd9b4b47e9ef23fbdb	new	650086	851fcc5d10335bfd9b4b47e9ef23fbdb
+SRP095953	gene	ERCC	mouse/data_sources/sra/gene_sums/53/SRP095953/sra.gene_sums.SRP095953.ERCC.gz	FALSE	5	0	0			published	361	0940141eb1d1a3ef5ca321db9796c072
+SRP095953	gene	SIRV	mouse/data_sources/sra/gene_sums/53/SRP095953/sra.gene_sums.SRP095953.SIRV.gz	FALSE	5	0	0			published	135	c9efc64ebc82fb2bdb30efdf1e785270
+SRP095953	exon	M023	mouse/data_sources/sra/exon_sums/53/SRP095953/sra.exon_sums.SRP095953.M023.gz	TRUE	5	0	5	7373233	98b1594eb4908686c9bef9c6143d708c	new	7373233	98b1594eb4908686c9bef9c6143d708c
+SRP095953	exon	ERCC	mouse/data_sources/sra/exon_sums/53/SRP095953/sra.exon_sums.SRP095953.ERCC.gz	FALSE	5	0	0			published	643	a99a353e058d94881ee49aefe519a443
+SRP095953	exon	SIRV	mouse/data_sources/sra/exon_sums/53/SRP095953/sra.exon_sums.SRP095953.SIRV.gz	FALSE	5	0	0			published	1546	4937465c821e35404f84440ce9956604
+SRP063455	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP063455/sra.gene_sums.SRP063455.M023.gz	TRUE	384	0	384	20345975	cae8afb82693089e9e4f9c4acefeee61	new	20345975	cae8afb82693089e9e4f9c4acefeee61
+SRP063455	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP063455/sra.gene_sums.SRP063455.ERCC.gz	FALSE	384	0	0			published	1632	03ffa0f1f726f563c48eaae059e6cb67
+SRP063455	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP063455/sra.gene_sums.SRP063455.SIRV.gz	FALSE	384	0	0			published	787	fb62e6928b5374b482dc1a505fa3df04
+SRP063455	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP063455/sra.exon_sums.SRP063455.M023.gz	TRUE	384	0	384	187715287	eb0044defc8fafe49a52d90fa0e7526c	new	187715287	eb0044defc8fafe49a52d90fa0e7526c
+SRP063455	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP063455/sra.exon_sums.SRP063455.ERCC.gz	FALSE	384	0	0			published	2056	5e1661c7eb1e8d48dbd6b50210412e24
+SRP063455	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP063455/sra.exon_sums.SRP063455.SIRV.gz	FALSE	384	0	0			published	5183	0832c85bb43721ebbcacb30e78c2005f
+SRP075955	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP075955/sra.gene_sums.SRP075955.M023.gz	TRUE	15	0	15	1259307	5600e6f3142a73b196d9648d20f12854	new	1259307	5600e6f3142a73b196d9648d20f12854
+SRP075955	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP075955/sra.gene_sums.SRP075955.ERCC.gz	FALSE	15	0	0			published	458	69aadaa4308683bec279b7cdfe8905e6
+SRP075955	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP075955/sra.gene_sums.SRP075955.SIRV.gz	FALSE	15	0	0			published	160	1fc034f203bef5f6afd03b9142d5fa20
+SRP075955	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP075955/sra.exon_sums.SRP075955.M023.gz	TRUE	15	0	15	13033505	e2344a2c58850f15c8c9c680774ca19c	new	13033505	e2344a2c58850f15c8c9c680774ca19c
+SRP075955	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP075955/sra.exon_sums.SRP075955.ERCC.gz	FALSE	15	0	0			published	742	d470ebf6c4ece628380c490bce4fac59
+SRP075955	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP075955/sra.exon_sums.SRP075955.SIRV.gz	FALSE	15	0	0			published	1690	7812a7684c4492b6dd7dc45671e8ff90
+SRP083755	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP083755/sra.gene_sums.SRP083755.M023.gz	TRUE	462	0	462	16368783	e952197c9ef6acf86eda124e817857c7	new	16368783	e952197c9ef6acf86eda124e817857c7
+SRP083755	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP083755/sra.gene_sums.SRP083755.ERCC.gz	FALSE	462	0	0			published	50042	0ca54905f268f18b23ac5291fe63cfe7
+SRP083755	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP083755/sra.gene_sums.SRP083755.SIRV.gz	FALSE	462	0	0			published	1262	1d7ed1581c06ee31303427157b3b1bb8
+SRP083755	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP083755/sra.exon_sums.SRP083755.M023.gz	TRUE	462	0	462	127147835	100e5d9a8e11f446f9dc95c23cfc8b52	new	127147835	100e5d9a8e11f446f9dc95c23cfc8b52
+SRP083755	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP083755/sra.exon_sums.SRP083755.ERCC.gz	FALSE	462	0	0			published	50502	a20dd2c6956d140521237438bdd13624
+SRP083755	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP083755/sra.exon_sums.SRP083755.SIRV.gz	FALSE	462	0	0			published	5985	ce18772a1d3a574826809745f8176462
+SRP159855	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP159855/sra.gene_sums.SRP159855.M023.gz	TRUE	2290	0	2276	42136216	4dd7b6e6088baf01178e7a791bac1279	new	42136216	4dd7b6e6088baf01178e7a791bac1279
+SRP159855	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP159855/sra.gene_sums.SRP159855.ERCC.gz	FALSE	2290	0	0			published	136284	54fe73e2a403371abb060c95e47f9d90
+SRP159855	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP159855/sra.gene_sums.SRP159855.SIRV.gz	FALSE	2290	0	0			published	5828	6ff0a97894246fa2eab362fdfccbe01c
+SRP159855	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP159855/sra.exon_sums.SRP159855.M023.gz	TRUE	2290	0	2276	283104586	89e6d1b2a38722e32f3f2fcb5d7f48fe	new	283104586	89e6d1b2a38722e32f3f2fcb5d7f48fe
+SRP159855	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP159855/sra.exon_sums.SRP159855.ERCC.gz	FALSE	2290	0	0			published	136831	5e1f2aa348db787b275e3556e651eb8d
+SRP159855	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP159855/sra.exon_sums.SRP159855.SIRV.gz	FALSE	2290	0	0			published	16479	dcd1dd7dab8010059e6833038b2b903d
+SRP063063	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP063063/sra.gene_sums.SRP063063.M023.gz	TRUE	252	0	252	6982159	2ed5f66135b7d3ae5ac1cad310347061	new	6982159	2ed5f66135b7d3ae5ac1cad310347061
+SRP063063	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP063063/sra.gene_sums.SRP063063.ERCC.gz	FALSE	252	0	0			published	28783	6306392cd3bf6e3411eb6a3f60d7b9eb
+SRP063063	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP063063/sra.gene_sums.SRP063063.SIRV.gz	FALSE	252	0	0			published	680	977808173d629e1566a8a4f72cca8548
+SRP063063	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP063063/sra.exon_sums.SRP063063.M023.gz	TRUE	252	0	252	34221715	2d1b46250a6cad954591b35e67b62efb	new	34221715	2d1b46250a6cad954591b35e67b62efb
+SRP063063	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP063063/sra.exon_sums.SRP063063.ERCC.gz	FALSE	252	0	0			published	29279	14875751a830ff1eeb65d8a65d1c0e90
+SRP063063	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP063063/sra.exon_sums.SRP063063.SIRV.gz	FALSE	252	0	0			published	4113	5c4475d63f8713cb7cc87cdfc985f4bc
+SRP170963	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.M023.gz	TRUE	369	1	368	5963440	94772204de4c6e3103e412b0a72fcf4b	new	5963440	94772204de4c6e3103e412b0a72fcf4b
+SRP170963	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.ERCC.gz	TRUE	369	1	0	31877	db416cdb4e0e2ab94bdbf061ad130015	new	31877	db416cdb4e0e2ab94bdbf061ad130015
+SRP170963	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz	TRUE	369	1	0	748	ddc5e9a32d7cae790b09b3d7860e9221	new	748	ddc5e9a32d7cae790b09b3d7860e9221
+SRP170963	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.M023.gz	TRUE	369	1	368	46474606	dfa5dcc908cac70f744da026fdb37716	new	46474606	dfa5dcc908cac70f744da026fdb37716
+SRP170963	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz	TRUE	369	1	0	32262	3ed902b39f459bba9585b3c58108a5e8	new	32262	3ed902b39f459bba9585b3c58108a5e8
+SRP170963	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz	TRUE	369	1	0	3208	26660b6d6513a382ea282cb627c9412a	new	3208	26660b6d6513a382ea282cb627c9412a
+SRP182063	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP182063/sra.gene_sums.SRP182063.M023.gz	TRUE	13	0	13	1343306	053517652b03e94943de19ec393df1e7	new	1343306	053517652b03e94943de19ec393df1e7
+SRP182063	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP182063/sra.gene_sums.SRP182063.ERCC.gz	FALSE	13	0	0			published	405	55c8c6e47d8cc6eb7817b06903977641
+SRP182063	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP182063/sra.gene_sums.SRP182063.SIRV.gz	FALSE	13	0	0			published	157	696d1e5b81a3855d0f0201fb5938fc76
+SRP182063	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP182063/sra.exon_sums.SRP182063.M023.gz	TRUE	13	0	13	13115279	19b33ec04dd7a9a220594aca6658ec51	new	13115279	19b33ec04dd7a9a220594aca6658ec51
+SRP182063	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP182063/sra.exon_sums.SRP182063.ERCC.gz	FALSE	13	0	0			published	685	20c7144cf203c692f898d150389b345a
+SRP182063	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP182063/sra.exon_sums.SRP182063.SIRV.gz	FALSE	13	0	0			published	1646	3abb5350ceaa85e2433a5d696db8b3bf
+SRP125665	gene	M023	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.M023.gz	TRUE	14	0	14	1604623	4be50861eb138e786d0d0daf8a9cd8bc	new	1604623	4be50861eb138e786d0d0daf8a9cd8bc
+SRP125665	gene	ERCC	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.ERCC.gz	FALSE	14	0	0			published	3437	f0a99845b182dbb7fdf7421ee6f160b2
+SRP125665	gene	SIRV	mouse/data_sources/sra/gene_sums/65/SRP125665/sra.gene_sums.SRP125665.SIRV.gz	FALSE	14	0	0			published	156	0b3e19938da1b96aad7b61324a48e7b4
+SRP125665	exon	M023	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.M023.gz	TRUE	14	0	14	17106267	cd3b21ba0ab236eb9d411018f9128fc5	new	17106267	cd3b21ba0ab236eb9d411018f9128fc5
+SRP125665	exon	ERCC	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.ERCC.gz	FALSE	14	0	0			published	3859	6d5f6e7175cd44958601198993c55642
+SRP125665	exon	SIRV	mouse/data_sources/sra/exon_sums/65/SRP125665/sra.exon_sums.SRP125665.SIRV.gz	FALSE	14	0	0			published	1667	1f1e170ecc74c8d96f71a7bddb79eac4
+SRP017173	gene	M023	mouse/data_sources/sra/gene_sums/73/SRP017173/sra.gene_sums.SRP017173.M023.gz	TRUE	76	0	76	4400370	606246efb45d894463021b5621105324	new	4400370	606246efb45d894463021b5621105324
+SRP017173	gene	ERCC	mouse/data_sources/sra/gene_sums/73/SRP017173/sra.gene_sums.SRP017173.ERCC.gz	FALSE	76	0	0			published	1760	b32115c501be55beb06014dc30f296a8
+SRP017173	gene	SIRV	mouse/data_sources/sra/gene_sums/73/SRP017173/sra.gene_sums.SRP017173.SIRV.gz	FALSE	76	0	0			published	267	91aec1346295382b2b265efaabededd6
+SRP017173	exon	M023	mouse/data_sources/sra/exon_sums/73/SRP017173/sra.exon_sums.SRP017173.M023.gz	TRUE	76	0	76	31236581	db96446d2af549b214797b36ff9df3f7	new	31236581	db96446d2af549b214797b36ff9df3f7
+SRP017173	exon	ERCC	mouse/data_sources/sra/exon_sums/73/SRP017173/sra.exon_sums.SRP017173.ERCC.gz	FALSE	76	0	0			published	2042	689c52010bdd083f2c4142eac498c5d6
+SRP017173	exon	SIRV	mouse/data_sources/sra/exon_sums/73/SRP017173/sra.exon_sums.SRP017173.SIRV.gz	FALSE	76	0	0			published	2358	20ef3281b06a380b2f85503725e89511
+SRP083073	gene	M023	mouse/data_sources/sra/gene_sums/73/SRP083073/sra.gene_sums.SRP083073.M023.gz	TRUE	126	0	126	7809151	5e5c1847882998305fd3b8462f861c54	new	7809151	5e5c1847882998305fd3b8462f861c54
+SRP083073	gene	ERCC	mouse/data_sources/sra/gene_sums/73/SRP083073/sra.gene_sums.SRP083073.ERCC.gz	FALSE	126	0	0			published	1145	c3e61cce5cf643b704965e990ac3d3c4
+SRP083073	gene	SIRV	mouse/data_sources/sra/gene_sums/73/SRP083073/sra.gene_sums.SRP083073.SIRV.gz	FALSE	126	0	0			published	400	e0542491c545932db21e44e807bb7188
+SRP083073	exon	M023	mouse/data_sources/sra/exon_sums/73/SRP083073/sra.exon_sums.SRP083073.M023.gz	TRUE	126	0	126	62088077	bc4b88ccff59ced0086c400deb153df3	new	62088077	bc4b88ccff59ced0086c400deb153df3
+SRP083073	exon	ERCC	mouse/data_sources/sra/exon_sums/73/SRP083073/sra.exon_sums.SRP083073.ERCC.gz	FALSE	126	0	0			published	1470	5e92e1004e63a8d0546a8d80c34b90f1
+SRP083073	exon	SIRV	mouse/data_sources/sra/exon_sums/73/SRP083073/sra.exon_sums.SRP083073.SIRV.gz	FALSE	126	0	0			published	2876	a9f679a54170fcc60173a32f661494a7
+SRP189775	gene	M023	mouse/data_sources/sra/gene_sums/75/SRP189775/sra.gene_sums.SRP189775.M023.gz	TRUE	3	0	3	463832	1f7bd5deb7c95685b6fe0e05d6f7b50c	new	463832	1f7bd5deb7c95685b6fe0e05d6f7b50c
+SRP189775	gene	ERCC	mouse/data_sources/sra/gene_sums/75/SRP189775/sra.gene_sums.SRP189775.ERCC.gz	FALSE	3	0	0			published	335	70fbf6e29f497e4164df551143e274c4
+SRP189775	gene	SIRV	mouse/data_sources/sra/gene_sums/75/SRP189775/sra.gene_sums.SRP189775.SIRV.gz	FALSE	3	0	0			published	125	cb1f4f9c12ebd68acc35a7eec8950000
+SRP189775	exon	M023	mouse/data_sources/sra/exon_sums/75/SRP189775/sra.exon_sums.SRP189775.M023.gz	TRUE	3	0	3	5581538	413a9537dad83a35aca73bfe6f959c48	new	5581538	413a9537dad83a35aca73bfe6f959c48
+SRP189775	exon	ERCC	mouse/data_sources/sra/exon_sums/75/SRP189775/sra.exon_sums.SRP189775.ERCC.gz	FALSE	3	0	0			published	625	1041cb8e330eb507abe5df76db6767c1
+SRP189775	exon	SIRV	mouse/data_sources/sra/exon_sums/75/SRP189775/sra.exon_sums.SRP189775.SIRV.gz	FALSE	3	0	0			published	1535	61b3441fcdcb8492a5176ea9c0a0c1cf
+SRP001983	gene	M023	mouse/data_sources/sra/gene_sums/83/SRP001983/sra.gene_sums.SRP001983.M023.gz	TRUE	2	0	2	240382	a775db1e1181272635cc52ed61353681	new	240382	a775db1e1181272635cc52ed61353681
+SRP001983	gene	ERCC	mouse/data_sources/sra/gene_sums/83/SRP001983/sra.gene_sums.SRP001983.ERCC.gz	FALSE	2	0	0			published	332	1602eb2182b0bbbad13704781aa9e3a1
+SRP001983	gene	SIRV	mouse/data_sources/sra/gene_sums/83/SRP001983/sra.gene_sums.SRP001983.SIRV.gz	FALSE	2	0	0			published	120	d9a2386da3459899f1d049833898107c
+SRP001983	exon	M023	mouse/data_sources/sra/exon_sums/83/SRP001983/sra.exon_sums.SRP001983.M023.gz	TRUE	2	0	2	3310777	9eb4af426dacff78b59225d559b761be	new	3310777	9eb4af426dacff78b59225d559b761be
+SRP001983	exon	ERCC	mouse/data_sources/sra/exon_sums/83/SRP001983/sra.exon_sums.SRP001983.ERCC.gz	FALSE	2	0	0			published	620	1dd7dd1c41ab701732c2fc95e5680040
+SRP001983	exon	SIRV	mouse/data_sources/sra/exon_sums/83/SRP001983/sra.exon_sums.SRP001983.SIRV.gz	FALSE	2	0	0			published	1509	8cc3df64b4acf0b16a2394f017d61412
+SRP102083	gene	M023	mouse/data_sources/sra/gene_sums/83/SRP102083/sra.gene_sums.SRP102083.M023.gz	TRUE	10	0	10	1100609	ead5c5ef2fc22db396899d65c84c9fdb	new	1100609	ead5c5ef2fc22db396899d65c84c9fdb
+SRP102083	gene	ERCC	mouse/data_sources/sra/gene_sums/83/SRP102083/sra.gene_sums.SRP102083.ERCC.gz	FALSE	10	0	0			published	375	41c1862cb526a2e12f144785027cb498
+SRP102083	gene	SIRV	mouse/data_sources/sra/gene_sums/83/SRP102083/sra.gene_sums.SRP102083.SIRV.gz	FALSE	10	0	0			published	148	1f675bf1877fb7a3bdc666c08c7f3208
+SRP102083	exon	M023	mouse/data_sources/sra/exon_sums/83/SRP102083/sra.exon_sums.SRP102083.M023.gz	TRUE	10	0	10	11313665	1de8ce96bd11c7041d1ebeb6579d0b2f	new	11313665	1de8ce96bd11c7041d1ebeb6579d0b2f
+SRP102083	exon	ERCC	mouse/data_sources/sra/exon_sums/83/SRP102083/sra.exon_sums.SRP102083.ERCC.gz	FALSE	10	0	0			published	664	2d4e27d7af7443a62c0e1902f47d4882
+SRP102083	exon	SIRV	mouse/data_sources/sra/exon_sums/83/SRP102083/sra.exon_sums.SRP102083.SIRV.gz	FALSE	10	0	0			published	1605	ebdb93ca8b7839af9dbe8ee7affa232d
+SRP150783	gene	M023	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.M023.gz	TRUE	464	1	463	14310768	ca4d5382bbdad7357cace21fe1a14d43	new	14310768	ca4d5382bbdad7357cace21fe1a14d43
+SRP150783	gene	ERCC	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.ERCC.gz	TRUE	464	1	0	1539	56f589b4b0467f9a2f555519266d2e1a	new	1539	56f589b4b0467f9a2f555519266d2e1a
+SRP150783	gene	SIRV	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.SIRV.gz	TRUE	464	1	0	879	4946a3cd80610be150e4fc9760c712cc	new	879	4946a3cd80610be150e4fc9760c712cc
+SRP150783	exon	M023	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.M023.gz	TRUE	464	1	463	106331973	d5417b8507ee62f75186a3c3481d1a4d	new	106331973	d5417b8507ee62f75186a3c3481d1a4d
+SRP150783	exon	ERCC	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.ERCC.gz	TRUE	464	1	0	1828	0a5f661eb87ba4ad61426297db94bc62	new	1828	0a5f661eb87ba4ad61426297db94bc62
+SRP150783	exon	SIRV	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.SIRV.gz	TRUE	464	1	0	3459	792a6bd0f41af280dd3960b6dd921f56	new	3459	792a6bd0f41af280dd3960b6dd921f56
+SRP228583	gene	M023	mouse/data_sources/sra/gene_sums/83/SRP228583/sra.gene_sums.SRP228583.M023.gz	TRUE	43	0	43	2941377	9cad355c12c73dd48aceffb5e50a1b4d	new	2941377	9cad355c12c73dd48aceffb5e50a1b4d
+SRP228583	gene	ERCC	mouse/data_sources/sra/gene_sums/83/SRP228583/sra.gene_sums.SRP228583.ERCC.gz	FALSE	43	0	0			published	523	f04d08f0ca3281017c2debb8e1d3d21c
+SRP228583	gene	SIRV	mouse/data_sources/sra/gene_sums/83/SRP228583/sra.gene_sums.SRP228583.SIRV.gz	FALSE	43	0	0			published	214	d97eb211bfb5a987369de1f831ca2c06
+SRP228583	exon	M023	mouse/data_sources/sra/exon_sums/83/SRP228583/sra.exon_sums.SRP228583.M023.gz	TRUE	43	0	43	28898963	8b76fb8fb0f94b137a95c7401103702d	new	28898963	8b76fb8fb0f94b137a95c7401103702d
+SRP228583	exon	ERCC	mouse/data_sources/sra/exon_sums/83/SRP228583/sra.exon_sums.SRP228583.ERCC.gz	FALSE	43	0	0			published	798	737a2c00555c0e1628ac5be063068909
+SRP228583	exon	SIRV	mouse/data_sources/sra/exon_sums/83/SRP228583/sra.exon_sums.SRP228583.SIRV.gz	FALSE	43	0	0			published	2052	dced359842b88bf168de976af77c91ee
+SRP135885	gene	M023	mouse/data_sources/sra/gene_sums/85/SRP135885/sra.gene_sums.SRP135885.M023.gz	TRUE	144	0	144	6451174	0019d21264c3dfd6456629620a0b7327	new	6451174	0019d21264c3dfd6456629620a0b7327
+SRP135885	gene	ERCC	mouse/data_sources/sra/gene_sums/85/SRP135885/sra.gene_sums.SRP135885.ERCC.gz	FALSE	144	0	0			published	1055	4339c404b7fbd3ef153cd46f95c27409
+SRP135885	gene	SIRV	mouse/data_sources/sra/gene_sums/85/SRP135885/sra.gene_sums.SRP135885.SIRV.gz	FALSE	144	0	0			published	462	b99d1facea19429cf3a0864d34c08403
+SRP135885	exon	M023	mouse/data_sources/sra/exon_sums/85/SRP135885/sra.exon_sums.SRP135885.M023.gz	TRUE	144	0	144	58648516	5cddeca04f05e0a6620802ac6d5a4edd	new	58648516	5cddeca04f05e0a6620802ac6d5a4edd
+SRP135885	exon	ERCC	mouse/data_sources/sra/exon_sums/85/SRP135885/sra.exon_sums.SRP135885.ERCC.gz	FALSE	144	0	0			published	1370	23953b7dcfa375bc41e2a57b6d037e4b
+SRP135885	exon	SIRV	mouse/data_sources/sra/exon_sums/85/SRP135885/sra.exon_sums.SRP135885.SIRV.gz	FALSE	144	0	0			published	3542	b44bd951404d1873dad88af70295aca7
+SRP063493	gene	M023	mouse/data_sources/sra/gene_sums/93/SRP063493/sra.gene_sums.SRP063493.M023.gz	TRUE	6	0	6	706476	328a23d27ea971bcaffad9ef33347f5c	new	706476	328a23d27ea971bcaffad9ef33347f5c
+SRP063493	gene	ERCC	mouse/data_sources/sra/gene_sums/93/SRP063493/sra.gene_sums.SRP063493.ERCC.gz	FALSE	6	0	0			published	367	57cba59bfb4d1ff7748c793a2a8a2a24
+SRP063493	gene	SIRV	mouse/data_sources/sra/gene_sums/93/SRP063493/sra.gene_sums.SRP063493.SIRV.gz	FALSE	6	0	0			published	137	3cdcab2738f9f296082f5261f1a99c0a
+SRP063493	exon	M023	mouse/data_sources/sra/exon_sums/93/SRP063493/sra.exon_sums.SRP063493.M023.gz	TRUE	6	0	6	8230515	51b39aeb5dd8860597ce22d4efadd1c8	new	8230515	51b39aeb5dd8860597ce22d4efadd1c8
+SRP063493	exon	ERCC	mouse/data_sources/sra/exon_sums/93/SRP063493/sra.exon_sums.SRP063493.ERCC.gz	FALSE	6	0	0			published	644	2f41132ff27ce6963b6e20e4f8bf8c92
+SRP063493	exon	SIRV	mouse/data_sources/sra/exon_sums/93/SRP063493/sra.exon_sums.SRP063493.SIRV.gz	FALSE	6	0	0			published	1558	d3e01964b978e8d3e5ea86cd0ad0af23
+ERP113595	gene	M023	mouse/data_sources/sra/gene_sums/95/ERP113595/sra.gene_sums.ERP113595.M023.gz	TRUE	515	0	515	35172436	b8d6e5d0f763b22f2fd56aa8ba104d0e	new	35172436	b8d6e5d0f763b22f2fd56aa8ba104d0e
+ERP113595	gene	ERCC	mouse/data_sources/sra/gene_sums/95/ERP113595/sra.gene_sums.ERP113595.ERCC.gz	FALSE	515	0	0			published	1940	7d4e12f6afcba08ebacc7969d86e5649
+ERP113595	gene	SIRV	mouse/data_sources/sra/gene_sums/95/ERP113595/sra.gene_sums.ERP113595.SIRV.gz	FALSE	515	0	0			published	979	0e8cc8748e099a4e4fe77a3d3079262e
+ERP113595	exon	M023	mouse/data_sources/sra/exon_sums/95/ERP113595/sra.exon_sums.ERP113595.M023.gz	TRUE	515	0	515	337580220	56aef427d3a195fc1fc653658ffd3af4	new	337580220	56aef427d3a195fc1fc653658ffd3af4
+ERP113595	exon	ERCC	mouse/data_sources/sra/exon_sums/95/ERP113595/sra.exon_sums.ERP113595.ERCC.gz	FALSE	515	0	0			published	2398	cf5b28a8b841c4150bfbdc5629fabe71
+ERP113595	exon	SIRV	mouse/data_sources/sra/exon_sums/95/ERP113595/sra.exon_sums.ERP113595.SIRV.gz	FALSE	515	0	0			published	5783	655d17e07a414056b5e779163db80b25
+SRP064195	gene	M023	mouse/data_sources/sra/gene_sums/95/SRP064195/sra.gene_sums.SRP064195.M023.gz	TRUE	10	0	10	1082212	58d5818ea0eb795964246ffadad14470	new	1082212	58d5818ea0eb795964246ffadad14470
+SRP064195	gene	ERCC	mouse/data_sources/sra/gene_sums/95/SRP064195/sra.gene_sums.SRP064195.ERCC.gz	FALSE	10	0	0			published	389	6aaffea0f2f868b5a67782d78b8b4fcc
+SRP064195	gene	SIRV	mouse/data_sources/sra/gene_sums/95/SRP064195/sra.gene_sums.SRP064195.SIRV.gz	FALSE	10	0	0			published	147	08558a0bd81510769df9b6e0053b4982
+SRP064195	exon	M023	mouse/data_sources/sra/exon_sums/95/SRP064195/sra.exon_sums.SRP064195.M023.gz	TRUE	10	0	10	11457147	77034b6a662941e17de4a8f65d00dd4b	new	11457147	77034b6a662941e17de4a8f65d00dd4b
+SRP064195	exon	ERCC	mouse/data_sources/sra/exon_sums/95/SRP064195/sra.exon_sums.SRP064195.ERCC.gz	FALSE	10	0	0			published	665	2b0f31897a21aab44f66a419a3217b85
+SRP064195	exon	SIRV	mouse/data_sources/sra/exon_sums/95/SRP064195/sra.exon_sums.SRP064195.SIRV.gz	FALSE	10	0	0			published	1605	4ad01b0ece8f03d194faf9e4ad4fc8f3
+SRP114695	gene	M023	mouse/data_sources/sra/gene_sums/95/SRP114695/sra.gene_sums.SRP114695.M023.gz	TRUE	15	0	15	1216901	715dac88ec5223692a9f052381a2ba84	new	1216901	715dac88ec5223692a9f052381a2ba84
+SRP114695	gene	ERCC	mouse/data_sources/sra/gene_sums/95/SRP114695/sra.gene_sums.SRP114695.ERCC.gz	FALSE	15	0	0			published	408	52bdcf7ed29c7fc80215e3d148eb2fb8
+SRP114695	gene	SIRV	mouse/data_sources/sra/gene_sums/95/SRP114695/sra.gene_sums.SRP114695.SIRV.gz	FALSE	15	0	0			published	159	4bba88f05152586d591f592f721c5a0c
+SRP114695	exon	M023	mouse/data_sources/sra/exon_sums/95/SRP114695/sra.exon_sums.SRP114695.M023.gz	TRUE	15	0	15	12067111	112b9794e73676e8cf0ee1445ffa96b7	new	12067111	112b9794e73676e8cf0ee1445ffa96b7
+SRP114695	exon	ERCC	mouse/data_sources/sra/exon_sums/95/SRP114695/sra.exon_sums.SRP114695.ERCC.gz	FALSE	15	0	0			published	693	66e5e217868af8f79ce6eda16f394873
+SRP114695	exon	SIRV	mouse/data_sources/sra/exon_sums/95/SRP114695/sra.exon_sums.SRP114695.SIRV.gz	FALSE	15	0	0			published	1687	44702472d9e4b5b122a5064574018b57
+SRP126295	gene	M023	mouse/data_sources/sra/gene_sums/95/SRP126295/sra.gene_sums.SRP126295.M023.gz	TRUE	24	0	24	1579045	ff34f84110adae0ecb797f93cfa7c2a8	new	1579045	ff34f84110adae0ecb797f93cfa7c2a8
+SRP126295	gene	ERCC	mouse/data_sources/sra/gene_sums/95/SRP126295/sra.gene_sums.SRP126295.ERCC.gz	FALSE	24	0	0			published	889	01b7a7ac9c8deca0a81789d3ca5cebe8
+SRP126295	gene	SIRV	mouse/data_sources/sra/gene_sums/95/SRP126295/sra.gene_sums.SRP126295.SIRV.gz	FALSE	24	0	0			published	176	ca01e457efee9e50a1f3adbbbb3783bc
+SRP126295	exon	M023	mouse/data_sources/sra/exon_sums/95/SRP126295/sra.exon_sums.SRP126295.M023.gz	TRUE	24	0	24	15176991	640eb9922b1e504a6d928121434a3c9e	new	15176991	640eb9922b1e504a6d928121434a3c9e
+SRP126295	exon	ERCC	mouse/data_sources/sra/exon_sums/95/SRP126295/sra.exon_sums.SRP126295.ERCC.gz	FALSE	24	0	0			published	1202	13fb97ceaaabc04077648feca56f86eb
+SRP126295	exon	SIRV	mouse/data_sources/sra/exon_sums/95/SRP126295/sra.exon_sums.SRP126295.SIRV.gz	FALSE	24	0	0			published	1777	dd79d935bd5b368ff5eee2f7cbe2cf46

@@ -1,7 +1,7 @@
-project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5
-SRP170963	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.M023.gz	TRUE	369	1	368	5963435	55207d1c20d5a2a71d0f90e922d93879
-SRP170963	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.ERCC.gz	TRUE	369	1	0	31877	52b31348fd532261485dd23a3b6a3741
-SRP170963	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz	TRUE	369	1	0	748	a7dd3308e43bed491ce1ad8f7c51f3b3
-SRP170963	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.M023.gz	TRUE	369	1	368	46474602	05b04375c74ab792a2701a1fccfc5c36
-SRP170963	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz	TRUE	369	1	0	32262	c5c22b513561c7e38627506830490833
-SRP170963	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz	TRUE	369	1	0	3212	917f3e75e77c391e3f9bfa83f3e3eae3
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP170963	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.M023.gz	TRUE	369	1	368	5963440	94772204de4c6e3103e412b0a72fcf4b	new	5963440	94772204de4c6e3103e412b0a72fcf4b
+SRP170963	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.ERCC.gz	TRUE	369	1	0	31877	db416cdb4e0e2ab94bdbf061ad130015	new	31877	db416cdb4e0e2ab94bdbf061ad130015
+SRP170963	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP170963/sra.gene_sums.SRP170963.SIRV.gz	TRUE	369	1	0	748	ddc5e9a32d7cae790b09b3d7860e9221	new	748	ddc5e9a32d7cae790b09b3d7860e9221
+SRP170963	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.M023.gz	TRUE	369	1	368	46474606	dfa5dcc908cac70f744da026fdb37716	new	46474606	dfa5dcc908cac70f744da026fdb37716
+SRP170963	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.ERCC.gz	TRUE	369	1	0	32262	3ed902b39f459bba9585b3c58108a5e8	new	32262	3ed902b39f459bba9585b3c58108a5e8
+SRP170963	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP170963/sra.exon_sums.SRP170963.SIRV.gz	TRUE	369	1	0	3208	26660b6d6513a382ea282cb627c9412a	new	3208	26660b6d6513a382ea282cb627c9412a

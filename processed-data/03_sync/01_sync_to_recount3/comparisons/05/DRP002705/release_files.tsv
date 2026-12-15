@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+DRP002705	gene	M023	mouse/data_sources/sra/gene_sums/05/DRP002705/sra.gene_sums.DRP002705.M023.gz	FALSE	20	0	0			published	1906163	bcc82428cd6839025c69b8823a2d485d
+DRP002705	gene	ERCC	mouse/data_sources/sra/gene_sums/05/DRP002705/sra.gene_sums.DRP002705.ERCC.gz	FALSE	20	0	0			published	453	56a8791eb325b91db93a7fc70d6f1c91
+DRP002705	gene	SIRV	mouse/data_sources/sra/gene_sums/05/DRP002705/sra.gene_sums.DRP002705.SIRV.gz	FALSE	20	0	0			published	166	6adbe10cb7e88c0a2df33da4cb8f3c28
+DRP002705	exon	M023	mouse/data_sources/sra/exon_sums/05/DRP002705/sra.exon_sums.DRP002705.M023.gz	FALSE	20	0	0			published	19024029	8a071412adcc275fe4f6251bc9f230e6
+DRP002705	exon	ERCC	mouse/data_sources/sra/exon_sums/05/DRP002705/sra.exon_sums.DRP002705.ERCC.gz	FALSE	20	0	0			published	732	f1022ddf55e4e52a83839588f13851f9
+DRP002705	exon	SIRV	mouse/data_sources/sra/exon_sums/05/DRP002705/sra.exon_sums.DRP002705.SIRV.gz	FALSE	20	0	0			published	1740	33bf6fa45442861735daf86ba1c8edb6

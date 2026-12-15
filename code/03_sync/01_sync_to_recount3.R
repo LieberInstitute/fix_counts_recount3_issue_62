@@ -14,6 +14,12 @@
 ## against the published files go to comparisons/<lo>/<project>/, outside of
 ## release/, so they are not uploaded.
 ##
+## complete/ has the same layout and all 6 files of each project (gene and exon
+## sums for M023, ERCC and SIRV): copies of the files in release/, plus
+## byte-for-byte copies of the published files whose counts did not change.
+## So it has the correct version of every file of the affected projects, and
+## the copies of unchanged files have the same md5 sums as on the mirrors.
+##
 ## Usage: Rscript 01_sync_to_recount3.R SRP170963
 
 ## Load required packages first
@@ -31,6 +37,7 @@ message(Sys.time(), " Project: ", project)
 dir_unify <- here("processed-data", "02_unify", "01_unify", lo, project)
 dir_sync <- here("processed-data", "03_sync", "01_sync_to_recount3")
 dir_release <- file.path(dir_sync, "release")
+dir_complete <- file.path(dir_sync, "complete")
 dir_out <- file.path(dir_sync, "comparisons", lo, project)
 dir.create(dir_out, showWarnings = FALSE, recursive = TRUE)
 stopifnot(file.exists(file.path(dir_unify, "01_unify_done.txt")))
@@ -80,8 +87,8 @@ sync_one <- function(type, annotation) {
         mode = "wb",
         quiet = TRUE
     )
+    on.exit(unlink(old_file), add = TRUE)
     old <- read_sums(old_file)
-    unlink(old_file)
 
     ## New file from the unifier
     new <- read_sums(file.path(dir_unify, paste0(type, "_sums"), file_name))
@@ -205,13 +212,23 @@ sync_one <- function(type, annotation) {
         n_samples_added = length(samples_added),
         n_samples_changed = sum(comparison$n_rows_different > 0, na.rm = TRUE),
         bytes = NA_real_,
-        md5 = NA_character_
+        md5 = NA_character_,
+        complete_source = ifelse(changed, "new", "published"),
+        complete_bytes = NA_real_,
+        complete_md5 = NA_character_
     )
+    complete_file <- file.path(dir_complete, rel_path)
+    dir.create(dirname(complete_file), showWarnings = FALSE, recursive = TRUE)
     if (!changed) {
-        message(Sys.time(), " Same counts as the published file: not written")
+        message(Sys.time(), " Same counts as the published file: not written to release/")
         ## Remove a copy written by an earlier run of this script, so that
         ## release/ only has files that differ from the published ones
         unlink(file.path(dir_release, rel_path))
+        ## complete/ gets the published file as downloaded
+        stopifnot(file.copy(old_file, complete_file, overwrite = TRUE))
+        file_info$complete_bytes <- file.size(complete_file)
+        file_info$complete_md5 <- unname(tools::md5sum(complete_file))
+        stopifnot(file_info$complete_md5 == unname(tools::md5sum(old_file)))
         return(list(comparison = comparison, file_info = file_info))
     }
 
@@ -241,6 +258,12 @@ sync_one <- function(type, annotation) {
 
     file_info$bytes <- file.size(out_file)
     file_info$md5 <- unname(tools::md5sum(out_file))
+
+    ## complete/ gets a copy of the new file
+    stopifnot(file.copy(out_file, complete_file, overwrite = TRUE))
+    file_info$complete_bytes <- file.size(complete_file)
+    file_info$complete_md5 <- unname(tools::md5sum(complete_file))
+    stopifnot(file_info$complete_md5 == file_info$md5)
     list(comparison = comparison, file_info = file_info)
 }
 
@@ -251,7 +274,8 @@ results <- unlist(lapply(
 comparisons <- rbindlist(lapply(results, "[[", "comparison"))
 release_files <- rbindlist(lapply(results, "[[", "file_info"))
 fwrite(comparisons, file.path(dir_out, "comparison_with_published.tsv"), sep = "\t")
-## Files to upload: path relative to release/, size and md5 sum
+## Files to upload: path relative to release/ (and complete/), size and md5
+## sum, plus the source, size and md5 sum of the copy in complete/
 print(release_files)
 fwrite(release_files, file.path(dir_out, "release_files.tsv"), sep = "\t")
 
