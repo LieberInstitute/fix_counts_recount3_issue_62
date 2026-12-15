@@ -131,6 +131,34 @@ sync_one <- function(type, annotation) {
     synced <- new$sums[row_match, c(names(old$sums)[1], samples), with = FALSE]
     rm(new)
 
+    ## Reproduce the gene counts of the unifier used for the original recount3
+    ## release (2020) for Qser1. Qser1 (ENSMUSG00000074994.5) and BX908741.1
+    ## (ENSMUSG00000118575.1) have the same coordinates and strand, and are the
+    ## only such pair of M023 genes. BX908741.1 has one more disjoint exon
+    ## segment (chr2:104794503-104794657) than Qser1. The 2020 unifier gave
+    ## Qser1 the counts of BX908741.1 (they are identical in all published
+    ## files that we checked), while unifier 1.1.1 only adds up the segments of
+    ## Qser1. We keep the 2020 behavior so that the counts of all recount3
+    ## mouse projects can be compared. See the README.
+    if (type == "gene" && annotation == "M023") {
+        i_qser1 <- which(synced[[1]] == "ENSMUSG00000074994.5")
+        i_bx <- which(synced[[1]] == "ENSMUSG00000118575.1")
+        stopifnot(length(i_qser1) == 1, length(i_bx) == 1)
+        n_qser1_changed <- 0L
+        for (s in samples) {
+            if (synced[[s]][i_qser1] != synced[[s]][i_bx]) {
+                n_qser1_changed <- n_qser1_changed + 1L
+                set(synced, i = i_qser1, j = s, value = synced[[s]][i_bx])
+            }
+        }
+        message(Sys.time(), " Qser1 set to the counts of BX908741.1 in ", n_qser1_changed, " samples")
+        fwrite(
+            data.table(project = project, n_samples = length(samples), n_samples_qser1_changed = n_qser1_changed),
+            file.path(dir_out, "qser1_rule.tsv"),
+            sep = "\t"
+        )
+    }
+
     ## Compare against the published counts, sample by sample
     fp_old <- vapply(samples_old, function(s) fingerprint(old$sums[[s]]), character(1))
     fp_new <- vapply(samples, function(s) fingerprint(synced[[s]]), character(1))
@@ -181,6 +209,9 @@ sync_one <- function(type, annotation) {
     )
     if (!changed) {
         message(Sys.time(), " Same counts as the published file: not written")
+        ## Remove a copy written by an earlier run of this script, so that
+        ## release/ only has files that differ from the published ones
+        unlink(file.path(dir_release, rel_path))
         return(list(comparison = comparison, file_info = file_info))
     }
 
