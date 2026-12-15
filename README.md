@@ -19,6 +19,7 @@ The per-run recount-pump outputs are at `/dcs04/hansen/data/recount3/mouse_tranc
   * [`02_get_unify_refs.sh`](code/01_setup/02_get_unify_refs.sh): downloads the GRCm38 reference files for the unifier with the official `get_unify_refs.sh`. The older copies at `/dcs04/hansen/data/recount3/monorail-external/grcm38_unify` predate unifier 1.0.4 and lack the files that unifier 1.1.0 needs.
 * [`code/02_unify`](code/02_unify)
   * [`00_make_project_lists.sh`](code/02_unify/00_make_project_lists.sh): lists all the affected projects (`projects_all.txt`) and the test project SRP170963 (`projects_test.txt`).
+  * [`00_make_pilot_list.R`](code/02_unify/00_make_pilot_list.R): lists 38 projects (6,429 samples) for a pilot run (`projects_pilot.txt`, described in `projects_pilot_info.tsv`): 2 control projects whose published counts are correct (SRP071205 and DRP002705), 34 affected projects picked at random from both tranches and 4 groups by number of samples (up to 804), ERP013315 (runs moved from tranche 3) and SRP159855 (2,290 samples, runs missing from the backups). See [Pilot run](#pilot-run).
   * [`01_unify.sh`](code/02_unify/01_unify.sh): SLURM array job with one project per task. It reads the samples from the recount3 metadata, links their recount-pump outputs on the node's local disk with the layout the unifier expects, runs the unifier (gene and exon sums only), and copies the results to `processed-data/02_unify/01_unify/<loworder>/<project>`. Runs whose per-run `exon_bw_count` files are incomplete get them rebuilt from their BigWig files with megadepth (see [Rebuilding counts from BigWig files](#rebuilding-counts-from-bigwig-files)); the job first checks on 2 complete runs of the project (`bigwig_controls.tsv`) that megadepth reproduces their files exactly, and stops otherwise. Rebuilt runs are listed in `rebuilt_runs.tsv` and their files kept in `rebuilt_from_bigwig/`. Runs that cannot be rebuilt (for example, with no BigWig files) are left out and listed in `excluded_runs.tsv`.
 * [`code/03_sync`](code/03_sync)
   * [`01_sync_to_recount3.R`](code/03_sync/01_sync_to_recount3.R): for each project, matches the new gene and exon sums (M023, ERCC and SIRV) to the rows, columns and header lines of the published recount3 files, checks that `recount3:::read_counts()` reads them, and compares them with the published counts. Samples in the recount3 metadata that are missing from the published files (such as SRR8249435) are added back. Only the files whose counts changed are written, to `processed-data/03_sync/01_sync_to_recount3/release/`, which has the same layout as the recount3 release (see [Uploading to the recount3 mirrors](#uploading-to-the-recount3-mirrors)). The comparisons and the md5 sums of the written files (`release_files.tsv`) go to `processed-data/03_sync/01_sync_to_recount3/comparisons/<loworder>/<project>`.
@@ -68,6 +69,32 @@ For SRP170963, the 6 files take 50 MB. ERCC and SIRV files are included because 
 ### Space
 
 The 1,843 affected projects have 104,312 samples. SRP170963 used about 0.5 MB per sample on `/dcs07/lieber` (153 MB for `02_unify` and 51 MB for `03_sync`), so all projects should need roughly 55 to 150 GB. `df -h /dcs07/lieber/` showed 255 TB available on 2026-12-14.
+
+## Pilot run
+
+Before running all projects, we run the pilot list to check the approach on the 2 control projects (their new counts should be identical to the published ones) and to measure how the time and memory grow with the number of samples. From the `code` directory on a JHPCE login node, with the logs in `logs/pilot` so they don't replace those of the SRP170963 test:
+
+```bash
+cd 02_unify
+mkdir -p logs/pilot
+id_unify=$(sbatch --parsable --array=1-38%1 -o logs/pilot/01_unify.%a.txt -e logs/pilot/01_unify.%a.txt \
+    --export=ALL,PROJECTS_FILE=projects_pilot.txt 01_unify.sh)
+cd ../03_sync
+mkdir -p logs/pilot
+sbatch --array=1-38%1 -o logs/pilot/01_sync_to_recount3.%a.txt -e logs/pilot/01_sync_to_recount3.%a.txt \
+    --export=ALL,PROJECTS_FILE=projects_pilot.txt --dependency=aftercorr:${id_unify} 01_sync_to_recount3.sh
+```
+
+## Are the published counts inflated or scrambled?
+
+Andrew Jaffe asked whether the published counts of the affected genes are uniformly inflated, so that log fold changes would be the same as with the correct counts, or scrambled. [`code/04_explore/01_published_vs_new.R`](code/04_explore/01_published_vs_new.R) compares the published and new gene counts of SRP170963 for its 368 published samples. They are scrambled:
+
+* 31,857 of the 55,421 genes have different counts in at least one sample, all of them on chr16 to chr19, chr2 to chr9, chrM, chrX and chrY.
+* For these genes, the Spearman correlation between the published and new counts across samples has a median of -0.032 to -0.003 depending on the chromosome, instead of 1, and the standard deviation of log2(published / new) across samples has a median of 0.6 (chrY) to 5.4 (chrM), instead of 0 (`per_chromosome.tsv`). So the ratio between the published and the correct counts is not the same across samples.
+* In a limma-voom analysis of TREM2 knockout versus wild type (328 samples that passed the authors' quality checks, adjusting for the sorting gate, 7,674 expressed genes), the log fold changes of the 4,920 genes with different published counts have a correlation of 0.12 with those from the new counts. The new counts find 111 of these genes differentially expressed (FDR < 5%), and the published counts find none of them (`de_summary.tsv`).
+* The 2,754 genes with correct published counts have log fold changes with a correlation of 0.98, but only 22 genes are differentially expressed with both sets of counts (60 with the new counts, 43 with the published ones), since the wrong counts also change the library sizes and the normalization factors.
+
+The tables are in `processed-data/04_explore/01_published_vs_new` and the plots in `plots/04_explore/01_published_vs_new/published_vs_new.pdf`. We ran it on macOS (log in `code/04_explore/logs`) with a copy of the new SRP170963 gene sums file from JHPCE; [`01_published_vs_new.sh`](code/04_explore/01_published_vs_new.sh) runs it at JHPCE.
 
 ## Open questions
 

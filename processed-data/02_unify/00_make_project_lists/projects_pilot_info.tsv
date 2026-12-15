@@ -1,0 +1,39 @@
+project	n_samples	tranche	reason
+SRP071205	16	5	control: correct published counts
+DRP002705	20	5	control: correct published counts
+SRP001983	2	3	random
+SRP189775	3	5	random
+SRP095953	5	3	random
+SRP063493	6	3	random
+SRP188945	6	5	random
+SRP075653	8	3	random
+SRP059915	8	5	random
+ERP014045	8	5	random
+SRP102083	10	3	random
+SRP064195	10	5	random
+SRP219913	12	3	random
+SRP182063	13	3	random
+SRP125665	14	5	random
+SRP129935	14	5	random
+SRP048523	15	3	random
+SRP075955	15	5	random
+SRP114695	15	5	random
+SRP075833	19	3	random
+SRP126295	24	5	random
+SRP228583	43	3	random
+SRP017173	76	3	random
+SRP107205	83	5	random
+SRP075923	112	3	random
+ERP004533	120	3	random
+SRP083073	126	3	random
+SRP135885	144	5	random
+SRP154905	146	5	random
+SRP192735	154	5	random
+SRP063063	252	3	random
+SRP063455	384	5	random
+SRP083755	462	5	random
+SRP150783	463	3	random
+ERP113595	515	5	random
+SRP058443	804	3	random
+ERP013315	12	5	runs moved from tranche 3
+SRP159855	2290	5	runs missing from the backups

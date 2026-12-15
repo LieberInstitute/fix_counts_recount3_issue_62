@@ -1,0 +1,3 @@
+counts_differ	n_genes	cor_logFC	n_de_new	n_de_published	n_de_both
+FALSE	2754	0.983321235877096	60	43	22
+TRUE	4920	0.11735706001733	111	0	0
