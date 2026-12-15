@@ -31,7 +31,9 @@ module load conda_R/4.6
 module list
 
 MAINDIR=$(git rev-parse --show-toplevel)
-PROJECTS_FILE="${MAINDIR}/processed-data/05_junctions/00_make_project_list/projects_junctions.txt"
+## By default the list of 00_make_project_list.sh; PROJECTS_FILE (a full
+## path) changes it
+PROJECTS_FILE="${PROJECTS_FILE:-${MAINDIR}/processed-data/05_junctions/00_make_project_list/projects_junctions.txt}"
 PROJECT=$(awk -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i' "${PROJECTS_FILE}")
 
 Rscript 01_sync_junctions.R "${PROJECT}"

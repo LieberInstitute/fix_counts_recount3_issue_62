@@ -20,6 +20,11 @@
 ##
 ##   N=$(wc -l < ../../processed-data/02_unify/00_make_project_lists/projects_all.txt)
 ##   sbatch --array=1-${N}%1 --export=ALL,PROJECTS_FILE=projects_all.txt 01_unify.sh
+##
+## With REALIGNED=1, runs realigned by ../06_realign/04_realign_runs.sh (the
+## runs whose exon sums and BigWig files in the backups are both incomplete)
+## use their realigned files instead of the backups. They are listed in
+## realigned_runs.tsv.
 
 set -e
 
@@ -73,6 +78,7 @@ REFS="${MAINDIR}/processed-data/01_setup/02_get_unify_refs"
 ## Resolve the raw-data soft link: the container needs the real path
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
 RECOUNT3_URL="http://duffel.rail.bio/recount3/mouse/data_sources/sra"
+REALIGNED_DIR="$(readlink -f "${MAINDIR}/processed-data/06_realign/04_realign_runs")"
 
 ## Work on the node's local disk, then copy the final files to dcs07
 SCRATCH=$(mktemp -d "/tmp/${USER}_01_unify_${PROJECT}_XXXXXX")
@@ -122,9 +128,16 @@ run_files_md5() {
 shopt -s nullglob
 echo -e "run\treason" > "${SCRATCH}/excluded_runs.tsv"
 echo -e "run\tbackup_directories\tused" > "${SCRATCH}/duplicate_backups.tsv"
+echo -e "run\trealigned_directory" > "${SCRATCH}/realigned_runs.tsv"
 : > "${SCRATCH}/candidates.tsv"
 while IFS=$'\t' read -r study run; do
     rlo=${run: -2}
+    realigned="${REALIGNED_DIR}/${LO}/${study}/${rlo}/${run}/realigned_att0"
+    if [[ -n "${REALIGNED}" && -f "${realigned}.done" ]]; then
+        echo -e "${run}\t${realigned}" >> "${SCRATCH}/realigned_runs.tsv"
+        echo -e "${study}\t${run}\t${realigned}" >> "${SCRATCH}/candidates.tsv"
+        continue
+    fi
     rundirs=("${BACKUPS}"/sra_mouse_v1_*/"${LO}/${study}/${rlo}/${run}")
     if [[ ${#rundirs[@]} -eq 0 ]]; then
         echo -e "${run}\t0 backup directories" >> "${SCRATCH}/excluded_runs.tsv"
@@ -156,6 +169,9 @@ if [[ $(wc -l < "${SCRATCH}/duplicate_backups.tsv") -gt 1 ]]; then
     echo "Runs with several backup directories with identical files:"
     cat "${SCRATCH}/duplicate_backups.tsv"
 fi
+NUM_REALIGNED=$(($(wc -l < "${SCRATCH}/realigned_runs.tsv") - 1))
+echo "Samples using realigned files: ${NUM_REALIGNED}"
+cat "${SCRATCH}/realigned_runs.tsv"
 
 ## Check that the exon sums files of each run are complete. The unifier pastes
 ## the per-run files side by side without checking their lengths, so a
@@ -411,7 +427,10 @@ if [[ -z "${WITH_JUNCTIONS}" ]]; then
     export SKIP_JUNCTIONS=1
 fi
 export SINGULARITY_BIND="${BACKUPS}"
-export APPTAINER_BIND="${BACKUPS}"
+if [[ ${NUM_REALIGNED} -gt 0 ]]; then
+    SINGULARITY_BIND="${SINGULARITY_BIND},${REALIGNED_DIR}"
+fi
+export APPTAINER_BIND="${SINGULARITY_BIND}"
 ## Singularity mounts our home directory: ignore any Python packages installed
 ## there (~/.local), which break the container's Python
 export PYTHONNOUSERSITE=1
@@ -503,7 +522,7 @@ fi
 ## Copy the results: the per-study gene and exon sums, the sample ids, and
 ## the unifier logs and checks (without the large intermediate files)
 mkdir -p "${OUTDIR}"
-cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,float_rounding_rows.tsv,duplicate_backups.tsv,repaired_sjout.tsv,run_recount_unify.log} "${OUTDIR}/"
+cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,float_rounding_rows.tsv,duplicate_backups.tsv,realigned_runs.tsv,repaired_sjout.tsv,run_recount_unify.log} "${OUTDIR}/"
 ## Keep the per-run files rebuilt from BigWig files (about 10 MB per run)
 if [[ ${NUM_REBUILT} -gt 0 ]]; then
     rsync -rlt --include "*/" --include "*.exon_bw_count.zst" --include "*.bamcount_auc.tsv" --include "rebuilt_runs_row.tsv" \
@@ -524,6 +543,7 @@ du -sh "${OUTDIR}"
     echo "samples unified: ${NUM_SAMPLES}"
     echo "samples excluded: ${NUM_EXCLUDED}"
     echo "samples rebuilt from BigWig files: ${NUM_REBUILT}"
+    echo "samples using realigned files: ${NUM_REALIGNED}"
     echo "unifier BigWig check: ${BIGWIG_CHECK}"
     echo "image: $(cat "${MAINDIR}/processed-data/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.source.txt")"
     echo "job: ${SLURM_JOB_ID} task ${SLURM_ARRAY_TASK_ID} on ${HOSTNAME}"

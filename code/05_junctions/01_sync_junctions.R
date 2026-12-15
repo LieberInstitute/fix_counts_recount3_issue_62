@@ -196,11 +196,28 @@ star <- fread(here("processed-data", "04_explore", "02_junction_samples", "missi
 ## be the column of star, not the project of this job)
 keep_star <- star$project == project & star$n_junctions > 0
 star <- star[keep_star]
+star$star_file <- "2020"
+## Runs realigned by 06_realign/04_realign_runs.sh (used by 01_unify.sh with
+## REALIGNED=1) are checked against their realigned STAR file: the 2020 file
+## can be truncated (the one of SRR8066677 in SRP165933 ends in chr17)
+realigned_file <- file.path(dir_new, "realigned_runs.tsv")
+realigned <- if (file.exists(realigned_file)) fread(realigned_file) else data.table(run = character(0), realigned_directory = character(0))
+for (i in seq_len(nrow(realigned))) {
+    sj <- file.path(realigned$realigned_directory[i], paste0(realigned$run[i], "!", project, "!grcm38!sra.sjout.zst"))
+    stopifnot(file.exists(sj))
+    n <- as.integer(system2("bash", c("-c", shQuote(paste("zstd -dc", shQuote(sj), "| wc -l"))), stdout = TRUE))
+    k <- match(realigned$run[i], star$run)
+    if (!is.na(k)) {
+        star$n_junctions[k] <- n
+        star$star_file[k] <- "realigned"
+    }
+}
 excluded <- fread(file.path(dir_new, "excluded_runs.tsv"))
 expected <- data.table(
     project = project,
     sample = star$run,
     n_junctions_star = star$n_junctions,
+    star_file = star$star_file,
     status = ifelse(star$run %in% samples_added, "added", ifelse(star$run %in% excluded$run, "excluded by 01_unify.sh", "missing")),
     reason = excluded$reason[match(star$run, excluded$run)]
 )
@@ -217,7 +234,8 @@ added <- data.table(
     sample = samples_added,
     rail_id = id_new[match(samples_added, s_new)],
     n_junctions = n_per_col$N[match(match(samples_added, s_new), n_per_col$j)],
-    n_junctions_star = star$n_junctions[match(samples_added, star$run)]
+    n_junctions_star = star$n_junctions[match(samples_added, star$run)],
+    star_file = star$star_file[match(samples_added, star$run)]
 )
 print(added)
 stopifnot(

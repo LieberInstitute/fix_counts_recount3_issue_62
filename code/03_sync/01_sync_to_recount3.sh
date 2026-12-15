@@ -32,7 +32,11 @@ module load conda_R/4.6
 module list
 
 MAINDIR=$(git rev-parse --show-toplevel)
-PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE:-projects_test.txt}"
+## A file name in processed-data/02_unify/00_make_project_lists, or a full path
+PROJECTS_FILE="${PROJECTS_FILE:-projects_test.txt}"
+if [[ "${PROJECTS_FILE}" != /* ]]; then
+    PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE}"
+fi
 PROJECT=$(awk -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i' "${PROJECTS_FILE}")
 
 ## Edit with your job command
