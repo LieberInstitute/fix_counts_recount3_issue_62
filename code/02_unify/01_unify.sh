@@ -94,27 +94,59 @@ curl -sSfL "${RECOUNT3_URL}/metadata/${LO}/${PROJECT}/sra.sra.${PROJECT}.MD.gz" 
         { print $col["study"] "\t" $col["external_id"] }' > "${SCRATCH}/samples_recount3.tsv"
 echo "Samples in recount3: $(wc -l < "${SCRATCH}/samples_recount3.tsv")"
 
-## Find the recount-pump outputs for each run: exactly one backup directory
-## with exactly one finished attempt
+## Find the recount-pump outputs for each run: one backup directory with
+## exactly one finished attempt. The runs of 2 projects (SRP067005 and
+## SRP151005) are backed up in 2 tranches (sra_mouse_v1_4 and sra_mouse_v1_5).
+## A run with several backup directories is used only if its exon sums files
+## (all and unique) and its bamcount_auc.tsv file are identical in all of
+## them, and then the first one is used. They are listed in
+## duplicate_backups.tsv.
+## Fingerprint of the files of a run that the unifier uses for the counts
+run_files_md5() {
+    local p="$1/$2!$3!grcm38!sra"
+    {
+        zstd -dc "${p}.all.exon_bw_count.zst" 2> /dev/null | md5sum
+        zstd -dc "${p}.unique.exon_bw_count.zst" 2> /dev/null | md5sum
+        md5sum < "${p}.bamcount_auc.tsv" 2> /dev/null || echo "no bamcount_auc.tsv"
+    } | md5sum | cut -d ' ' -f 1
+}
 shopt -s nullglob
 echo -e "run\treason" > "${SCRATCH}/excluded_runs.tsv"
+echo -e "run\tbackup_directories\tused" > "${SCRATCH}/duplicate_backups.tsv"
 : > "${SCRATCH}/candidates.tsv"
 while IFS=$'\t' read -r study run; do
     rlo=${run: -2}
     rundirs=("${BACKUPS}"/sra_mouse_v1_*/"${LO}/${study}/${rlo}/${run}")
-    if [[ ${#rundirs[@]} -ne 1 ]]; then
-        echo -e "${run}\t${#rundirs[@]} backup directories" >> "${SCRATCH}/excluded_runs.tsv"
+    if [[ ${#rundirs[@]} -eq 0 ]]; then
+        echo -e "${run}\t0 backup directories" >> "${SCRATCH}/excluded_runs.tsv"
         continue
     fi
-    attempts=("${rundirs[0]}"/*_att*.done)
-    if [[ ${#attempts[@]} -ne 1 ]]; then
-        echo -e "${run}\t${#attempts[@]} finished attempts" >> "${SCRATCH}/excluded_runs.tsv"
+    attempt_dirs=()
+    for rundir in "${rundirs[@]}"; do
+        attempts=("${rundir}"/*_att*.done)
+        if [[ ${#attempts[@]} -eq 1 ]]; then
+            attempt_dirs+=("${rundir}/$(basename "${attempts[0]}" .done)")
+        fi
+    done
+    if [[ ${#attempt_dirs[@]} -ne ${#rundirs[@]} ]]; then
+        echo -e "${run}\tnot exactly 1 finished attempt in each of its ${#rundirs[@]} backup directories" >> "${SCRATCH}/excluded_runs.tsv"
         continue
     fi
-    attempt_dir="${rundirs[0]}/$(basename "${attempts[0]}" .done)"
-    echo -e "${study}\t${run}\t${attempt_dir}" >> "${SCRATCH}/candidates.tsv"
+    if [[ ${#attempt_dirs[@]} -gt 1 ]]; then
+        n_md5=$(for d in "${attempt_dirs[@]}"; do run_files_md5 "${d}" "${run}" "${study}"; done | sort -u | wc -l)
+        if [[ ${n_md5} -ne 1 ]]; then
+            echo -e "${run}\t${#rundirs[@]} backup directories with different files" >> "${SCRATCH}/excluded_runs.tsv"
+            continue
+        fi
+        echo -e "${run}\t$(IFS=,; echo "${attempt_dirs[*]}")\t${attempt_dirs[0]}" >> "${SCRATCH}/duplicate_backups.tsv"
+    fi
+    echo -e "${study}\t${run}\t${attempt_dirs[0]}" >> "${SCRATCH}/candidates.tsv"
 done < "${SCRATCH}/samples_recount3.tsv"
 shopt -u nullglob
+if [[ $(wc -l < "${SCRATCH}/duplicate_backups.tsv") -gt 1 ]]; then
+    echo "Runs with several backup directories with identical files:"
+    cat "${SCRATCH}/duplicate_backups.tsv"
+fi
 
 ## Check that the exon sums files of each run are complete. The unifier pastes
 ## the per-run files side by side without checking their lengths, so a
@@ -218,11 +250,22 @@ rebuild_run() {
 }
 
 ## Check that megadepth reproduces the exon sums files of a few complete runs
-## of this project exactly, before trusting it for the incomplete ones
+## of this project exactly, before trusting it for the incomplete ones. Only
+## needed if some runs have to be rebuilt: BigWig files store the coverage as
+## 32-bit floats, which hold whole numbers exactly only up to 16,777,216, so
+## exons with a higher coverage per base cannot be reproduced exactly (for
+## example 1 of the 710,078 exons of ERR590405 in ERP006823, with a sum of
+## 2,000,495,442 over 142 bases, differs by 1).
 N_BIGWIG_CONTROLS=${N_BIGWIG_CONTROLS:-2}
 echo -e "run\ttype\trows\tidentical_to_original" > "${SCRATCH}/bigwig_controls.tsv"
 complete_runs=$(awk -F'\t' -v n="${NUM_EXONS}" '$2 == n { k = split($1, p, "/"); split(p[k], q, "!"); c[q[1]]++ }
     END { for (r in c) if (c[r] == 2) print r }' "${SCRATCH}/exon_file_checks.tsv" | sort)
+n_complete=$(echo "${complete_runs}" | grep -c . || true)
+n_candidates=$(wc -l < "${SCRATCH}/candidates.tsv")
+if [[ ${n_complete} -eq ${n_candidates} ]]; then
+    echo "All ${n_candidates} runs have complete exon sums files: no BigWig controls needed"
+    N_BIGWIG_CONTROLS=0
+fi
 for run in $(echo "${complete_runs}" | shuf -n "${N_BIGWIG_CONTROLS}" --random-source=<(yes)); do
     read -r study attempt_dir < <(awk -F'\t' -v r="${run}" '$2 == r { print $1 "\t" $3 }' "${SCRATCH}/candidates.tsv")
     prefix="${run}!${study}!grcm38!sra"
@@ -324,15 +367,71 @@ set -e
 echo "run_recount_unify.sh exit status: ${runner_status}"
 tail -n 30 "${SCRATCH}/run_recount_unify.log"
 
+
+## The unifier's last check (check_against_megadepth_resum.sh) compares the
+## total gene counts of some samples with the total coverage of their BigWig
+## files. BigWig files store the coverage as 32-bit floats, which hold whole
+## numbers exactly only up to 16,777,216, so samples with exons with a higher
+## coverage per base fail it by a tiny amount (for example ERR590405 in
+## ERP006823: 24,688,544,192 against 24,688,544,191), while their counts,
+## computed from the BAM files, are right. If the unifier stopped only there,
+## after its checks of the gene and exon sums files passed, we compare the
+## exon sums file used for each failed sample with megadepth's sums over its
+## BigWig file, row by row. We accept the run only if every row that differs
+## has a sum above 16,777,216 and differs by less than float32 rounding allows
+## (a relative difference below 2^-23). A truncated or shifted file would
+## fail this. The differences are listed in float_rounding_rows.tsv.
+echo -e "run\trow\texon_sums_file\tbigwig" > "${SCRATCH}/float_rounding_rows.tsv"
+BIGWIG_CHECK="passed"
+## The runner moves the unifier files to run_files/ only after it succeeds
+RUN_FILES="${WORKDIR}/run_files"
 if ! grep -q "^SUCCESS$" "${SCRATCH}/run_recount_unify.log"; then
-    echo "The unifier did not finish"
-    exit 1
+    RUN_FILES="${WORKDIR}"
+    [[ -f "${WORKDIR}/run_files/auc_resum_check.run" ]] && RUN_FILES="${WORKDIR}/run_files"
+    bad_runs=""
+    if [[ -f "${RUN_FILES}/auc_resum_check.run" ]]; then
+        bad_runs=$(awk '$1 == "BAD_COUNT" { print $2 }' "${RUN_FILES}/auc_resum_check.run" | sort -u)
+    fi
+    n_sums_checks=$(cat "${RUN_FILES}/gene_checks.tsv" "${RUN_FILES}/exon_checks.tsv" 2> /dev/null |
+        grep -c "NUM_ROWS_COLUMNS_AND_NO_BLANKS_CHECKS_PASSED" || true)
+    echo "Unifier checks in ${RUN_FILES}: ${n_sums_checks} of 6 sums checks passed; BigWig check failed for: $(echo ${bad_runs})"
+    if [[ -z "${bad_runs}" || ${n_sums_checks} -ne 6 ]]; then
+        echo "The unifier did not finish"
+        exit 1
+    fi
+    for run in ${bad_runs}; do
+        read -r study attempt_dir < <(awk -F'\t' -v r="${run}" '$2 == r { print $1 "\t" $3 }' "${SCRATCH}/candidates.tsv")
+        prefix="${run}!${study}!grcm38!sra"
+        ## The file the unifier used: a link to the original, or a rebuilt copy
+        ## (zstd ignores links, so resolve them)
+        used=$(find "${WORKDIR}/input_from_pump" -name "${prefix}.all.exon_bw_count.zst" | head -n 1)
+        [[ -n "${used}" ]] && used=$(readlink -f "${used}")
+        out="${SCRATCH}/float_check/${run}"
+        mkdir -p "${out}"
+        if [[ -z "${used}" ]] || ! "${MEGADEPTH[@]}" "${attempt_dir}/${prefix}.all.bw" --annotation "${EXONS_BED}" --op sum \
+            --no-annotation-stdout --prefix "${out}/all" > "${out}/all.megadepth.log" 2>&1 ||
+            ! cut -f 1-3 "${out}/all.annotation.tsv" | cmp -s - "${EXONS_BED}"; then
+            echo "The unifier's BigWig check failed for ${run}, and megadepth could not re-check it"
+            exit 1
+        fi
+        if ! paste <(zstd -dc "${used}" | cut -f 4) <(cut -f 4 "${out}/all.annotation.tsv") |
+            awk -F'\t' -v run="${run}" 'BEGIN { OFS = "\t" }
+                { o = $1 + 0; n = $2 + 0 }
+                o != n { d++; if (o <= 16777216 || n - o > o * 1.1920929e-07 || o - n > o * 1.1920929e-07) bad++; print run, NR, o, n }
+                END { exit (bad > 0 || d == 0) }' >> "${SCRATCH}/float_rounding_rows.tsv"; then
+            echo "The unifier's BigWig check failed for ${run}, and float rounding does not explain it"
+            exit 1
+        fi
+        echo "The unifier's BigWig check failed for ${run} only because of float rounding in its BigWig file"
+    done
+    BIGWIG_CHECK="differences explained by float rounding in the BigWig files of: $(echo ${bad_runs})"
+    cat "${SCRATCH}/float_rounding_rows.tsv"
 fi
 
 ## Copy the results: the per-study gene and exon sums, the sample ids, and
 ## the unifier logs and checks (without the large intermediate files)
 mkdir -p "${OUTDIR}"
-cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,run_recount_unify.log} "${OUTDIR}/"
+cp "${SCRATCH}"/{samples_recount3.tsv,manifest.tsv,excluded_runs.tsv,exon_file_checks.tsv,rebuilt_runs.tsv,bigwig_controls.tsv,float_rounding_rows.tsv,duplicate_backups.tsv,run_recount_unify.log} "${OUTDIR}/"
 ## Keep the per-run files rebuilt from BigWig files (about 10 MB per run)
 if [[ ${NUM_REBUILT} -gt 0 ]]; then
     rsync -rlt --include "*/" --include "*.exon_bw_count.zst" --include "*.bamcount_auc.tsv" --include "rebuilt_runs_row.tsv" \
@@ -343,7 +442,7 @@ rsync -rlt "${WORKDIR}/exon_sums_per_study/${LO}/${PROJECT}/" "${OUTDIR}/exon_su
 rsync -rlt --exclude "staging/" --exclude "input_from_pump/" --exclude "links/" \
     --exclude ".snakemake/" --exclude "*.pasted.gz" --exclude "*.pre_existing" --exclude "*.rejoined.tsv.gz" \
     --exclude "gene_sums_per_study/" --exclude "exon_sums_per_study/" \
-    "${WORKDIR}/run_files/" "${OUTDIR}/run_files/"
+    "${RUN_FILES}/" "${OUTDIR}/run_files/"
 [[ -f "${WORKDIR}/ids.tsv" ]] && cp "${WORKDIR}/ids.tsv" "${OUTDIR}/"
 ls -lhR "${OUTDIR}/gene_sums" "${OUTDIR}/exon_sums"
 du -sh "${OUTDIR}"
@@ -353,6 +452,7 @@ du -sh "${OUTDIR}"
     echo "samples unified: ${NUM_SAMPLES}"
     echo "samples excluded: ${NUM_EXCLUDED}"
     echo "samples rebuilt from BigWig files: ${NUM_REBUILT}"
+    echo "unifier BigWig check: ${BIGWIG_CHECK}"
     echo "image: $(cat "${MAINDIR}/processed-data/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.source.txt")"
     echo "job: ${SLURM_JOB_ID} task ${SLURM_ARRAY_TASK_ID} on ${HOSTNAME}"
     echo "date: $(date)"

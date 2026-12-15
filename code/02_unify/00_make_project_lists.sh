@@ -19,6 +19,12 @@ curl -sSfL -o "${OUTDIR}/wrong_counts_projects.csv" \
 awk -F',' 'NR > 1 && $1 == "mouse" && $2 == "data_sources/sra" { print $3 }' \
     "${OUTDIR}/wrong_counts_projects.csv" > "${OUTDIR}/projects_all.txt"
 
+## SRP150473 has 28,650 samples, 12 times more than any pilot project, so it
+## runs on its own (projects_large.txt) after all the others
+## (projects_main.txt), with more memory
+grep -vx "SRP150473" "${OUTDIR}/projects_all.txt" > "${OUTDIR}/projects_main.txt"
+echo "SRP150473" > "${OUTDIR}/projects_large.txt"
+
 ## The project reported in the issue, used for testing
 echo "SRP170963" > "${OUTDIR}/projects_test.txt"
 
