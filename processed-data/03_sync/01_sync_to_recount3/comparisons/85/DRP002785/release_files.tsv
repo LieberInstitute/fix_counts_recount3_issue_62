@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+DRP002785	gene	M023	mouse/data_sources/sra/gene_sums/85/DRP002785/sra.gene_sums.DRP002785.M023.gz	TRUE	4	0	4	521400	77f2220c46c82c4cc220c4f8a6dccb5d	new	521400	77f2220c46c82c4cc220c4f8a6dccb5d
+DRP002785	gene	ERCC	mouse/data_sources/sra/gene_sums/85/DRP002785/sra.gene_sums.DRP002785.ERCC.gz	FALSE	4	0	0			published	339	25ffc43dea838bf51b61d767c3588fad
+DRP002785	gene	SIRV	mouse/data_sources/sra/gene_sums/85/DRP002785/sra.gene_sums.DRP002785.SIRV.gz	FALSE	4	0	0			published	128	7f7bb97f2826bac7e7bdbbfe77b6cdba
+DRP002785	exon	M023	mouse/data_sources/sra/exon_sums/85/DRP002785/sra.exon_sums.DRP002785.M023.gz	TRUE	4	0	4	6105427	23632a82b64b329719f2320d3810d6be	new	6105427	23632a82b64b329719f2320d3810d6be
+DRP002785	exon	ERCC	mouse/data_sources/sra/exon_sums/85/DRP002785/sra.exon_sums.DRP002785.ERCC.gz	FALSE	4	0	0			published	631	495cf9b2214757f4dc4f934c383615cf
+DRP002785	exon	SIRV	mouse/data_sources/sra/exon_sums/85/DRP002785/sra.exon_sums.DRP002785.SIRV.gz	FALSE	4	0	0			published	1533	73e26e321b139ea9121d6e0df009ecc1

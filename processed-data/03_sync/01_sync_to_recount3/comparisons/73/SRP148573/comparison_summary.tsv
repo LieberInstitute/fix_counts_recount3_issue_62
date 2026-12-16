@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP148573	gene	M023	288	0	TRUE	288	0	288
+SRP148573	gene	ERCC	288	0	TRUE	0	0	0
+SRP148573	gene	SIRV	288	0	TRUE	0	0	0
+SRP148573	exon	M023	288	0	TRUE	288	0	288
+SRP148573	exon	ERCC	288	0	TRUE	0	0	0
+SRP148573	exon	SIRV	288	0	TRUE	0	0	0

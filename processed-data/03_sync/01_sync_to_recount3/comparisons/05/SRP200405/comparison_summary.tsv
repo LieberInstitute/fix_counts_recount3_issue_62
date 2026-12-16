@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP200405	gene	M023	100	0	TRUE	21	0	21
+SRP200405	gene	ERCC	100	0	TRUE	0	0	0
+SRP200405	gene	SIRV	100	0	TRUE	0	0	0
+SRP200405	exon	M023	100	0	TRUE	21	0	21
+SRP200405	exon	ERCC	100	0	TRUE	0	0	0
+SRP200405	exon	SIRV	100	0	TRUE	0	0	0

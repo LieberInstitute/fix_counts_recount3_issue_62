@@ -1,0 +1,7 @@
+project: ERP104865
+samples unified: 26
+samples excluded: 0
+samples rebuilt from BigWig files: 0
+image: quay.io/broadsword/recount-unify:1.1.1@sha256:77629bce33301768f67a361ff562739951e7e6340344dc37ca4d005ecec9bc4d
+job: 38310990 task 121 on compute-178
+date: Tue Dec 15 10:57:47 AM EST 2026

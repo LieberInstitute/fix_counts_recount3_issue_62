@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP166323	gene	M023	mouse/data_sources/sra/gene_sums/23/SRP166323/sra.gene_sums.SRP166323.M023.gz	TRUE	18	0	18	1782290	d63f6ecf42f79f1cec5995a8fac8d9aa	new	1782290	d63f6ecf42f79f1cec5995a8fac8d9aa
+SRP166323	gene	ERCC	mouse/data_sources/sra/gene_sums/23/SRP166323/sra.gene_sums.SRP166323.ERCC.gz	FALSE	18	0	0			published	419	814c232964b5d6b42c5b9c071bac9abb
+SRP166323	gene	SIRV	mouse/data_sources/sra/gene_sums/23/SRP166323/sra.gene_sums.SRP166323.SIRV.gz	FALSE	18	0	0			published	163	3a6a602e0c6d2c516ee8594048b4ef8e
+SRP166323	exon	M023	mouse/data_sources/sra/exon_sums/23/SRP166323/sra.exon_sums.SRP166323.M023.gz	TRUE	18	0	18	18627138	b1473abde0534c23f1357bf8e7e5a1f8	new	18627138	b1473abde0534c23f1357bf8e7e5a1f8
+SRP166323	exon	ERCC	mouse/data_sources/sra/exon_sums/23/SRP166323/sra.exon_sums.SRP166323.ERCC.gz	FALSE	18	0	0			published	700	cc0588e51dbb4cd6226dd698bcd79a17
+SRP166323	exon	SIRV	mouse/data_sources/sra/exon_sums/23/SRP166323/sra.exon_sums.SRP166323.SIRV.gz	FALSE	18	0	0			published	1698	0d4e3691cfa7e260411f9525960b84c2

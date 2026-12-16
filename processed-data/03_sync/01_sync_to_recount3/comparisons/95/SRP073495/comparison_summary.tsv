@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP073495	gene	M023	189	0	TRUE	189	0	189
+SRP073495	gene	ERCC	189	0	TRUE	0	0	0
+SRP073495	gene	SIRV	189	0	TRUE	0	0	0
+SRP073495	exon	M023	189	0	TRUE	189	0	189
+SRP073495	exon	ERCC	189	0	TRUE	0	0	0
+SRP073495	exon	SIRV	189	0	TRUE	0	0	0

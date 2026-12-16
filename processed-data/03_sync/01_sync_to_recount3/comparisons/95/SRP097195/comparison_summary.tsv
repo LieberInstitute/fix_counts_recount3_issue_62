@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP097195	gene	M023	46	0	TRUE	46	0	46
+SRP097195	gene	ERCC	46	0	TRUE	0	0	0
+SRP097195	gene	SIRV	46	0	TRUE	0	0	0
+SRP097195	exon	M023	46	0	TRUE	46	0	46
+SRP097195	exon	ERCC	46	0	TRUE	0	0	0
+SRP097195	exon	SIRV	46	0	TRUE	0	0	0

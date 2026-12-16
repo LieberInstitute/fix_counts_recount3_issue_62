@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP041343	gene	M023	26	0	TRUE	26	0	26
+SRP041343	gene	ERCC	26	0	TRUE	0	0	0
+SRP041343	gene	SIRV	26	0	TRUE	0	0	0
+SRP041343	exon	M023	26	0	TRUE	26	0	26
+SRP041343	exon	ERCC	26	0	TRUE	0	0	0
+SRP041343	exon	SIRV	26	0	TRUE	0	0	0

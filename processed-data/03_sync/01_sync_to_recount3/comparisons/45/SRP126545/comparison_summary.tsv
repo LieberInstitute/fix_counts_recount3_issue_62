@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP126545	gene	M023	53	0	TRUE	53	0	53
+SRP126545	gene	ERCC	53	0	TRUE	0	0	0
+SRP126545	gene	SIRV	53	0	TRUE	0	0	0
+SRP126545	exon	M023	53	0	TRUE	53	0	53
+SRP126545	exon	ERCC	53	0	TRUE	0	0	0
+SRP126545	exon	SIRV	53	0	TRUE	0	0	0

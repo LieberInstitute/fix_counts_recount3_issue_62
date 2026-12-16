@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP150023	gene	M023	mouse/data_sources/sra/gene_sums/23/SRP150023/sra.gene_sums.SRP150023.M023.gz	TRUE	9	0	9	941417	ed35bd8bb61d69a225ad00cba087e151	new	941417	ed35bd8bb61d69a225ad00cba087e151
+SRP150023	gene	ERCC	mouse/data_sources/sra/gene_sums/23/SRP150023/sra.gene_sums.SRP150023.ERCC.gz	FALSE	9	0	0			published	387	7719522d84b9cc4bed204bb53683d36d
+SRP150023	gene	SIRV	mouse/data_sources/sra/gene_sums/23/SRP150023/sra.gene_sums.SRP150023.SIRV.gz	FALSE	9	0	0			published	145	22d11ce6f16fac87d3d9da203ce7605f
+SRP150023	exon	M023	mouse/data_sources/sra/exon_sums/23/SRP150023/sra.exon_sums.SRP150023.M023.gz	TRUE	9	0	9	9782782	1def7cb1a02a341795958abc2348bdfc	new	9782782	1def7cb1a02a341795958abc2348bdfc
+SRP150023	exon	ERCC	mouse/data_sources/sra/exon_sums/23/SRP150023/sra.exon_sums.SRP150023.ERCC.gz	FALSE	9	0	0			published	665	7322eb9841a7fd60d88b22f042045b41
+SRP150023	exon	SIRV	mouse/data_sources/sra/exon_sums/23/SRP150023/sra.exon_sums.SRP150023.SIRV.gz	FALSE	9	0	0			published	1600	825b4d1678b121bd12026e41cdd473bb

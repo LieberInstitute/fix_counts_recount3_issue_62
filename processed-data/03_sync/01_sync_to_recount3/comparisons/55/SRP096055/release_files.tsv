@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP096055	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP096055/sra.gene_sums.SRP096055.M023.gz	TRUE	6	0	6	780879	0d6cd085e8fb6e75228cd0b986bc4616	new	780879	0d6cd085e8fb6e75228cd0b986bc4616
+SRP096055	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP096055/sra.gene_sums.SRP096055.ERCC.gz	FALSE	6	0	0			published	363	4a5cb121c2012b9e55b44ccc159dba8f
+SRP096055	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP096055/sra.gene_sums.SRP096055.SIRV.gz	FALSE	6	0	0			published	137	1c6572f4b816e441870ad550eea8ec23
+SRP096055	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP096055/sra.exon_sums.SRP096055.M023.gz	TRUE	6	0	6	8174374	24ff2019d17575784709546679bef860	new	8174374	24ff2019d17575784709546679bef860
+SRP096055	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP096055/sra.exon_sums.SRP096055.ERCC.gz	FALSE	6	0	0			published	647	daf7669aece920146bc281d629f68ed6
+SRP096055	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP096055/sra.exon_sums.SRP096055.SIRV.gz	FALSE	6	0	0			published	1557	9afdd90f8dfa8fbbdb4bd2860da676cd

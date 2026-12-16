@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP105045	gene	M023	1421	0	TRUE	1421	0	1421
+ERP105045	gene	ERCC	1421	0	TRUE	0	0	0
+ERP105045	gene	SIRV	1421	0	TRUE	0	0	0
+ERP105045	exon	M023	1421	0	TRUE	1421	0	1421
+ERP105045	exon	ERCC	1421	0	TRUE	0	0	0
+ERP105045	exon	SIRV	1421	0	TRUE	0	0	0

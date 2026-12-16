@@ -1,7 +1,7 @@
 project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
-SRP150783	gene	M023	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.M023.gz	TRUE	464	1	463	14310739	1cdb840a95182afe4c549bb9570f2286	new	14310739	1cdb840a95182afe4c549bb9570f2286
-SRP150783	gene	ERCC	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.ERCC.gz	TRUE	464	1	0	1510	0b1cde706e8057af1de86089e9179728	new	1510	0b1cde706e8057af1de86089e9179728
-SRP150783	gene	SIRV	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.SIRV.gz	TRUE	464	1	0	850	a44f94637cce1929bc87027c383cce39	new	850	a44f94637cce1929bc87027c383cce39
-SRP150783	exon	M023	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.M023.gz	TRUE	464	1	463	106331946	096cfbce4f96e9592f79cb5dd970e113	new	106331946	096cfbce4f96e9592f79cb5dd970e113
-SRP150783	exon	ERCC	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.ERCC.gz	TRUE	464	1	0	1799	ebcc8904e32192766e56754cbb3e1b51	new	1799	ebcc8904e32192766e56754cbb3e1b51
-SRP150783	exon	SIRV	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.SIRV.gz	TRUE	464	1	0	3436	3b238b7ad0888c10017355cd0bd32d3a	new	3436	3b238b7ad0888c10017355cd0bd32d3a
+SRP150783	gene	M023	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.M023.gz	TRUE	464	1	463	14310739	1de1036da0e78739d9703fd037faff25	new	14310739	1de1036da0e78739d9703fd037faff25
+SRP150783	gene	ERCC	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.ERCC.gz	TRUE	464	1	0	1510	bffdf924abf10aa0ffe6070e0b1a9aa8	new	1510	bffdf924abf10aa0ffe6070e0b1a9aa8
+SRP150783	gene	SIRV	mouse/data_sources/sra/gene_sums/83/SRP150783/sra.gene_sums.SRP150783.SIRV.gz	TRUE	464	1	0	850	ea2c375c1f821592bd4b3ab01aabd2ea	new	850	ea2c375c1f821592bd4b3ab01aabd2ea
+SRP150783	exon	M023	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.M023.gz	TRUE	464	1	463	106331946	3b1f9f5c1f9b647a15cf6c2d3a70e952	new	106331946	3b1f9f5c1f9b647a15cf6c2d3a70e952
+SRP150783	exon	ERCC	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.ERCC.gz	TRUE	464	1	0	1798	7a624d14caa2b5e0ebf3611e453864d3	new	1798	7a624d14caa2b5e0ebf3611e453864d3
+SRP150783	exon	SIRV	mouse/data_sources/sra/exon_sums/83/SRP150783/sra.exon_sums.SRP150783.SIRV.gz	TRUE	464	1	0	3435	5d9a5be208e192c7bf7239781b953778	new	3435	5d9a5be208e192c7bf7239781b953778

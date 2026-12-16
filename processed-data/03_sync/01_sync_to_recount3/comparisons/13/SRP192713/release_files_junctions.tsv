@@ -1,0 +1,4 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP192713	junctions	ALL.ID	mouse/data_sources/sra/junctions/13/SRP192713/sra.junctions.SRP192713.ALL.ID.gz	TRUE	36	2	0	182	a48d1c9c710cd47b4f491af3341d16c9	new	182	a48d1c9c710cd47b4f491af3341d16c9
+SRP192713	junctions	ALL.RR	mouse/data_sources/sra/junctions/13/SRP192713/sra.junctions.SRP192713.ALL.RR.gz	TRUE	36	2	0	4320564	b2c71e2b8c8a0a0a8aeb25458928ef17	new	4320564	b2c71e2b8c8a0a0a8aeb25458928ef17
+SRP192713	junctions	ALL.MM	mouse/data_sources/sra/junctions/13/SRP192713/sra.junctions.SRP192713.ALL.MM.gz	TRUE	36	2	0	11383894	b1db99e748df444820865f04b2ba84ab	new	11383894	b1db99e748df444820865f04b2ba84ab

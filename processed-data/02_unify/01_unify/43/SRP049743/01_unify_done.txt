@@ -1,0 +1,8 @@
+project: SRP049743
+samples unified: 16
+samples excluded: 0
+samples rebuilt from BigWig files: 0
+unifier BigWig check: passed
+image: quay.io/broadsword/recount-unify:1.1.1@sha256:77629bce33301768f67a361ff562739951e7e6340344dc37ca4d005ecec9bc4d
+job: 38314027 task 369 on compute-099
+date: Tue Dec 15 12:18:23 PM EST 2026

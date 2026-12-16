@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP187855	gene	M023	106	0	TRUE	106	0	106
+SRP187855	gene	ERCC	106	0	TRUE	0	0	0
+SRP187855	gene	SIRV	106	0	TRUE	0	0	0
+SRP187855	exon	M023	106	0	TRUE	106	0	106
+SRP187855	exon	ERCC	106	0	TRUE	0	0	0
+SRP187855	exon	SIRV	106	0	TRUE	0	0	0

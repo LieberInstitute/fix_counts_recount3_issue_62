@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+ERP114245	gene	M023	mouse/data_sources/sra/gene_sums/45/ERP114245/sra.gene_sums.ERP114245.M023.gz	TRUE	20	0	20	1624381	101e43230ed6c693336a83c53d9664ed	new	1624381	101e43230ed6c693336a83c53d9664ed
+ERP114245	gene	ERCC	mouse/data_sources/sra/gene_sums/45/ERP114245/sra.gene_sums.ERP114245.ERCC.gz	FALSE	20	0	0			published	432	98483d471fa77f05bf28d6d6351cf5fa
+ERP114245	gene	SIRV	mouse/data_sources/sra/gene_sums/45/ERP114245/sra.gene_sums.ERP114245.SIRV.gz	FALSE	20	0	0			published	173	94433043f9e07d2ad23925baa4515ce1
+ERP114245	exon	M023	mouse/data_sources/sra/exon_sums/45/ERP114245/sra.exon_sums.ERP114245.M023.gz	TRUE	20	0	20	17091795	15e16d5474a2d05e6b12e83d9458f151	new	17091795	15e16d5474a2d05e6b12e83d9458f151
+ERP114245	exon	ERCC	mouse/data_sources/sra/exon_sums/45/ERP114245/sra.exon_sums.ERP114245.ERCC.gz	FALSE	20	0	0			published	713	871178910e4ebbb2d299d6d0acae31ad
+ERP114245	exon	SIRV	mouse/data_sources/sra/exon_sums/45/ERP114245/sra.exon_sums.ERP114245.SIRV.gz	FALSE	20	0	0			published	1745	a127a10b2c9adb8890289da860b5c823

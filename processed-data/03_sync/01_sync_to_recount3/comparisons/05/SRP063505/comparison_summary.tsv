@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP063505	gene	M023	288	0	TRUE	63	0	63
+SRP063505	gene	ERCC	288	0	TRUE	0	0	0
+SRP063505	gene	SIRV	288	0	TRUE	0	0	0
+SRP063505	exon	M023	288	0	TRUE	63	0	63
+SRP063505	exon	ERCC	288	0	TRUE	0	0	0
+SRP063505	exon	SIRV	288	0	TRUE	0	0	0

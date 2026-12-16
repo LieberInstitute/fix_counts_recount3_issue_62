@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+ERP006215	gene	M023	mouse/data_sources/sra/gene_sums/15/ERP006215/sra.gene_sums.ERP006215.M023.gz	TRUE	110	0	110	8207944	f735841fd651c3add71eec844d8b2e66	new	8207944	f735841fd651c3add71eec844d8b2e66
+ERP006215	gene	ERCC	mouse/data_sources/sra/gene_sums/15/ERP006215/sra.gene_sums.ERP006215.ERCC.gz	FALSE	110	0	0			published	792	ec8e9706d6a2f521b9eb6bf2438d46a3
+ERP006215	gene	SIRV	mouse/data_sources/sra/gene_sums/15/ERP006215/sra.gene_sums.ERP006215.SIRV.gz	FALSE	110	0	0			published	409	109c6697e960043435e9e9f9e229e651
+ERP006215	exon	M023	mouse/data_sources/sra/exon_sums/15/ERP006215/sra.exon_sums.ERP006215.M023.gz	TRUE	110	0	110	83165640	88ffe46577a3539bf55b73870291ff90	new	83165640	88ffe46577a3539bf55b73870291ff90
+ERP006215	exon	ERCC	mouse/data_sources/sra/exon_sums/15/ERP006215/sra.exon_sums.ERP006215.ERCC.gz	FALSE	110	0	0			published	1070	77c2624a3080924011123f27f381ba91
+ERP006215	exon	SIRV	mouse/data_sources/sra/exon_sums/15/ERP006215/sra.exon_sums.ERP006215.SIRV.gz	FALSE	110	0	0			published	2564	c771d244581c86b053a144e24b0732a5

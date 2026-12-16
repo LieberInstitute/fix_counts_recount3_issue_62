@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP021025	gene	M023	mouse/data_sources/sra/gene_sums/25/SRP021025/sra.gene_sums.SRP021025.M023.gz	TRUE	20	0	20	1492416	5255a465d6a41a1e46e3fad602dc9825	new	1492416	5255a465d6a41a1e46e3fad602dc9825
+SRP021025	gene	ERCC	mouse/data_sources/sra/gene_sums/25/SRP021025/sra.gene_sums.SRP021025.ERCC.gz	FALSE	20	0	0			published	2353	1f52fef3b763afa32e7a3033d95da706
+SRP021025	gene	SIRV	mouse/data_sources/sra/gene_sums/25/SRP021025/sra.gene_sums.SRP021025.SIRV.gz	FALSE	20	0	0			published	194	49dce46b21ac15a7eed451688f3cdc6e
+SRP021025	exon	M023	mouse/data_sources/sra/exon_sums/25/SRP021025/sra.exon_sums.SRP021025.M023.gz	TRUE	20	0	20	11633068	19d61c7fd03d0a60d69a60b7bd341a10	new	11633068	19d61c7fd03d0a60d69a60b7bd341a10
+SRP021025	exon	ERCC	mouse/data_sources/sra/exon_sums/25/SRP021025/sra.exon_sums.SRP021025.ERCC.gz	FALSE	20	0	0			published	2756	60810b52d89c6dc7e29420f211bde003
+SRP021025	exon	SIRV	mouse/data_sources/sra/exon_sums/25/SRP021025/sra.exon_sums.SRP021025.SIRV.gz	FALSE	20	0	0			published	1817	9be564cca23ec79d9e33dd5c1fe929b8

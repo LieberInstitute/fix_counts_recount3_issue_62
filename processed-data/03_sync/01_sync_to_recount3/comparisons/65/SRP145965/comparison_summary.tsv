@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP145965	gene	M023	3	0	TRUE	3	0	3
+SRP145965	gene	ERCC	3	0	TRUE	0	0	0
+SRP145965	gene	SIRV	3	0	TRUE	0	0	0
+SRP145965	exon	M023	3	0	TRUE	3	0	3
+SRP145965	exon	ERCC	3	0	TRUE	0	0	0
+SRP145965	exon	SIRV	3	0	TRUE	0	0	0

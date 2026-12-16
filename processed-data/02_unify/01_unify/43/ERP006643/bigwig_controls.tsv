@@ -1,0 +1,5 @@
+run	type	rows	identical_to_original
+ERR578541	all	710078	yes
+ERR578541	unique	710078	yes
+ERR578527	all	710078	yes
+ERR578527	unique	710078	yes

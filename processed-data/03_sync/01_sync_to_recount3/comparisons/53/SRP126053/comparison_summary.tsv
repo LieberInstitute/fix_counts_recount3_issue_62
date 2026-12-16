@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP126053	gene	M023	1712	4	TRUE	1708	0	1708
+SRP126053	gene	ERCC	1712	4	TRUE	0	0	0
+SRP126053	gene	SIRV	1712	4	TRUE	0	0	0
+SRP126053	exon	M023	1712	4	TRUE	1708	0	1708
+SRP126053	exon	ERCC	1712	4	TRUE	0	0	0
+SRP126053	exon	SIRV	1712	4	TRUE	0	0	0

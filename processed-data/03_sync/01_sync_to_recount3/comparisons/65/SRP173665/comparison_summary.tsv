@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP173665	gene	M023	8	0	TRUE	8	0	8
+SRP173665	gene	ERCC	8	0	TRUE	0	0	0
+SRP173665	gene	SIRV	8	0	TRUE	0	0	0
+SRP173665	exon	M023	8	0	TRUE	8	0	8
+SRP173665	exon	ERCC	8	0	TRUE	0	0	0
+SRP173665	exon	SIRV	8	0	TRUE	0	0	0

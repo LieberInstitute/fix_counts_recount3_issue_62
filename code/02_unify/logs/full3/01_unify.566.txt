@@ -1,0 +1,33 @@
+**** Job starts ****
+Tue Dec 15 12:25:35 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38314512
+Job name: 01_unify
+Node name: compute-175
+Task id: 566
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP067005
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  792G  7.2G  785G   1% /tmp
+Samples in recount3: 4
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+All 0 runs have complete exon sums files: no BigWig controls needed
+run	type	rows	identical_to_original
+Samples rebuilt from BigWig files: 0
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+Samples to unify: 0
+Samples excluded: 4
+run	reason
+SRR2975781	2 backup directories
+SRR2975782	2 backup directories
+SRR2975783	2 backup directories
+SRR2975784	2 backup directories
+No samples left to unify, stopping
+Failed with status 1, logs copied to /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/05/SRP067005/failed_38314512

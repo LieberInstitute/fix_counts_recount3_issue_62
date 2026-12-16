@@ -1,0 +1,4 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+ERP016305	junctions	ALL.ID	mouse/data_sources/sra/junctions/05/ERP016305/sra.junctions.ERP016305.ALL.ID.gz	TRUE	12	1	0	106	2b434d62308304eb0e8c34c4ea3519f2	new	106	2b434d62308304eb0e8c34c4ea3519f2
+ERP016305	junctions	ALL.RR	mouse/data_sources/sra/junctions/05/ERP016305/sra.junctions.ERP016305.ALL.RR.gz	TRUE	12	1	0	3953478	2ae3271bf66b22573f4681cbc3733a1e	new	3953478	2ae3271bf66b22573f4681cbc3733a1e
+ERP016305	junctions	ALL.MM	mouse/data_sources/sra/junctions/05/ERP016305/sra.junctions.ERP016305.ALL.MM.gz	TRUE	12	1	0	5044046	3e37cbb3e7c13bdfa29ec28c8dfc36ce	new	5044046	3e37cbb3e7c13bdfa29ec28c8dfc36ce

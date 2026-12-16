@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP158995	gene	M023	32	0	TRUE	32	0	32
+SRP158995	gene	ERCC	32	0	TRUE	0	0	0
+SRP158995	gene	SIRV	32	0	TRUE	0	0	0
+SRP158995	exon	M023	32	0	TRUE	32	0	32
+SRP158995	exon	ERCC	32	0	TRUE	0	0	0
+SRP158995	exon	SIRV	32	0	TRUE	0	0	0

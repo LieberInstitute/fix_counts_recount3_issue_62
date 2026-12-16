@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP185733	gene	M023	44	0	TRUE	44	0	44
+SRP185733	gene	ERCC	44	0	TRUE	0	0	0
+SRP185733	gene	SIRV	44	0	TRUE	0	0	0
+SRP185733	exon	M023	44	0	TRUE	44	0	44
+SRP185733	exon	ERCC	44	0	TRUE	0	0	0
+SRP185733	exon	SIRV	44	0	TRUE	0	0	0

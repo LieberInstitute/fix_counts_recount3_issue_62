@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP191583	gene	M023	50	0	TRUE	50	0	50
+SRP191583	gene	ERCC	50	0	TRUE	0	0	0
+SRP191583	gene	SIRV	50	0	TRUE	0	0	0
+SRP191583	exon	M023	50	0	TRUE	50	0	50
+SRP191583	exon	ERCC	50	0	TRUE	0	0	0
+SRP191583	exon	SIRV	50	0	TRUE	0	0	0

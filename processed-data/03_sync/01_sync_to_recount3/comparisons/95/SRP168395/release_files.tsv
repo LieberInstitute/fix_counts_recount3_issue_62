@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP168395	gene	M023	mouse/data_sources/sra/gene_sums/95/SRP168395/sra.gene_sums.SRP168395.M023.gz	TRUE	18	0	18	1817142	be7260bf47bb11535c20d41ae5556d10	new	1817142	be7260bf47bb11535c20d41ae5556d10
+SRP168395	gene	ERCC	mouse/data_sources/sra/gene_sums/95/SRP168395/sra.gene_sums.SRP168395.ERCC.gz	FALSE	18	0	0			published	425	df5bdf36cbf651426e7ab3653d7d6b2a
+SRP168395	gene	SIRV	mouse/data_sources/sra/gene_sums/95/SRP168395/sra.gene_sums.SRP168395.SIRV.gz	FALSE	18	0	0			published	169	80be6a48bcff4b7aa8896aac454ec798
+SRP168395	exon	M023	mouse/data_sources/sra/exon_sums/95/SRP168395/sra.exon_sums.SRP168395.M023.gz	TRUE	18	0	18	18013989	5d11007710fd3ae704556fc83da3ac59	new	18013989	5d11007710fd3ae704556fc83da3ac59
+SRP168395	exon	ERCC	mouse/data_sources/sra/exon_sums/95/SRP168395/sra.exon_sums.SRP168395.ERCC.gz	FALSE	18	0	0			published	706	367655d594ceac62d36295c7945eb88f
+SRP168395	exon	SIRV	mouse/data_sources/sra/exon_sums/95/SRP168395/sra.exon_sums.SRP168395.SIRV.gz	FALSE	18	0	0			published	1708	8ffa8fdb8d5366f5d3fe3010a3e44d8c

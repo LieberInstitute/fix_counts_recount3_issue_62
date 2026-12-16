@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP134265	gene	M023	mouse/data_sources/sra/gene_sums/65/SRP134265/sra.gene_sums.SRP134265.M023.gz	TRUE	4	0	4	496616	3aad61c22c0d91adadd8c3dd6a222df7	new	496616	3aad61c22c0d91adadd8c3dd6a222df7
+SRP134265	gene	ERCC	mouse/data_sources/sra/gene_sums/65/SRP134265/sra.gene_sums.SRP134265.ERCC.gz	FALSE	4	0	0			published	343	46c01bf39628a23cb8cc8b99f2ec4e03
+SRP134265	gene	SIRV	mouse/data_sources/sra/gene_sums/65/SRP134265/sra.gene_sums.SRP134265.SIRV.gz	FALSE	4	0	0			published	129	dc20a3acdee073294e3cdee8b9649ef3
+SRP134265	exon	M023	mouse/data_sources/sra/exon_sums/65/SRP134265/sra.exon_sums.SRP134265.M023.gz	TRUE	4	0	4	5561651	3ae3a6e308e7177c5fb10b2d3defb2d7	new	5561651	3ae3a6e308e7177c5fb10b2d3defb2d7
+SRP134265	exon	ERCC	mouse/data_sources/sra/exon_sums/65/SRP134265/sra.exon_sums.SRP134265.ERCC.gz	FALSE	4	0	0			published	633	535ca73fb88ff8d054db75de36acd9d2
+SRP134265	exon	SIRV	mouse/data_sources/sra/exon_sums/65/SRP134265/sra.exon_sums.SRP134265.SIRV.gz	FALSE	4	0	0			published	1529	6eb3de45593c3875d8471192f1373c19

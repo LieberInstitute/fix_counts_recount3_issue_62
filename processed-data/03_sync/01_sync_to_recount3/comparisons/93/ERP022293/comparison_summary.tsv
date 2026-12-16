@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP022293	gene	M023	61	0	TRUE	61	0	61
+ERP022293	gene	ERCC	61	0	TRUE	0	0	0
+ERP022293	gene	SIRV	61	0	TRUE	0	0	0
+ERP022293	exon	M023	61	0	TRUE	61	0	61
+ERP022293	exon	ERCC	61	0	TRUE	0	0	0
+ERP022293	exon	SIRV	61	0	TRUE	0	0	0

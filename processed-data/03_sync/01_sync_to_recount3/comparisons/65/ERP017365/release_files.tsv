@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+ERP017365	gene	M023	mouse/data_sources/sra/gene_sums/65/ERP017365/sra.gene_sums.ERP017365.M023.gz	TRUE	1143	3	1140	74825442	016d1f750c309ce155a5942855d91f4b	new	74825442	016d1f750c309ce155a5942855d91f4b
+ERP017365	gene	ERCC	mouse/data_sources/sra/gene_sums/65/ERP017365/sra.gene_sums.ERP017365.ERCC.gz	TRUE	1143	3	0	11001	d708ac6674989bc6e0b6377dbd289c4e	new	11001	d708ac6674989bc6e0b6377dbd289c4e
+ERP017365	gene	SIRV	mouse/data_sources/sra/gene_sums/65/ERP017365/sra.gene_sums.ERP017365.SIRV.gz	TRUE	1143	3	0	1972	8cc5a8b3c0bf6e148fea6f130db39fdd	new	1972	8cc5a8b3c0bf6e148fea6f130db39fdd
+ERP017365	exon	M023	mouse/data_sources/sra/exon_sums/65/ERP017365/sra.exon_sums.ERP017365.M023.gz	TRUE	1143	3	1140	623242785	50666f9f88df0337cc8119c70cdbf2e2	new	623242785	50666f9f88df0337cc8119c70cdbf2e2
+ERP017365	exon	ERCC	mouse/data_sources/sra/exon_sums/65/ERP017365/sra.exon_sums.ERP017365.ERCC.gz	TRUE	1143	3	0	11409	fcbc0d59c1ae9fdd16a05484c4706014	new	11409	fcbc0d59c1ae9fdd16a05484c4706014
+ERP017365	exon	SIRV	mouse/data_sources/sra/exon_sums/65/ERP017365/sra.exon_sums.ERP017365.SIRV.gz	TRUE	1143	3	0	5317	3d2723df7930f226a5ec8ed2d924d7aa	new	5317	3d2723df7930f226a5ec8ed2d924d7aa

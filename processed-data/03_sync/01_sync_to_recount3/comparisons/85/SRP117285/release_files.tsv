@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP117285	gene	M023	mouse/data_sources/sra/gene_sums/85/SRP117285/sra.gene_sums.SRP117285.M023.gz	TRUE	6	0	6	699886	c7cdb146a811d4bb5c24671d09db3834	new	699886	c7cdb146a811d4bb5c24671d09db3834
+SRP117285	gene	ERCC	mouse/data_sources/sra/gene_sums/85/SRP117285/sra.gene_sums.SRP117285.ERCC.gz	FALSE	6	0	0			published	367	d5ae5dc8a80c357e27f206b29b508961
+SRP117285	gene	SIRV	mouse/data_sources/sra/gene_sums/85/SRP117285/sra.gene_sums.SRP117285.SIRV.gz	FALSE	6	0	0			published	138	a8ff51d98da3ad7ccc677e58fb6545f2
+SRP117285	exon	M023	mouse/data_sources/sra/exon_sums/85/SRP117285/sra.exon_sums.SRP117285.M023.gz	TRUE	6	0	6	7819457	e6f3e1f552b3c8215da414056a3ec50b	new	7819457	e6f3e1f552b3c8215da414056a3ec50b
+SRP117285	exon	ERCC	mouse/data_sources/sra/exon_sums/85/SRP117285/sra.exon_sums.SRP117285.ERCC.gz	FALSE	6	0	0			published	643	fca9ab66ecc90ef9d85b060ba9b9ae5c
+SRP117285	exon	SIRV	mouse/data_sources/sra/exon_sums/85/SRP117285/sra.exon_sums.SRP117285.SIRV.gz	FALSE	6	0	0			published	1558	5512d0d0a34fe291f2c0c443a242aed3

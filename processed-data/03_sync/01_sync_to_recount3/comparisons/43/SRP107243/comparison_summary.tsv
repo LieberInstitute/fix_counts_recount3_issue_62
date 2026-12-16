@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP107243	gene	M023	84	1	TRUE	83	0	83
+SRP107243	gene	ERCC	84	1	TRUE	0	0	0
+SRP107243	gene	SIRV	84	1	TRUE	0	0	0
+SRP107243	exon	M023	84	1	TRUE	83	0	83
+SRP107243	exon	ERCC	84	1	TRUE	0	0	0
+SRP107243	exon	SIRV	84	1	TRUE	0	0	0

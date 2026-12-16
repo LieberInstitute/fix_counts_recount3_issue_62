@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP127233	gene	M023	mouse/data_sources/sra/gene_sums/33/SRP127233/sra.gene_sums.SRP127233.M023.gz	TRUE	15	0	15	1469637	4c717703519bd59d15c9b177cced1e25	new	1469637	4c717703519bd59d15c9b177cced1e25
+SRP127233	gene	ERCC	mouse/data_sources/sra/gene_sums/33/SRP127233/sra.gene_sums.SRP127233.ERCC.gz	FALSE	15	0	0			published	414	3bfd38b87fb48449ca93e0156237b4ad
+SRP127233	gene	SIRV	mouse/data_sources/sra/gene_sums/33/SRP127233/sra.gene_sums.SRP127233.SIRV.gz	FALSE	15	0	0			published	164	cdffd18760e507ace7e5d9fd76f60c0b
+SRP127233	exon	M023	mouse/data_sources/sra/exon_sums/33/SRP127233/sra.exon_sums.SRP127233.M023.gz	TRUE	15	0	15	14938490	2f2599b252e4750848d23cf65dbfabc8	new	14938490	2f2599b252e4750848d23cf65dbfabc8
+SRP127233	exon	ERCC	mouse/data_sources/sra/exon_sums/33/SRP127233/sra.exon_sums.SRP127233.ERCC.gz	FALSE	15	0	0			published	698	3fcf1e3647486ca161ca4d065a37bb9a
+SRP127233	exon	SIRV	mouse/data_sources/sra/exon_sums/33/SRP127233/sra.exon_sums.SRP127233.SIRV.gz	FALSE	15	0	0			published	1696	38f8e3fd7f833d856548388e076b0b66

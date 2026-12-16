@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP095033	gene	M023	1956	1	TRUE	1955	0	1955
+SRP095033	gene	ERCC	1956	1	TRUE	0	0	0
+SRP095033	gene	SIRV	1956	1	TRUE	0	0	0
+SRP095033	exon	M023	1956	1	TRUE	1955	0	1955
+SRP095033	exon	ERCC	1956	1	TRUE	0	0	0
+SRP095033	exon	SIRV	1956	1	TRUE	0	0	0

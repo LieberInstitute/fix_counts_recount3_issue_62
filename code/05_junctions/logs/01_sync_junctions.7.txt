@@ -1,0 +1,97 @@
+**** Job starts ****
+Tue Dec 15 04:58:47 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38325409
+Job name: 01_sync_junctions
+Node name: compute-099
+Task id: 7
+Loading conda_R/4.6
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   3) conda/3-24.3.0
+  2) JHPCE_tools/3.0            4) conda_R/4.6
+
+ 
+
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-15 16:58:50.196174 Project: SRP127623
+2026-12-15 16:58:52.870248 Samples added: SRR6425143
+2026-12-15 16:59:00.568699 224796 published junctions, 5274 new ones
+     project     sample n_junctions_star star_file status reason
+      <char>     <char>            <int>    <char> <char> <lgcl>
+1: SRP127623 SRR6425143            98244 realigned  added     NA
+     project     sample rail_id n_junctions n_junctions_star star_file
+      <char>     <char>   <int>       <int>            <int>    <char>
+1: SRP127623 SRR6425143 3025023       98244            98244 realigned
+     project      type annotation
+      <char>    <char>     <char>
+1: SRP127623 junctions     ALL.ID
+2: SRP127623 junctions     ALL.RR
+3: SRP127623 junctions     ALL.MM
+                                                                              file
+                                                                            <char>
+1: mouse/data_sources/sra/junctions/23/SRP127623/sra.junctions.SRP127623.ALL.ID.gz
+2: mouse/data_sources/sra/junctions/23/SRP127623/sra.junctions.SRP127623.ALL.RR.gz
+3: mouse/data_sources/sra/junctions/23/SRP127623/sra.junctions.SRP127623.ALL.MM.gz
+   written n_samples n_samples_added n_samples_changed   bytes
+    <lgcl>     <int>           <int>             <int>   <num>
+1:    TRUE        18               1                 0     127
+2:    TRUE        18               1                 0 3131572
+3:    TRUE        18               1                 0 4457513
+                                md5 complete_source complete_bytes
+                             <char>          <char>          <num>
+1: b185cdc7c16cf0e713f7caccf192729e             new            127
+2: 58aecac72305149375c8db201c4d7caa             new        3131572
+3: b5367e6cc5c37d3b9ce629e9173a7d8b             new        4457513
+                       complete_md5
+                             <char>
+1: b185cdc7c16cf0e713f7caccf192729e
+2: 58aecac72305149375c8db201c4d7caa
+3: b5367e6cc5c37d3b9ce629e9173a7d8b
+[1] "Reproducibility information:"
+[1] "2026-12-15 16:59:07 EST"
+   user  system elapsed 
+ 19.259   1.411  19.662 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-15
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ lattice       0.23-1   2026-08-12 [3] CRAN (R 4.6.1)
+ Matrix      * 1.7-6    2026-07-25 [3] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+**** Job ends ****
+Tue Dec 15 04:59:08 PM EST 2026

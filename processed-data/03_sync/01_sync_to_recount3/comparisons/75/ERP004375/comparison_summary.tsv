@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP004375	gene	M023	1279	0	TRUE	1279	0	1279
+ERP004375	gene	ERCC	1279	0	TRUE	0	0	0
+ERP004375	gene	SIRV	1279	0	TRUE	0	0	0
+ERP004375	exon	M023	1279	0	TRUE	1279	0	1279
+ERP004375	exon	ERCC	1279	0	TRUE	0	0	0
+ERP004375	exon	SIRV	1279	0	TRUE	0	0	0

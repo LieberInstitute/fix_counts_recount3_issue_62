@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP125705	gene	M023	57	0	TRUE	17	0	17
+SRP125705	gene	ERCC	57	0	TRUE	0	0	0
+SRP125705	gene	SIRV	57	0	TRUE	0	0	0
+SRP125705	exon	M023	57	0	TRUE	17	0	17
+SRP125705	exon	ERCC	57	0	TRUE	0	0	0
+SRP125705	exon	SIRV	57	0	TRUE	0	0	0

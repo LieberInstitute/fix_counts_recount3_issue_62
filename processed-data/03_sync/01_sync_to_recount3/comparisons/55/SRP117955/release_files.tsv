@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP117955	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP117955/sra.gene_sums.SRP117955.M023.gz	TRUE	39	0	39	3305685	ad7a8da878593f8b5c52ded586a2d56f	new	3305685	ad7a8da878593f8b5c52ded586a2d56f
+SRP117955	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP117955/sra.gene_sums.SRP117955.ERCC.gz	FALSE	39	0	0			published	7030	d24d94bd89c832fde5b5acdb4f2f9368
+SRP117955	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP117955/sra.gene_sums.SRP117955.SIRV.gz	FALSE	39	0	0			published	201	0bb1ba567e4f078ca1282c5d5ac647f2
+SRP117955	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP117955/sra.exon_sums.SRP117955.M023.gz	TRUE	39	0	39	33225223	03bde60c345d5c08fa3f1bfa8e0c2a3f	new	33225223	03bde60c345d5c08fa3f1bfa8e0c2a3f
+SRP117955	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP117955/sra.exon_sums.SRP117955.ERCC.gz	FALSE	39	0	0			published	7460	27f3eb01aa1357deaaa76daae3a2d2a2
+SRP117955	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP117955/sra.exon_sums.SRP117955.SIRV.gz	FALSE	39	0	0			published	2020	cb006d152c8f64be0e2fd65691125a8c

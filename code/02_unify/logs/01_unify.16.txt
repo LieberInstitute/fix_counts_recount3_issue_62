@@ -1,0 +1,65 @@
+**** Job starts ****
+Tue Dec 15 04:34:51 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38328417
+Job name: 01_unify
+Node name: compute-166
+Task id: 16
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP192713
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       345G   33G  313G  10% /tmp
+Samples in recount3: 36
+Samples using realigned files: 2
+run	realigned_directory
+SRR8907854	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/06_realign/04_realign_runs/13/SRP192713/54/SRR8907854/realigned_att0
+SRR8907871	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/06_realign/04_realign_runs/13/SRP192713/71/SRR8907871/realigned_att0
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+All 36 runs have complete exon sums files: no BigWig controls needed
+run	type	rows	identical_to_original
+Samples rebuilt from BigWig files: 0
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+Samples to unify: 36
+Samples excluded: 0
+run	reason
+run_recount_unify.sh exit status: 255
+ERROR	expected column count:36 != column count:35	line#55393	ENSMUSG00000099436.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55394	ENSMUSG00000100067.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	73	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55395	ENSMUSG00000100818.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55396	ENSMUSG00000099529.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55397	ENSMUSG00000101497.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55398	ENSMUSG00000100870.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55399	ENSMUSG00000101694.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	148	0	0	0	0	0	0	0	118	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55400	ENSMUSG00000101533.1	0	0	0	0	0	0	0	0	0	0	0	77	0	0	76	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55401	ENSMUSG00000102045.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	35	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55402	ENSMUSG00000100492.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55403	ENSMUSG00000100403.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55404	ENSMUSG00000099982.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55405	ENSMUSG00000100036.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	148	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	739	0	0
+ERROR	expected column count:36 != column count:35	line#55406	ENSMUSG00000101402.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55407	ENSMUSG00000100574.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55408	ENSMUSG00000100330.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55409	ENSMUSG00000100608.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55410	ENSMUSG00000100270.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55411	ENSMUSG00000102011.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55412	ENSMUSG00000100246.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	149	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55413	ENSMUSG00000100533.6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55414	ENSMUSG00000096178.7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55415	ENSMUSG00000100964.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55416	ENSMUSG00000099619.6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55417	ENSMUSG00000099399.6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ERROR	expected column count:36 != column count:35	line#55418	ENSMUSG00000095366.2	0	0	295	86	0	0	0	0	0	11	0	0	894	0	152	0	0	13	0	0	0	149	0	0	149	0	15	0	0	0	0	0	0	95	151
+ERROR	expected column count:36 != column count:35	line#55419	ENSMUSG00000095134.2	517	416	2152	1082	837	4593	53	8051	647	631	161	4612	1944	360	1303	5308	4224	3242	2568	2223	2067	1940	931	128	3343	3275	5907	217	57	1794	8482	803	2061	4318	10116
+ERROR	expected column count:36 != column count:35	line#55420	ENSMUSG00000096768.8	388660	100015	251489	573190	71960	563287	148419	277328	410989	180780	169615	206514	333228	412078	228845	201657	598934	532912	517973	167065	201585	440303	133543	133485	177220	441460	693240	457548	131276	170942	398415	525480	398368	444543	305387
+ERROR	expected column count:36 != column count:35	line#55421	ENSMUSG00000096850.1	0	0	284	0	0	7	0	0	0	0	0	0	0	17	0	0	3	0	0	146	0	41	0	0	217	124	304	0	0	0	0	0	932	28	0
+ERROR	expected column count:36 != column count:35	line#55422	ENSMUSG00000099871.1	2263	497	841	570	420	2900	390	1248	1040	1039	0	809	24	302	386	1482	3188	1342	3036	713	75	368	1220	3979	830	2216	1960	5020	80	747	2000	444	1895	2371	1322
+Unifier checks in /tmp/lcollado_01_unify_SRP192713_r0pFId/working: 0 of 6 sums checks passed; BigWig check failed for: 
+The unifier did not finish
+Failed with status 1, logs copied to /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/13/SRP192713/failed_38328417

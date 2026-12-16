@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP058063	gene	M023	7	0	TRUE	7	0	7
+SRP058063	gene	ERCC	7	0	TRUE	0	0	0
+SRP058063	gene	SIRV	7	0	TRUE	0	0	0
+SRP058063	exon	M023	7	0	TRUE	7	0	7
+SRP058063	exon	ERCC	7	0	TRUE	0	0	0
+SRP058063	exon	SIRV	7	0	TRUE	0	0	0

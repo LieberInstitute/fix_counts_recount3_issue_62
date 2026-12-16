@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP186075	gene	M023	96	0	TRUE	96	0	96
+SRP186075	gene	ERCC	96	0	TRUE	0	0	0
+SRP186075	gene	SIRV	96	0	TRUE	0	0	0
+SRP186075	exon	M023	96	0	TRUE	96	0	96
+SRP186075	exon	ERCC	96	0	TRUE	0	0	0
+SRP186075	exon	SIRV	96	0	TRUE	0	0	0

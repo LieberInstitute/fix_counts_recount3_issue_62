@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP132493	gene	M023	383	1	TRUE	382	0	382
+SRP132493	gene	ERCC	383	1	TRUE	0	0	0
+SRP132493	gene	SIRV	383	1	TRUE	0	0	0
+SRP132493	exon	M023	383	1	TRUE	382	0	382
+SRP132493	exon	ERCC	383	1	TRUE	0	0	0
+SRP132493	exon	SIRV	383	1	TRUE	0	0	0

@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP192713	gene	M023	36	2	TRUE	34	0	34
+SRP192713	gene	ERCC	36	2	TRUE	0	0	0
+SRP192713	gene	SIRV	36	2	TRUE	0	0	0
+SRP192713	exon	M023	36	2	TRUE	34	0	34
+SRP192713	exon	ERCC	36	2	TRUE	0	0	0
+SRP192713	exon	SIRV	36	2	TRUE	0	0	0

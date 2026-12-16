@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP113763	gene	M023	102	3	TRUE	99	0	99
+SRP113763	gene	ERCC	102	3	TRUE	0	0	0
+SRP113763	gene	SIRV	102	3	TRUE	0	0	0
+SRP113763	exon	M023	102	3	TRUE	99	0	99
+SRP113763	exon	ERCC	102	3	TRUE	0	0	0
+SRP113763	exon	SIRV	102	3	TRUE	0	0	0

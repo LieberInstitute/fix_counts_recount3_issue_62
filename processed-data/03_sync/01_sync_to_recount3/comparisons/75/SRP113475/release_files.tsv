@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP113475	gene	M023	mouse/data_sources/sra/gene_sums/75/SRP113475/sra.gene_sums.SRP113475.M023.gz	TRUE	8	0	8	945689	34a2c15f0966570da8e3becf8ead890b	new	945689	34a2c15f0966570da8e3becf8ead890b
+SRP113475	gene	ERCC	mouse/data_sources/sra/gene_sums/75/SRP113475/sra.gene_sums.SRP113475.ERCC.gz	FALSE	8	0	0			published	377	073632684448dd6edc5816787d868b7c
+SRP113475	gene	SIRV	mouse/data_sources/sra/gene_sums/75/SRP113475/sra.gene_sums.SRP113475.SIRV.gz	FALSE	8	0	0			published	143	0d39f5036e594b05b71d85155e661dfc
+SRP113475	exon	M023	mouse/data_sources/sra/exon_sums/75/SRP113475/sra.exon_sums.SRP113475.M023.gz	TRUE	8	0	8	10533632	6a4f4caf9ebd6cd1afa078b1bcc07e3b	new	10533632	6a4f4caf9ebd6cd1afa078b1bcc07e3b
+SRP113475	exon	ERCC	mouse/data_sources/sra/exon_sums/75/SRP113475/sra.exon_sums.SRP113475.ERCC.gz	FALSE	8	0	0			published	656	87aa070d8a7039160643056eb6044711
+SRP113475	exon	SIRV	mouse/data_sources/sra/exon_sums/75/SRP113475/sra.exon_sums.SRP113475.SIRV.gz	FALSE	8	0	0			published	1597	33185f0ad55ccd423c8adbfe06126e7a

@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP017413	gene	M023	75	0	TRUE	74	0	74
+ERP017413	gene	ERCC	75	0	TRUE	0	0	0
+ERP017413	gene	SIRV	75	0	TRUE	0	0	0
+ERP017413	exon	M023	75	0	TRUE	74	0	74
+ERP017413	exon	ERCC	75	0	TRUE	0	0	0
+ERP017413	exon	SIRV	75	0	TRUE	0	0	0

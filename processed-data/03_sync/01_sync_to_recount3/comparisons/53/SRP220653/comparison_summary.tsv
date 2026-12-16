@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP220653	gene	M023	356	0	TRUE	356	0	356
+SRP220653	gene	ERCC	356	0	TRUE	0	0	0
+SRP220653	gene	SIRV	356	0	TRUE	0	0	0
+SRP220653	exon	M023	356	0	TRUE	356	0	356
+SRP220653	exon	ERCC	356	0	TRUE	0	0	0
+SRP220653	exon	SIRV	356	0	TRUE	0	0	0

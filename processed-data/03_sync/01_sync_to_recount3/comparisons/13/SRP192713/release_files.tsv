@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP192713	gene	M023	mouse/data_sources/sra/gene_sums/13/SRP192713/sra.gene_sums.SRP192713.M023.gz	TRUE	36	2	34	2939418	530945ba3ccce647164172842b1685cd	new	2939418	530945ba3ccce647164172842b1685cd
+SRP192713	gene	ERCC	mouse/data_sources/sra/gene_sums/13/SRP192713/sra.gene_sums.SRP192713.ERCC.gz	TRUE	36	2	0	813	368e8b6740e4bd0c70e5a33af99fdfce	new	813	368e8b6740e4bd0c70e5a33af99fdfce
+SRP192713	gene	SIRV	mouse/data_sources/sra/gene_sums/13/SRP192713/sra.gene_sums.SRP192713.SIRV.gz	TRUE	36	2	0	189	9f0971bf937a1757082925fa904b8c66	new	189	9f0971bf937a1757082925fa904b8c66
+SRP192713	exon	M023	mouse/data_sources/sra/exon_sums/13/SRP192713/sra.exon_sums.SRP192713.M023.gz	TRUE	36	2	34	25160758	3bd54c171e3e97ead7804e6d30f73729	new	25160758	3bd54c171e3e97ead7804e6d30f73729
+SRP192713	exon	ERCC	mouse/data_sources/sra/exon_sums/13/SRP192713/sra.exon_sums.SRP192713.ERCC.gz	TRUE	36	2	0	1042	fbad02615c277084b7fb4ffa66f2cd19	new	1042	fbad02615c277084b7fb4ffa66f2cd19
+SRP192713	exon	SIRV	mouse/data_sources/sra/exon_sums/13/SRP192713/sra.exon_sums.SRP192713.SIRV.gz	TRUE	36	2	0	1540	a0eb1307e2bdfb280689abccc268337d	new	1540	a0eb1307e2bdfb280689abccc268337d

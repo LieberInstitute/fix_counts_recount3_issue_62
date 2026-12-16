@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP057763	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP057763/sra.gene_sums.SRP057763.M023.gz	TRUE	8	0	8	693724	11df261fcea6c2c4a5d3819e1c3b842a	new	693724	11df261fcea6c2c4a5d3819e1c3b842a
+SRP057763	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP057763/sra.gene_sums.SRP057763.ERCC.gz	FALSE	8	0	0			published	371	6a7d79e3b7e47b0c80a9b98c7a35f69b
+SRP057763	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP057763/sra.gene_sums.SRP057763.SIRV.gz	FALSE	8	0	0			published	141	d2934f55a424dd33a18ff757b00c1abb
+SRP057763	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP057763/sra.exon_sums.SRP057763.M023.gz	TRUE	8	0	8	7330599	dde2f89907d2a1455b77a3f811226bc5	new	7330599	dde2f89907d2a1455b77a3f811226bc5
+SRP057763	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP057763/sra.exon_sums.SRP057763.ERCC.gz	FALSE	8	0	0			published	655	547c2152e8945b23e903954e7b08e359
+SRP057763	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP057763/sra.exon_sums.SRP057763.SIRV.gz	FALSE	8	0	0			published	1596	ad6d06adee02b330765b313217b0bff4

@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP060705	gene	M023	38	0	TRUE	18	0	18
+SRP060705	gene	ERCC	38	0	TRUE	0	0	0
+SRP060705	gene	SIRV	38	0	TRUE	0	0	0
+SRP060705	exon	M023	38	0	TRUE	18	0	18
+SRP060705	exon	ERCC	38	0	TRUE	0	0	0
+SRP060705	exon	SIRV	38	0	TRUE	0	0	0

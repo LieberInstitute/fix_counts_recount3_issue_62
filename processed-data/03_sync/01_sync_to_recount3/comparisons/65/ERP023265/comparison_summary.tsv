@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP023265	gene	M023	45	0	TRUE	45	0	45
+ERP023265	gene	ERCC	45	0	TRUE	0	0	0
+ERP023265	gene	SIRV	45	0	TRUE	0	0	0
+ERP023265	exon	M023	45	0	TRUE	45	0	45
+ERP023265	exon	ERCC	45	0	TRUE	0	0	0
+ERP023265	exon	SIRV	45	0	TRUE	0	0	0

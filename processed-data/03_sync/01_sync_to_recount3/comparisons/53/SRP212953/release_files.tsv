@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP212953	gene	M023	mouse/data_sources/sra/gene_sums/53/SRP212953/sra.gene_sums.SRP212953.M023.gz	TRUE	6	0	6	981974	5a63f5ba6a7a5ceb1a6d22c95dfb268d	new	981974	5a63f5ba6a7a5ceb1a6d22c95dfb268d
+SRP212953	gene	ERCC	mouse/data_sources/sra/gene_sums/53/SRP212953/sra.gene_sums.SRP212953.ERCC.gz	FALSE	6	0	0			published	366	4db14e7e01bbb16db8010e01100b567d
+SRP212953	gene	SIRV	mouse/data_sources/sra/gene_sums/53/SRP212953/sra.gene_sums.SRP212953.SIRV.gz	FALSE	6	0	0			published	139	537b791b5e3f38d8cdc1784fe5c3d466
+SRP212953	exon	M023	mouse/data_sources/sra/exon_sums/53/SRP212953/sra.exon_sums.SRP212953.M023.gz	TRUE	6	0	6	9910200	3a17899e0cf1ac66759022a51dae5a68	new	9910200	3a17899e0cf1ac66759022a51dae5a68
+SRP212953	exon	ERCC	mouse/data_sources/sra/exon_sums/53/SRP212953/sra.exon_sums.SRP212953.ERCC.gz	FALSE	6	0	0			published	644	13f6458d2a1b0ab4eaea821080151205
+SRP212953	exon	SIRV	mouse/data_sources/sra/exon_sums/53/SRP212953/sra.exon_sums.SRP212953.SIRV.gz	FALSE	6	0	0			published	1558	5959d2403c2c182c3197899fd1cd6c6f

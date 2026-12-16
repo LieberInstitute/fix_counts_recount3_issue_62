@@ -1,0 +1,80 @@
+**** Job starts ****
+Tue Dec 15 01:40:54 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38312279
+Job name: 01_unify
+Node name: compute-168
+Task id: 1
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP150473
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       345G  3.7G  342G   2% /tmp
+Samples in recount3: 28650
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+run	type	rows	identical_to_original
+SRR7330895	all	710078	yes
+SRR7330895	unique	710078	yes
+SRR7317525	all,unique	NA	no BigWig files
+Rebuilding the exon sums of SRR7316736 from its BigWig files (sra.unique.exon_bw_count.zst 709988 rows; )
+Rebuilding the exon sums of SRR7338881 from its BigWig files (sra.unique.exon_bw_count.zst 710037 rows; )
+Samples rebuilt from BigWig files: 2
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+SRR7316736	all	710078	710078	710078	no
+SRR7316736	unique	709988	709988	710078	no
+SRR7338881	all	710078	710078	710078	no
+SRR7338881	unique	710037	710037	710078	no
+Samples to unify: 28650
+Samples excluded: 0
+run	reason
+run_recount_unify.sh exit status: 1
+++ echo M023,ERCC,SIRV
+++ cut -d, -f 1
++ annotation2check=M023
+++ cat /container-mounts/working/ids.tsv.studies
++ for study_ in `cat ${SAMPLE_ID_MANIFEST}.studies`
+++ pwd
++ /recount-unify/rejoin/check_against_megadepth_resum.sh sra SRP150473 /container-mounts/input /container-mounts/working 8 8 M023
++ echo 'Running QC stats collection'
+Running QC stats collection
++ python3 /recount-unify/log_qc/parse_logs_for_qc.py --incoming-dir links --sample-mapping /container-mounts/working/ids.tsv --intron-sums intron_counts_summed.tsv
+++ cat qc_1.tsv
+++ wc -l
++ num_samples_qc=28651
++ num_samples_qc=28650
++ [[ 28650 -ne 28650 ]]
++ [[ -z 1 ]]
++ [[ -n '' ]]
++ echo SUCCESS
+SUCCESS
++ mkdir -p ../run_files
++ mv all.exon_bw_count.pasted.gz all.exon_bw_count.pasted.gz.pre_existing all.exon_bw_count.pasted.gz.samples_header all.exon_counts.rejoined.tsv.gz all.exon_counts.rejoined.tsv.gz.accession_header all.exon_counts.rejoined.tsv.gz.coords all.gene_counts.rejoined.tsv.gz all.intron_counts.rejoined.tsv.gz all_logs_and_tsvs.pkl all.logs.tar.gz assign_compilation_ids.py.errs auc_resum_check.run blank_exon_sums ERCC.gene_sums.tsv ERCC.gene_sums.tsv.gz exon_checks.tsv exon_sums.annotation_splits.jobs exon_sums_per_study exon_sums.study_splits.jobs gene_checks.tsv gene_sums_per_study gene_sums.splits.ERCC.jobs gene_sums.splits.M023.jobs gene_sums.splits.SIRV.jobs ids.input ids.input.group_counters ids.tsv ids.tsv.num_samples_per_study.tsv ids.tsv.studies input_from_pump intron_counts_summed.tsv intron_counts_summed.tsv.err links M023.gene_sums.snaptron_header.tsv M023.gene_sums.tsv M023.gene_sums.tsv.gz manifest.tsv patroller_find_done.tsv qc_1.tsv qc.err recount-unify.output.sums.txt recount-unify.sums.stats.json resum.md.SRP150473.jobs resum.md.SRP150473.jobs.run samples_checked.txt setup_links.run SIRV.gene_sums.tsv SIRV.gene_sums.tsv.gz SRP150473.sample_idxs SRR7312000.annotation.tsv SRR7313000.annotation.tsv SRR7314000.annotation.tsv SRR7315000.annotation.tsv SRR7316000.annotation.tsv SRR7317000.annotation.tsv SRR7318000.annotation.tsv SRR7319000.annotation.tsv staging unique.exon_bw_count.pasted.gz unique.exon_bw_count.pasted.gz.pre_existing ../run_files/
++ mv ../run_files/ ./
++ pushd run_files
+/tmp/lcollado_01_unify_SRP150473_q7kRBm/working/run_files /tmp/lcollado_01_unify_SRP150473_q7kRBm/working /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/code/02_unify
++ mv ids.tsv 'junctions.*' 'lucene*' 'samples.*' gene_sums_per_study exon_sums_per_study junction_counts_per_study metadata ../
+mv: cannot stat 'junctions.*': No such file or directory
+mv: cannot stat 'lucene*': No such file or directory
+mv: cannot stat 'samples.*': No such file or directory
+mv: cannot stat 'junction_counts_per_study': No such file or directory
+mv: cannot stat 'metadata': No such file or directory
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/73/SRP150473/exon_sums:
+total 15G
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.6M Dec 15 19:58 sra.exon_sums.SRP150473.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  15G Dec 15 19:58 sra.exon_sums.SRP150473.M023.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 178K Dec 15 19:58 sra.exon_sums.SRP150473.SIRV.gz
+
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/73/SRP150473/gene_sums:
+total 947M
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.6M Dec 15 20:00 sra.gene_sums.SRP150473.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 945M Dec 15 20:00 sra.gene_sums.SRP150473.M023.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  82K Dec 15 20:00 sra.gene_sums.SRP150473.SIRV.gz
+18G	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/73/SRP150473
+**** Job ends ****
+Tue Dec 15 09:42:26 PM EST 2026

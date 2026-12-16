@@ -1,0 +1,225 @@
+**** Job starts ****
+Tue Dec 15 02:20:27 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38321979
+Job name: 01_sync_to_recount3
+Node name: compute-168
+Task id: 1342
+Loading conda_R/4.6
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   3) conda/3-24.3.0
+  2) JHPCE_tools/3.0            4) conda_R/4.6
+
+ 
+
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+********************************************************
+R-core is collecting use cases for 64-bit integers as they explore native support for these vectors.
+
+See https://stat.ethz.ch/pipermail/r-devel/2026-July/084631.html and reach out to Luke Tierney (luke-tierney@uiowa.edu).
+********************************************************
+
+
+Attaching package: ‘bit64’
+
+The following object is masked from ‘package:utils’:
+
+    hashtab
+
+The following objects are masked from ‘package:base’:
+
+    :, %in%, array, as.factor, as.ordered, colSums, factor, intersect,
+    is.double, is.element, match, matrix, order, rank, rowSums,
+    setdiff, setequal, table, union
+
+2026-12-15 14:20:28.045324 Project: SRP143455
+2026-12-15 14:20:28.282708 Syncing sra.gene_sums.SRP143455.M023.gz
+2026-12-15 14:20:29.31307 Qser1 set to the counts of BX908741.1 in 0 samples
+2026-12-15 14:20:39.705564 Syncing sra.gene_sums.SRP143455.ERCC.gz
+2026-12-15 14:20:41.254839 Same counts as the published file: not written to release/
+2026-12-15 14:20:41.258727 Syncing sra.gene_sums.SRP143455.SIRV.gz
+2026-12-15 14:20:42.243738 Same counts as the published file: not written to release/
+2026-12-15 14:20:42.25264 Syncing sra.exon_sums.SRP143455.M023.gz
+2026-12-15 14:20:46.186232 150752 row ids appear more than once
+2026-12-15 14:20:55.647377 Syncing sra.exon_sums.SRP143455.ERCC.gz
+2026-12-15 14:20:56.286288 Same counts as the published file: not written to release/
+2026-12-15 14:20:56.2938 Syncing sra.exon_sums.SRP143455.SIRV.gz
+2026-12-15 14:20:56.957044 65 row ids appear more than once
+2026-12-15 14:20:57.126899 Same counts as the published file: not written to release/
+     project   type annotation
+      <char> <char>     <char>
+1: SRP143455   gene       M023
+2: SRP143455   gene       ERCC
+3: SRP143455   gene       SIRV
+4: SRP143455   exon       M023
+5: SRP143455   exon       ERCC
+6: SRP143455   exon       SIRV
+                                                                            file
+                                                                          <char>
+1: mouse/data_sources/sra/gene_sums/55/SRP143455/sra.gene_sums.SRP143455.M023.gz
+2: mouse/data_sources/sra/gene_sums/55/SRP143455/sra.gene_sums.SRP143455.ERCC.gz
+3: mouse/data_sources/sra/gene_sums/55/SRP143455/sra.gene_sums.SRP143455.SIRV.gz
+4: mouse/data_sources/sra/exon_sums/55/SRP143455/sra.exon_sums.SRP143455.M023.gz
+5: mouse/data_sources/sra/exon_sums/55/SRP143455/sra.exon_sums.SRP143455.ERCC.gz
+6: mouse/data_sources/sra/exon_sums/55/SRP143455/sra.exon_sums.SRP143455.SIRV.gz
+   written n_samples n_samples_added n_samples_changed   bytes
+    <lgcl>     <int>           <int>             <int>   <num>
+1:    TRUE         6               0                 6  663045
+2:   FALSE         6               0                 0      NA
+3:   FALSE         6               0                 0      NA
+4:    TRUE         6               0                 6 6833965
+5:   FALSE         6               0                 0      NA
+6:   FALSE         6               0                 0      NA
+                                md5 complete_source complete_bytes
+                             <char>          <char>          <num>
+1: 394b35f20eaea671e531e2d9fc8b277d             new         663045
+2:                             <NA>       published           1246
+3:                             <NA>       published            139
+4: 5d8f2ccb7ab90222ec0305ddbc85cc7a             new        6833965
+5:                             <NA>       published           1599
+6:                             <NA>       published           1557
+                       complete_md5
+                             <char>
+1: 394b35f20eaea671e531e2d9fc8b277d
+2: 36c4f5e175c99a944b0b085de654f9dc
+3: df64eec7f5594f399111c7c2a6df2159
+4: 5d8f2ccb7ab90222ec0305ddbc85cc7a
+5: c19088ea0fe808769e9fa74d1bdd593f
+6: 0bc5cbc3569db962336e453a3a6150a4
+     project   type annotation n_samples n_samples_added
+      <char> <char>     <char>     <int>           <int>
+1: SRP143455   gene       M023         6               0
+2: SRP143455   gene       ERCC         6               0
+3: SRP143455   gene       SIRV         6               0
+4: SRP143455   exon       M023         6               0
+5: SRP143455   exon       ERCC         6               0
+6: SRP143455   exon       SIRV         6               0
+   all_metadata_samples_present n_samples_changed
+                         <lgcl>             <int>
+1:                         TRUE                 6
+2:                         TRUE                 0
+3:                         TRUE                 0
+4:                         TRUE                 6
+5:                         TRUE                 0
+6:                         TRUE                 0
+   n_samples_published_matches_other_sample
+                                      <int>
+1:                                        0
+2:                                        0
+3:                                        0
+4:                                        0
+5:                                        0
+6:                                        0
+   n_samples_published_matches_no_sample
+                                   <int>
+1:                                     6
+2:                                     0
+3:                                     0
+4:                                     6
+5:                                     0
+6:                                     0
+[1] "Reproducibility information:"
+[1] "2026-12-15 14:20:57 EST"
+   user  system elapsed 
+ 25.747   2.196  29.473 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-15
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package              * version   date (UTC) lib source
+ abind                  1.4-8     2024-09-12 [2] CRAN (R 4.6.1)
+ Biobase                2.72.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocFileCache          3.2.0     2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocGenerics           0.58.1    2026-05-14 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocIO                 1.22.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocParallel           1.46.0    2026-04-29 [2] Bioconductor 3.23 (R 4.6.1)
+ Biostrings             2.80.1    2026-05-22 [2] Bioconductor 3.23 (R 4.6.1)
+ bit                    4.6.0     2025-03-06 [2] CRAN (R 4.6.1)
+ bit64                * 4.8.4     2026-08-20 [2] CRAN (R 4.6.1)
+ bitops                 1.1-0     2026-07-30 [2] CRAN (R 4.6.1)
+ blob                   1.3.0     2026-01-14 [2] CRAN (R 4.6.1)
+ cachem                 1.1.0     2024-05-16 [2] CRAN (R 4.6.1)
+ cigarillo              1.2.1     2026-07-14 [2] Bioconductor 3.23 (R 4.6.1)
+ cli                    3.6.6     2026-04-09 [2] CRAN (R 4.6.1)
+ codetools              0.2-20    2024-03-31 [3] CRAN (R 4.6.1)
+ crayon                 1.5.3     2024-06-20 [2] CRAN (R 4.6.1)
+ curl                   8.0.0     2026-08-25 [2] CRAN (R 4.6.1)
+ data.table           * 1.18.6.1  2026-08-24 [2] CRAN (R 4.6.1)
+ DBI                    1.3.0     2026-02-25 [2] CRAN (R 4.6.1)
+ dbplyr                 2.6.0     2026-06-17 [2] CRAN (R 4.6.1)
+ DelayedArray           0.38.2    2026-05-26 [2] Bioconductor 3.23 (R 4.6.1)
+ dplyr                  1.2.1     2026-04-03 [2] CRAN (R 4.6.1)
+ fastmap                1.2.0     2024-05-15 [2] CRAN (R 4.6.1)
+ filelock               1.0.3     2023-12-11 [2] CRAN (R 4.6.1)
+ generics               0.1.4     2025-05-09 [2] CRAN (R 4.6.1)
+ GenomicAlignments      1.48.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ GenomicRanges          1.64.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ glue                   1.8.1     2026-04-17 [2] CRAN (R 4.6.1)
+ here                 * 1.0.2     2025-09-15 [2] CRAN (R 4.6.1)
+ httr                   1.4.8     2026-02-13 [2] CRAN (R 4.6.1)
+ httr2                  1.3.0     2026-07-13 [2] CRAN (R 4.6.1)
+ IRanges                2.46.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ lattice                0.23-1    2026-08-12 [3] CRAN (R 4.6.1)
+ lifecycle              1.0.5     2026-01-08 [2] CRAN (R 4.6.1)
+ magrittr               2.0.5     2026-04-04 [2] CRAN (R 4.6.1)
+ Matrix                 1.7-6     2026-07-25 [3] CRAN (R 4.6.1)
+ MatrixGenerics         1.24.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ matrixStats            1.5.0     2025-01-07 [2] CRAN (R 4.6.1)
+ memoise                2.0.1     2021-11-26 [2] CRAN (R 4.6.1)
+ otel                   0.2.0     2025-08-29 [2] CRAN (R 4.6.1)
+ pillar                 1.11.1    2025-09-17 [2] CRAN (R 4.6.1)
+ pkgconfig              2.0.3     2019-09-22 [2] CRAN (R 4.6.1)
+ R.methodsS3            1.8.2     2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo                   1.27.1    2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils                2.13.0    2025-02-24 [2] CRAN (R 4.6.1)
+ R6                     2.6.1     2025-02-15 [2] CRAN (R 4.6.1)
+ RCurl                  1.98-1.20 2026-08-21 [2] CRAN (R 4.6.1)
+ recount3               1.22.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ restfulr               0.0.17    2026-06-11 [2] CRAN (R 4.6.1)
+ rjson                  0.2.23    2024-09-16 [2] CRAN (R 4.6.1)
+ rlang                  1.3.0     2026-07-05 [2] CRAN (R 4.6.1)
+ rprojroot              2.1.1     2025-08-26 [2] CRAN (R 4.6.1)
+ Rsamtools              2.28.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ RSQLite                3.53.3    2026-06-30 [2] CRAN (R 4.6.1)
+ rtracklayer            1.72.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ S4Arrays               1.12.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ S4Vectors              0.50.2    2026-08-23 [2] Bioconductor 3.23 (R 4.6.1)
+ Seqinfo                1.2.0     2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ sessioninfo          * 1.2.4     2026-06-04 [2] CRAN (R 4.6.1)
+ SparseArray            1.12.2    2026-05-01 [2] Bioconductor 3.23 (R 4.6.1)
+ SummarizedExperiment   1.42.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ tibble                 3.3.1     2026-01-11 [2] CRAN (R 4.6.1)
+ tidyselect             1.2.1     2024-03-11 [2] CRAN (R 4.6.1)
+ vctrs                  0.7.3     2026-04-11 [2] CRAN (R 4.6.1)
+ XML                    3.99-0.24 2026-08-21 [2] CRAN (R 4.6.1)
+ XVector                0.52.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ yaml                   2.3.12    2025-12-10 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+**** Job ends ****
+Tue Dec 15 02:20:57 PM EST 2026

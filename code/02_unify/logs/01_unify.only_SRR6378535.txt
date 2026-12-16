@@ -1,0 +1,32 @@
+**** Job starts ****
+Tue Dec 15 09:34:34 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38339579
+Job name: 01_unify
+Node name: compute-175
+Task id: 1
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP126833
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  792G  6.3G  786G   1% /tmp
+Samples in recount3: 1
+Samples using realigned files: 1
+run	realigned_directory
+SRR6378535	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/06_realign/04_realign_runs/33/SRP126833/35/SRR6378535/realigned_att0
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+All 1 runs have complete exon sums files: no BigWig controls needed
+run	type	rows	identical_to_original
+Samples rebuilt from BigWig files: 0
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+run	line	original	repaired
+Samples to unify: 1
+Samples excluded: 0
+run	reason
+slurmstepd: error: *** JOB 38339579 ON compute-175 CANCELLED AT 2026-12-15T21:34:54 ***

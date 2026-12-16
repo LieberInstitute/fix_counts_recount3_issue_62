@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP015435	gene	M023	4	0	TRUE	4	0	4
+SRP015435	gene	ERCC	4	0	TRUE	0	0	0
+SRP015435	gene	SIRV	4	0	TRUE	0	0	0
+SRP015435	exon	M023	4	0	TRUE	4	0	4
+SRP015435	exon	ERCC	4	0	TRUE	0	0	0
+SRP015435	exon	SIRV	4	0	TRUE	0	0	0

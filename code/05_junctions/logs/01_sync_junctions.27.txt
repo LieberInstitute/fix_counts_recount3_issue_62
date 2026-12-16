@@ -1,0 +1,41 @@
+**** Job starts ****
+Tue Dec 15 02:14:27 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38317632
+Job name: 01_sync_junctions
+Node name: compute-178
+Task id: 27
+Loading conda_R/4.6
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   3) conda/3-24.3.0
+  2) JHPCE_tools/3.0            4) conda_R/4.6
+
+ 
+
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-15 14:14:28.05465 Project: SRP216863
+2026-12-15 14:14:33.808567 Samples added: 
+2026-12-15 14:14:42.116168 607357 published junctions, 0 new ones
+     project     sample n_junctions_star                  status
+      <char>     <char>            <int>                  <char>
+1: SRP216863 SRR9864210            36872 excluded by 01_unify.sh
+2: SRP216863 SRR9863457            42133 excluded by 01_unify.sh
+3: SRP216863 SRR9864585             1629 excluded by 01_unify.sh
+                                                                                                                                                                                   reason
+                                                                                                                                                                                   <char>
+1: incomplete exon_bw_count files: sra.all.exon_bw_count.zst 700175 rows; sra.unique.exon_bw_count.zst 700179 rows; and rebuilt all rows differ from the 700175 rows of the original file
+2: incomplete exon_bw_count files: sra.unique.exon_bw_count.zst 701173 rows; sra.all.exon_bw_count.zst 701327 rows; and rebuilt all rows differ from the 701327 rows of the original file
+3: incomplete exon_bw_count files: sra.unique.exon_bw_count.zst 701633 rows; sra.all.exon_bw_count.zst 701779 rows; and rebuilt all rows differ from the 701779 rows of the original file
+Empty data.table (0 rows and 5 cols): project,sample,rail_id,n_junctions,n_junctions_star
+2026-12-15 14:15:03.942414 No sample added: no files written
+**** Job ends ****
+Tue Dec 15 02:15:04 PM EST 2026

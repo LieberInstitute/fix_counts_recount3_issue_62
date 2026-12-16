@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP132313	gene	M023	56	0	TRUE	56	0	56
+SRP132313	gene	ERCC	56	0	TRUE	0	0	0
+SRP132313	gene	SIRV	56	0	TRUE	0	0	0
+SRP132313	exon	M023	56	0	TRUE	56	0	56
+SRP132313	exon	ERCC	56	0	TRUE	0	0	0
+SRP132313	exon	SIRV	56	0	TRUE	0	0	0

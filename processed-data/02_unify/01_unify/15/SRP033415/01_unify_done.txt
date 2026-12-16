@@ -1,0 +1,7 @@
+project: SRP033415
+samples unified: 3
+samples excluded: 0
+samples rebuilt from BigWig files: 0
+image: quay.io/broadsword/recount-unify:1.1.1@sha256:77629bce33301768f67a361ff562739951e7e6340344dc37ca4d005ecec9bc4d
+job: 38311942 task 263 on compute-178
+date: Tue Dec 15 11:23:33 AM EST 2026

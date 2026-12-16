@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP017365	gene	M023	1143	3	TRUE	1140	0	1140
+ERP017365	gene	ERCC	1143	3	TRUE	0	0	0
+ERP017365	gene	SIRV	1143	3	TRUE	0	0	0
+ERP017365	exon	M023	1143	3	TRUE	1140	0	1140
+ERP017365	exon	ERCC	1143	3	TRUE	0	0	0
+ERP017365	exon	SIRV	1143	3	TRUE	0	0	0

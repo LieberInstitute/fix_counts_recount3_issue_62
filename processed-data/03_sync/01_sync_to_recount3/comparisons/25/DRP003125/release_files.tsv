@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+DRP003125	gene	M023	mouse/data_sources/sra/gene_sums/25/DRP003125/sra.gene_sums.DRP003125.M023.gz	TRUE	2	0	2	438239	b0c1bcf66487ea6facbd2e6330396dc8	new	438239	b0c1bcf66487ea6facbd2e6330396dc8
+DRP003125	gene	ERCC	mouse/data_sources/sra/gene_sums/25/DRP003125/sra.gene_sums.DRP003125.ERCC.gz	FALSE	2	0	0			published	327	db9bb784b73544bae5014a79db73845a
+DRP003125	gene	SIRV	mouse/data_sources/sra/gene_sums/25/DRP003125/sra.gene_sums.DRP003125.SIRV.gz	FALSE	2	0	0			published	121	b7b15bc5280f9dfe7de495fbc9b12d49
+DRP003125	exon	M023	mouse/data_sources/sra/exon_sums/25/DRP003125/sra.exon_sums.DRP003125.M023.gz	TRUE	2	0	2	5464900	095fa612537d994006e5f7ffbed2aa45	new	5464900	095fa612537d994006e5f7ffbed2aa45
+DRP003125	exon	ERCC	mouse/data_sources/sra/exon_sums/25/DRP003125/sra.exon_sums.DRP003125.ERCC.gz	FALSE	2	0	0			published	619	963903752c051b296b32f44884b8e8eb
+DRP003125	exon	SIRV	mouse/data_sources/sra/exon_sums/25/DRP003125/sra.exon_sums.DRP003125.SIRV.gz	FALSE	2	0	0			published	1510	9ab0216558b5e1dc967991d70a92bcd2

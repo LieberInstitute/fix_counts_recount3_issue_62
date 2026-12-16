@@ -1,0 +1,87 @@
+**** Job starts ****
+Tue Dec 15 05:36:32 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38325394
+Job name: 01_unify
+Node name: compute-095
+Task id: 19
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP218553
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       830G  5.9G  824G   1% /tmp
+Samples in recount3: 21
+Samples using realigned files: 1
+run	realigned_directory
+SRR9986078	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/06_realign/04_realign_runs/53/SRP218553/78/SRR9986078/realigned_att0
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+All 21 runs have complete exon sums files: no BigWig controls needed
+run	type	rows	identical_to_original
+Samples rebuilt from BigWig files: 0
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+run	line	original	repaired
+Samples to unify: 21
+Samples excluded: 0
+run	reason
+run_recount_unify.sh exit status: 0
++ cat /dev/fd/63 all.runs.tsv
+++ echo 'external_id	study	sample_acc	experiment_acc	submission_acc	submission_center	submission_lab	study_title	study_abstract	study_description	experiment_title	design_description	sample_description	library_name	library_strategy	library_source	library_selection	library_layout	paired_nominal_length	paired_nominal_stdev	library_construction_protocol	platform_model	sample_attributes	experiment_attributes	spot_length	taxon_id	sci_name	common_name	sample_name	sample_title	sample_bases	sample_spots	run_published	size	run_total_bases	run_total_spots	num_reads	num_spots	read_info	run_alias	run_center_name	run_broker_name	run_center	inferred_read_length	inferred_total_read_count'
++ cat all.runs.tsv.1
++ cut -f 1-25,29-43
++ perl -ne 'chomp; $f=$_; @f=split(/\t/,$f,-1); if(scalar(@f) == 3) { $hmap{$f[1]."\t".$f[2]}=$f[0]; next; } $k=$f[0]."\t".$f[1]; $rail_id=$hmap{$k}; if(!defined($rail_id)) { print STDERR "couldnt map $k to a rail_id, skipping\n"; next; } print "$rail_id\t$f\n";'
++ cat /dev/fd/63 all.runs.tsv
+++ gzip -cd ../metadata/53/SRP218553/sra.recount_project.SRP218553.MD.gz
+++ cut -f 1-3
+couldnt map SRR9986060	SRP218553 to a rail_id, skipping
+couldnt map SRR9986063	SRP218553 to a rail_id, skipping
+couldnt map SRR9986077	SRP218553 to a rail_id, skipping
++ cat all.runs.tsv.2
++ gzip
++ popd
+/container-mounts/working
++ find junction_counts_per_study -name '*.all.*.gz'
++ perl -ne 'chomp; $f=$_; $f1=$f; $f1=~s/.all./.ALL./; `mv $f $f1`;'
++ find junction_counts_per_study -name '*.unique.*.gz'
++ perl -ne 'chomp; $f=$_; $f1=$f; $f1=~s/.unique./.UNIQUE./; `mv $f $f1`;'
++ [[ -n '' ]]
++ echo SUCCESS
+SUCCESS
++ mkdir -p ../run_files
++ mv all.exon_bw_count.pasted.gz all.exon_bw_count.pasted.gz.pre_existing all.exon_bw_count.pasted.gz.samples_header all.exon_counts.rejoined.tsv.gz all.exon_counts.rejoined.tsv.gz.accession_header all.exon_counts.rejoined.tsv.gz.coords all.gene_counts.rejoined.tsv.gz all.intron_counts.rejoined.tsv.gz all_logs_and_tsvs.pkl all.logs.tar.gz all.sjs.motifs.merged.tsv assign_compilation_ids.py.errs auc_resum_check.run blank_exon_sums ERCC.gene_sums.tsv ERCC.gene_sums.tsv.gz exon_checks.tsv exon_sums.annotation_splits.jobs exon_sums_per_study exon_sums.study_splits.jobs gene_checks.tsv gene_sums_per_study gene_sums.splits.ERCC.jobs gene_sums.splits.M023.jobs gene_sums.splits.SIRV.jobs ids.input ids.input.group_counters ids.tsv ids.tsv.new_header ids.tsv.num_samples_per_study.tsv ids.tsv.studies input_from_pump intron_counts_summed.tsv intron_counts_summed.tsv.err junction_counts_per_study junction_counts_per_study_run_files junctions.bgz junctions.bgz.tbi junctions.sqlite jx_sqlite_import jx_stats_per_sample.tsv links lucene_full_standard lucene_full_ws lucene_indexed_numeric_types.tsv lucene.indexer.run M023.gene_sums.snaptron_header.tsv M023.gene_sums.tsv M023.gene_sums.tsv.gz make_recount3_metadata_files.sh.run manifest.tsv metadata patroller_find_done.tsv qc_1.tsv qc_2.tsv qc.err qc.tsv qc.tsv.studies recount-unify.jxs.stats.json recount-unify.output.jxs.txt recount-unify.output.sums.txt recount-unify.sums.stats.json resum.md.SRP218553.jobs resum.md.SRP218553.jobs.run samples_checked.txt samples.fields.tsv samples.tsv samples.tsv.header samples.tsv.inferred setup_links.run SIRV.gene_sums.tsv SIRV.gene_sums.tsv.gz sorted_samples.tsv SRP218553.all.mm SRP218553.all.RR SRP218553.dir SRP218553_metadata_temp SRP218553.sample_idxs SRP218553.unique.mm SRP218553.unique.RR SRR9986058.annotation.tsv SRR9986061.annotation.tsv SRR9986062.annotation.tsv SRR9986064.annotation.tsv SRR9986065.annotation.tsv SRR9986066.annotation.tsv SRR9986067.annotation.tsv SRR9986068.annotation.tsv staging staging_jxs unique.exon_bw_count.pasted.gz unique.exon_bw_count.pasted.gz.pre_existing ../run_files/
++ mv ../run_files/ ./
++ pushd run_files
+/tmp/lcollado_01_unify_SRP218553_UDfIwC/working/run_files /tmp/lcollado_01_unify_SRP218553_UDfIwC/working /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/code/02_unify
++ mv ids.tsv junctions.bgz junctions.bgz.tbi junctions.sqlite lucene_full_standard lucene_full_ws lucene_indexed_numeric_types.tsv lucene.indexer.run samples.fields.tsv samples.tsv samples.tsv.header samples.tsv.inferred gene_sums_per_study exon_sums_per_study junction_counts_per_study metadata ../
++ popd
+/tmp/lcollado_01_unify_SRP218553_UDfIwC/working /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/code/02_unify
+total 4.5K
+-rw-rw----+ 1 lcollado lieber_lcolladotor  588 Dec 15 17:39 ids.tsv
+-rw-rw----+ 1 lcollado lieber_lcolladotor  43K Dec 15 17:39 recount-unify.output.jxs.txt
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.3K Dec 15 17:39 samples.tsv
+-rw-rw----+ 1 lcollado lieber_lcolladotor   91 Dec 15 17:39 sra.junctions.SRP218553.ALL.ID.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.3M Dec 15 17:39 sra.junctions.SRP218553.ALL.MM.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 2.2M Dec 15 17:39 sra.junctions.SRP218553.ALL.RR.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor   91 Dec 15 17:39 sra.junctions.SRP218553.UNIQUE.ID.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.2M Dec 15 17:39 sra.junctions.SRP218553.UNIQUE.MM.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 2.2M Dec 15 17:39 sra.junctions.SRP218553.UNIQUE.RR.gz
+skipping non-regular file "jx_sqlite_import"
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/53/SRP218553/exon_sums:
+total 9.2M
+-rw-rw----+ 1 lcollado lieber_lcolladotor 5.1K Dec 15 17:37 sra.exon_sums.SRP218553.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 9.1M Dec 15 17:37 sra.exon_sums.SRP218553.M023.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.7K Dec 15 17:37 sra.exon_sums.SRP218553.SIRV.gz
+
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/53/SRP218553/gene_sums:
+total 1.5M
+-rw-rw----+ 1 lcollado lieber_lcolladotor 4.7K Dec 15 17:37 sra.gene_sums.SRP218553.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.5M Dec 15 17:37 sra.gene_sums.SRP218553.M023.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  173 Dec 15 17:37 sra.gene_sums.SRP218553.SIRV.gz
+43M	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/53/SRP218553
+**** Job ends ****
+Tue Dec 15 05:39:19 PM EST 2026

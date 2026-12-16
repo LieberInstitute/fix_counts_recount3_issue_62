@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+DRP005285	gene	M023	mouse/data_sources/sra/gene_sums/85/DRP005285/sra.gene_sums.DRP005285.M023.gz	TRUE	7	0	7	727075	45ebac7c96f4fed6e3fb33f7081f0cbe	new	727075	45ebac7c96f4fed6e3fb33f7081f0cbe
+DRP005285	gene	ERCC	mouse/data_sources/sra/gene_sums/85/DRP005285/sra.gene_sums.DRP005285.ERCC.gz	FALSE	7	0	0			published	360	6184252c13a95ba1bb33946430abdb97
+DRP005285	gene	SIRV	mouse/data_sources/sra/gene_sums/85/DRP005285/sra.gene_sums.DRP005285.SIRV.gz	FALSE	7	0	0			published	140	38d87a765e3a9beaf2a56b9111b685df
+DRP005285	exon	M023	mouse/data_sources/sra/exon_sums/85/DRP005285/sra.exon_sums.DRP005285.M023.gz	TRUE	7	0	7	8441023	7019556febf3d7e91c19592e72b3f268	new	8441023	7019556febf3d7e91c19592e72b3f268
+DRP005285	exon	ERCC	mouse/data_sources/sra/exon_sums/85/DRP005285/sra.exon_sums.DRP005285.ERCC.gz	FALSE	7	0	0			published	653	d99c93204b1ccfe77e59a7eae6f6a848
+DRP005285	exon	SIRV	mouse/data_sources/sra/exon_sums/85/DRP005285/sra.exon_sums.DRP005285.SIRV.gz	FALSE	7	0	0			published	1581	419f1fa24d5d538763d879bd1887a651

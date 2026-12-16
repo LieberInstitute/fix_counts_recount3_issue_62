@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP213935	gene	M023	mouse/data_sources/sra/gene_sums/35/SRP213935/sra.gene_sums.SRP213935.M023.gz	TRUE	16	0	16	1660628	ea51ed05d9a691b45d064858a7913aae	new	1660628	ea51ed05d9a691b45d064858a7913aae
+SRP213935	gene	ERCC	mouse/data_sources/sra/gene_sums/35/SRP213935/sra.gene_sums.SRP213935.ERCC.gz	FALSE	16	0	0			published	427	b1734e356159dd6324e8e664fc286d1a
+SRP213935	gene	SIRV	mouse/data_sources/sra/gene_sums/35/SRP213935/sra.gene_sums.SRP213935.SIRV.gz	FALSE	16	0	0			published	171	d0989feb626305af64ff980e3be3e586
+SRP213935	exon	M023	mouse/data_sources/sra/exon_sums/35/SRP213935/sra.exon_sums.SRP213935.M023.gz	TRUE	16	0	16	15411575	789c43d4c47d536ea1b14a6bcaf7bbf1	new	15411575	789c43d4c47d536ea1b14a6bcaf7bbf1
+SRP213935	exon	ERCC	mouse/data_sources/sra/exon_sums/35/SRP213935/sra.exon_sums.SRP213935.ERCC.gz	FALSE	16	0	0			published	703	072c8b62a95ba803e039411b1b992641
+SRP213935	exon	SIRV	mouse/data_sources/sra/exon_sums/35/SRP213935/sra.exon_sums.SRP213935.SIRV.gz	FALSE	16	0	0			published	1684	15d638ed777a7818ea4d851e2dc49975

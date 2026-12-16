@@ -1,0 +1,16 @@
+**** Job starts ****
+Tue Dec 15 11:17:04 AM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38311427
+Job name: 01_unify
+Node name: compute-178
+Task id: 93
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: ERP017053
+Already done: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/02_unify/01_unify/53/ERP017053/01_unify_done.txt exists

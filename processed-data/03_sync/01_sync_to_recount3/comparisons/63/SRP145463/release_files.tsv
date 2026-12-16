@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP145463	gene	M023	mouse/data_sources/sra/gene_sums/63/SRP145463/sra.gene_sums.SRP145463.M023.gz	TRUE	4	0	4	693346	64fe8dc109b64c7468f761f82afd2b2a	new	693346	64fe8dc109b64c7468f761f82afd2b2a
+SRP145463	gene	ERCC	mouse/data_sources/sra/gene_sums/63/SRP145463/sra.gene_sums.SRP145463.ERCC.gz	FALSE	4	0	0			published	341	021178ebd378dd643fa2281d2ba073a1
+SRP145463	gene	SIRV	mouse/data_sources/sra/gene_sums/63/SRP145463/sra.gene_sums.SRP145463.SIRV.gz	FALSE	4	0	0			published	130	1e6df7634c8ab3c8822da5f48f9d76c3
+SRP145463	exon	M023	mouse/data_sources/sra/exon_sums/63/SRP145463/sra.exon_sums.SRP145463.M023.gz	TRUE	4	0	4	7203931	faa99c34177a5fe6309d6f9fd7b336f9	new	7203931	faa99c34177a5fe6309d6f9fd7b336f9
+SRP145463	exon	ERCC	mouse/data_sources/sra/exon_sums/63/SRP145463/sra.exon_sums.SRP145463.ERCC.gz	FALSE	4	0	0			published	634	f89aba55331c18f00f65bc359cda4496
+SRP145463	exon	SIRV	mouse/data_sources/sra/exon_sums/63/SRP145463/sra.exon_sums.SRP145463.SIRV.gz	FALSE	4	0	0			published	1531	eecfb9026e1a0275862437634dac9430

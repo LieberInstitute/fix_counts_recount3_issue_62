@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP117955	gene	M023	39	0	TRUE	39	0	39
+SRP117955	gene	ERCC	39	0	TRUE	0	0	0
+SRP117955	gene	SIRV	39	0	TRUE	0	0	0
+SRP117955	exon	M023	39	0	TRUE	39	0	39
+SRP117955	exon	ERCC	39	0	TRUE	0	0	0
+SRP117955	exon	SIRV	39	0	TRUE	0	0	0

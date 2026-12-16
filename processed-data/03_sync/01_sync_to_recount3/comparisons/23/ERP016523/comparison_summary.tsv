@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+ERP016523	gene	M023	94	0	TRUE	94	0	94
+ERP016523	gene	ERCC	94	0	TRUE	0	0	0
+ERP016523	gene	SIRV	94	0	TRUE	0	0	0
+ERP016523	exon	M023	94	0	TRUE	94	0	94
+ERP016523	exon	ERCC	94	0	TRUE	0	0	0
+ERP016523	exon	SIRV	94	0	TRUE	0	0	0

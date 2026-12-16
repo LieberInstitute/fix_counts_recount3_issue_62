@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP148095	gene	M023	76	0	TRUE	76	0	76
+SRP148095	gene	ERCC	76	0	TRUE	0	0	0
+SRP148095	gene	SIRV	76	0	TRUE	0	0	0
+SRP148095	exon	M023	76	0	TRUE	76	0	76
+SRP148095	exon	ERCC	76	0	TRUE	0	0	0
+SRP148095	exon	SIRV	76	0	TRUE	0	0	0

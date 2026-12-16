@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP070835	gene	M023	320	0	TRUE	320	0	320
+SRP070835	gene	ERCC	320	0	TRUE	0	0	0
+SRP070835	gene	SIRV	320	0	TRUE	0	0	0
+SRP070835	exon	M023	320	0	TRUE	320	0	320
+SRP070835	exon	ERCC	320	0	TRUE	0	0	0
+SRP070835	exon	SIRV	320	0	TRUE	0	0	0

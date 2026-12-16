@@ -1,0 +1,31 @@
+**** Job starts ****
+Tue Dec 15 02:23:48 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38322132
+Job name: 01_unify
+Node name: compute-166
+Task id: 9
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP126833
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       345G  2.7G  343G   1% /tmp
+Samples in recount3: 530
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+run	type	rows	identical_to_original
+SRR6378796	all	710078	yes
+SRR6378796	unique	710078	yes
+SRR6378539	all	710078	yes
+SRR6378539	unique	710078	yes
+Rebuilding the exon sums of SRR6378571 from its BigWig files (sra.unique.exon_bw_count.zst 630887 rows; sra.all.exon_bw_count.zst 630908 rows; )
+Samples rebuilt from BigWig files: 0
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+Warning : /tmp/lcollado_01_unify_SRP126833_fguB2P/working/input_from_pump/33/SRP126833/00/SRR6379000/sra_mouse_v1_31_in31816_att7/SRR6379000!SRP126833!grcm38!sra.sjout.zst is a symbolic link, ignoring 
+Stopping: could not decompress the sjout file of SRR6379000
+Failed with status 1, logs copied to /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/33/SRP126833/failed_38322132

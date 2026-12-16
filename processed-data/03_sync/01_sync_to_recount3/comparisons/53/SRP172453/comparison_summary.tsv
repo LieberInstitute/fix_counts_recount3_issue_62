@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP172453	gene	M023	25	0	TRUE	25	0	25
+SRP172453	gene	ERCC	25	0	TRUE	0	0	0
+SRP172453	gene	SIRV	25	0	TRUE	0	0	0
+SRP172453	exon	M023	25	0	TRUE	25	0	25
+SRP172453	exon	ERCC	25	0	TRUE	0	0	0
+SRP172453	exon	SIRV	25	0	TRUE	0	0	0

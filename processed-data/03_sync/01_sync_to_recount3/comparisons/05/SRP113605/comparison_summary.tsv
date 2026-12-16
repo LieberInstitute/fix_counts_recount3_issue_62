@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP113605	gene	M023	92	0	TRUE	21	0	21
+SRP113605	gene	ERCC	92	0	TRUE	0	0	0
+SRP113605	gene	SIRV	92	0	TRUE	0	0	0
+SRP113605	exon	M023	92	0	TRUE	21	0	21
+SRP113605	exon	ERCC	92	0	TRUE	0	0	0
+SRP113605	exon	SIRV	92	0	TRUE	0	0	0

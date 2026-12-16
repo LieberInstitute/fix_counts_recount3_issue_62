@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP074463	gene	M023	40	0	TRUE	40	0	40
+SRP074463	gene	ERCC	40	0	TRUE	0	0	0
+SRP074463	gene	SIRV	40	0	TRUE	0	0	0
+SRP074463	exon	M023	40	0	TRUE	40	0	40
+SRP074463	exon	ERCC	40	0	TRUE	0	0	0
+SRP074463	exon	SIRV	40	0	TRUE	0	0	0

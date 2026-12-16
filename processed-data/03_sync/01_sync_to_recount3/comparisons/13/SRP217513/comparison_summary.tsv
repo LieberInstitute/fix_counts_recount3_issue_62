@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP217513	gene	M023	72	0	TRUE	72	0	72
+SRP217513	gene	ERCC	72	0	TRUE	0	0	0
+SRP217513	gene	SIRV	72	0	TRUE	0	0	0
+SRP217513	exon	M023	72	0	TRUE	72	0	72
+SRP217513	exon	ERCC	72	0	TRUE	0	0	0
+SRP217513	exon	SIRV	72	0	TRUE	0	0	0

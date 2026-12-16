@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP102515	gene	M023	mouse/data_sources/sra/gene_sums/15/SRP102515/sra.gene_sums.SRP102515.M023.gz	TRUE	9	0	9	553138	e062c6dfe10aeb2525d6fac1f4a5d5c6	new	553138	e062c6dfe10aeb2525d6fac1f4a5d5c6
+SRP102515	gene	ERCC	mouse/data_sources/sra/gene_sums/15/SRP102515/sra.gene_sums.SRP102515.ERCC.gz	FALSE	9	0	0			published	370	7f1661c0d193a1316bb7000b5e8f6a37
+SRP102515	gene	SIRV	mouse/data_sources/sra/gene_sums/15/SRP102515/sra.gene_sums.SRP102515.SIRV.gz	FALSE	9	0	0			published	145	7feb1caff6083b5d693ea724aac8ec47
+SRP102515	exon	M023	mouse/data_sources/sra/exon_sums/15/SRP102515/sra.exon_sums.SRP102515.M023.gz	TRUE	9	0	9	4797814	6b30c4b433a3c5aa69791a436d2b809e	new	4797814	6b30c4b433a3c5aa69791a436d2b809e
+SRP102515	exon	ERCC	mouse/data_sources/sra/exon_sums/15/SRP102515/sra.exon_sums.SRP102515.ERCC.gz	FALSE	9	0	0			published	666	054a7453a6368c0f58a3c675948fc1d1
+SRP102515	exon	SIRV	mouse/data_sources/sra/exon_sums/15/SRP102515/sra.exon_sums.SRP102515.SIRV.gz	FALSE	9	0	0			published	1599	337d15daab6547933a3821625e24ed03

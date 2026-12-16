@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP165935	gene	M023	768	0	TRUE	768	0	768
+SRP165935	gene	ERCC	768	0	TRUE	0	0	0
+SRP165935	gene	SIRV	768	0	TRUE	0	0	0
+SRP165935	exon	M023	768	0	TRUE	768	0	768
+SRP165935	exon	ERCC	768	0	TRUE	0	0	0
+SRP165935	exon	SIRV	768	0	TRUE	0	0	0

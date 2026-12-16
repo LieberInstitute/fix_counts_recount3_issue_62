@@ -1,0 +1,4 @@
+run	type	rows	identical_to_original
+SRR7330895	all	710078	yes
+SRR7330895	unique	710078	yes
+SRR7317525	all,unique	NA	no BigWig files

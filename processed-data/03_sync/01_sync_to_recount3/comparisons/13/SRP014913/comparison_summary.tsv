@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP014913	gene	M023	1	0	TRUE	1	0	1
+SRP014913	gene	ERCC	1	0	TRUE	0	0	0
+SRP014913	gene	SIRV	1	0	TRUE	0	0	0
+SRP014913	exon	M023	1	0	TRUE	1	0	1
+SRP014913	exon	ERCC	1	0	TRUE	0	0	0
+SRP014913	exon	SIRV	1	0	TRUE	0	0	0

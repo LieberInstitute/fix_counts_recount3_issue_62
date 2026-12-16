@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP125705	gene	M023	mouse/data_sources/sra/gene_sums/05/SRP125705/sra.gene_sums.SRP125705.M023.gz	TRUE	57	0	17	4131399	d3d423a0e2638132fdb16465d1209065	new	4131399	d3d423a0e2638132fdb16465d1209065
+SRP125705	gene	ERCC	mouse/data_sources/sra/gene_sums/05/SRP125705/sra.gene_sums.SRP125705.ERCC.gz	FALSE	57	0	0			published	563	28f10e55631458d852e29fe7d0d904df
+SRP125705	gene	SIRV	mouse/data_sources/sra/gene_sums/05/SRP125705/sra.gene_sums.SRP125705.SIRV.gz	FALSE	57	0	0			published	243	9b328f00706ce46137b3104af3aa0130
+SRP125705	exon	M023	mouse/data_sources/sra/exon_sums/05/SRP125705/sra.exon_sums.SRP125705.M023.gz	TRUE	57	0	17	34969068	a8345246159a01cd352847d571ed3824	new	34969068	a8345246159a01cd352847d571ed3824
+SRP125705	exon	ERCC	mouse/data_sources/sra/exon_sums/05/SRP125705/sra.exon_sums.SRP125705.ERCC.gz	FALSE	57	0	0			published	842	29f2c49f74dcadde6afd10c3d4e9fe67
+SRP125705	exon	SIRV	mouse/data_sources/sra/exon_sums/05/SRP125705/sra.exon_sums.SRP125705.SIRV.gz	FALSE	57	0	0			published	2084	36ec6729686d06c511306731ce11eb3f

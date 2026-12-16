@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP115453	gene	M023	87	0	TRUE	87	0	87
+SRP115453	gene	ERCC	87	0	TRUE	0	0	0
+SRP115453	gene	SIRV	87	0	TRUE	0	0	0
+SRP115453	exon	M023	87	0	TRUE	87	0	87
+SRP115453	exon	ERCC	87	0	TRUE	0	0	0
+SRP115453	exon	SIRV	87	0	TRUE	0	0	0

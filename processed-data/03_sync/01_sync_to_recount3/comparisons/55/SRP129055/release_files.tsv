@@ -1,0 +1,7 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP129055	gene	M023	mouse/data_sources/sra/gene_sums/55/SRP129055/sra.gene_sums.SRP129055.M023.gz	TRUE	23	0	23	2584830	104312d36a1fadc525b35ca99d84b3e4	new	2584830	104312d36a1fadc525b35ca99d84b3e4
+SRP129055	gene	ERCC	mouse/data_sources/sra/gene_sums/55/SRP129055/sra.gene_sums.SRP129055.ERCC.gz	FALSE	23	0	0			published	456	8805fdbd52b19e6f52365da7e37c8cd0
+SRP129055	gene	SIRV	mouse/data_sources/sra/gene_sums/55/SRP129055/sra.gene_sums.SRP129055.SIRV.gz	FALSE	23	0	0			published	173	3a9c969f17305104837a4506f9724f4d
+SRP129055	exon	M023	mouse/data_sources/sra/exon_sums/55/SRP129055/sra.exon_sums.SRP129055.M023.gz	TRUE	23	0	23	22213041	3b95f80ba76c2e522a4c5f25a553014f	new	22213041	3b95f80ba76c2e522a4c5f25a553014f
+SRP129055	exon	ERCC	mouse/data_sources/sra/exon_sums/55/SRP129055/sra.exon_sums.SRP129055.ERCC.gz	FALSE	23	0	0			published	727	4d14d680b6527b4917f971ed6228e5ce
+SRP129055	exon	SIRV	mouse/data_sources/sra/exon_sums/55/SRP129055/sra.exon_sums.SRP129055.SIRV.gz	FALSE	23	0	0			published	1724	f181123da2c098d4373e2ce6ef278fd8

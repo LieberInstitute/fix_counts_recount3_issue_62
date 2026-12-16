@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP100463	gene	M023	631	0	TRUE	631	0	631
+SRP100463	gene	ERCC	631	0	TRUE	0	0	0
+SRP100463	gene	SIRV	631	0	TRUE	0	0	0
+SRP100463	exon	M023	631	0	TRUE	631	0	631
+SRP100463	exon	ERCC	631	0	TRUE	0	0	0
+SRP100463	exon	SIRV	631	0	TRUE	0	0	0

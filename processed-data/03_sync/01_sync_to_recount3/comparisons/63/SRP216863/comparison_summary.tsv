@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP216863	gene	M023	1536	3	TRUE	1533	0	1533
+SRP216863	gene	ERCC	1536	3	TRUE	0	0	0
+SRP216863	gene	SIRV	1536	3	TRUE	0	0	0
+SRP216863	exon	M023	1536	3	TRUE	1533	0	1533
+SRP216863	exon	ERCC	1536	3	TRUE	0	0	0
+SRP216863	exon	SIRV	1536	3	TRUE	0	0	0

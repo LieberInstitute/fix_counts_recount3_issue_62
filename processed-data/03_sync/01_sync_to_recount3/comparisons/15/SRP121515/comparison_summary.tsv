@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP121515	gene	M023	108	0	TRUE	100	0	100
+SRP121515	gene	ERCC	108	0	TRUE	0	0	0
+SRP121515	gene	SIRV	108	0	TRUE	0	0	0
+SRP121515	exon	M023	108	0	TRUE	100	0	100
+SRP121515	exon	ERCC	108	0	TRUE	0	0	0
+SRP121515	exon	SIRV	108	0	TRUE	0	0	0

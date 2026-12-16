@@ -1,0 +1,7 @@
+project	type	annotation	n_samples	n_samples_added	all_metadata_samples_present	n_samples_changed	n_samples_published_matches_other_sample	n_samples_published_matches_no_sample
+SRP147913	gene	M023	144	0	TRUE	143	0	143
+SRP147913	gene	ERCC	144	0	TRUE	0	0	0
+SRP147913	gene	SIRV	144	0	TRUE	0	0	0
+SRP147913	exon	M023	144	0	TRUE	143	0	143
+SRP147913	exon	ERCC	144	0	TRUE	0	0	0
+SRP147913	exon	SIRV	144	0	TRUE	0	0	0

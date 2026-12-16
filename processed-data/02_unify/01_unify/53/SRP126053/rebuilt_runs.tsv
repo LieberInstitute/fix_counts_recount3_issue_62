@@ -1,0 +1,3 @@
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+SRR6341179	all	709953	709953	710078	yes
+SRR6341179	unique	709946	709946	710078	yes
