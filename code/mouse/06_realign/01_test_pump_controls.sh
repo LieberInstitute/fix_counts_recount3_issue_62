@@ -29,7 +29,7 @@
 ## the unpaired reads that --split-3 writes for some paired runs). Local input
 ## names the outputs <run>!<study>!grcm38!local.*, so they are renamed to
 ## <run>!<study>!grcm38!sra.* like the 2020 outputs. The outputs go to
-## processed-data/06_realign/01_test_pump_controls/<run>, and
+## processed-data/mouse/06_realign/01_test_pump_controls/<run>, and
 ## 02_compare_pump_controls.sh compares them with the backups.
 
 set -e
@@ -65,7 +65,7 @@ REFS=/dcs04/hansen/data/recount3/monorail-external
 echo "Image: ${SIF}"
 echo "Image md5: $(md5sum "${SIF}" | cut -d ' ' -f 1)"
 
-OUTDIR="${MAINDIR}/processed-data/06_realign/01_test_pump_controls/${RUN}"
+OUTDIR="${MAINDIR}/processed-data/mouse/06_realign/01_test_pump_controls/${RUN}"
 mkdir -p "${OUTDIR}"
 
 ## Work on the node's local disk, as the 2020 runner did in its working

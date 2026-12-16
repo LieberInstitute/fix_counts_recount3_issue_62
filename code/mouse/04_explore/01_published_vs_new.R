@@ -3,7 +3,7 @@
 ## 2026-12-15 after seeing https://github.com/LieberInstitute/recount3/issues/62.
 ##
 ## We compare the published recount3 gene counts of SRP170963 with the new ones
-## from code/03_sync/01_sync_to_recount3.R in 2 ways:
+## from code/mouse/03_sync/01_sync_to_recount3.R in 2 ways:
 ##
 ## 1. For each gene, across samples: if the published counts were the new ones
 ##    times a factor, the ratio published / new would be the same for all
@@ -30,11 +30,11 @@ lo <- substr(project, nchar(project) - 1, nchar(project))
 
 ## Define & create the output directories
 dir_new <- here(
-    "processed-data", "03_sync", "01_sync_to_recount3", "release",
+    "processed-data", "mouse", "03_sync", "01_sync_to_recount3", "release",
     "mouse", "data_sources", "sra", "gene_sums", lo, project
 )
-dir_out <- here("processed-data", "04_explore", "01_published_vs_new")
-dir_plots <- here("plots", "04_explore", "01_published_vs_new")
+dir_out <- here("processed-data", "mouse", "04_explore", "01_published_vs_new")
+dir_plots <- here("plots", "mouse", "04_explore", "01_published_vs_new")
 dir.create(dir_out, showWarnings = FALSE, recursive = TRUE)
 dir.create(dir_plots, showWarnings = FALSE, recursive = TRUE)
 

@@ -10,14 +10,14 @@
 ## in chrY are not cut off: the reads after them are in chrM or in unplaced
 ## contigs, which STAR filters out. Run it interactively from this
 ## directory (it is quick): bash 08_list_cut_sjout.sh
-## Output: processed-data/06_realign/08_list_cut_sjout/runs.tsv (project,
+## Output: processed-data/mouse/06_realign/08_list_cut_sjout/runs.tsv (project,
 ## run, reason)
 set -e
 
 MAINDIR=$(git rev-parse --show-toplevel)
-ENDS="${MAINDIR}/processed-data/05_junctions/03_check_sjout_ends"
+ENDS="${MAINDIR}/processed-data/mouse/05_junctions/03_check_sjout_ends"
 CHRNAMES=/dcs04/hansen/data/recount3/monorail-external/grcm38/star_idx/chrName.txt
-OUTDIR="${MAINDIR}/processed-data/06_realign/08_list_cut_sjout"
+OUTDIR="${MAINDIR}/processed-data/mouse/06_realign/08_list_cut_sjout"
 mkdir -p "${OUTDIR}"
 
 echo -e "project\trun\treason" > "${OUTDIR}/runs.tsv"

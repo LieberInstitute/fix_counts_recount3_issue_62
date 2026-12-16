@@ -26,7 +26,7 @@
 ## and cuts at random points would not end exactly at a chromosome boundary.
 ## So the reads in later main chromosomes (chr1 to chrM) are counted apart.
 ##
-## Results: processed-data/05_junctions/03_check_sjout_ends/sjout_ends.<task>.tsv
+## Results: processed-data/mouse/05_junctions/03_check_sjout_ends/sjout_ends.<task>.tsv
 ## with, for each file, its last chromosome, the bamcount_jx reads with
 ## junctions in later chromosomes (all, and in chr1 to chrM only), and the
 ## chromosome where most of them are.
@@ -38,8 +38,8 @@ date
 echo "Task id: ${SLURM_ARRAY_TASK_ID}"
 
 MAINDIR=$(git rev-parse --show-toplevel)
-SCAN="${MAINDIR}/processed-data/05_junctions/02_scan_sjout"
-OUTDIR="${MAINDIR}/processed-data/05_junctions/03_check_sjout_ends"
+SCAN="${MAINDIR}/processed-data/mouse/05_junctions/02_scan_sjout"
+OUTDIR="${MAINDIR}/processed-data/mouse/05_junctions/03_check_sjout_ends"
 CHRNAMES=/dcs04/hansen/data/recount3/monorail-external/grcm38/star_idx/chrName.txt
 mkdir -p "${OUTDIR}"
 N_TASKS=50

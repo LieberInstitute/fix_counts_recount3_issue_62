@@ -1,5 +1,5 @@
-## Make a pilot list of projects for testing code/02_unify/01_unify.sh and
-## code/03_sync/01_sync_to_recount3.sh on more projects before running all of
+## Make a pilot list of projects for testing code/mouse/02_unify/01_unify.sh and
+## code/mouse/03_sync/01_sync_to_recount3.sh on more projects before running all of
 ## them. It includes:
 ##
 ## * 2 control projects with IDs ending in 3 or 5 whose published counts are
@@ -29,7 +29,7 @@ library("recount3") ## for the number of samples of each project
 library("sessioninfo") ## for reproducibility information
 
 ## Define the output directory (made by 00_make_project_lists.sh)
-dir_lists <- here("processed-data", "02_unify", "00_make_project_lists")
+dir_lists <- here("processed-data", "mouse", "02_unify", "00_make_project_lists")
 stopifnot(file.exists(file.path(dir_lists, "projects_all.txt")))
 
 ## Affected projects and their number of samples

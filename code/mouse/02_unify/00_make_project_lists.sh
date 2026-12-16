@@ -5,7 +5,7 @@
 set -e
 
 MAINDIR=$(git rev-parse --show-toplevel)
-OUTDIR="${MAINDIR}/processed-data/02_unify/00_make_project_lists"
+OUTDIR="${MAINDIR}/processed-data/mouse/02_unify/00_make_project_lists"
 mkdir -p "${OUTDIR}"
 
 ## The recount3 mouse projects affected by

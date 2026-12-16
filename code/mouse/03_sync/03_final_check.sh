@@ -9,14 +9,14 @@
 ## * the junction files: the projects of 05_junctions (samples added) and of
 ##   06_realign/08_list_cut_sjout.sh (samples replaced)
 ## * the realigned runs (06_realign) used by the unify of their projects
-## Writes processed-data/03_sync/03_final_check/final_check.txt
+## Writes processed-data/mouse/03_sync/03_final_check/final_check.txt
 ##
 ## Usage: bash 03_final_check.sh (on a compute node)
 
 set -e
 
 MAINDIR=$(git rev-parse --show-toplevel)
-P="${MAINDIR}/processed-data"
+P="${MAINDIR}/processed-data/mouse"
 C="${P}/03_sync/01_sync_to_recount3/comparisons"
 LISTS="${P}/02_unify/00_make_project_lists"
 OUTDIR="${P}/03_sync/03_final_check"

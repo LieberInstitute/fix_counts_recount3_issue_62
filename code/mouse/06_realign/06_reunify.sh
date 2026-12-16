@@ -7,7 +7,7 @@
 ## Only projects whose runs listed in 03_list_runs.sh were all realigned are
 ## redone (PROJECTS, a space separated list of projects, limits them further,
 ## for testing). For each, the outputs of the earlier run are moved to
-## processed-data/06_realign/06_reunify/before_realign/ (01_unify.sh skips
+## processed-data/mouse/06_realign/06_reunify/before_realign/ (01_unify.sh skips
 ## projects that are done, and the release manifest would count old files
 ## twice), then 01_unify.sh and the sync steps are submitted for them. The
 ## release manifest (03_sync/02_release_manifest.sh) has to be redone
@@ -20,18 +20,18 @@
 ## aside: 05_junctions/01_unify_junctions/<lo>/<project>, the junctions_*.tsv
 ## and release_files_junctions.tsv files of the project's comparisons
 ## directory, and its junction release files, to
-## processed-data/06_realign/06_reunify/before_cut_sjout/ (some were already
+## processed-data/mouse/06_realign/06_reunify/before_cut_sjout/ (some were already
 ## redone once with the runs of 03_list_runs.sh).
 set -e
 MAINDIR=$(git rev-parse --show-toplevel)
-CODEDIR="${MAINDIR}/code"
-OUTDIR="${MAINDIR}/processed-data/06_realign/06_reunify"
+CODEDIR="${MAINDIR}/code/mouse"
+OUTDIR="${MAINDIR}/processed-data/mouse/06_realign/06_reunify"
 OLD="${OUTDIR}/before_realign"
 if [[ -n "${JUNCTIONS_ONLY}" ]]; then
     OLD="${OUTDIR}/before_cut_sjout"
 fi
-RUNS_FILE="${RUNS_FILE:-${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv}"
-REALIGNED_DIR="${MAINDIR}/processed-data/06_realign/04_realign_runs"
+RUNS_FILE="${RUNS_FILE:-${MAINDIR}/processed-data/mouse/06_realign/03_list_runs/runs.tsv}"
+REALIGNED_DIR="${MAINDIR}/processed-data/mouse/06_realign/04_realign_runs"
 mkdir -p "${OUTDIR}"
 
 ## Projects with all their listed runs realigned
@@ -55,18 +55,18 @@ cat "${LIST}"
 if [[ ${N} -eq 0 ]]; then exit 1; fi
 
 ## Move the earlier outputs aside
-SYNCDIR="${MAINDIR}/processed-data/03_sync/01_sync_to_recount3"
+SYNCDIR="${MAINDIR}/processed-data/mouse/03_sync/01_sync_to_recount3"
 if [[ -n "${JUNCTIONS_ONLY}" ]]; then
     while read -r p; do
         lo=${p: -2}
         d="05_junctions/01_unify_junctions"
-        if [[ -d "${MAINDIR}/processed-data/${d}/${lo}/${p}" ]]; then
+        if [[ -d "${MAINDIR}/processed-data/mouse/${d}/${lo}/${p}" ]]; then
             if [[ -e "${OLD}/${d}/${lo}/${p}" ]]; then
                 echo "Already moved aside before: ${OLD}/${d}/${lo}/${p}"
                 exit 1
             fi
             mkdir -p "${OLD}/${d}/${lo}"
-            mv "${MAINDIR}/processed-data/${d}/${lo}/${p}" "${OLD}/${d}/${lo}/"
+            mv "${MAINDIR}/processed-data/mouse/${d}/${lo}/${p}" "${OLD}/${d}/${lo}/"
         fi
         (
             cd "${SYNCDIR}"
@@ -87,13 +87,13 @@ fi
 while read -r p; do
     lo=${p: -2}
     for d in "02_unify/01_unify" "05_junctions/01_unify_junctions" "03_sync/01_sync_to_recount3/comparisons"; do
-        if [[ -d "${MAINDIR}/processed-data/${d}/${lo}/${p}" ]]; then
+        if [[ -d "${MAINDIR}/processed-data/mouse/${d}/${lo}/${p}" ]]; then
             mkdir -p "${OLD}/${d}/${lo}"
             if [[ -e "${OLD}/${d}/${lo}/${p}" ]]; then
                 echo "Already moved aside before: ${OLD}/${d}/${lo}/${p}"
                 exit 1
             fi
-            mv "${MAINDIR}/processed-data/${d}/${lo}/${p}" "${OLD}/${d}/${lo}/"
+            mv "${MAINDIR}/processed-data/mouse/${d}/${lo}/${p}" "${OLD}/${d}/${lo}/"
         fi
     done
     ## Release files (the syncs write them again), keeping their paths

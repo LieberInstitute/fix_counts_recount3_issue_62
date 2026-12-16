@@ -29,7 +29,7 @@
 ## all but the first), the first malformed line and its line number, and the
 ## first and last chromosome. The malformed lines themselves go to
 ## malformed_lines.<task>.tsv. Results:
-## processed-data/05_junctions/02_scan_sjout/sjout_scan.<task>.tsv, combined
+## processed-data/mouse/05_junctions/02_scan_sjout/sjout_scan.<task>.tsv, combined
 ## by 03_summarize_sjout_scan.sh.
 
 set -e
@@ -40,11 +40,11 @@ echo "Task id: ${SLURM_ARRAY_TASK_ID}"
 
 MAINDIR=$(git rev-parse --show-toplevel)
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
-LISTS="${MAINDIR}/processed-data/02_unify/00_make_project_lists"
-UNIFY="${MAINDIR}/processed-data/02_unify/01_unify"
+LISTS="${MAINDIR}/processed-data/mouse/02_unify/00_make_project_lists"
+UNIFY="${MAINDIR}/processed-data/mouse/02_unify/01_unify"
 ## Earlier outputs of projects being re-unified with realigned runs
-UNIFY_OLD="${MAINDIR}/processed-data/06_realign/06_reunify/before_realign/02_unify/01_unify"
-OUTDIR="${MAINDIR}/processed-data/05_junctions/02_scan_sjout"
+UNIFY_OLD="${MAINDIR}/processed-data/mouse/06_realign/06_reunify/before_realign/02_unify/01_unify"
+OUTDIR="${MAINDIR}/processed-data/mouse/05_junctions/02_scan_sjout"
 RECOUNT3_URL="http://duffel.rail.bio/recount3/mouse/data_sources/sra"
 mkdir -p "${OUTDIR}"
 N_TASKS=50

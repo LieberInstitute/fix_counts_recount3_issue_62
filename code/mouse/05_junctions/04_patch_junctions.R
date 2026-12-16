@@ -30,7 +30,7 @@
 ## the same number of entries and the same total count as published.
 ##
 ## Outputs: the 3 files in release/ and complete/ of
-## processed-data/03_sync/01_sync_to_recount3, and
+## processed-data/mouse/03_sync/01_sync_to_recount3, and
 ## comparisons/<lo>/<project>/{release_files_junctions,junctions_comparison,junctions_replaced_samples}.tsv
 ## like 01_sync_junctions.R.
 ##
@@ -47,15 +47,15 @@ stopifnot(grepl("^[A-Z]RP[0-9]+$", project), grepl("^[A-Z]RR[0-9]+$", run))
 lo <- substr(project, nchar(project) - 1, nchar(project))
 message(Sys.time(), " Project: ", project, ", sample: ", run)
 
-dir_new <- here("processed-data", "05_junctions", "01_unify_junctions", lo, paste0(project, "_only_", run))
+dir_new <- here("processed-data", "mouse", "05_junctions", "01_unify_junctions", lo, paste0(project, "_only_", run))
 stopifnot(file.exists(file.path(dir_new, "01_unify_done.txt")))
 ## OUT_DIR (a full path) writes the outputs there instead, to check this
 ## script against 01_sync_junctions.R on a small project
-dir_sync <- Sys.getenv("OUT_DIR", here("processed-data", "03_sync", "01_sync_to_recount3"))
+dir_sync <- Sys.getenv("OUT_DIR", here("processed-data", "mouse", "03_sync", "01_sync_to_recount3"))
 dir_out <- file.path(dir_sync, "comparisons", lo, project)
 dir.create(dir_out, showWarnings = FALSE, recursive = TRUE)
 ## Temporary files (the published MM file of SRP150473 is 3.9 GB)
-tmp <- file.path(here("processed-data", "05_junctions", "04_patch_junctions"), paste0("tmp_", project, "_", run))
+tmp <- file.path(here("processed-data", "mouse", "05_junctions", "04_patch_junctions"), paste0("tmp_", project, "_", run))
 dir.create(tmp, showWarnings = FALSE, recursive = TRUE)
 n_threads <- as.integer(Sys.getenv("SLURM_CPUS_PER_TASK", "1"))
 setDTthreads(n_threads)

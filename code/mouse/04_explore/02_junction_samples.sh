@@ -40,8 +40,8 @@ echo "Node name: ${HOSTNAME}"
 echo "Task id: ${SLURM_ARRAY_TASK_ID}"
 
 MAINDIR=$(git rev-parse --show-toplevel)
-PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE:-projects_all.txt}"
-OUTDIR="${MAINDIR}/processed-data/04_explore/02_junction_samples/per_project"
+PROJECTS_FILE="${MAINDIR}/processed-data/mouse/02_unify/00_make_project_lists/${PROJECTS_FILE:-projects_all.txt}"
+OUTDIR="${MAINDIR}/processed-data/mouse/04_explore/02_junction_samples/per_project"
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
 RECOUNT3_URL="http://duffel.rail.bio/recount3/mouse/data_sources/sra"
 N_TASKS=${SLURM_ARRAY_TASK_COUNT:-20}

@@ -9,7 +9,7 @@
 #SBATCH --mail-type=ALL
 
 ## Collect the per-project results of 02_junction_samples.sh into
-## processed-data/04_explore/02_junction_samples/{summary,missing_samples}.tsv
+## processed-data/mouse/04_explore/02_junction_samples/{summary,missing_samples}.tsv
 
 set -e
 
@@ -17,8 +17,8 @@ echo "**** Job starts ****"
 date
 
 MAINDIR=$(git rev-parse --show-toplevel)
-DIR="${MAINDIR}/processed-data/04_explore/02_junction_samples"
-PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE:-projects_all.txt}"
+DIR="${MAINDIR}/processed-data/mouse/04_explore/02_junction_samples"
+PROJECTS_FILE="${MAINDIR}/processed-data/mouse/02_unify/00_make_project_lists/${PROJECTS_FILE:-projects_all.txt}"
 
 awk 'FNR > 1 || NR == 1' "${DIR}"/per_project/*/*.summary.tsv > "${DIR}/summary.tsv"
 awk 'FNR > 1 || NR == 1' "${DIR}"/per_project/*/*.missing.tsv > "${DIR}/missing_samples.tsv"

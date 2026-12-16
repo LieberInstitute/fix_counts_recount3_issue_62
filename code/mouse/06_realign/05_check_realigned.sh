@@ -32,7 +32,7 @@
 ##   different: some well-formed line of the 2020 file is not in the
 ##       realigned file
 ##   missing in 2020 / missing in new
-## Results: processed-data/06_realign/05_check_realigned/check.tsv
+## Results: processed-data/mouse/06_realign/05_check_realigned/check.tsv
 
 set -e
 
@@ -42,12 +42,12 @@ date
 MAINDIR=$(git rev-parse --show-toplevel)
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
 ## Runs of 03_list_runs.sh and 08_list_cut_sjout.sh
-RUNS_FILES=("${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv")
-if [[ -f "${MAINDIR}/processed-data/06_realign/08_list_cut_sjout/runs.tsv" ]]; then
-    RUNS_FILES+=("${MAINDIR}/processed-data/06_realign/08_list_cut_sjout/runs.tsv")
+RUNS_FILES=("${MAINDIR}/processed-data/mouse/06_realign/03_list_runs/runs.tsv")
+if [[ -f "${MAINDIR}/processed-data/mouse/06_realign/08_list_cut_sjout/runs.tsv" ]]; then
+    RUNS_FILES+=("${MAINDIR}/processed-data/mouse/06_realign/08_list_cut_sjout/runs.tsv")
 fi
-INDIR="${MAINDIR}/processed-data/06_realign/04_realign_runs"
-OUTDIR="${MAINDIR}/processed-data/06_realign/05_check_realigned"
+INDIR="${MAINDIR}/processed-data/mouse/06_realign/04_realign_runs"
+OUTDIR="${MAINDIR}/processed-data/mouse/06_realign/05_check_realigned"
 mkdir -p "${OUTDIR}"
 T=$(mktemp -d "/tmp/${USER}_check_realigned_XXXXXX")
 trap 'rm -rf "${T}"' EXIT

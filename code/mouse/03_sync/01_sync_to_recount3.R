@@ -34,8 +34,8 @@ lo <- substr(project, nchar(project) - 1, nchar(project))
 message(Sys.time(), " Project: ", project)
 
 ## Define & create the output directory
-dir_unify <- here("processed-data", "02_unify", "01_unify", lo, project)
-dir_sync <- here("processed-data", "03_sync", "01_sync_to_recount3")
+dir_unify <- here("processed-data", "mouse", "02_unify", "01_unify", lo, project)
+dir_sync <- here("processed-data", "mouse", "03_sync", "01_sync_to_recount3")
 dir_release <- file.path(dir_sync, "release")
 dir_complete <- file.path(dir_sync, "complete")
 dir_out <- file.path(dir_sync, "comparisons", lo, project)

@@ -29,7 +29,7 @@ echo "**** Job starts ****"
 date
 
 MAINDIR=$(git rev-parse --show-toplevel)
-OUTDIR="${MAINDIR}/processed-data/06_realign/07_get_refseq"
+OUTDIR="${MAINDIR}/processed-data/mouse/06_realign/07_get_refseq"
 mkdir -p "${OUTDIR}/refseq"
 cd "${OUTDIR}/refseq"
 

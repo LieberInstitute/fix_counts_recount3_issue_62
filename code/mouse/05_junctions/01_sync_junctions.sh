@@ -9,7 +9,7 @@
 #SBATCH --mail-type=ALL
 #SBATCH --array=1-28%5
 
-## One project of processed-data/05_junctions/00_make_project_list/projects_junctions.txt
+## One project of processed-data/mouse/05_junctions/00_make_project_list/projects_junctions.txt
 ## per array task, once 02_unify/01_unify.sh has run on it with WITH_JUNCTIONS=1
 
 set -e
@@ -33,7 +33,7 @@ module list
 MAINDIR=$(git rev-parse --show-toplevel)
 ## By default the list of 00_make_project_list.sh; PROJECTS_FILE (a full
 ## path) changes it
-PROJECTS_FILE="${PROJECTS_FILE:-${MAINDIR}/processed-data/05_junctions/00_make_project_list/projects_junctions.txt}"
+PROJECTS_FILE="${PROJECTS_FILE:-${MAINDIR}/processed-data/mouse/05_junctions/00_make_project_list/projects_junctions.txt}"
 PROJECT=$(awk -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i' "${PROJECTS_FILE}")
 
 Rscript 01_sync_junctions.R "${PROJECT}"

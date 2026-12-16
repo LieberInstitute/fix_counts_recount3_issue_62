@@ -18,7 +18,7 @@
 ## one at a time (%1), as Chris Wilks suggested to keep the IO on the shared
 ## file systems low:
 ##
-##   N=$(wc -l < ../../processed-data/02_unify/00_make_project_lists/projects_all.txt)
+##   N=$(wc -l < ../../../processed-data/mouse/02_unify/00_make_project_lists/projects_all.txt)
 ##   sbatch --array=1-${N}%1 --export=ALL,PROJECTS_FILE=projects_all.txt 01_unify.sh
 ##
 ## With REALIGNED=1, runs realigned by ../06_realign/04_realign_runs.sh (the
@@ -51,10 +51,10 @@ module load singularity/3.11.4
 module list
 
 MAINDIR=$(git rev-parse --show-toplevel)
-## A file name in processed-data/02_unify/00_make_project_lists, or a full path
+## A file name in processed-data/mouse/02_unify/00_make_project_lists, or a full path
 PROJECTS_FILE="${PROJECTS_FILE:-projects_test.txt}"
 if [[ "${PROJECTS_FILE}" != /* ]]; then
-    PROJECTS_FILE="${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE}"
+    PROJECTS_FILE="${MAINDIR}/processed-data/mouse/02_unify/00_make_project_lists/${PROJECTS_FILE}"
 fi
 PROJECT=$(awk -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i' "${PROJECTS_FILE}")
 if [[ -z "${PROJECT}" ]]; then
@@ -64,11 +64,11 @@ fi
 LO=${PROJECT: -2}
 echo "Project: ${PROJECT}"
 
-OUTDIR="${MAINDIR}/processed-data/02_unify/01_unify/${LO}/${PROJECT}"
+OUTDIR="${MAINDIR}/processed-data/mouse/02_unify/01_unify/${LO}/${PROJECT}"
 ## WITH_JUNCTIONS=1 also runs the unifier's junction step, and writes
-## everything to processed-data/05_junctions/01_unify_junctions instead
+## everything to processed-data/mouse/05_junctions/01_unify_junctions instead
 if [[ -n "${WITH_JUNCTIONS}" ]]; then
-    OUTDIR="${MAINDIR}/processed-data/05_junctions/01_unify_junctions/${LO}/${PROJECT}"
+    OUTDIR="${MAINDIR}/processed-data/mouse/05_junctions/01_unify_junctions/${LO}/${PROJECT}"
 fi
 if [[ -n "${ONLY_RUNS}" ]]; then
     OUTDIR="${OUTDIR}_only_${ONLY_RUNS//,/_}"
@@ -80,13 +80,13 @@ fi
 
 ## Inputs from 01_setup
 UNIFY_VERSION="1.1.1"
-SIF="${MAINDIR}/processed-data/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.sif"
-RUNNER="${MAINDIR}/processed-data/01_setup/01_get_unify_image/run_recount_unify.sh"
-REFS="${MAINDIR}/processed-data/01_setup/02_get_unify_refs"
+SIF="${MAINDIR}/processed-data/mouse/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.sif"
+RUNNER="${MAINDIR}/processed-data/mouse/01_setup/01_get_unify_image/run_recount_unify.sh"
+REFS="${MAINDIR}/processed-data/mouse/01_setup/02_get_unify_refs"
 ## Resolve the raw-data soft link: the container needs the real path
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
 RECOUNT3_URL="http://duffel.rail.bio/recount3/mouse/data_sources/sra"
-REALIGNED_DIR="$(readlink -f "${MAINDIR}/processed-data/06_realign/04_realign_runs")"
+REALIGNED_DIR="$(readlink -f "${MAINDIR}/processed-data/mouse/06_realign/04_realign_runs")"
 
 ## Work on the node's local disk, then copy the final files to dcs07
 SCRATCH=$(mktemp -d "/tmp/${USER}_01_unify_${PROJECT}_XXXXXX")
@@ -570,7 +570,7 @@ du -sh "${OUTDIR}"
     echo "samples rebuilt from BigWig files: ${NUM_REBUILT}"
     echo "samples using realigned files: ${NUM_REALIGNED}"
     echo "unifier BigWig check: ${BIGWIG_CHECK}"
-    echo "image: $(cat "${MAINDIR}/processed-data/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.source.txt")"
+    echo "image: $(cat "${MAINDIR}/processed-data/mouse/01_setup/01_get_unify_image/recount-unify_${UNIFY_VERSION}.source.txt")"
     echo "job: ${SLURM_JOB_ID} task ${SLURM_ARRAY_TASK_ID} on ${HOSTNAME}"
     echo "date: $(date)"
 } > "${OUTDIR}/01_unify_done.txt"

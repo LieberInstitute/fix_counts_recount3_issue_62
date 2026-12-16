@@ -15,7 +15,7 @@
 ## files the unifier uses for the counts are marked "used for counts":
 ## exon_bw_count (all and unique), sjout, bamcount_auc.tsv and
 ## bamcount_frag.tsv. For them, the number of differing lines is also given.
-## Results: processed-data/06_realign/02_compare_pump_controls/comparison.tsv
+## Results: processed-data/mouse/06_realign/02_compare_pump_controls/comparison.tsv
 
 set -e
 
@@ -24,8 +24,8 @@ date
 
 MAINDIR=$(git rev-parse --show-toplevel)
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
-INDIR="${MAINDIR}/processed-data/06_realign/01_test_pump_controls"
-OUTDIR="${MAINDIR}/processed-data/06_realign/02_compare_pump_controls"
+INDIR="${MAINDIR}/processed-data/mouse/06_realign/01_test_pump_controls"
+OUTDIR="${MAINDIR}/processed-data/mouse/06_realign/02_compare_pump_controls"
 mkdir -p "${OUTDIR}"
 
 content_md5() {

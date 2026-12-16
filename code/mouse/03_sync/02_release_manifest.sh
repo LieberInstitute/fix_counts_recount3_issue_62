@@ -12,15 +12,15 @@
 ## list for uploading them to the recount3 mirrors (AWS S3 and IDIES), and check
 ## their md5 sums.
 ##
-## Outputs in processed-data/03_sync/02_release_manifest/:
+## Outputs in processed-data/mouse/03_sync/02_release_manifest/:
 ## * release_files.tsv: one row per file (written or not), from each
 ##   project's comparisons/<lo>/<project>/release_files.tsv
 ## * release_md5sums.txt: "md5  path" lines for the written files, with paths
-##   relative to processed-data/03_sync/01_sync_to_recount3/release, so that
+##   relative to processed-data/mouse/03_sync/01_sync_to_recount3/release, so that
 ##   "md5sum -c release_md5sums.txt" works from that directory and from the
 ##   destination after the upload.
 ## * complete_md5sums.txt: "md5  path" lines for all the files in
-##   processed-data/03_sync/01_sync_to_recount3/complete, which has all 6 files
+##   processed-data/mouse/03_sync/01_sync_to_recount3/complete, which has all 6 files
 ##   of each project: the new files plus copies of the unchanged published ones.
 ##
 ## The 3 junction files (ALL.ID, ALL.RR and ALL.MM) of the projects remade by
@@ -28,7 +28,7 @@
 ## included in both lists.
 ##
 ## The upload itself is done by the recount3 maintainers, for example with
-##   cd processed-data/03_sync/01_sync_to_recount3/release
+##   cd processed-data/mouse/03_sync/01_sync_to_recount3/release
 ##   aws s3 sync --dryrun . s3://recount-opendata/recount3/release/
 ##   rsync -av --dry-run ./ <IDIES host>:<recount3 path>/release/
 
@@ -38,8 +38,8 @@ echo "**** Job starts ****"
 date
 
 MAINDIR=$(git rev-parse --show-toplevel)
-SYNCDIR="${MAINDIR}/processed-data/03_sync/01_sync_to_recount3"
-OUTDIR="${MAINDIR}/processed-data/03_sync/02_release_manifest"
+SYNCDIR="${MAINDIR}/processed-data/mouse/03_sync/01_sync_to_recount3"
+OUTDIR="${MAINDIR}/processed-data/mouse/03_sync/02_release_manifest"
 mkdir -p "${OUTDIR}"
 
 ## One header, then the rows of every project

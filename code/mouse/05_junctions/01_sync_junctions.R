@@ -1,5 +1,5 @@
 ## Make the junction files from 02_unify/01_unify.sh with WITH_JUNCTIONS=1
-## (processed-data/05_junctions/01_unify_junctions) match the published
+## (processed-data/mouse/05_junctions/01_unify_junctions) match the published
 ## recount3 junction files of a project, and add the samples missing from
 ## them.
 ##
@@ -25,7 +25,7 @@
 ## added and no count is repaired, nothing is written.
 ##
 ## The 3 files go to release/ and complete/ in
-## processed-data/03_sync/01_sync_to_recount3, next to the gene and exon
+## processed-data/mouse/03_sync/01_sync_to_recount3, next to the gene and exon
 ## sums, and their md5 sums to comparisons/<lo>/<project>/release_files_junctions.tsv.
 ##
 ## The only published counts allowed to change are those of the STAR
@@ -53,9 +53,9 @@ stopifnot(!is.na(project), grepl("^[A-Z]RP[0-9]+$", project))
 lo <- substr(project, nchar(project) - 1, nchar(project))
 message(Sys.time(), " Project: ", project)
 
-dir_new <- here("processed-data", "05_junctions", "01_unify_junctions", lo, project)
+dir_new <- here("processed-data", "mouse", "05_junctions", "01_unify_junctions", lo, project)
 stopifnot(file.exists(file.path(dir_new, "01_unify_done.txt")))
-dir_sync <- here("processed-data", "03_sync", "01_sync_to_recount3")
+dir_sync <- here("processed-data", "mouse", "03_sync", "01_sync_to_recount3")
 dir_out <- file.path(dir_sync, "comparisons", lo, project)
 dir.create(dir_out, showWarnings = FALSE, recursive = TRUE)
 
@@ -246,7 +246,7 @@ rm(a, b, d)
 ## junctions: each has to be added, or left out by 01_unify.sh (listed in its
 ## excluded_runs.tsv, for example because its exon sums and BigWig files are
 ## both incomplete)
-star <- fread(here("processed-data", "04_explore", "02_junction_samples", "missing_samples.tsv"))
+star <- fread(here("processed-data", "mouse", "04_explore", "02_junction_samples", "missing_samples.tsv"))
 ## (the filter is computed outside the brackets: inside them, project would
 ## be the column of star, not the project of this job)
 keep_star <- star$project == project & star$n_junctions > 0

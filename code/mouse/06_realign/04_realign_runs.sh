@@ -12,7 +12,7 @@
 ## Realign with recount-pump (the per-run alignment step of recount3) the
 ## runs that 02_unify/01_unify.sh left out because their per-run exon sums
 ## and BigWig files in the backups are both incomplete. One run per array
-## task, from processed-data/06_realign/03_list_runs/runs.tsv (made by
+## task, from processed-data/mouse/06_realign/03_list_runs/runs.tsv (made by
 ## 03_list_runs.sh).
 ##
 ## Same setup as 01_test_pump_controls.sh, which reproduced the 2020 outputs
@@ -23,7 +23,7 @@
 ## with the options of its /download.sh, and given to it as local input.
 ##
 ## The outputs go to
-## processed-data/06_realign/04_realign_runs/<loworder>/<project>/<run loworder>/<run>/realigned_att0
+## processed-data/mouse/06_realign/04_realign_runs/<loworder>/<project>/<run loworder>/<run>/realigned_att0
 ## (plus realigned_att0.done), the layout of the backups, named
 ## <run>!<project>!grcm38!sra.* and with the BigWig files decompressed like
 ## in the backups, so that 02_unify/01_unify.sh can use them. The logs of
@@ -51,7 +51,7 @@ module list
 MAINDIR=$(git rev-parse --show-toplevel)
 ## 03_list_runs.sh by default; 08_list_cut_sjout.sh with
 ## RUNS_FILE=.../08_list_cut_sjout/runs.tsv (and -o to keep the logs apart)
-RUNS_FILE="${RUNS_FILE:-${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv}"
+RUNS_FILE="${RUNS_FILE:-${MAINDIR}/processed-data/mouse/06_realign/03_list_runs/runs.tsv}"
 read -r STUDY RUN < <(awk -F'\t' -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i + 1 { print $1 "\t" $2 }' "${RUNS_FILE}")
 if [[ -z "${RUN}" ]]; then
     echo "No run for task ${SLURM_ARRAY_TASK_ID} in ${RUNS_FILE}"
@@ -65,7 +65,7 @@ REFS=/dcs04/hansen/data/recount3/monorail-external
 echo "Image: ${SIF}"
 echo "Image md5: $(md5sum "${SIF}" | cut -d ' ' -f 1)"
 
-RUNDIR="${MAINDIR}/processed-data/06_realign/04_realign_runs/${STUDY: -2}/${STUDY}/${RUN: -2}/${RUN}"
+RUNDIR="${MAINDIR}/processed-data/mouse/06_realign/04_realign_runs/${STUDY: -2}/${STUDY}/${RUN: -2}/${RUN}"
 OUTDIR="${RUNDIR}/realigned_att0"
 if [[ -f "${RUNDIR}/realigned_att0.done" ]]; then
     echo "Already done: ${RUNDIR}/realigned_att0.done exists"
@@ -89,7 +89,7 @@ mkdir -p "input/${RUN}_att0" "output/${RUN}_att0" "temp/${RUN}_att0/input"
 FQDIR="${SCRATCH}/temp/${RUN}_att0/input"
 ## Reference sequences for .sra files that store alignments (see
 ## 07_get_refseq.sh): fastq-dump finds them in its working directory
-REFSEQ="${MAINDIR}/processed-data/06_realign/07_get_refseq/refseq"
+REFSEQ="${MAINDIR}/processed-data/mouse/06_realign/07_get_refseq/refseq"
 if [[ -d "${REFSEQ}" ]]; then
     mkdir -p "${FQDIR}"
     cp "${REFSEQ}"/* "${FQDIR}/"

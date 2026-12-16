@@ -8,7 +8,7 @@
 set -e
 
 MAINDIR=$(git rev-parse --show-toplevel)
-CODEDIR="${MAINDIR}/code"
+CODEDIR="${MAINDIR}/code/mouse"
 export PROJECTS_FILE="${PROJECTS_FILE:-projects_test.txt}"
 
 ## Download the recount-unify image and its reference files
@@ -21,7 +21,7 @@ id2=$(sbatch --parsable 02_get_unify_refs.sh)
 cd "${CODEDIR}/02_unify"
 mkdir -p logs
 bash 00_make_project_lists.sh
-N=$(wc -l < "${MAINDIR}/processed-data/02_unify/00_make_project_lists/${PROJECTS_FILE}")
+N=$(wc -l < "${MAINDIR}/processed-data/mouse/02_unify/00_make_project_lists/${PROJECTS_FILE}")
 
 ## Re-unify one project at a time (%1) to keep the IO on the shared file
 ## systems low

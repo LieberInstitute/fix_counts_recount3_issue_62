@@ -41,7 +41,7 @@ UNIFY_DIGEST="sha256:77629bce33301768f67a361ff562739951e7e6340344dc37ca4d005ecec
 MONORAIL_EXTERNAL_COMMIT="318c3d6f3aab92cb0b3325625e563aa034e51706"
 
 MAINDIR=$(git rev-parse --show-toplevel)
-OUTDIR="${MAINDIR}/processed-data/01_setup/01_get_unify_image"
+OUTDIR="${MAINDIR}/processed-data/mouse/01_setup/01_get_unify_image"
 mkdir -p "${OUTDIR}"
 cd "${OUTDIR}"
 
