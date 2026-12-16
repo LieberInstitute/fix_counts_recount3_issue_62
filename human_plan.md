@@ -1,6 +1,6 @@
 # Plan: checking the human recount3 projects
 
-Status: proposed on 2026-12-16. Phase 0 is done; nothing else has run yet.
+Status: proposed on 2026-12-16. Phase 0 and step 1.1 are done.
 
 ## What we know
 
@@ -63,6 +63,7 @@ Alternative with less churn: leave mouse where it is and put human under `code/h
 Each check gets its own script, results folder and commit. Ordered from cheapest to most expensive.
 
 1. **Samples in every published file.** For each of the 8,882 projects, compare the samples of its recount3 metadata with the columns of its 12 gene and exon files and its junction `ALL.ID` file. Only the header lines are needed, which can be streamed from the start of each file and then cut off, so this downloads about 1 MB per file instead of the whole file. Also compare with the sample counts of `available_projects()`. Output: every missing sample, and in which files it is missing.
+   * Done on 2026-12-16 (`code/human/01_published`, 4.7 GB downloaded with 64 KB range requests). Every gene and exon file of every project (106,584 files) has all the samples of its metadata, and the metadata of every project has the number of samples of `available_projects()`. The junction files are not complete: 14 SRA projects have none (404), 71 SRA projects have 698 samples missing from their `ALL.ID` file (up to 143 of the 200 samples of SRP194624), and BSP2_DLPFC and BSP2_HIPPO (LIBD) have 22 and 10 samples that are not in their metadata. Next: check whether the missing samples have junctions in their STAR files (step 4).
 2. **Scan of the per-run files** (SRA and GTEx, and TCGA if its files are found). Reuses the mouse checks:
    * `all` and `unique` `exon_bw_count` files: decompress fully, have one row per hg38 disjoint exon, no malformed or glued lines.
    * `bamcount_auc.tsv`: not empty.
