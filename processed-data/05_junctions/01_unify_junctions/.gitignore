@@ -5,3 +5,5 @@ run_recount_unify.log
 recount-unify.output.jxs.txt
 ## Per-run files rebuilt from BigWig files
 rebuilt_from_bigwig/
+## Outputs of failed unifier runs, kept for debugging
+failed_*/

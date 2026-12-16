@@ -47,10 +47,12 @@ samples_md <- fread(file.path(dir_unify, "samples_recount3.tsv"), header = FALSE
 
 recount3_url <- "http://duffel.rail.bio/recount3/mouse/data_sources/sra"
 ## duffel.rail.bio sometimes answers 404 for files that exist (for example
-## sra.gene_sums.SRP045223.ERCC.gz on 2026-12-15), so downloads are retried
+## sra.gene_sums.SRP045223.ERCC.gz on 2026-12-15), so downloads are retried.
+## They use curl: download.file() stops after options("timeout") seconds (60
+## by default), too little for the 15.9 GB exon sums of SRP150473.
 download_retry <- function(url, destfile, tries = 5) {
     for (i in seq_len(tries)) {
-        ok <- tryCatch(download.file(url, destfile, mode = "wb", quiet = TRUE) == 0, error = function(e) FALSE, warning = function(w) FALSE)
+        ok <- system2("curl", c("-sSfL", "--retry", "3", "-o", shQuote(destfile), shQuote(url))) == 0
         if (ok) return(invisible(destfile))
         message(Sys.time(), " Download failed (try ", i, " of ", tries, "): ", url)
         Sys.sleep(30 * i)
