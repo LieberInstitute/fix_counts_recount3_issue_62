@@ -1,0 +1,102 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Projects: 8882, files: 124348
+MB downloaded: 4709.1
+     status      N
+     <char>  <int>
+1:       ok 124334
+2: http_404     14
+Files with problems: 87 in 87 projects
+   file_source             file   status     N
+        <char>           <char>   <char> <int>
+1:         sra junctions.ALL.ID       ok    71
+2:         sra junctions.ALL.ID http_404    14
+3:        LIBD junctions.ALL.ID       ok     2
+   file_source projects samples_available samples_metadata
+        <char>    <int>             <int>            <int>
+1:         sra     8802            329290           329290
+2:        tcga       33             11348            11348
+3:        gtex       32             19214            19214
+4:  ANSWER_ALS        4              2229             2229
+5:  TARGET_ALS        5               683              683
+6:         ega        3              8783             8783
+7:        LIBD        3              1203             1203
+   projects_with_problems samples_missing_counts samples_missing_junctions
+                    <int>                  <int>                     <int>
+1:                     85                      0                       698
+2:                      0                      0                         0
+3:                      0                      0                         0
+4:                      0                      0                         0
+5:                      0                      0                         0
+6:                      0                      0                         0
+7:                      2                      0                         0
+    file_source      type   year files projects
+         <char>    <char> <char> <int>    <int>
+ 1:  ANSWER_ALS exon_sums   2021    12        2
+ 2:  ANSWER_ALS exon_sums   2023     6        1
+ 3:  ANSWER_ALS exon_sums   2025     6        1
+ 4:  ANSWER_ALS gene_sums   2021    12        2
+ 5:  ANSWER_ALS gene_sums   2023     6        1
+ 6:  ANSWER_ALS gene_sums   2025     6        1
+ 7:        LIBD exon_sums   2021    18        3
+ 8:        LIBD gene_sums   2021    18        3
+ 9:  TARGET_ALS exon_sums   2021    30        5
+10:  TARGET_ALS gene_sums   2021    30        5
+11:         ega exon_sums   2021    18        3
+12:         ega gene_sums   2021    18        3
+13:        gtex exon_sums   2020   192       32
+14:        gtex gene_sums   2020   192       32
+15:         sra exon_sums   2020 52062     8677
+16:         sra exon_sums   2021   114       19
+17:         sra exon_sums   2022    36        6
+18:         sra exon_sums   2023   342       57
+19:         sra exon_sums   2024   168       28
+20:         sra exon_sums   2025    90       15
+21:         sra gene_sums   2020 52062     8677
+22:         sra gene_sums   2021   114       19
+23:         sra gene_sums   2022    36        6
+24:         sra gene_sums   2023   342       57
+25:         sra gene_sums   2024   168       28
+26:         sra gene_sums   2025    90       15
+27:        tcga exon_sums   2020   198       33
+28:        tcga gene_sums   2020   198       33
+    file_source      type   year files projects
+         <char>    <char> <char> <int>    <int>
+[1] "Reproducibility information:"
+[1] "2026-12-16 16:27:01 EST"
+   user  system elapsed 
+  0.643   0.079   2.951 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-16
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

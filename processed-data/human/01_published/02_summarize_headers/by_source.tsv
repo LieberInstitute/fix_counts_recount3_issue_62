@@ -1,0 +1,8 @@
+file_source	projects	samples_available	samples_metadata	projects_with_problems	samples_missing_counts	samples_missing_junctions
+sra	8802	329290	329290	85	0	698
+tcga	33	11348	11348	0	0	0
+gtex	32	19214	19214	0	0	0
+ANSWER_ALS	4	2229	2229	0	0	0
+TARGET_ALS	5	683	683	0	0	0
+ega	3	8783	8783	0	0	0
+LIBD	3	1203	1203	2	0	0
