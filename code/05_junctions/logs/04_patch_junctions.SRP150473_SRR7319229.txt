@@ -1,0 +1,103 @@
+**** Job starts ****
+Tue Dec 15 09:40:26 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38339970
+Job name: SRP150473_SRR7319229
+Node name: compute-175
+Project: SRP150473, run: SRR7319229
+Loading conda_R/4.6
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   3) conda/3-24.3.0
+  2) JHPCE_tools/3.0            4) conda_R/4.6
+
+ 
+
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-15 21:40:27.067713 Project: SRP150473, sample: SRR7319229
+2026-12-15 21:41:53.798844 Downloaded the published files
+2026-12-15 21:42:51.434076 4302073 published junctions, 62 new ones
+2026-12-15 21:42:51.811334 Pass 1 over the published MM file
+     project     sample n_junctions_published n_junctions_new n_junctions_star
+      <char>     <char>                 <int>           <int>            <int>
+1: SRP150473 SRR7319229                 21191           64686            64686
+   n_same n_different n_published_only n_new_only
+    <int>       <int>            <int>      <int>
+1:  21190           1                0      43495
+                                 different
+                                    <char>
+1: chr6:51464212:51464427:- 51464263 -> 51
+2026-12-15 21:48:25.680574 Pass 2: writing the MM file
+2026-12-15 22:06:56.637379 Pass 3: checking the MM file
+         nnz            n     unsorted out_of_range      n_other    sum_other 
+   960079465    960079465            0            0    960014779   8608495450 
+     project      type annotation
+      <char>    <char>     <char>
+1: SRP150473 junctions     ALL.ID
+2: SRP150473 junctions     ALL.RR
+3: SRP150473 junctions     ALL.MM
+                                                                              file
+                                                                            <char>
+1: mouse/data_sources/sra/junctions/73/SRP150473/sra.junctions.SRP150473.ALL.ID.gz
+2: mouse/data_sources/sra/junctions/73/SRP150473/sra.junctions.SRP150473.ALL.RR.gz
+3: mouse/data_sources/sra/junctions/73/SRP150473/sra.junctions.SRP150473.ALL.MM.gz
+   written n_samples n_samples_added n_samples_changed      bytes
+    <lgcl>     <int>           <int>             <int>      <num>
+1:    TRUE     28613               0                 1      63116
+2:    TRUE     28613               0                 1   43994697
+3:    TRUE     28613               0                 1 3257955800
+                                md5 complete_source complete_bytes
+                             <char>          <char>          <num>
+1: f97f93a089fde9d378960b3a2ebbf411             new          63116
+2: 5b6e60c54ef1ce34dcc88a86e4ddd9be             new       43994697
+3: 2c0e7c6ddf402bb97ede2e7a59349745             new     3257955800
+                       complete_md5
+                             <char>
+1: f97f93a089fde9d378960b3a2ebbf411
+2: 5b6e60c54ef1ce34dcc88a86e4ddd9be
+3: 2c0e7c6ddf402bb97ede2e7a59349745
+[1] "Reproducibility information:"
+[1] "2026-12-15 22:19:58 EST"
+    user   system  elapsed 
+3131.033  147.209 2371.673 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-15
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+**** Job ends ****
+Tue Dec 15 10:19:58 PM EST 2026

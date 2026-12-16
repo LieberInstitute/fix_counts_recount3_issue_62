@@ -1,0 +1,87 @@
+**** Job starts ****
+Tue Dec 15 09:34:33 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38339578
+Job name: 01_unify
+Node name: compute-175
+Task id: 1
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Project: SRP150473
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  792G  6.3G  786G   1% /tmp
+Samples in recount3: 1
+Samples using realigned files: 1
+run	realigned_directory
+SRR7319229	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/06_realign/04_realign_runs/73/SRP150473/29/SRR7319229/realigned_att0
+Exons per run: 710078
+megadepth version: megadepth 1.2.0
+All 1 runs have complete exon sums files: no BigWig controls needed
+run	type	rows	identical_to_original
+Samples rebuilt from BigWig files: 0
+run	type	rows_in_original	rows_matching_original	rows_rebuilt	auc_file_rebuilt
+run	line	original	repaired
+Samples to unify: 1
+Samples excluded: 0
+run	reason
+run_recount_unify.sh exit status: 0
+couldnt map SRR7311806	SRP150473 to a rail_id, skipping
+couldnt map SRR7311807	SRP150473 to a rail_id, skipping
+couldnt map SRR7311808	SRP150473 to a rail_id, skipping
+couldnt map SRR7311809	SRP150473 to a rail_id, skipping
+couldnt map SRR7311810	SRP150473 to a rail_id, skipping
+couldnt map SRR7311811	SRP150473 to a rail_id, skipping
+couldnt map SRR7311812	SRP150473 to a rail_id, skipping
+couldnt map SRR7311813	SRP150473 to a rail_id, skipping
+couldnt map SRR7311814	SRP150473 to a rail_id, skipping
+couldnt map SRR7311815	SRP150473 to a rail_id, skipping
+couldnt map SRR7311816	SRP150473 to a rail_id, skipping
++ gzip
++ cat all.runs.tsv.2
++ popd
+/container-mounts/working
++ find junction_counts_per_study -name '*.all.*.gz'
++ perl -ne 'chomp; $f=$_; $f1=$f; $f1=~s/.all./.ALL./; `mv $f $f1`;'
++ find junction_counts_per_study -name '*.unique.*.gz'
++ perl -ne 'chomp; $f=$_; $f1=$f; $f1=~s/.unique./.UNIQUE./; `mv $f $f1`;'
++ [[ -n '' ]]
++ echo SUCCESS
+SUCCESS
++ mkdir -p ../run_files
++ mv all.exon_bw_count.pasted.gz all.exon_bw_count.pasted.gz.pre_existing all.exon_bw_count.pasted.gz.samples_header all.exon_counts.rejoined.tsv.gz all.exon_counts.rejoined.tsv.gz.accession_header all.exon_counts.rejoined.tsv.gz.coords all.gene_counts.rejoined.tsv.gz all.intron_counts.rejoined.tsv.gz all_logs_and_tsvs.pkl all.logs.tar.gz all.sjs.motifs.merged.tsv assign_compilation_ids.py.errs auc_resum_check.run blank_exon_sums ERCC.gene_sums.tsv ERCC.gene_sums.tsv.gz exon_checks.tsv exon_sums.annotation_splits.jobs exon_sums_per_study exon_sums.study_splits.jobs gene_checks.tsv gene_sums_per_study gene_sums.splits.ERCC.jobs gene_sums.splits.M023.jobs gene_sums.splits.SIRV.jobs ids.input ids.input.group_counters ids.tsv ids.tsv.new_header ids.tsv.num_samples_per_study.tsv ids.tsv.studies input_from_pump intron_counts_summed.tsv intron_counts_summed.tsv.err junction_counts_per_study junction_counts_per_study_run_files junctions.bgz junctions.bgz.tbi junctions.sqlite jx_sqlite_import jx_stats_per_sample.tsv links lucene_full_standard lucene_full_ws lucene_indexed_numeric_types.tsv lucene.indexer.run M023.gene_sums.snaptron_header.tsv M023.gene_sums.tsv M023.gene_sums.tsv.gz make_recount3_metadata_files.sh.run manifest.tsv metadata patroller_find_done.tsv qc_1.tsv qc_2.tsv qc.err qc.tsv qc.tsv.studies recount-unify.jxs.stats.json recount-unify.output.jxs.txt recount-unify.output.sums.txt recount-unify.sums.stats.json resum.md.SRP150473.jobs resum.md.SRP150473.jobs.run samples_checked.txt samples.fields.tsv samples.tsv samples.tsv.header samples.tsv.inferred setup_links.run SIRV.gene_sums.tsv SIRV.gene_sums.tsv.gz sorted_samples.tsv SRP150473.all.mm SRP150473.all.RR SRP150473.dir SRP150473_metadata_temp SRP150473.sample_idxs SRP150473.unique.mm SRP150473.unique.RR SRR7319229.annotation.tsv staging staging_jxs unique.exon_bw_count.pasted.gz unique.exon_bw_count.pasted.gz.pre_existing ../run_files/
++ mv ../run_files/ ./
++ pushd run_files
+/tmp/lcollado_01_unify_SRP150473_zilsNc/working/run_files /tmp/lcollado_01_unify_SRP150473_zilsNc/working /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/code/02_unify
++ mv ids.tsv junctions.bgz junctions.bgz.tbi junctions.sqlite lucene_full_standard lucene_full_ws lucene_indexed_numeric_types.tsv lucene.indexer.run samples.fields.tsv samples.tsv samples.tsv.header samples.tsv.inferred gene_sums_per_study exon_sums_per_study junction_counts_per_study metadata ../
++ popd
+/tmp/lcollado_01_unify_SRP150473_zilsNc/working /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/code/02_unify
+total 4.5K
+-rw-rw----+ 1 lcollado lieber_lcolladotor   28 Dec 15 21:40 ids.tsv
+-rw-rw----+ 1 lcollado lieber_lcolladotor  16K Dec 15 21:40 recount-unify.output.jxs.txt
+-rw-rw----+ 1 lcollado lieber_lcolladotor  140 Dec 15 21:40 samples.tsv
+-rw-rw----+ 1 lcollado lieber_lcolladotor   35 Dec 15 21:35 sra.junctions.SRP150473.ALL.ID.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 213K Dec 15 21:35 sra.junctions.SRP150473.ALL.MM.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.2M Dec 15 21:35 sra.junctions.SRP150473.ALL.RR.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor   35 Dec 15 21:35 sra.junctions.SRP150473.UNIQUE.ID.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 212K Dec 15 21:35 sra.junctions.SRP150473.UNIQUE.MM.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.2M Dec 15 21:35 sra.junctions.SRP150473.UNIQUE.RR.gz
+skipping non-regular file "jx_sqlite_import"
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/73/SRP150473_only_SRR7319229/exon_sums:
+total 4.6M
+-rw-rw----+ 1 lcollado lieber_lcolladotor  673 Dec 15 21:34 sra.exon_sums.SRP150473.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 4.6M Dec 15 21:34 sra.exon_sums.SRP150473.M023.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 1.5K Dec 15 21:34 sra.exon_sums.SRP150473.SIRV.gz
+
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/73/SRP150473_only_SRR7319229/gene_sums:
+total 367K
+-rw-rw----+ 1 lcollado lieber_lcolladotor  367 Dec 15 21:34 sra.gene_sums.SRP150473.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 322K Dec 15 21:34 sra.gene_sums.SRP150473.M023.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  118 Dec 15 21:34 sra.gene_sums.SRP150473.SIRV.gz
+57M	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/05_junctions/01_unify_junctions/73/SRP150473_only_SRR7319229
+**** Job ends ****
+Tue Dec 15 09:40:21 PM EST 2026
