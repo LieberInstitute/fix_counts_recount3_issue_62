@@ -1,6 +1,6 @@
 # Plan: checking the human recount3 projects
 
-Status: proposed on 2026-12-16, nothing run yet.
+Status: proposed on 2026-12-16. Phase 0 is done; nothing else has run yet.
 
 ## What we know
 
@@ -46,6 +46,8 @@ Also at JHPCE (`/dcs04/hansen/data/recount3`):
 Published files per project: 6 gene and 6 exon files, and the junction files `ALL.ID`, `ALL.RR` and `ALL.MM` (no `UNIQUE` files, as in mouse). For a 75-sample project, the exon files of the 6 annotations take 425 MB, so all human exon files would be about 1.9 TB: the checks below avoid downloading them all.
 
 ## Phase 0: separate mouse and human in this repository
+
+Done on 2026-12-16, with the full split. The top-level README describes the layout.
 
 Move the mouse work into its own folders, so human gets the same layout next to it:
 
