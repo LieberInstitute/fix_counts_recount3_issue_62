@@ -1,0 +1,12 @@
+**** Job starts ****
+Wed Dec 16 04:37:13 PM EST 2026
+Samples missing from ALL.ID files: 698
+Samples to check: 969
+Samples by reason and status:
+    698 missing from ALL.ID | ok | without junctions
+    271 project without junction files | ok | without junctions
+Samples with malformed lines: 0
+Samples with junctions in bamcount_jx.tsv.zst: 18, with at most 7 junctions
+Samples backed up in several directories: 7
+**** Job ends ****
+Wed Dec 16 04:37:21 PM EST 2026

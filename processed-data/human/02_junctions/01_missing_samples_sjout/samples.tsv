@@ -1,0 +1,970 @@
+project	run	rail_id	reason	status	backup_directory	n_lines	n_junctions_with_reads	n_malformed	last_chromosome	uniquely_mapped_reads	n_bamcount_junctions
+DRP000499	DRR001625	158794	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/DRP000499/25/DRR001625	0	0	0	none	0	0
+ERP017126	ERR1632472	266699	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/ERP017126/72/ERR1632472	0	0	0	none	138	7
+ERP017126	ERR1632681	268807	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/ERP017126/81/ERR1632681	0	0	0	none	37	0
+ERP021420	ERR1840954	86696	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/20/ERP021420/54/ERR1840954	0	0	0	none	0	0
+ERP104464	ERR2136232	231626	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/ERP104464/32/ERR2136232	0	0	0	none	39	0
+ERP104464	ERR2136235	231638	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/ERP104464/35/ERR2136235	0	0	0	none	39	0
+ERP107748	ERR2458080	590854	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/48/ERP107748/80/ERR2458080	0	0	0	none	385	0
+ERP107748	ERR2459429	598349	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/48/ERP107748/29/ERR2459429	0	0	0	none	73	0
+ERP111066	ERR2812353	531101	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/ERP111066/53/ERR2812353	0	0	0	none	10	0
+ERP113791	ERR3155718	374980	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/91/ERP113791/18/ERR3155718	0	0	0	none	2	0
+ERP113791	ERR3155719	374988	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/91/ERP113791/19/ERR3155719	0	0	0	none	3	0
+ERP113791	ERR3155720	375045	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/91/ERP113791/20/ERR3155720	0	0	0	none	8	0
+ERP113791	ERR3155813	94247	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/91/ERP113791/13/ERR3155813	0	0	0	none	4	0
+ERP113791	ERR3155815	94251	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/91/ERP113791/15/ERR3155815	0	0	0	none	5	0
+ERP113791	ERR3155817	94255	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/91/ERP113791/17/ERR3155817	0	0	0	none	7	0
+ERP115840	ERR3379340	334340	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/ERP115840/40/ERR3379340	0	0	0	none	15	0
+SRP001371	SRR980474	2956580	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/71/SRP001371/74/SRR980474	0	0	0	none	0	0
+SRP002915	SRR060885	254486	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/85/SRR060885	0	0	0	none	1598840	0
+SRP002915	SRR060886	254490	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/86/SRR060886	0	0	0	none	2767286	0
+SRP002915	SRR060887	254494	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/87/SRR060887	0	0	0	none	3206759	0
+SRP002915	SRR060888	254498	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/88/SRR060888	0	0	0	none	3140200	0
+SRP002915	SRR060889	254502	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/89/SRR060889	0	0	0	none	2771502	0
+SRP002915	SRR060890	254530	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/90/SRR060890	0	0	0	none	3683289	0
+SRP002915	SRR060891	254535	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/91/SRR060891	0	0	0	none	4163213	0
+SRP002915	SRR060892	254538	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/92/SRR060892	0	0	0	none	3942070	0
+SRP002915	SRR060893	254542	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/93/SRR060893	0	0	0	none	4282171	0
+SRP002915	SRR060894	254546	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/94/SRR060894	0	0	0	none	2186275	0
+SRP002915	SRR060895	254550	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/95/SRR060895	0	0	0	none	2857188	0
+SRP002915	SRR060896	254554	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/96/SRR060896	0	0	0	none	2861362	0
+SRP002915	SRR060897	254559	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/97/SRR060897	0	0	0	none	2439136	0
+SRP002915	SRR060898	254562	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/98/SRR060898	0	0	0	none	3873473	0
+SRP002915	SRR060899	254567	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/99/SRR060899	0	0	0	none	4078025	0
+SRP002915	SRR060900	254979	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/00/SRR060900	0	0	0	none	4023155	0
+SRP002915	SRR060901	254983	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/01/SRR060901	0	0	0	none	4006914	0
+SRP002915	SRR060902	509972	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/02/SRR060902	0	0	0	none	3975346	0
+SRP002915	SRR060903	509980	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/03/SRR060903	0	0	0	none	3952376	0
+SRP002915	SRR060904	509988	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/04/SRR060904	0	0	0	none	3909735	0
+SRP002915	SRR060905	509996	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/05/SRR060905	0	0	0	none	3492147	0
+SRP002915	SRR060906	510004	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/06/SRR060906	0	0	0	none	3421900	0
+SRP002915	SRR060907	510012	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/07/SRR060907	0	0	0	none	3481835	0
+SRP002915	SRR060908	510020	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/08/SRR060908	0	0	0	none	4213448	0
+SRP002915	SRR060909	255015	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/09/SRR060909	0	0	0	none	4109398	0
+SRP002915	SRR060910	127521	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/10/SRR060910	0	0	0	none	3213815	0
+SRP002915	SRR060911	127523	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/15/SRP002915/11/SRR060911	0	0	0	none	3488650	0
+SRP003726	SRR067891	1083673	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/91/SRR067891	0	0	0	none	1921186	0
+SRP003726	SRR067892	1083688	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/92/SRR067892	0	0	0	none	1755828	0
+SRP003726	SRR067893	1083704	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/93/SRR067893	0	0	0	none	1208227	0
+SRP003726	SRR067894	1083720	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/94/SRR067894	0	0	0	none	687242	0
+SRP003726	SRR067895	1083737	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/95/SRR067895	0	0	0	none	746023	0
+SRP003726	SRR067896	1083753	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/96/SRR067896	0	0	0	none	473529	0
+SRP003726	SRR067897	1083771	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/97/SRR067897	0	0	0	none	3700274	0
+SRP003726	SRR067898	1083785	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/98/SRR067898	0	0	0	none	1250775	0
+SRP003726	SRR067899	1083802	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/99/SRR067899	0	0	0	none	1217720	0
+SRP003726	SRR067900	1085449	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/00/SRR067900	0	0	0	none	1140849	0
+SRP003726	SRR067901	1085464	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/01/SRR067901	0	0	0	none	792278	0
+SRP003726	SRR067902	1085480	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/02/SRR067902	0	0	0	none	1111020	0
+SRP003726	SRR067903	1085496	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/03/SRR067903	0	0	0	none	1255215	0
+SRP003726	SRR067904	542759	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP003726/04/SRR067904	0	0	0	none	946571	0
+SRP004042	SRR071160	792074	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/42/SRP004042/60/SRR071160	0	0	0	none	313647	0
+SRP004042	SRR071161	792090	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/42/SRP004042/61/SRR071161	0	0	0	none	303104	0
+SRP004042	SRR071162	792107	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/42/SRP004042/62/SRR071162	0	0	0	none	469944	0
+SRP004847	SRR079377	564158	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/77/SRR079377	0	0	0	none	2030489	0
+SRP004847	SRR079378	564164	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/78/SRR079378	0	0	0	none	1816522	0
+SRP004847	SRR079379	564173	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/79/SRR079379	0	0	0	none	1993860	0
+SRP004847	SRR079380	564229	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/80/SRR079380	0	0	0	none	2174658	0
+SRP004847	SRR079381	564238	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/81/SRR079381	0	0	0	none	1462394	0
+SRP004847	SRR079382	564245	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/82/SRR079382	0	0	0	none	1837869	0
+SRP004847	SRR079383	564253	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/83/SRR079383	0	0	0	none	1796769	0
+SRP004847	SRR079384	564261	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP004847/84/SRR079384	0	0	0	none	912029	0
+SRP004965	SRR088863	254350	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/65/SRP004965/63/SRR088863	0	0	0	none	2093307	0
+SRP004965	SRR088864	127177	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/65/SRP004965/64/SRR088864	0	0	0	none	2061212	0
+SRP004965	SRR088865	127179	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/65/SRP004965/65/SRR088865	0	0	0	none	3620138	0
+SRP005279	SRR091652	317771	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/52/SRR091652	0	0	0	none	5475507	0
+SRP005279	SRR091653	317775	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/53/SRR091653	0	0	0	none	8588758	0
+SRP005279	SRR091654	317779	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/54/SRR091654	0	0	0	none	5750099	0
+SRP005279	SRR091655	317783	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/55/SRR091655	0	0	0	none	2715034	0
+SRP005279	SRR091656	635572	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/56/SRR091656	0	0	0	none	7046154	0
+SRP005279	SRR091657	635580	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/57/SRR091657	0	0	0	none	5997875	0
+SRP005279	SRR091658	317795	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/58/SRR091658	0	0	0	none	3688469	0
+SRP005279	SRR091659	635596	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/59/SRR091659	0	0	0	none	4336346	0
+SRP005279	SRR091660	635652	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/60/SRR091660	0	0	0	none	3729362	0
+SRP005279	SRR091661	635660	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/61/SRR091661	0	0	0	none	4510142	0
+SRP005279	SRR091662	635668	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/62/SRR091662	0	0	0	none	5212127	0
+SRP005279	SRR091663	635676	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/63/SRR091663	0	0	0	none	2483544	0
+SRP005279	SRR091664	635685	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/64/SRR091664	0	0	0	none	6351440	0
+SRP005279	SRR091665	635692	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/65/SRR091665	0	0	0	none	8399306	0
+SRP005279	SRR091666	635700	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/66/SRR091666	0	0	0	none	5077485	0
+SRP005279	SRR091667	635708	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/67/SRR091667	0	0	0	none	6874876	0
+SRP005279	SRR091668	635716	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/68/SRR091668	0	0	0	none	7287845	0
+SRP005279	SRR091669	635724	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/69/SRR091669	0	0	0	none	3508711	0
+SRP005279	SRR091670	635781	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/70/SRR091670	0	0	0	none	3346918	0
+SRP005279	SRR091671	635788	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/71/SRR091671	0	0	0	none	3632398	0
+SRP005279	SRR091672	635796	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/72/SRR091672	0	0	0	none	5337976	0
+SRP005279	SRR091673	635804	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/73/SRR091673	0	0	0	none	4795798	0
+SRP005279	SRR627491	1263903	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/91/SRR627491	0	0	0	none	4097850	0
+SRP005279	SRR627492	2527824	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/92/SRR627492	0	0	0	none	4640501	0
+SRP005279	SRR627493	1263935	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/93/SRR627493	0	0	0	none	6867674	0
+SRP005279	SRR627494	2527889	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/94/SRR627494	0	0	0	none	4253037	0
+SRP005279	SRR627495	1263967	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/95/SRR627495	0	0	0	none	3979724	0
+SRP005279	SRR627496	1263983	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/96/SRR627496	0	0	0	none	5066277	0
+SRP005279	SRR627497	2527987	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/97/SRR627497	0	0	0	none	5479672	0
+SRP005279	SRR627498	2528017	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/98/SRR627498	0	0	0	none	5365217	0
+SRP005279	SRR627499	2528050	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/99/SRR627499	0	0	0	none	1229774	0
+SRP005279	SRR627500	2531345	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/00/SRR627500	0	0	0	none	1642530	0
+SRP005279	SRR627501	2531378	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/01/SRR627501	0	0	0	none	2661661	0
+SRP005279	SRR627502	2531409	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/02/SRR627502	0	0	0	none	2359435	0
+SRP005279	SRR627503	2531440	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/03/SRR627503	0	0	0	none	591698	0
+SRP005279	SRR627504	2531473	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP005279/04/SRR627504	0	0	0	none	1501169	0
+SRP008218	SRR343343	1193022	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/43/SRR343343	0	0	0	none	1936600	0
+SRP008218	SRR343344	1193039	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/44/SRR343344	0	0	0	none	5176252	0
+SRP008218	SRR343345	1193055	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/45/SRR343345	0	0	0	none	4345001	0
+SRP008218	SRR343346	1193071	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/46/SRR343346	0	0	0	none	2416243	0
+SRP008218	SRR343347	1193087	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/47/SRR343347	0	0	0	none	2346911	0
+SRP008218	SRR343348	1193103	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/48/SRR343348	0	0	0	none	3448837	0
+SRP008218	SRR343349	2386225	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/49/SRR343349	0	0	0	none	8056878	0
+SRP008218	SRR343350	2386448	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/50/SRR343350	0	0	0	none	7463198	0
+SRP008218	SRR343351	2386480	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/51/SRR343351	0	0	0	none	9911737	0
+SRP008218	SRR343352	2386513	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/52/SRR343352	0	0	0	none	6421921	0
+SRP008218	SRR343353	2386545	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/53/SRR343353	0	0	0	none	5281873	0
+SRP008218	SRR343354	2386577	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/54/SRR343354	0	0	0	none	7658911	0
+SRP008218	SRR343355	2386611	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/55/SRR343355	0	0	0	none	3921600	0
+SRP008218	SRR343356	2386642	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/18/SRP008218/56/SRR343356	0	0	0	none	4371326	0
+SRP009247	SRR363691	1141021	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP009247/91/SRR363691	0	0	0	none	623617	0
+SRP009247	SRR363693	1141052	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP009247/93/SRR363693	0	0	0	none	856307	0
+SRP009247	SRR363694	1141069	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP009247/94/SRR363694	0	0	0	none	999741	0
+SRP009247	SRR363695	1141083	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP009247/95/SRR363695	0	0	0	none	1639631	0
+SRP009266	SRR363857	2165488	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP009266/57/SRR363857	0	0	0	none	94	0
+SRP011422	SRR444040	1574930	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/22/SRP011422/40/SRR444040	0	0	0	none	5087	0
+SRP011422	SRR444065	1576113	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/22/SRP011422/65/SRR444065	0	0	0	none	9695	0
+SRP012461	SRR490412	737582	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP012461/12/SRR490412	0	0	0	none	36	0
+SRP012461	SRR490476	739182	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP012461/76/SRR490476	0	0	0	none	17	0
+SRP012461	SRR490479	739227	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP012461/79/SRR490479	0	0	0	none	34	0
+SRP017786	SRR645160	2108441	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP017786/60/SRR645160	0	0	0	none	3400585	0
+SRP017786	SRR645161	2108471	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP017786/61/SRR645161	0	0	0	none	3056195	0
+SRP017786	SRR645162	2108503	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP017786/62/SRR645162	0	0	0	none	2991042	0
+SRP017786	SRR645163	2108534	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP017786/63/SRR645163	0	0	0	none	3190937	0
+SRP017786	SRR645375	2125493	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP017786/75/SRR645375	0	0	0	none	2879781	0
+SRP017786	SRR645376	2125522	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP017786/76/SRR645376	0	0	0	none	2894123	0
+SRP019272	SRR772668	1625367	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP019272/68/SRR772668	0	0	0	none	21	0
+SRP019272	SRR772669	1625400	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP019272/69/SRR772669	0	0	0	none	16	0
+SRP024244	SRR882029	1836342	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP024244/29/SRR882029	0	0	0	none	1	0
+SRP028887	SRR953488	2265372	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/88/SRR953488	0	0	0	none	7	5
+SRP028887	SRR953489	2265401	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/89/SRR953489	0	0	0	none	1	2
+SRP028887	SRR953490	2265625	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/90/SRR953490	0	0	0	none	0	1
+SRP028887	SRR953492	2265692	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/92/SRR953492	0	0	0	none	2	2
+SRP028887	SRR953493	2265725	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/93/SRR953493	0	0	0	none	3	2
+SRP028887	SRR953494	2265756	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/94/SRR953494	0	0	0	none	0	0
+SRP028887	SRR953496	2265816	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/96/SRR953496	0	0	0	none	0	0
+SRP028887	SRR953497	2265849	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP028887/97/SRR953497	0	0	0	none	0	0
+SRP029889	SRR976225	2507963	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/25/SRR976225	0	0	0	none	3466636	0
+SRP029889	SRR976226	2507994	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/26/SRR976226	0	0	0	none	8606367	0
+SRP029889	SRR976227	2508025	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/27/SRR976227	0	0	0	none	4469298	0
+SRP029889	SRR976228	2508060	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/28/SRR976228	0	0	0	none	3466608	0
+SRP029889	SRR976229	2508094	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/29/SRR976229	0	0	0	none	3891955	0
+SRP029889	SRR976230	2508315	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/30/SRR976230	0	0	0	none	4071907	0
+SRP029889	SRR976231	2508347	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/31/SRR976231	0	0	0	none	5918619	0
+SRP029889	SRR976232	2508378	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/32/SRR976232	0	0	0	none	4561087	0
+SRP029889	SRR976233	2508410	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/33/SRR976233	0	0	0	none	8833079	0
+SRP029889	SRR976234	2508442	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/34/SRR976234	0	0	0	none	11698263	0
+SRP029889	SRR976235	2508473	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/35/SRR976235	0	0	0	none	9417306	0
+SRP029889	SRR976236	2508505	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/36/SRR976236	0	0	0	none	5753803	0
+SRP029889	SRR976237	2508536	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/37/SRR976237	0	0	0	none	9750597	0
+SRP029889	SRR976238	2508568	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/38/SRR976238	0	0	0	none	3811703	0
+SRP029889	SRR976239	2508599	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/39/SRR976239	0	0	0	none	6112829	0
+SRP029889	SRR976240	2508823	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/40/SRR976240	0	0	0	none	3037476	0
+SRP029889	SRR976241	2508854	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/41/SRR976241	0	0	0	none	1842293	0
+SRP029889	SRR976242	2508887	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/42/SRR976242	0	0	0	none	3011859	0
+SRP029889	SRR976243	2508918	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/43/SRR976243	0	0	0	none	3097491	0
+SRP029889	SRR976244	2508952	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/44/SRR976244	0	0	0	none	1748386	0
+SRP029889	SRR976245	2508983	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/45/SRR976245	0	0	0	none	7097856	0
+SRP029889	SRR976246	2509012	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/46/SRR976246	0	0	0	none	5625840	0
+SRP029889	SRR976247	2509044	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/47/SRR976247	0	0	0	none	6403618	0
+SRP029889	SRR976248	2509076	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/48/SRR976248	0	0	0	none	7020734	0
+SRP029889	SRR976249	2509108	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/89/SRP029889/49/SRR976249	0	0	0	none	6848785	0
+SRP032279	SRR1019689	635981	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/89/SRR1019689	0	0	0	none	9385689	0
+SRP032279	SRR5277880	1280011	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/80/SRR5277880	0	0	0	none	8178764	0
+SRP032279	SRR5277881	1280027	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/81/SRR5277881	0	0	0	none	8751459	0
+SRP032279	SRR5277882	1280043	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/82/SRR5277882	0	0	0	none	10589169	0
+SRP032279	SRR5277883	1280060	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/83/SRR5277883	0	0	0	none	6686935	0
+SRP032279	SRR5277884	1280077	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/84/SRR5277884	0	0	0	none	7248835	0
+SRP032279	SRR5277885	1280094	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/85/SRR5277885	0	0	0	none	5826842	0
+SRP032279	SRR5277886	1280110	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/86/SRR5277886	0	0	0	none	6652395	0
+SRP032279	SRR5277887	1280124	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/87/SRR5277887	0	0	0	none	5907475	0
+SRP032279	SRR5277890	1280268	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/90/SRR5277890	0	0	0	none	10602944	0
+SRP032279	SRR5277891	1280284	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/91/SRR5277891	0	0	0	none	10449280	0
+SRP032279	SRR5277892	1280299	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/92/SRR5277892	0	0	0	none	10648389	0
+SRP032279	SRR5277893	1280315	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/93/SRR5277893	0	0	0	none	7508836	0
+SRP032279	SRR5277894	1280332	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/94/SRR5277894	0	0	0	none	4085738	0
+SRP032279	SRR5277895	1280345	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/95/SRR5277895	0	0	0	none	8492953	0
+SRP032279	SRR5277896	1280361	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/96/SRR5277896	0	0	0	none	8323978	0
+SRP032279	SRR5277897	1280378	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/97/SRR5277897	0	0	0	none	3812060	0
+SRP032279	SRR5277898	1280394	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/98/SRR5277898	0	0	0	none	11426585	0
+SRP032279	SRR5277899	1280411	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/99/SRR5277899	0	0	0	none	12189279	0
+SRP032279	SRR5277900	1282059	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/00/SRR5277900	0	0	0	none	10712168	0
+SRP032279	SRR5277901	1282075	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/01/SRR5277901	0	0	0	none	3705947	0
+SRP032279	SRR5277902	1282091	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/02/SRR5277902	0	0	0	none	9929414	0
+SRP032279	SRR5277903	1282108	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/03/SRR5277903	0	0	0	none	10859755	0
+SRP032279	SRR5277904	1282125	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/04/SRR5277904	0	0	0	none	12602347	0
+SRP032279	SRR5277905	1282141	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/05/SRR5277905	0	0	0	none	7225613	0
+SRP032279	SRR5277906	1282158	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/06/SRR5277906	0	0	0	none	11143342	0
+SRP032279	SRR5277907	1282175	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/07/SRR5277907	0	0	0	none	3520111	0
+SRP032279	SRR5277909	1282207	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/09/SRR5277909	0	0	0	none	7489484	0
+SRP032279	SRR5277910	1282318	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/10/SRR5277910	0	0	0	none	12673695	0
+SRP032279	SRR5277911	1282335	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/11/SRR5277911	0	0	0	none	8028807	0
+SRP032279	SRR5277912	2564688	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/12/SRR5277912	0	0	0	none	5651508	0
+SRP032279	SRR5277913	1282367	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/13/SRR5277913	0	0	0	none	5973852	0
+SRP032279	SRR5277914	2564752	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/14/SRR5277914	0	0	0	none	11274833	0
+SRP032279	SRR5277915	1282399	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/15/SRR5277915	0	0	0	none	10624833	0
+SRP032279	SRR5277916	1282415	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/16/SRR5277916	0	0	0	none	6211285	0
+SRP032279	SRR5277917	1282429	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/17/SRR5277917	0	0	0	none	10352940	0
+SRP032279	SRR5277918	1282447	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/18/SRR5277918	0	0	0	none	11040798	0
+SRP032279	SRR5277919	1282462	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/19/SRR5277919	0	0	0	none	6770855	0
+SRP032279	SRR5277920	1282574	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/20/SRR5277920	0	0	0	none	5149189	0
+SRP032279	SRR5277922	2565200	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/22/SRR5277922	0	0	0	none	5046871	0
+SRP032279	SRR5277923	2565232	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/23/SRR5277923	0	0	0	none	7189412	0
+SRP032279	SRR5277924	1282638	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/24/SRR5277924	0	0	0	none	5317426	0
+SRP032279	SRR5277925	1282655	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/25/SRR5277925	0	0	0	none	11108089	0
+SRP032279	SRR5277926	1282670	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/26/SRR5277926	0	0	0	none	9327503	0
+SRP032279	SRR5277927	1282686	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/27/SRR5277927	0	0	0	none	6150203	0
+SRP032279	SRR5277928	1282702	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/28/SRR5277928	0	0	0	none	5618662	0
+SRP032279	SRR5277929	1282719	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/29/SRR5277929	0	0	0	none	5578654	0
+SRP032279	SRR5277930	1282831	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/30/SRR5277930	0	0	0	none	13511897	0
+SRP032279	SRR5277931	1282846	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/31/SRR5277931	0	0	0	none	5151227	0
+SRP032279	SRR5277933	1282876	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/33/SRR5277933	0	0	0	none	6359224	0
+SRP032279	SRR5277934	1282891	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/34/SRR5277934	0	0	0	none	5363836	0
+SRP032279	SRR5277935	1282908	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/35/SRR5277935	0	0	0	none	4091253	0
+SRP032279	SRR5277936	1282922	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/36/SRR5277936	0	0	0	none	6925503	0
+SRP032279	SRR5277937	1282939	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/37/SRR5277937	0	0	0	none	10917901	0
+SRP032279	SRR5277938	1282954	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/38/SRR5277938	0	0	0	none	11769903	0
+SRP032279	SRR5277939	1282971	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/39/SRR5277939	0	0	0	none	9861828	0
+SRP032279	SRR5277940	1283082	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/40/SRR5277940	0	0	0	none	10901247	0
+SRP032279	SRR5277941	1283102	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/41/SRR5277941	0	0	0	none	8048423	0
+SRP032279	SRR5277942	1283119	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/42/SRR5277942	0	0	0	none	13537401	0
+SRP032279	SRR5277943	2566257	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/43/SRR5277943	0	0	0	none	3924541	0
+SRP032279	SRR5277944	2566289	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/44/SRR5277944	0	0	0	none	2908483	0
+SRP032279	SRR5277945	2566321	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/45/SRR5277945	0	0	0	none	8420572	0
+SRP032279	SRR5277946	2566354	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/46/SRR5277946	0	0	0	none	10629717	0
+SRP032279	SRR5277947	2566385	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/47/SRR5277947	0	0	0	none	10485779	0
+SRP032279	SRR5277948	2566418	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/48/SRR5277948	0	0	0	none	9739848	0
+SRP032279	SRR5277949	2566450	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/49/SRR5277949	0	0	0	none	9447109	0
+SRP032279	SRR5277950	2566673	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/50/SRR5277950	0	0	0	none	11359360	0
+SRP032279	SRR5277951	2566705	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/51/SRR5277951	0	0	0	none	10068738	0
+SRP032279	SRR5277952	2566738	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/52/SRR5277952	0	0	0	none	6690650	0
+SRP032279	SRR5277953	2566772	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/53/SRR5277953	0	0	0	none	8408330	0
+SRP032279	SRR5277954	2566800	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/54/SRR5277954	0	0	0	none	11451606	0
+SRP032279	SRR5277955	2566833	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/55/SRR5277955	0	0	0	none	15186784	0
+SRP032279	SRR5277956	2566866	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/56/SRR5277956	0	0	0	none	12418801	0
+SRP032279	SRR5277957	2566897	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/57/SRR5277957	0	0	0	none	4751219	0
+SRP032279	SRR5277958	2566930	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/58/SRR5277958	0	0	0	none	11718005	0
+SRP032279	SRR5277962	2567249	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/62/SRR5277962	0	0	0	none	12245781	0
+SRP032279	SRR5277963	2567282	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/63/SRR5277963	0	0	0	none	5913088	0
+SRP032279	SRR5277964	2567313	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/64/SRR5277964	0	0	0	none	3816472	0
+SRP032279	SRR5277965	2567345	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/65/SRR5277965	0	0	0	none	12021333	0
+SRP032279	SRR5277966	2567378	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/66/SRR5277966	0	0	0	none	6023429	0
+SRP032279	SRR5277967	2567409	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/67/SRR5277967	0	0	0	none	5597259	0
+SRP032279	SRR5277968	2567440	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/68/SRR5277968	0	0	0	none	6281983	0
+SRP032279	SRR5277969	2567472	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/69/SRR5277969	0	0	0	none	7303842	0
+SRP032279	SRR5277970	2567699	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/70/SRR5277970	0	0	0	none	4637022	0
+SRP032279	SRR5277971	2567730	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/71/SRR5277971	0	0	0	none	5910084	0
+SRP032279	SRR5277972	2567765	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/72/SRR5277972	0	0	0	none	5100201	0
+SRP032279	SRR5277973	2567794	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/73/SRR5277973	0	0	0	none	8001454	0
+SRP032279	SRR5277974	2567826	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/74/SRR5277974	0	0	0	none	9826927	0
+SRP032279	SRR5277975	2567859	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/75/SRR5277975	0	0	0	none	5948655	0
+SRP032279	SRR5277976	2567889	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/76/SRR5277976	0	0	0	none	11211974	0
+SRP032279	SRR5277977	2567921	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/77/SRR5277977	0	0	0	none	9687209	0
+SRP032279	SRR5277978	2567952	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/78/SRR5277978	0	0	0	none	11060439	0
+SRP032279	SRR5277979	2567984	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/79/SRR5277979	0	0	0	none	13228856	0
+SRP032279	SRR5277980	2568209	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/80/SRR5277980	0	0	0	none	10928409	0
+SRP032279	SRR5277981	2568241	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/81/SRR5277981	0	0	0	none	9075401	0
+SRP032279	SRR5277982	1284143	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/82/SRR5277982	0	0	0	none	11941756	0
+SRP032279	SRR5277983	2568305	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/83/SRR5277983	0	0	0	none	12404801	0
+SRP032279	SRR5277984	2568337	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/84/SRR5277984	0	0	0	none	9749014	0
+SRP032279	SRR5277985	2568368	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/85/SRR5277985	0	0	0	none	8965390	0
+SRP032279	SRR5277986	2568400	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/86/SRR5277986	0	0	0	none	4516745	0
+SRP032279	SRR5277987	1284221	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/87/SRR5277987	0	0	0	none	3555648	0
+SRP032279	SRR5277988	1284237	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/88/SRR5277988	0	0	0	none	10872197	0
+SRP032279	SRR5277989	1284252	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/89/SRR5277989	0	0	0	none	7949442	0
+SRP032279	SRR5277990	1284365	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/90/SRR5277990	0	0	0	none	8612802	0
+SRP032279	SRR5277991	1284380	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/91/SRR5277991	0	0	0	none	4750031	0
+SRP032279	SRR5277992	1284396	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/92/SRR5277992	0	0	0	none	12204697	0
+SRP032279	SRR5277993	1284412	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/93/SRR5277993	0	0	0	none	6246622	0
+SRP032279	SRR5277994	1284428	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/94/SRR5277994	0	0	0	none	7621150	0
+SRP032279	SRR5277995	1284443	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/95/SRR5277995	0	0	0	none	5182919	0
+SRP032279	SRR5277996	1284459	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/96/SRR5277996	0	0	0	none	5791721	0
+SRP032279	SRR5277998	1284491	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/98/SRR5277998	0	0	0	none	5534872	0
+SRP032279	SRR5277999	1284508	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/99/SRR5277999	0	0	0	none	7236421	0
+SRP032279	SRR5278000	1245196	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/00/SRR5278000	0	0	0	none	3097125	0
+SRP032279	SRR5278001	1245211	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/01/SRR5278001	0	0	0	none	7518920	0
+SRP032279	SRR5278002	1245228	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/79/SRP032279/02/SRR5278002	0	0	0	none	7183826	0
+SRP035934	SRR1146258	463558	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP035934/58/SRR1146258	0	0	0	none	0	0
+SRP035934	SRR1146260	463621	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP035934/60/SRR1146260	0	0	0	none	0	0
+SRP040110	SRR2099707	342078	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/10/SRP040110/07/SRR2099707	0	0	0	none	1	0
+SRP040110	SRR2099728	684681	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/10/SRP040110/28/SRR2099728	0	0	0	none	7	0
+SRP040110	SRR2099739	342479	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/10/SRP040110/39/SRR2099739	0	0	0	none	0	0
+SRP040110	SRR2099740	685064	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/10/SRP040110/40/SRR2099740	0	0	0	none	2	0
+SRP040110	SRR2099741	342543	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/10/SRP040110/41/SRR2099741	0	0	0	none	4	0
+SRP040110	SRR2099742	685097	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/10/SRP040110/42/SRR2099742	0	0	0	none	10	0
+SRP040472	SRR1202945	824410	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/45/SRR1202945	0	0	0	none	3076	0
+SRP040472	SRR1203006	786536	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/06/SRR1203006	0	0	0	none	3857	0
+SRP040472	SRR1203008	786569	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/08/SRR1203008	0	0	0	none	157	0
+SRP040472	SRR1203129	791194	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/29/SRR1203129	0	0	0	none	2374	1
+SRP040472	SRR1203138	791436	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/38/SRR1203138	0	0	0	none	274	0
+SRP040472	SRR1203772	816936	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/72/SRR1203772	0	0	0	none	27	0
+SRP040472	SRR1203803	409631	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/03/SRR1203803	0	0	0	none	2391	0
+SRP040472	SRR1203816	409782	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/16/SRR1203816	0	0	0	none	5450	0
+SRP040472	SRR1203822	409878	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/22/SRR1203822	0	0	0	none	3587	0
+SRP040472	SRR1203825	819800	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/25/SRR1203825	0	0	0	none	3602	1
+SRP040472	SRR1203826	819816	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/72/SRP040472/26/SRR1203826	0	0	0	none	55	0
+SRP042161	SRR1295216	182362	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP042161/16/SRR1295216	0	0	0	none	581	0
+SRP042161	SRR1295221	182406	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP042161/21/SRR1295221	0	0	0	none	348	0
+SRP055513	SRR1818490	870666	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/90/SRR1818490	0	0	0	none	4051602	0
+SRP055513	SRR1818491	870682	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/91/SRR1818491	0	0	0	none	4144542	0
+SRP055513	SRR1818492	870698	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/92/SRR1818492	0	0	0	none	4395362	0
+SRP055513	SRR1818493	870714	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/93/SRR1818493	0	0	0	none	4141530	0
+SRP055513	SRR1818494	870730	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/94/SRR1818494	0	0	0	none	4341583	0
+SRP055513	SRR1818495	870745	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/95/SRR1818495	0	0	0	none	4065062	0
+SRP055513	SRR1818496	870760	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/96/SRR1818496	0	0	0	none	3812395	0
+SRP055513	SRR1818497	870778	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/97/SRR1818497	0	0	0	none	6874409	0
+SRP055513	SRR1818498	870792	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/98/SRR1818498	0	0	0	none	5408681	0
+SRP055513	SRR1818499	870808	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/99/SRR1818499	0	0	0	none	2423125	0
+SRP055513	SRR1818500	872456	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/00/SRR1818500	0	0	0	none	3252714	0
+SRP055513	SRR1818501	872472	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/01/SRR1818501	0	0	0	none	4650290	0
+SRP055513	SRR1818502	436247	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/02/SRR1818502	0	0	0	none	4422251	0
+SRP055513	SRR1818503	436255	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/03/SRR1818503	0	0	0	none	4256215	0
+SRP055513	SRR1818504	872520	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/04/SRR1818504	0	0	0	none	2722634	0
+SRP055513	SRR1818505	436271	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/05/SRR1818505	0	0	0	none	2777355	0
+SRP055513	SRR1818506	436279	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/06/SRR1818506	0	0	0	none	164467	0
+SRP055513	SRR1818507	436287	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/07/SRR1818507	0	0	0	none	4245708	0
+SRP055513	SRR1818508	436295	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/08/SRR1818508	0	0	0	none	4176853	0
+SRP055513	SRR1818509	436303	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/09/SRR1818509	0	0	0	none	3847006	0
+SRP055513	SRR1818510	436358	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/10/SRR1818510	0	0	0	none	2670049	0
+SRP055513	SRR1818511	436367	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/11/SRR1818511	0	0	0	none	2875527	0
+SRP055513	SRR1818512	436375	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/12/SRR1818512	0	0	0	none	3149911	0
+SRP055513	SRR1818513	436383	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/13/SRR1818513	0	0	0	none	3560949	0
+SRP055513	SRR1818514	872776	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/14/SRR1818514	0	0	0	none	3702773	0
+SRP055513	SRR1818515	436398	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/15/SRR1818515	0	0	0	none	788341	0
+SRP055513	SRR1818516	436406	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/16/SRR1818516	0	0	0	none	2961021	0
+SRP055513	SRR1818517	436414	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/17/SRR1818517	0	0	0	none	3663713	0
+SRP055513	SRR1818518	436422	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/18/SRR1818518	0	0	0	none	2220981	0
+SRP055513	SRR1818519	436430	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/19/SRR1818519	0	0	0	none	2796801	0
+SRP055513	SRR1818520	436486	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/20/SRR1818520	0	0	0	none	3351169	0
+SRP055513	SRR1818521	436494	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/21/SRR1818521	0	0	0	none	3536912	0
+SRP055513	SRR1818522	436502	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/22/SRR1818522	0	0	0	none	762910	0
+SRP055513	SRR1818523	436510	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/23/SRR1818523	0	0	0	none	3529464	0
+SRP055513	SRR1818524	436518	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/24/SRR1818524	0	0	0	none	321183	0
+SRP055513	SRR1818525	436526	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/25/SRR1818525	0	0	0	none	597871	0
+SRP055513	SRR1818526	436534	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/26/SRR1818526	0	0	0	none	1531583	0
+SRP055513	SRR1818527	436542	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/27/SRR1818527	0	0	0	none	2762172	0
+SRP055513	SRR1818528	436550	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/28/SRR1818528	0	0	0	none	376515	0
+SRP055513	SRR1818529	436558	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/29/SRR1818529	0	0	0	none	7807055	0
+SRP055513	SRR1818530	436614	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/30/SRR1818530	0	0	0	none	6088951	0
+SRP055513	SRR1818531	436623	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/31/SRR1818531	0	0	0	none	811081	0
+SRP055513	SRR1818532	436631	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/32/SRR1818532	0	0	0	none	5610237	0
+SRP055513	SRR1818533	873272	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/33/SRR1818533	0	0	0	none	5875341	0
+SRP055513	SRR1818534	873288	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/34/SRR1818534	0	0	0	none	10141389	0
+SRP055513	SRR1818535	436655	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/35/SRR1818535	0	0	0	none	411416	0
+SRP055513	SRR1818536	436663	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/36/SRR1818536	0	0	0	none	4613843	0
+SRP055513	SRR1818537	436671	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/37/SRR1818537	0	0	0	none	5065190	0
+SRP055513	SRR1818538	436679	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/38/SRR1818538	0	0	0	none	4373434	0
+SRP055513	SRR1818539	873369	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/39/SRR1818539	0	0	0	none	5459679	0
+SRP055513	SRR1818540	873481	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/40/SRR1818540	0	0	0	none	3749596	0
+SRP055513	SRR1818541	436751	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/41/SRR1818541	0	0	0	none	6412583	0
+SRP055513	SRR1818542	436759	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/42/SRR1818542	0	0	0	none	5318789	0
+SRP055513	SRR1818543	436766	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/43/SRR1818543	0	0	0	none	16815065	0
+SRP055513	SRR1818544	436774	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/44/SRR1818544	0	0	0	none	2551675	0
+SRP055513	SRR1818545	873560	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/45/SRR1818545	0	0	0	none	5935039	0
+SRP055513	SRR1818546	873576	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/46/SRR1818546	0	0	0	none	2872537	0
+SRP055513	SRR1818547	436799	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/47/SRR1818547	0	0	0	none	4401675	0
+SRP055513	SRR1818548	436807	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/48/SRR1818548	0	0	0	none	3687461	0
+SRP055513	SRR1818549	436815	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/49/SRR1818549	0	0	0	none	3802646	0
+SRP055513	SRR1818550	873736	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/50/SRR1818550	0	0	0	none	1683582	0
+SRP055513	SRR1818551	873753	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/51/SRR1818551	0	0	0	none	6868555	0
+SRP055513	SRR1818552	873768	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/52/SRR1818552	0	0	0	none	6918424	0
+SRP055513	SRR1818553	436894	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/53/SRR1818553	0	0	0	none	599374	0
+SRP055513	SRR1818554	436902	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/54/SRR1818554	0	0	0	none	4980859	0
+SRP055513	SRR1818555	436909	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/55/SRR1818555	0	0	0	none	5138350	0
+SRP055513	SRR1818556	436917	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/56/SRR1818556	0	0	0	none	4772052	0
+SRP055513	SRR1818557	436925	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/57/SRR1818557	0	0	0	none	8928598	0
+SRP055513	SRR1818558	436934	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/58/SRR1818558	0	0	0	none	7206008	0
+SRP055513	SRR1818559	436943	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/59/SRR1818559	0	0	0	none	9254022	0
+SRP055513	SRR1818560	436999	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/60/SRR1818560	0	0	0	none	407944	0
+SRP055513	SRR1818561	437007	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/61/SRR1818561	0	0	0	none	35043883	0
+SRP055513	SRR1818562	874024	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/62/SRR1818562	0	0	0	none	6656416	0
+SRP055513	SRR1818563	874040	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/63/SRR1818563	0	0	0	none	4245633	0
+SRP055513	SRR1818564	437031	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/64/SRR1818564	0	0	0	none	4754823	0
+SRP055513	SRR1818565	437038	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/65/SRR1818565	0	0	0	none	7920575	0
+SRP055513	SRR1818566	437046	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/66/SRR1818566	0	0	0	none	193301	0
+SRP055513	SRR1818567	437054	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/67/SRR1818567	0	0	0	none	7992112	0
+SRP055513	SRR1818568	437062	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/68/SRR1818568	0	0	0	none	7951661	0
+SRP055513	SRR1818569	437070	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/69/SRR1818569	0	0	0	none	3564909	0
+SRP055513	SRR1818570	437127	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/70/SRR1818570	0	0	0	none	446103	0
+SRP055513	SRR1818571	437134	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/71/SRR1818571	0	0	0	none	5852101	0
+SRP055513	SRR1818572	437143	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/72/SRR1818572	0	0	0	none	6959319	0
+SRP055513	SRR1818573	437150	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/73/SRR1818573	0	0	0	none	5302501	0
+SRP055513	SRR1818574	437158	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/74/SRR1818574	0	0	0	none	5802431	0
+SRP055513	SRR1818575	437166	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/75/SRR1818575	0	0	0	none	8332764	0
+SRP055513	SRR1818576	437173	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/76/SRR1818576	0	0	0	none	8941487	0
+SRP055513	SRR1818577	437181	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/77/SRR1818577	0	0	0	none	4826322	0
+SRP055513	SRR1818578	437189	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/78/SRR1818578	0	0	0	none	8624426	0
+SRP055513	SRR1818579	437197	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/79/SRR1818579	0	0	0	none	4098084	0
+SRP055513	SRR1818580	437253	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/80/SRR1818580	0	0	0	none	5063921	0
+SRP055513	SRR1818581	437262	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/81/SRR1818581	0	0	0	none	3880968	0
+SRP055513	SRR1818582	437270	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/82/SRR1818582	0	0	0	none	3944274	0
+SRP055513	SRR1818583	437278	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/83/SRR1818583	0	0	0	none	4550189	0
+SRP055513	SRR1818584	437286	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/84/SRR1818584	0	0	0	none	5888646	0
+SRP055513	SRR1818585	874584	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/85/SRR1818585	0	0	0	none	5155573	0
+SRP055513	SRR1818586	874600	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/86/SRR1818586	0	0	0	none	4500774	0
+SRP055513	SRR1818587	437311	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/87/SRR1818587	0	0	0	none	361267	0
+SRP055513	SRR1818588	437318	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/88/SRR1818588	0	0	0	none	638951	0
+SRP055513	SRR1818589	437327	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/89/SRR1818589	0	0	0	none	2513014	0
+SRP055513	SRR1818590	437382	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/90/SRR1818590	0	0	0	none	5131275	0
+SRP055513	SRR1818591	437390	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/91/SRR1818591	0	0	0	none	5574228	0
+SRP055513	SRR1818592	437399	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/92/SRR1818592	0	0	0	none	5613544	0
+SRP055513	SRR1818593	437407	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/93/SRR1818593	0	0	0	none	6863883	0
+SRP055513	SRR1818594	437415	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/94/SRR1818594	0	0	0	none	2600555	0
+SRP055513	SRR1818595	437423	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/95/SRR1818595	0	0	0	none	5463707	0
+SRP055513	SRR1818596	437431	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/96/SRR1818596	0	0	0	none	536891	0
+SRP055513	SRR1818597	437439	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/97/SRR1818597	0	0	0	none	224351	0
+SRP055513	SRR1818598	874888	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/98/SRR1818598	0	0	0	none	3853773	0
+SRP055513	SRR1818599	874904	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/99/SRR1818599	0	0	0	none	5142560	0
+SRP055513	SRR1818600	876553	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP055513/00/SRR1818600	0	0	0	none	4545054	0
+SRP061466	SRR2125463	1066554	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/63/SRR2125463	0	0	0	none	3853879	0
+SRP061466	SRR2125464	1066570	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/64/SRR2125464	0	0	0	none	4764993	0
+SRP061466	SRR2125465	1066586	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/65/SRR2125465	0	0	0	none	6887222	0
+SRP061466	SRR2125466	1066602	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/66/SRR2125466	0	0	0	none	4720293	0
+SRP061466	SRR2125467	1066618	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/67/SRR2125467	0	0	0	none	2983489	0
+SRP061466	SRR2125468	1066634	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/68/SRR2125468	0	0	0	none	6242268	0
+SRP061466	SRR2125469	1066651	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/69/SRR2125469	0	0	0	none	8961084	0
+SRP061466	SRR2125470	1066764	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/70/SRR2125470	0	0	0	none	5083161	0
+SRP061466	SRR2125471	1066778	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/71/SRR2125471	0	0	0	none	5572372	0
+SRP061466	SRR2125472	1066795	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/72/SRR2125472	0	0	0	none	2658272	0
+SRP061466	SRR2125473	1066810	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/73/SRR2125473	0	0	0	none	4684495	0
+SRP061466	SRR2125474	1066826	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/74/SRR2125474	0	0	0	none	6763454	0
+SRP061466	SRR2125475	1066842	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/75/SRR2125475	0	0	0	none	3220677	0
+SRP061466	SRR2125476	1066858	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/76/SRR2125476	0	0	0	none	2689419	0
+SRP061466	SRR2125477	1066874	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/77/SRR2125477	0	0	0	none	4471689	0
+SRP061466	SRR2125478	1066890	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/66/SRP061466/78/SRR2125478	0	0	0	none	8385376	0
+SRP061801	SRR2134495	369837	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/01/SRP061801/95/SRR2134495	0	0	0	none	296	0
+SRP061801	SRR2134500	741384	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/01/SRP061801/00/SRR2134500	0	0	0	none	5385	0
+SRP061801	SRR2134504	370727	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/01/SRP061801/04/SRR2134504	0	0	0	none	6097	0
+SRP061801	SRR2134559	742808	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/01/SRP061801/59/SRR2134559	0	0	0	none	1498	0
+SRP061801	SRR2134561	742936	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/01/SRP061801/61/SRR2134561	0	0	0	none	1211	0
+SRP064863	SRR2671991	891161	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/91/SRR2671991	0	0	0	none	0	0
+SRP064863	SRR2672046	853097	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/46/SRR2672046	0	0	0	none	0	0
+SRP064863	SRR2672113	856377	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/13/SRR2672113	0	0	0	none	0	0
+SRP064863	SRR2672130	428422	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/30/SRR2672130	0	0	0	none	0	0
+SRP064863	SRR2672209	860314	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/09/SRR2672209	0	0	0	none	0	0
+SRP064863	SRR2672228	860811	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/28/SRR2672228	0	0	0	none	0	0
+SRP064863	SRR2672229	860827	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/29/SRR2672229	0	0	0	none	0	0
+SRP064863	SRR2672230	860940	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/30/SRR2672230	0	0	0	none	0	0
+SRP064863	SRR2672231	860957	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/31/SRR2672231	0	0	0	none	0	0
+SRP064863	SRR2672232	860974	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/32/SRR2672232	0	0	0	none	0	0
+SRP064863	SRR2672233	860990	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/33/SRR2672233	0	0	0	none	0	0
+SRP064863	SRR2672234	861005	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/63/SRP064863/34/SRR2672234	0	0	0	none	0	0
+SRP064967	SRR2723898	574662	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/67/SRP064967/98/SRR2723898	0	0	0	none	18	0
+SRP065758	SRR2895168	1185422	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/68/SRR2895168	0	0	0	none	191	0
+SRP065758	SRR2895177	2371312	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/77/SRR2895177	0	0	0	none	670	0
+SRP065758	SRR2895183	2371698	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/83/SRR2895183	0	0	0	none	737	0
+SRP065758	SRR2895186	2371794	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/86/SRR2895186	0	0	0	none	396	0
+SRP065758	SRR2895189	1185951	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/89/SRR2895189	0	0	0	none	413	0
+SRP065758	SRR2895190	1186062	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/90/SRR2895190	0	0	0	none	1538	0
+SRP065758	SRR2895199	2372401	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/99/SRR2895199	0	0	0	none	198	0
+SRP065758	SRR2895210	1188111	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/10/SRR2895210	0	0	0	none	579	0
+SRP065758	SRR2895211	1188126	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/11/SRR2895211	0	0	0	none	2036	0
+SRP065758	SRR2895212	1188143	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/12/SRR2895212	0	0	0	none	820	0
+SRP065758	SRR2895226	2376912	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP065758/26/SRR2895226	0	0	0	none	503	0
+SRP066781	SRR2963188	363591	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/88/SRR2963188	0	0	0	none	2	0
+SRP066781	SRR2963221	364813	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/21/SRR2963221	0	0	0	none	7	0
+SRP066781	SRR2963224	364838	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/24/SRR2963224	0	0	0	none	8	0
+SRP066781	SRR2963296	365751	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/96/SRR2963296	0	0	0	none	5	0
+SRP066781	SRR2963370	367492	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/70/SRR2963370	0	0	0	none	10	0
+SRP066781	SRR2963404	368677	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/04/SRR2963404	0	0	0	none	6	0
+SRP066781	SRR2964077	722808	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/77/SRR2964077	0	0	0	none	35	0
+SRP066781	SRR2964101	725018	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/01/SRR2964101	0	0	0	none	7	0
+SRP066781	SRR2964379	367567	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/81/SRP066781/79/SRR2964379	0	0	0	none	312	0
+SRP067934	SRR3067478	467909	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP067934/78/SRR3067478	0	0	0	none	1218391	0
+SRP067934	SRR3067481	467982	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP067934/81/SRR3067481	0	0	0	none	795552	0
+SRP073813	SRR3438686	439351	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP073813/86/SRR3438686	0	0	0	none	372	0
+SRP073813	SRR3438689	439375	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP073813/89/SRR3438689	0	0	0	none	927	0
+SRP073813	SRR3438708	440389	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP073813/08/SRR3438708	0	0	0	none	55	0
+SRP073813	SRR3438888	886920	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/13/SRP073813/88/SRR3438888	0	0	0	none	0	0
+SRP076049	SRR3622432	1262377	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/49/SRP076049/32/SRR3622432	0	0	0	none	4	0
+SRP079684	SRR3950205	925787	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/05/SRR3950205	0	0	0	none	270	0
+SRP079684	SRR3950207	925818	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/07/SRR3950207	0	0	0	none	242	1
+SRP079684	SRR3950209	925852	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/09/SRR3950209	0	0	0	none	183	0
+SRP079684	SRR3950211	925981	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/11/SRR3950211	0	0	0	none	335	0
+SRP079684	SRR3950213	926013	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/13/SRR3950213	0	0	0	none	178	1
+SRP079684	SRR3950215	926045	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/15/SRR3950215	0	0	0	none	138	0
+SRP079684	SRR3950217	926077	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP079684/17/SRR3950217	0	0	0	none	938	1
+SRP080869	SRR4947558	633543	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/69/SRP080869/58/SRR4947558	0	0	0	none	207	1
+SRP093314	SRR5013258	927118	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/14/SRP093314/58/SRR5013258	0	0	0	none	50	1
+SRP093667	SRR5027927	1151609	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/67/SRP093667/27/SRR5027927	0	0	0	none	0	0
+SRP100634	SRR5281717	946556	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/17/SRR5281717	0	0	0	none	0	0
+SRP100634	SRR5281719	946588	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/19/SRR5281719	0	0	0	none	0	0
+SRP100634	SRR5281721	946716	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/21/SRR5281721	0	0	0	none	0	0
+SRP100634	SRR5281723	946749	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/23/SRR5281723	0	0	0	none	0	0
+SRP100634	SRR5281725	946780	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/25/SRR5281725	0	0	0	none	0	0
+SRP100634	SRR5281727	946813	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/27/SRR5281727	0	0	0	none	0	0
+SRP100634	SRR5281729	946844	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/29/SRR5281729	0	0	0	none	0	0
+SRP100634	SRR5281731	946975	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/31/SRR5281731	0	0	0	none	0	0
+SRP100634	SRR5281733	947006	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/33/SRR5281733	0	0	0	none	0	0
+SRP100634	SRR5281735	947037	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/35/SRR5281735	0	0	0	none	0	0
+SRP100634	SRR5281737	947069	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/37/SRR5281737	0	0	0	none	0	0
+SRP100634	SRR5281739	947100	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/39/SRR5281739	0	0	0	none	0	0
+SRP100634	SRR5281741	947228	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/41/SRR5281741	0	0	0	none	0	0
+SRP100634	SRR5281743	947259	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/43/SRR5281743	0	0	0	none	0	0
+SRP100634	SRR5281745	947292	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/45/SRR5281745	0	0	0	none	0	0
+SRP100634	SRR5281747	947322	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/47/SRR5281747	0	0	0	none	0	0
+SRP100634	SRR5281749	947354	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/49/SRR5281749	0	0	0	none	0	0
+SRP100634	SRR5281751	947482	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/51/SRR5281751	0	0	0	none	0	0
+SRP100634	SRR5281753	947514	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/53/SRR5281753	0	0	0	none	0	0
+SRP100634	SRR5281755	947546	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/55/SRR5281755	0	0	0	none	0	0
+SRP100634	SRR5281757	947579	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP100634/57/SRR5281757	0	0	0	none	0	0
+SRP102433	SRR5375426	868971	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/33/SRP102433/26/SRR5375426	0	0	0	none	1265	0
+SRP102433	SRR5375890	887052	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/33/SRP102433/90/SRR5375890	0	0	0	none	120	0
+SRP102433	SRR5375900	888842	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/33/SRP102433/00/SRR5375900	0	0	0	none	5366	4
+SRP114956	SRR5906152	2107989	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/56/SRP114956/52/SRR5906152	0	0	0	none	0	0
+SRP118077	SRR6050286	2248920	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/77/SRP118077/86/SRR6050286	0	0	0	none	200	0
+SRP119486	SRR6133854	1082702	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/86/SRP119486/54/SRR6133854	0	0	0	none	9514	0
+SRP128731	SRR6459204	729166	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/31/SRP128731/04/SRR6459204	0	0	0	none	0	0
+SRP133437	SRR6781094	2232980	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/37/SRP133437/94/SRR6781094	0	0	0	none	182	0
+SRP133437	SRR6781098	2233110	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/37/SRP133437/98/SRR6781098	0	0	0	none	152	0
+SRP144016	SRR7082986	2175196	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/16/SRP144016/86/SRR7082986	0	0	0	none	1	0
+SRP144016	SRR7082987	2175227	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/16/SRP144016/87/SRR7082987	0	0	0	none	1	0
+SRP144016	SRR7082988	2175258	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/16/SRP144016/88/SRR7082988	0	0	0	none	1	0
+SRP144016	SRR7082989	2175290	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/16/SRP144016/89/SRR7082989	0	0	0	none	0	0
+SRP144016	SRR7082990	2175514	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/16/SRP144016/90/SRR7082990	0	0	0	none	0	0
+SRP144485	SRR7107294	1987220	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/94/SRR7107294	0	0	0	none	530	0
+SRP144485	SRR7107295	1987255	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/95/SRR7107295	0	0	0	none	473	0
+SRP144485	SRR7107296	1987287	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/96/SRR7107296	0	0	0	none	363	0
+SRP144485	SRR7107297	1987319	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/97/SRR7107297	0	0	0	none	502	0
+SRP144485	SRR7107299	1987381	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/99/SRR7107299	0	0	0	none	380	0
+SRP144485	SRR7107300	1990679	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/00/SRR7107300	0	0	0	none	319	0
+SRP144485	SRR7107301	1990709	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/01/SRR7107301	0	0	0	none	495	0
+SRP144485	SRR7107302	1990740	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/02/SRR7107302	0	0	0	none	640	0
+SRP144485	SRR7107303	1990771	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/03/SRR7107303	0	0	0	none	560	0
+SRP144485	SRR7107304	1990803	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/04/SRR7107304	0	0	0	none	412	0
+SRP144485	SRR7107305	1990832	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/05/SRR7107305	0	0	0	none	499	0
+SRP144485	SRR7107307	1990898	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/07/SRR7107307	0	0	0	none	527	0
+SRP144485	SRR7107308	1990930	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/08/SRR7107308	0	0	0	none	509	0
+SRP144485	SRR7107320	1991697	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/20/SRR7107320	0	0	0	none	487	0
+SRP144485	SRR7107327	1991920	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/27/SRR7107327	0	0	0	none	350	0
+SRP144485	SRR7107335	1992372	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/35/SRR7107335	0	0	0	none	295	0
+SRP144485	SRR7107336	1992405	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/36/SRR7107336	0	0	0	none	298	0
+SRP144485	SRR7107338	1992468	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/38/SRR7107338	0	0	0	none	312	0
+SRP144485	SRR7107343	1992821	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/43/SRR7107343	0	0	0	none	309	0
+SRP144485	SRR7107348	1992976	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/48/SRR7107348	0	0	0	none	3258	0
+SRP144485	SRR7107349	996511	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/49/SRR7107349	0	0	0	none	5652	0
+SRP144485	SRR7107350	996621	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/50/SRR7107350	0	0	0	none	4998	0
+SRP144485	SRR7107351	996637	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/51/SRR7107351	0	0	0	none	5193	0
+SRP144485	SRR7107354	996686	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/54/SRR7107354	0	0	0	none	4267	0
+SRP144485	SRR7107355	996701	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/55/SRR7107355	0	0	0	none	5247	0
+SRP144485	SRR7107357	996732	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/57/SRR7107357	0	0	0	none	6224	0
+SRP144485	SRR7107358	996748	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/58/SRR7107358	0	0	0	none	5262	0
+SRP144485	SRR7107371	997151	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/71/SRR7107371	0	0	0	none	733	0
+SRP144485	SRR7107378	997261	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/78/SRR7107378	0	0	0	none	526	0
+SRP144485	SRR7107387	997502	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/85/SRP144485/87/SRR7107387	0	0	0	none	4349	0
+SRP145129	SRR7263308	2515221	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/29/SRP145129/08/SRR7263308	0	0	0	none	94	0
+SRP149084	SRR7225607	1884404	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/84/SRP149084/07/SRR7225607	0	0	0	none	35	0
+SRP149541	SRR7246865	1510577	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/41/SRP149541/65/SRR7246865	0	0	0	none	2813	0
+SRP149541	SRR7247238	1459993	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/41/SRP149541/38/SRR7247238	0	0	0	none	15	0
+SRP149711	SRR7256017	1442556	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/17/SRR7256017	0	0	0	none	15	0
+SRP149711	SRR7256330	1467930	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/30/SRR7256330	0	0	0	none	212	0
+SRP149711	SRR7256344	1468568	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/44/SRR7256344	0	0	0	none	221	0
+SRP149711	SRR7256356	1469141	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/56/SRR7256356	0	0	0	none	20	0
+SRP149711	SRR7256364	1469590	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/64/SRR7256364	0	0	0	none	313	0
+SRP149711	SRR7256371	1470004	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/71/SRR7256371	0	0	0	none	20	0
+SRP149711	SRR7256375	1470136	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/75/SRR7256375	0	0	0	none	25	0
+SRP149711	SRR7256380	1470487	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/11/SRP149711/80/SRR7256380	0	0	0	none	34	0
+SRP150087	SRR7281473	2264694	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP150087/73/SRR7281473	0	0	0	none	0	0
+SRP150087	SRR7281474	2264725	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP150087/74/SRR7281474	0	0	0	none	1	0
+SRP150087	SRR7281475	2264756	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP150087/75/SRR7281475	0	0	0	none	0	0
+SRP150087	SRR7281476	2264787	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP150087/76/SRR7281476	0	0	0	none	1	0
+SRP153798	SRR7524632	4820131	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/98/SRP153798/32/SRR7524632	0	0	0	none	0	0
+SRP153798	SRR7524634	4820259	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/98/SRP153798/34/SRR7524634	0	0	0	none	0	0
+SRP154997	SRR7586731	2287164	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/97/SRP154997/31/SRR7586731	0	0	0	none	11	0
+SRP154997	SRR7586733	4574432	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/97/SRP154997/33/SRR7586733	0	0	0	none	22	0
+SRP154997	SRR7586737	2287359	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/97/SRP154997/37/SRR7586737	0	0	0	none	24	0
+SRP154997	SRR7586740	2287644	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/97/SRP154997/40/SRR7586740	0	0	0	none	46	0
+SRP154997	SRR7586742	2287707	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/97/SRP154997/42/SRR7586742	0	0	0	none	106	0
+SRP154997	SRR7586749	2287925	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/97/SRP154997/49/SRR7586749	0	0	0	none	54	0
+SRP155564	SRR7613676	1887959	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/76/SRR7613676	0	0	0	none	5	0
+SRP155564	SRR7613677	1887990	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/77/SRR7613677	0	0	0	none	1	0
+SRP155564	SRR7613678	1888022	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/78/SRR7613678	0	0	0	none	3	0
+SRP155564	SRR7613679	1888054	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/79/SRR7613679	0	0	0	none	0	0
+SRP155564	SRR7613680	1888279	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/80/SRR7613680	0	0	0	none	31	0
+SRP155564	SRR7613681	1888310	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/81/SRR7613681	0	0	0	none	3	0
+SRP155564	SRR7613682	1888343	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/82/SRR7613682	0	0	0	none	2	0
+SRP155564	SRR7613683	1888374	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/64/SRP155564/83/SRR7613683	0	0	0	none	0	0
+SRP157044	SRR7666414	1868439	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/14/SRR7666414	0	0	0	none	9140	1
+SRP157044	SRR7667566	1879258	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/66/SRR7667566	0	0	0	none	396	0
+SRP157044	SRR7667568	1879323	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/68/SRR7667568	0	0	0	none	7	0
+SRP157044	SRR7667574	1879710	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/74/SRR7667574	0	0	0	none	4	0
+SRP157044	SRR7667575	1879742	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/75/SRR7667575	0	0	0	none	20	0
+SRP157044	SRR7667577	1879806	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/77/SRR7667577	0	0	0	none	16	0
+SRP157044	SRR7667608	1884443	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/08/SRR7667608	0	0	0	none	7	0
+SRP157044	SRR7667610	1884697	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/10/SRR7667610	0	0	0	none	10	0
+SRP157044	SRR7667611	1884731	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/11/SRR7667611	0	0	0	none	8	0
+SRP157044	SRR7667612	1884762	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/12/SRR7667612	0	0	0	none	4	0
+SRP157044	SRR7667613	1884795	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/13/SRR7667613	0	0	0	none	13	0
+SRP157044	SRR7667616	1884890	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/16/SRR7667616	0	0	0	none	11	0
+SRP157044	SRR7667617	1884921	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/17/SRR7667617	0	0	0	none	5	0
+SRP157044	SRR7667618	1884951	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/18/SRR7667618	0	0	0	none	9	0
+SRP157044	SRR7667619	1884985	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/19/SRR7667619	0	0	0	none	11	0
+SRP157044	SRR7667620	1885208	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/20/SRR7667620	0	0	0	none	14	0
+SRP157044	SRR7667621	1885241	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/21/SRR7667621	0	0	0	none	29	0
+SRP157044	SRR7667622	1885271	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/22/SRR7667622	0	0	0	none	15	0
+SRP157044	SRR7667624	1885336	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/24/SRR7667624	0	0	0	none	10	0
+SRP157044	SRR7667625	1885369	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/25/SRR7667625	0	0	0	none	17	0
+SRP157044	SRR7667627	1885435	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/27/SRR7667627	0	0	0	none	7	0
+SRP157044	SRR7667628	1885469	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/28/SRR7667628	0	0	0	none	5	0
+SRP157044	SRR7667629	1885500	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/29/SRR7667629	0	0	0	none	8	0
+SRP157044	SRR7667630	1885723	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/30/SRR7667630	0	0	0	none	5	0
+SRP157044	SRR7667668	1887514	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/68/SRR7667668	0	0	0	none	697	0
+SRP157044	SRR7667712	1892953	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/12/SRR7667712	0	0	0	none	27	0
+SRP157044	SRR7667737	1894137	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/37/SRR7667737	0	0	0	none	20	0
+SRP157044	SRR7667739	1894198	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/39/SRR7667739	0	0	0	none	38	0
+SRP157044	SRR7667762	1895509	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/62/SRR7667762	0	0	0	none	21	0
+SRP157044	SRR7667773	948031	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/73/SRR7667773	0	0	0	none	3	0
+SRP157044	SRR7667774	1896082	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/74/SRR7667774	0	0	0	none	5	0
+SRP157044	SRR7667777	1896177	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/77/SRR7667777	0	0	0	none	5	0
+SRP157044	SRR7667779	948127	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/79/SRR7667779	0	0	0	none	11	0
+SRP157044	SRR7667781	948255	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/81/SRR7667781	0	0	0	none	6	0
+SRP157044	SRR7667782	1896528	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/82/SRR7667782	0	0	0	none	1	0
+SRP157044	SRR7667786	948334	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/86/SRR7667786	0	0	0	none	5	0
+SRP157044	SRR7667787	948348	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/87/SRR7667787	0	0	0	none	5	0
+SRP157044	SRR7667791	948510	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/91/SRR7667791	0	0	0	none	14	0
+SRP157044	SRR7667792	948527	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/92/SRR7667792	0	0	0	none	6	0
+SRP157044	SRR7667793	1897072	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/93/SRR7667793	0	0	0	none	8	0
+SRP157044	SRR7667794	948559	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/94/SRR7667794	0	0	0	none	9	0
+SRP157044	SRR7667795	1897136	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/95/SRR7667795	0	0	0	none	10	0
+SRP157044	SRR7667796	1897168	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/96/SRR7667796	0	0	0	none	3	0
+SRP157044	SRR7667797	1897200	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/97/SRR7667797	0	0	0	none	9	0
+SRP157044	SRR7667798	1897233	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/98/SRR7667798	0	0	0	none	4	0
+SRP157044	SRR7667799	948639	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/99/SRR7667799	0	0	0	none	4	0
+SRP157044	SRR7667800	950287	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/00/SRR7667800	0	0	0	none	75	0
+SRP157044	SRR7667801	1900593	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/01/SRR7667801	0	0	0	none	5	0
+SRP157044	SRR7667803	1900657	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/03/SRR7667803	0	0	0	none	10	0
+SRP157044	SRR7667804	1900692	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/04/SRR7667804	0	0	0	none	20	0
+SRP157044	SRR7667806	1900756	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/06/SRR7667806	0	0	0	none	3	0
+SRP157044	SRR7667808	1900818	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/08/SRR7667808	0	0	0	none	8	0
+SRP157044	SRR7667809	1900849	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/09/SRR7667809	0	0	0	none	9	0
+SRP157044	SRR7667811	1901106	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/11/SRR7667811	0	0	0	none	3	0
+SRP157044	SRR7667813	1901168	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/13/SRR7667813	0	0	0	none	5	0
+SRP157044	SRR7667816	1901265	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/16/SRR7667816	0	0	0	none	13	0
+SRP157044	SRR7667818	1901328	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/18/SRR7667818	0	0	0	none	6	0
+SRP157044	SRR7667820	1901584	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/20/SRR7667820	0	0	0	none	3	0
+SRP157044	SRR7667821	1901618	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/21/SRR7667821	0	0	0	none	7	0
+SRP157044	SRR7667822	1901649	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/22/SRR7667822	0	0	0	none	3	0
+SRP157044	SRR7667823	1901682	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/23/SRR7667823	0	0	0	none	5	0
+SRP157044	SRR7667824	1901714	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/24/SRR7667824	0	0	0	none	93	0
+SRP157044	SRR7667825	1901745	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/25/SRR7667825	0	0	0	none	8	0
+SRP157044	SRR7667826	1901778	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/26/SRR7667826	0	0	0	none	27	0
+SRP157044	SRR7667827	1901812	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/27/SRR7667827	0	0	0	none	11	0
+SRP157044	SRR7667828	1901841	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/28/SRR7667828	0	0	0	none	16	0
+SRP157044	SRR7667829	1901873	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/29/SRR7667829	0	0	0	none	6	0
+SRP157044	SRR7667834	1902229	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/34/SRR7667834	0	0	0	none	9	0
+SRP157044	SRR7667835	1902262	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/35/SRR7667835	0	0	0	none	11	0
+SRP157044	SRR7667840	1902608	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/40/SRR7667840	0	0	0	none	20	0
+SRP157044	SRR7667844	1902736	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/44/SRR7667844	0	0	0	none	16	0
+SRP157044	SRR7667845	951391	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/45/SRR7667845	0	0	0	none	13	0
+SRP157044	SRR7667847	1902832	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/47/SRR7667847	0	0	0	none	19	0
+SRP157044	SRR7667849	951453	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/49/SRR7667849	0	0	0	none	13	0
+SRP157044	SRR7667851	951578	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/51/SRR7667851	0	0	0	none	13	0
+SRP157044	SRR7667852	951596	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/52/SRR7667852	0	0	0	none	10	0
+SRP157044	SRR7667853	951611	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/53/SRR7667853	0	0	0	none	11	0
+SRP157044	SRR7667854	951628	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/54/SRR7667854	0	0	0	none	7	0
+SRP157044	SRR7667855	1903280	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/55/SRR7667855	0	0	0	none	7	0
+SRP157044	SRR7667857	1903347	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/57/SRR7667857	0	0	0	none	8	0
+SRP157044	SRR7667858	1903379	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/58/SRR7667858	0	0	0	none	5	0
+SRP157044	SRR7667859	1903411	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/59/SRR7667859	0	0	0	none	5	0
+SRP157044	SRR7667861	1903667	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/61/SRR7667861	0	0	0	none	4	0
+SRP157044	SRR7667866	1903828	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/66/SRR7667866	0	0	0	none	7	0
+SRP157044	SRR7667867	1903859	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/44/SRP157044/67/SRR7667867	0	0	0	none	6	0
+SRP166112	SRR8076748	1632542	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/48/SRR8076748	0	0	0	none	6	0
+SRP166112	SRR8076805	3277152	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/05/SRR8076805	0	0	0	none	16	0
+SRP166112	SRR8076813	3278049	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/13/SRR8076813	0	0	0	none	13	0
+SRP166112	SRR8076825	1639611	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/25/SRR8076825	0	0	0	none	18	0
+SRP166112	SRR8076963	1649787	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/63/SRR8076963	0	0	0	none	21	0
+SRP166112	SRR8077036	3149223	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/36/SRR8077036	0	0	0	none	10	0
+SRP166112	SRR8077093	1577590	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/93/SRR8077093	0	0	0	none	14	0
+SRP166112	SRR8077113	1581687	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/13/SRR8077113	0	0	0	none	18	0
+SRP166112	SRR8077324	3197218	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/24/SRR8077324	0	0	0	none	11	0
+SRP166112	SRR8077381	1601598	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/81/SRR8077381	0	0	0	none	11	0
+SRP166112	SRR8077389	1601853	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/12/SRP166112/89/SRR8077389	0	0	0	none	12	0
+SRP166447	SRR8140715	2286268	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/15/SRR8140715	0	0	0	none	54	0
+SRP166447	SRR8140718	2286364	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/18/SRR8140718	0	0	0	none	261	0
+SRP166447	SRR8140719	2286399	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/19/SRR8140719	0	0	0	none	454	0
+SRP166447	SRR8140743	2287741	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/43/SRR8140743	0	0	0	none	407	0
+SRP166447	SRR8140752	2288216	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/52/SRR8140752	0	0	0	none	523	0
+SRP166447	SRR8140769	2288956	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/69/SRR8140769	0	0	0	none	743	0
+SRP166447	SRR8140854	2296469	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/47/SRP166447/54/SRR8140854	0	0	0	none	259	0
+SRP168237	SRR8176161	2239549	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/37/SRP168237/61/SRR8176161	0	0	0	none	0	0
+SRP168237	SRR8176162	2239581	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/37/SRP168237/62/SRR8176162	0	0	0	none	0	0
+SRP168237	SRR8176163	2239612	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/37/SRP168237/63/SRR8176163	0	0	0	none	0	0
+SRP168237	SRR8176164	2239643	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/37/SRP168237/64/SRR8176164	0	0	0	none	0	0
+SRP168558	SRR8185818	4851243	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP168558/18/SRR8185818	0	0	0	none	476	0
+SRP168558	SRR8185843	4854001	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP168558/43/SRR8185843	0	0	0	none	268	0
+SRP168558	SRR8185846	4854196	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP168558/46/SRR8185846	0	0	0	none	234	0
+SRP168558	SRR8185856	4855216	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP168558/56/SRR8185856	0	0	0	none	1483	0
+SRP168821	SRR8193306	1466584	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/21/SRP168821/06/SRR8193306	0	0	0	none	1087	0
+SRP168821	SRR8193324	1467550	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/21/SRP168821/24/SRR8193324	0	0	0	none	78	0
+SRP170234	SRR10097567	234910	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/67/SRR10097567	0	0	0	none	0	0
+SRP170234	SRR8238752	1895006	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/52/SRR8238752	0	0	0	none	0	0
+SRP170234	SRR8238754	1895069	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/54/SRR8238754	0	0	0	none	0	0
+SRP170234	SRR8238756	1895133	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/56/SRR8238756	0	0	0	none	0	0
+SRP170234	SRR8238758	1895196	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/58/SRR8238758	0	0	0	none	0	0
+SRP170234	SRR8238760	1895451	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/60/SRR8238760	0	0	0	none	0	0
+SRP170234	SRR8238762	1895517	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/62/SRR8238762	0	0	0	none	0	0
+SRP170234	SRR8238764	1895581	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/64/SRR8238764	0	0	0	none	0	0
+SRP170234	SRR8238766	1895645	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/66/SRR8238766	0	0	0	none	0	0
+SRP170234	SRR8238768	1895711	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/34/SRP170234/68/SRR8238768	0	0	0	none	0	0
+SRP172096	SRR8274652	2148951	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/52/SRR8274652	0	0	0	none	9	0
+SRP172096	SRR8274653	2148983	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/53/SRR8274653	0	0	0	none	12	0
+SRP172096	SRR8274654	2149015	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/54/SRR8274654	0	0	0	none	6	0
+SRP172096	SRR8274656	2149082	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/56/SRR8274656	0	0	0	none	15	0
+SRP172096	SRR8274658	2149143	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/58/SRR8274658	0	0	0	none	15	0
+SRP172096	SRR8274659	2149176	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/59/SRR8274659	0	0	0	none	14	0
+SRP172096	SRR8274660	2149399	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/60/SRR8274660	0	0	0	none	9	0
+SRP172096	SRR8274661	2149430	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/61/SRR8274661	0	0	0	none	17	0
+SRP172096	SRR8274662	2149463	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/62/SRR8274662	0	0	0	none	11	0
+SRP172096	SRR8274663	2149498	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/63/SRR8274663	0	0	0	none	9	0
+SRP172096	SRR8274664	2149530	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/96/SRP172096/64/SRR8274664	0	0	0	none	6	0
+SRP173955	SRR8354915	2040509	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/55/SRP173955/15/SRR8354915	0	0	0	none	75	0
+SRP173955	SRR8354917	2040572	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/55/SRP173955/17/SRR8354917	0	0	0	none	60	0
+SRP173955	SRR8354918	2040604	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/55/SRP173955/18/SRR8354918	0	0	0	none	74	0
+SRP174003	SRR8357623	1754235	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/23/SRR8357623,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/23/SRR8357623	0	0	0	none	4	0
+SRP174003	SRR8357624	1754268	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/24/SRR8357624,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/24/SRR8357624	0	0	0	none	2	0
+SRP174003	SRR8357630	1754654	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/30/SRR8357630,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/30/SRR8357630	0	0	0	none	3	0
+SRP174003	SRR8357633	3509475	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/33/SRR8357633,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/33/SRR8357633	0	0	0	none	3	0
+SRP174003	SRR8357635	3509603	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/35/SRR8357635,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/35/SRR8357635	0	0	0	none	5	0
+SRP174003	SRR8357639	3509856	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/39/SRR8357639,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/39/SRR8357639	0	0	0	none	5	0
+SRP174003	SRR8357649	1755448	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/03/SRP174003/49/SRR8357649,/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/03/SRP174003/49/SRR8357649	0	0	0	none	3	0
+SRP187053	SRR8645084	1708185	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/53/SRP187053/84/SRR8645084	0	0	0	none	9	0
+SRP187053	SRR8645085	1708219	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/53/SRP187053/85/SRR8645085	0	0	0	none	3	0
+SRP187053	SRR8645087	1708282	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_3/53/SRP187053/87/SRR8645087	0	0	0	none	10	0
+SRP187599	SRR8671321	2516029	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/SRP187599/21/SRR8671321	0	0	0	none	20	0
+SRP187599	SRR8671322	2516061	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/SRP187599/22/SRR8671322	0	0	0	none	17	0
+SRP187599	SRR8671324	2516125	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/SRP187599/24/SRR8671324	0	0	0	none	13	0
+SRP187599	SRR8671384	2519189	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/SRP187599/84/SRR8671384	0	0	0	none	49	0
+SRP187599	SRR8671389	2519354	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/SRP187599/89/SRR8671389	0	0	0	none	54	0
+SRP187599	SRR8671404	2523284	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/99/SRP187599/04/SRR8671404	0	0	0	none	18	0
+SRP188526	SRR8733216	2114269	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP188526/16/SRR8733216	0	0	0	none	12	0
+SRP188526	SRR8733253	2116218	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP188526/53/SRR8733253	0	0	0	none	207	0
+SRP188526	SRR8733261	2116670	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP188526/61/SRR8733261	0	0	0	none	9	0
+SRP188526	SRR8733272	2117212	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP188526/72/SRR8733272	0	0	0	none	82	0
+SRP188526	SRR8733296	2118363	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP188526/96/SRR8733296	0	0	0	none	995	0
+SRP188526	SRR8733349	2124087	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_6/26/SRP188526/49/SRR8733349	0	0	0	none	49	0
+SRP189162	SRR8769799	1635135	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/99/SRR8769799	0	0	0	none	0	0
+SRP189162	SRR8769801	3276900	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/01/SRR8769801	0	0	0	none	0	0
+SRP189162	SRR8769803	3277028	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/03/SRR8769803	0	0	0	none	0	0
+SRP189162	SRR8769805	3277155	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/05/SRR8769805	0	0	0	none	0	0
+SRP189162	SRR8769807	3277286	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/07/SRR8769807	0	0	0	none	0	0
+SRP189162	SRR8769809	3277408	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/09/SRR8769809	0	0	0	none	0	0
+SRP189162	SRR8769811	3277922	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/11/SRR8769811	0	0	0	none	0	0
+SRP189162	SRR8769813	3278052	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/13/SRR8769813	0	0	0	none	0	0
+SRP189162	SRR8769815	3278177	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/15/SRR8769815	0	0	0	none	0	0
+SRP189162	SRR8769817	1639166	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/17/SRR8769817	0	0	0	none	0	0
+SRP189162	SRR8769819	3278432	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/19/SRR8769819	0	0	0	none	0	0
+SRP189162	SRR8769821	1639485	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/21/SRR8769821	0	0	0	none	0	0
+SRP189162	SRR8769824	1639580	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/24/SRR8769824	0	0	0	none	0	0
+SRP189162	SRR8769826	1639642	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/26/SRR8769826	0	0	0	none	0	0
+SRP189162	SRR8769828	1639704	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/28/SRR8769828	0	0	0	none	0	0
+SRP189162	SRR8769830	1639962	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/62/SRP189162/30/SRR8769830	0	0	0	none	0	0
+SRP193787	SRR8952541	2271281	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/41/SRR8952541	0	0	0	none	0	0
+SRP193787	SRR8952543	2271348	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/43/SRR8952543	0	0	0	none	0	0
+SRP193787	SRR8952545	2271415	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/45/SRR8952545	0	0	0	none	0	0
+SRP193787	SRR8952547	2271481	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/47/SRR8952547	0	0	0	none	0	0
+SRP193787	SRR8952549	2271542	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/49/SRR8952549	0	0	0	none	0	0
+SRP193787	SRR8952551	2271801	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/51/SRR8952551	0	0	0	none	0	0
+SRP193787	SRR8952553	2271863	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/53/SRR8952553	0	0	0	none	0	0
+SRP193787	SRR8952555	2271928	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/55/SRR8952555	0	0	0	none	0	0
+SRP193787	SRR8952557	2271991	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/57/SRR8952557	0	0	0	none	0	0
+SRP193787	SRR8952559	2272055	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/59/SRR8952559	0	0	0	none	0	0
+SRP193787	SRR8952561	2272312	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/61/SRR8952561	0	0	0	none	0	0
+SRP193787	SRR8952563	2272374	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_7/87/SRP193787/63/SRR8952563	0	0	0	none	0	0
+SRP194241	SRR8990056	2889122	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/41/SRP194241/56/SRR8990056	0	0	0	none	344724	0
+SRP194402	SRR8996869	3283554	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_2/02/SRP194402/69/SRR8996869	0	0	0	none	1996	0
+SRP194624	SRR9004792	1897049	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/92/SRR9004792	0	0	0	none	2	0
+SRP194624	SRR9004793	1897082	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/93/SRR9004793	0	0	0	none	2	0
+SRP194624	SRR9004795	1897147	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/95/SRR9004795	0	0	0	none	2	0
+SRP194624	SRR9004796	1897179	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/96/SRR9004796	0	0	0	none	2	0
+SRP194624	SRR9004797	1897211	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/97/SRR9004797	0	0	0	none	1	0
+SRP194624	SRR9004798	1897244	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/98/SRR9004798	0	0	0	none	1	0
+SRP194624	SRR9004799	1897274	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/99/SRR9004799	0	0	0	none	0	0
+SRP194624	SRR9004800	1900570	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/00/SRR9004800	0	0	0	none	15	0
+SRP194624	SRR9004801	1900604	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/01/SRR9004801	0	0	0	none	3	0
+SRP194624	SRR9004802	1900636	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/02/SRR9004802	0	0	0	none	26	0
+SRP194624	SRR9004803	1900668	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/03/SRR9004803	0	0	0	none	6	0
+SRP194624	SRR9004804	1900703	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/04/SRR9004804	0	0	0	none	15	0
+SRP194624	SRR9004805	1900732	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/05/SRR9004805	0	0	0	none	5	0
+SRP194624	SRR9004806	1900765	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/06/SRR9004806	0	0	0	none	22	0
+SRP194624	SRR9004807	1900796	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/07/SRR9004807	0	0	0	none	8	0
+SRP194624	SRR9004808	1900826	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/08/SRR9004808	0	0	0	none	10	0
+SRP194624	SRR9004809	1900857	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/09/SRR9004809	0	0	0	none	5	0
+SRP194624	SRR9004811	1901114	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/11/SRR9004811	0	0	0	none	41	0
+SRP194624	SRR9004812	1901146	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/12/SRR9004812	0	0	0	none	13	0
+SRP194624	SRR9004813	1901176	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/13/SRR9004813	0	0	0	none	2	0
+SRP194624	SRR9004815	1901241	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/15/SRR9004815	0	0	0	none	11	0
+SRP194624	SRR9004817	1901304	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/17/SRR9004817	0	0	0	none	1	0
+SRP194624	SRR9004819	1901366	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/19/SRR9004819	0	0	0	none	5	0
+SRP194624	SRR9004821	1901626	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/21/SRR9004821	0	0	0	none	0	0
+SRP194624	SRR9004822	1901657	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/22/SRR9004822	0	0	0	none	1	0
+SRP194624	SRR9004823	1901690	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/23/SRR9004823	0	0	0	none	2	0
+SRP194624	SRR9004824	1901722	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/24/SRR9004824	0	0	0	none	1	0
+SRP194624	SRR9004825	1901752	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/25/SRR9004825	0	0	0	none	1	0
+SRP194624	SRR9004826	1901785	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/26/SRR9004826	0	0	0	none	5	0
+SRP194624	SRR9004827	1901819	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/27/SRR9004827	0	0	0	none	3	0
+SRP194624	SRR9004828	1901848	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/28/SRR9004828	0	0	0	none	7	0
+SRP194624	SRR9004829	1901880	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/29/SRR9004829	0	0	0	none	0	0
+SRP194624	SRR9004830	1902106	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/30/SRR9004830	0	0	0	none	3	0
+SRP194624	SRR9004831	1902138	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/31/SRR9004831	0	0	0	none	1	0
+SRP194624	SRR9004833	1902201	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/33/SRR9004833	0	0	0	none	0	0
+SRP194624	SRR9004837	1902329	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/37/SRR9004837	0	0	0	none	1	0
+SRP194624	SRR9004839	1902391	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/39/SRR9004839	0	0	0	none	10	0
+SRP194624	SRR9004840	1902614	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/40/SRR9004840	0	0	0	none	0	0
+SRP194624	SRR9004841	1902645	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/41/SRR9004841	0	0	0	none	1	0
+SRP194624	SRR9004843	1902709	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/43/SRR9004843	0	0	0	none	3	0
+SRP194624	SRR9004844	1902742	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/44/SRR9004844	0	0	0	none	0	0
+SRP194624	SRR9004845	1902774	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/45/SRR9004845	0	0	0	none	0	0
+SRP194624	SRR9004846	1902807	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/46/SRR9004846	0	0	0	none	2	0
+SRP194624	SRR9004847	1902839	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/47/SRR9004847	0	0	0	none	1	0
+SRP194624	SRR9004850	1903123	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/50/SRR9004850	0	0	0	none	17	0
+SRP194624	SRR9004851	1903152	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/51/SRR9004851	0	0	0	none	17	0
+SRP194624	SRR9004857	1903352	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/57/SRR9004857	0	0	0	none	9	0
+SRP194624	SRR9004860	1903644	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/60/SRR9004860	0	0	0	none	12	0
+SRP194624	SRR9004861	1903675	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/61/SRR9004861	0	0	0	none	4	0
+SRP194624	SRR9004863	1903740	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/63/SRR9004863	0	0	0	none	19	0
+SRP194624	SRR9004865	1903803	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/65/SRR9004865	0	0	0	none	4	0
+SRP194624	SRR9004869	1903927	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/69/SRR9004869	0	0	0	none	4	0
+SRP194624	SRR9004871	1904185	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/71/SRR9004871	0	0	0	none	8	0
+SRP194624	SRR9004872	1904215	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/72/SRR9004872	0	0	0	none	2	0
+SRP194624	SRR9004873	1904246	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/73/SRR9004873	0	0	0	none	3	0
+SRP194624	SRR9004875	1904310	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/75/SRR9004875	0	0	0	none	10	0
+SRP194624	SRR9004876	1904343	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/76/SRR9004876	0	0	0	none	0	0
+SRP194624	SRR9004877	1904375	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/77/SRR9004877	0	0	0	none	3	0
+SRP194624	SRR9004878	1904406	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/78/SRR9004878	0	0	0	none	10	0
+SRP194624	SRR9004879	1904438	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/79/SRR9004879	0	0	0	none	1	0
+SRP194624	SRR9004881	1904692	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/81/SRR9004881	0	0	0	none	5	0
+SRP194624	SRR9004883	1904756	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/83/SRR9004883	0	0	0	none	57	0
+SRP194624	SRR9004885	1904822	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/85/SRR9004885	0	0	0	none	3	0
+SRP194624	SRR9004887	1904887	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/87/SRR9004887	0	0	0	none	13	0
+SRP194624	SRR9004889	1904951	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/89/SRR9004889	0	0	0	none	64	0
+SRP194624	SRR9004900	1908760	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/00/SRR9004900	0	0	0	none	50	0
+SRP194624	SRR9004905	1908918	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/05/SRR9004905	0	0	0	none	3	0
+SRP194624	SRR9004907	1908983	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/07/SRR9004907	0	0	0	none	38	0
+SRP194624	SRR9004908	1909013	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/08/SRR9004908	0	0	0	none	3	0
+SRP194624	SRR9004909	1909046	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/09/SRR9004909	0	0	0	none	4	0
+SRP194624	SRR9004911	1909299	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/11/SRR9004911	0	0	0	none	11	0
+SRP194624	SRR9004912	1909334	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/12/SRR9004912	0	0	0	none	53	0
+SRP194624	SRR9004913	1909365	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/13/SRR9004913	0	0	0	none	24	0
+SRP194624	SRR9004915	1909431	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/15/SRR9004915	0	0	0	none	25	0
+SRP194624	SRR9004918	1909527	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/18/SRR9004918	0	0	0	none	27	0
+SRP194624	SRR9004919	1909561	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/19/SRR9004919	0	0	0	none	19	0
+SRP194624	SRR9004920	1909785	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/20/SRR9004920	0	0	0	none	0	0
+SRP194624	SRR9004921	1909818	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/21/SRR9004921	0	0	0	none	0	0
+SRP194624	SRR9004922	1909849	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/22/SRR9004922	0	0	0	none	1	0
+SRP194624	SRR9004923	1909883	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/23/SRR9004923	0	0	0	none	0	0
+SRP194624	SRR9004924	1909913	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/24/SRR9004924	0	0	0	none	0	0
+SRP194624	SRR9004925	1909947	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/25/SRR9004925	0	0	0	none	4	0
+SRP194624	SRR9004926	1909978	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/26/SRR9004926	0	0	0	none	0	0
+SRP194624	SRR9004927	1910011	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/27/SRR9004927	0	0	0	none	0	0
+SRP194624	SRR9004928	1910042	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/28/SRR9004928	0	0	0	none	0	0
+SRP194624	SRR9004929	1910075	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/29/SRR9004929	0	0	0	none	0	0
+SRP194624	SRR9004930	1910297	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/30/SRR9004930	0	0	0	none	0	0
+SRP194624	SRR9004931	1910330	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/31/SRR9004931	0	0	0	none	0	0
+SRP194624	SRR9004932	1910360	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/32/SRR9004932	0	0	0	none	1	0
+SRP194624	SRR9004933	1910391	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/33/SRR9004933	0	0	0	none	1	0
+SRP194624	SRR9004934	1910421	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/34/SRR9004934	0	0	0	none	0	0
+SRP194624	SRR9004935	1910454	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/35/SRR9004935	0	0	0	none	1	0
+SRP194624	SRR9004936	1910485	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/36/SRR9004936	0	0	0	none	6	0
+SRP194624	SRR9004938	1910550	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/38/SRR9004938	0	0	0	none	6	0
+SRP194624	SRR9004940	1910804	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/40/SRR9004940	0	0	0	none	16	0
+SRP194624	SRR9004941	1910837	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/41/SRR9004941	0	0	0	none	35	0
+SRP194624	SRR9004942	1910868	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/42/SRR9004942	0	0	0	none	11	0
+SRP194624	SRR9004943	1910901	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/43/SRR9004943	0	0	0	none	27	0
+SRP194624	SRR9004944	1910935	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/44/SRR9004944	0	0	0	none	0	0
+SRP194624	SRR9004945	1910967	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/45/SRR9004945	0	0	0	none	0	0
+SRP194624	SRR9004946	1910999	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/46/SRR9004946	0	0	0	none	3	0
+SRP194624	SRR9004947	1911029	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/47/SRR9004947	0	0	0	none	3	0
+SRP194624	SRR9004948	1911060	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/48/SRR9004948	0	0	0	none	1	0
+SRP194624	SRR9004949	1911092	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/49/SRR9004949	0	0	0	none	1	0
+SRP194624	SRR9004950	1911320	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/50/SRR9004950	0	0	0	none	1	0
+SRP194624	SRR9004951	1911351	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/51/SRR9004951	0	0	0	none	1	0
+SRP194624	SRR9004952	1911384	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/52/SRR9004952	0	0	0	none	0	0
+SRP194624	SRR9004953	1911416	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/53/SRR9004953	0	0	0	none	0	0
+SRP194624	SRR9004954	1911444	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/54/SRR9004954	0	0	0	none	1	0
+SRP194624	SRR9004955	1911478	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/55/SRR9004955	0	0	0	none	1	0
+SRP194624	SRR9004956	1911510	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/56/SRR9004956	0	0	0	none	0	0
+SRP194624	SRR9004957	1911542	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/57/SRR9004957	0	0	0	none	4	0
+SRP194624	SRR9004958	1911577	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/58/SRR9004958	0	0	0	none	0	0
+SRP194624	SRR9004959	1911609	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/59/SRR9004959	0	0	0	none	1	0
+SRP194624	SRR9004960	1911834	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/60/SRR9004960	0	0	0	none	3	0
+SRP194624	SRR9004961	1911867	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/61/SRR9004961	0	0	0	none	3	0
+SRP194624	SRR9004962	1911898	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/62/SRR9004962	0	0	0	none	2	0
+SRP194624	SRR9004963	1911929	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/63/SRR9004963	0	0	0	none	0	0
+SRP194624	SRR9004964	1911960	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/64/SRR9004964	0	0	0	none	2	0
+SRP194624	SRR9004965	1911991	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/65/SRR9004965	0	0	0	none	5	0
+SRP194624	SRR9004966	1912025	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/66/SRR9004966	0	0	0	none	2	0
+SRP194624	SRR9004967	1912055	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/67/SRR9004967	0	0	0	none	5	0
+SRP194624	SRR9004968	1912089	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/68/SRR9004968	0	0	0	none	7	0
+SRP194624	SRR9004969	1912124	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/69/SRR9004969	0	0	0	none	2	0
+SRP194624	SRR9004970	1912348	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/70/SRR9004970	0	0	0	none	11	0
+SRP194624	SRR9004971	1912380	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/71/SRR9004971	0	0	0	none	1	0
+SRP194624	SRR9004972	1912414	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/72/SRR9004972	0	0	0	none	7	0
+SRP194624	SRR9004973	1912445	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/73/SRR9004973	0	0	0	none	5	0
+SRP194624	SRR9004974	1912476	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/74/SRR9004974	0	0	0	none	6	0
+SRP194624	SRR9004975	1912509	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/75/SRR9004975	0	0	0	none	6	0
+SRP194624	SRR9004977	1912571	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/77/SRR9004977	0	0	0	none	3	0
+SRP194624	SRR9004979	1912638	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/79/SRR9004979	0	0	0	none	12	0
+SRP194624	SRR9004980	1912862	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/80/SRR9004980	0	0	0	none	3	0
+SRP194624	SRR9004981	1912892	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/81/SRR9004981	0	0	0	none	0	0
+SRP194624	SRR9004983	1912955	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/83/SRR9004983	0	0	0	none	8	0
+SRP194624	SRR9004984	1912987	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/84/SRR9004984	0	0	0	none	0	0
+SRP194624	SRR9004985	1913018	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/85/SRR9004985	0	0	0	none	0	0
+SRP194624	SRR9004986	1913051	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/86/SRR9004986	0	0	0	none	1	0
+SRP194624	SRR9004987	1913081	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/87/SRR9004987	0	0	0	none	0	0
+SRP194624	SRR9004988	1913110	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/88/SRR9004988	0	0	0	none	0	0
+SRP194624	SRR9004989	1913141	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/89/SRR9004989	0	0	0	none	0	0
+SRP194624	SRR9004990	1913367	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/90/SRR9004990	0	0	0	none	4	0
+SRP194624	SRR9004991	1913397	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_4/24/SRP194624/91/SRR9004991	0	0	0	none	0	0
+SRP197040	SRR9028842	1378394	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP197040/42/SRR9028842	0	0	0	none	30	0
+SRP199640	SRR9134408	1343767	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/08/SRR9134408	0	0	0	none	0	0
+SRP199640	SRR9134410	1344022	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/10/SRR9134410	0	0	0	none	0	0
+SRP199640	SRR9134412	1344088	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/12/SRR9134412	0	0	0	none	0	0
+SRP199640	SRR9134414	1344155	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/14/SRR9134414	0	0	0	none	0	0
+SRP199640	SRR9134416	1344220	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/16/SRR9134416	0	0	0	none	0	0
+SRP199640	SRR9134418	1344285	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/18/SRR9134418	0	0	0	none	0	0
+SRP199640	SRR9134420	1344540	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/20/SRR9134420	0	0	0	none	0	0
+SRP199640	SRR9134422	1344607	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/22/SRR9134422	0	0	0	none	0	0
+SRP199640	SRR9134424	1344670	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/24/SRR9134424	0	0	0	none	0	0
+SRP199640	SRR9134426	1344733	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/26/SRR9134426	0	0	0	none	0	0
+SRP199640	SRR9134428	1344799	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/28/SRR9134428	0	0	0	none	0	0
+SRP199640	SRR9134430	1345051	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_0/40/SRP199640/30/SRR9134430	0	0	0	none	0	0
+SRP200058	SRR9167466	4790700	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/66/SRR9167466	0	0	0	none	9885637	0
+SRP200058	SRR9167509	4801136	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/09/SRR9167509	0	0	0	none	17	0
+SRP200058	SRR9168257	4756964	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/57/SRR9168257	0	0	0	none	3073	0
+SRP200058	SRR9168431	4787314	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/31/SRR9168431	0	0	0	none	1066	0
+SRP200058	SRR9169416	4785583	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/16/SRR9169416	0	0	0	none	14486802	0
+SRP200058	SRR9169417	4785647	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/17/SRR9169417	0	0	0	none	14785208	0
+SRP200058	SRR9169421	4786286	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/21/SRR9169421	0	0	0	none	38335302	0
+SRP200058	SRR9169444	4788524	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/44/SRR9169444	0	0	0	none	14740424	0
+SRP200058	SRR9169446	4788652	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/46/SRR9169446	0	0	0	none	16900520	0
+SRP200058	SRR9169447	4788718	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/47/SRR9169447	0	0	0	none	46902382	0
+SRP200058	SRR9169701	4833393	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/01/SRR9169701	0	0	0	none	8310	0
+SRP200058	SRR9170182	4743340	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/82/SRR9170182	0	0	0	none	222	0
+SRP200058	SRR9170783	4841703	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/83/SRR9170783	0	0	0	none	25	0
+SRP200058	SRR9171187	4743658	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_8/58/SRP200058/87/SRR9171187	0	0	0	none	15539305	0
+SRP215251	SRR9706241	2920552	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/51/SRP215251/41/SRR9706241	0	0	0	none	60	0
+SRP215251	SRR9706252	2921636	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/51/SRP215251/52/SRR9706252	0	0	0	none	12	0
+SRP215251	SRR9707258	2922027	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/51/SRP215251/58/SRR9707258	0	0	0	none	7	0
+SRP219861	SRR10044429	184486	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP219861/29/SRR10044429	0	0	0	none	2	1
+SRP219861	SRR10044430	184514	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP219861/30/SRR10044430	0	0	0	none	2	1
+SRP219861	SRR10044431	184518	missing from ALL.ID	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_1/61/SRP219861/31/SRR10044431	0	0	0	none	3	1
+SRP223635	SRR10200236	124013	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/36/SRR10200236	0	0	0	none	0	0
+SRP223635	SRR10200237	124015	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/37/SRR10200237	0	0	0	none	0	0
+SRP223635	SRR10200238	124017	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/38/SRR10200238	0	0	0	none	0	0
+SRP223635	SRR10200239	248038	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/39/SRR10200239	0	0	0	none	0	0
+SRP223635	SRR10200240	124033	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/40/SRR10200240	0	0	0	none	0	0
+SRP223635	SRR10200241	124035	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/41/SRR10200241	0	0	0	none	0	0
+SRP223635	SRR10200242	124037	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/42/SRR10200242	0	0	0	none	0	0
+SRP223635	SRR10200243	248078	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/43/SRR10200243	0	0	0	none	0	0
+SRP223635	SRR10200244	248082	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/44/SRR10200244	0	0	0	none	0	0
+SRP223635	SRR10200245	248086	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/45/SRR10200245	0	0	0	none	0	0
+SRP223635	SRR10200246	248090	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/46/SRR10200246	0	0	0	none	0	0
+SRP223635	SRR10200247	248094	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/47/SRR10200247	0	0	0	none	0	0
+SRP223635	SRR10200248	248098	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/48/SRR10200248	0	0	0	none	0	0
+SRP223635	SRR10200249	248102	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/49/SRR10200249	0	0	0	none	0	0
+SRP223635	SRR10200250	248130	project without junction files	ok	/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_5/35/SRP223635/50/SRR10200250	0	0	0	none	0	0
