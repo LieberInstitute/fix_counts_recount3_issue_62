@@ -1,0 +1,155 @@
+project	run	attempt_dir	last_chromosome	n_lines	bamcount_jx_reads	bamcount_jx_reads_after	bamcount_jx_reads_after_chr1_to_chrM	main_chromosome_after
+ERP013675	ERR1375706	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/ERP013675/06/ERR1375706/sra_mouse_v1_51_in564_att0	chrX	57	11	0	0	
+ERP105045	ERR2200723	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/23/ERR2200723/sra_mouse_v1_51_in2558_att0	chrX	1047	232	0	0	
+ERP105045	ERR2200784	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/84/ERR2200784/sra_mouse_v1_51_in2619_att0	chrX	818	115	0	0	
+ERP105045	ERR2200851	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/51/ERR2200851/sra_mouse_v1_51_in2686_att0	chrY	1899	192	0	0	
+ERP105045	ERR2200908	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/08/ERR2200908/sra_mouse_v1_51_in2743_att0	chrY	1630	433	0	0	
+ERP105045	ERR2200962	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/62/ERR2200962/sra_mouse_v1_51_in2797_att0	chrX	1089	138	0	0	
+ERP105045	ERR2201019	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/19/ERR2201019/sra_mouse_v1_51_in2854_att1	chrX	1066	202	0	0	
+ERP105045	ERR2201081	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/81/ERR2201081/sra_mouse_v1_51_in2916_att0	chrY	1745	161	0	0	
+ERP105045	ERR2201137	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/37/ERR2201137/sra_mouse_v1_51_in2972_att1	chrX	553	30	0	0	
+ERP105045	ERR2201198	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/98/ERR2201198/sra_mouse_v1_51_in3033_att0	chrY	2653	1537	0	0	
+ERP105045	ERR2201274	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/74/ERR2201274/sra_mouse_v1_51_in3109_att0	chrM	1234	154	0	0	
+ERP105045	ERR2201327	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/27/ERR2201327/sra_mouse_v1_51_in3162_att0	chrX	311	18	0	0	
+ERP105045	ERR2201393	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/93/ERR2201393/sra_mouse_v1_51_in3228_att1	chrM	2597	885	0	0	
+ERP105045	ERR2202675	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/75/ERR2202675/sra_mouse_v1_51_in3305_att0	chrM	11075	2210	0	0	
+ERP105045	ERR2203212	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/ERP105045/12/ERR2203212/sra_mouse_v1_51_in3655_att0	chrM	693	590	0	0	
+ERP105805	ERR2225417	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/05/ERP105805/17/ERR2225417/sra_mouse_v1_51_in3786_att0	chrY	131454	375611	26	0	JH584304.1
+ERP105805	ERR2225467	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/05/ERP105805/67/ERR2225467/sra_mouse_v1_51_in3836_att0	chrY	119104	303700	30	0	JH584304.1
+ERP109665	ERR2676877	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/65/ERP109665/77/ERR2676877/sra_mouse_v1_51_in4412_att1	chrX	471	0	0	0	
+ERP112843	ERR3004387	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/87/ERR3004387/sra_mouse_v1_31_in4842_att0	chrX	7697	16069	1	1	chrY
+ERP112843	ERR3004651	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/51/ERR3004651/sra_mouse_v1_31_in5106_att0	chrY	2411	1645	0	0	
+ERP112843	ERR3004882	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/82/ERR3004882/sra_mouse_v1_31_in5337_att0	chrY	7783	6248	0	0	
+ERP112843	ERR3005163	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/63/ERR3005163/sra_mouse_v1_31_in5607_att0	chrY	5812	7198	0	0	
+ERP112843	ERR3005371	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/71/ERR3005371/sra_mouse_v1_31_in5815_att0	chrX	524	117	0	0	
+ERP112843	ERR3005763	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/63/ERR3005763/sra_mouse_v1_31_in6207_att0	chrX	8680	26504	0	0	
+ERP112843	ERR3006845	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/45/ERR3006845/sra_mouse_v1_31_in6909_att0	chrX	568	183	0	0	
+ERP112843	ERR3007497	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/97/ERR3007497/sra_mouse_v1_31_in7457_att0	chrY	7013	15310	0	0	
+ERP112843	ERR3007922	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/22/ERR3007922/sra_mouse_v1_31_in7866_att0	chrY	7857	4630	0	0	
+ERP112843	ERR3008061	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/61/ERR3008061/sra_mouse_v1_31_in8005_att0	chrY	766	501	0	0	
+ERP112843	ERR3008372	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/72/ERR3008372/sra_mouse_v1_31_in8316_att0	chrX	1126	852	0	0	
+ERP112843	ERR3008655	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/55/ERR3008655/sra_mouse_v1_31_in8597_att0	chrX	113	19	0	0	
+ERP112843	ERR3008904	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/04/ERR3008904/sra_mouse_v1_31_in8846_att0	chrX	81	12	0	0	
+ERP112843	ERR3009064	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/64/ERR3009064/sra_mouse_v1_31_in9006_att0	chrX	4	1	0	0	
+ERP112843	ERR3009194	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/94/ERR3009194/sra_mouse_v1_31_in9136_att0	chrX	86	15	0	0	
+ERP112843	ERR3009440	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/40/ERR3009440/sra_mouse_v1_31_in9283_att0	chrX	245	233	0	0	
+ERP112843	ERR3009640	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/40/ERR3009640/sra_mouse_v1_31_in9483_att0	chrY	8458	42354	0	0	
+ERP112843	ERR3009875	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/75/ERR3009875/sra_mouse_v1_31_in9718_att0	chrX	183	37	0	0	
+ERP112843	ERR3010162	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/62/ERR3010162/sra_mouse_v1_31_in9975_att0	chr19	68	7	0	0	
+ERP112843	ERR3010313	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/13/ERR3010313/sra_mouse_v1_31_in10126_att0	chrX	76	15	0	0	
+ERP112843	ERR3010510	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/10/ERR3010510/sra_mouse_v1_31_in10323_att0	chrY	7866	37019	0	0	
+ERP112843	ERR3010666	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/66/ERR3010666/sra_mouse_v1_31_in10479_att0	chrX	77	14	0	0	
+ERP112843	ERR3010842	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/42/ERR3010842/sra_mouse_v1_31_in10655_att0	chr18	9	0	0	0	
+ERP112843	ERR3011328	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/28/ERR3011328/sra_mouse_v1_31_in10962_att0	chrX	2380	2543	0	0	
+ERP112843	ERR3011526	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/ERP112843/26/ERR3011526/sra_mouse_v1_31_in11160_att0	chrX	658	209	0	0	
+ERP116235	ERR3428027	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/ERP116235/27/ERR3428027/sra_mouse_v1_51_in5601_att0	chrX	279	912	1	0	ERCC-00130
+SRP045775	SRR1557271	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/71/SRR1557271/sra_mouse_v1_51_in9189_att1	chrY	482	16	0	0	
+SRP045775	SRR1557326	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/26/SRR1557326/sra_mouse_v1_51_in9244_att1	chrX	531	11	0	0	
+SRP045775	SRR1557378	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/78/SRR1557378/sra_mouse_v1_51_in9296_att1	chrX	276	5	0	0	
+SRP045775	SRR1557432	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/32/SRR1557432/sra_mouse_v1_51_in9350_att0	chrY	460	14	0	0	
+SRP045775	SRR1557484	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/84/SRR1557484/sra_mouse_v1_51_in9402_att1	chrX	665	49	0	0	
+SRP045775	SRR1557534	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/34/SRR1557534/sra_mouse_v1_51_in9452_att1	chrX	592	17	0	0	
+SRP045775	SRR1557594	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/94/SRR1557594/sra_mouse_v1_51_in9512_att1	chrX	738	4	0	0	
+SRP045775	SRR1557657	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP045775/57/SRR1557657/sra_mouse_v1_51_in9575_att1	chrX	914	7	0	0	
+SRP051733	SRR1743381	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/33/SRP051733/81/SRR1743381/sra_mouse_v1_31_in13790_att0	chrX	232	5	0	0	
+SRP058443	SRR2031606	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/SRP058443/06/SRR2031606/sra_mouse_v1_31_in14828_att0	chrX	26	36	0	0	
+SRP058443	SRR2568539	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/SRP058443/39/SRR2568539/sra_mouse_v1_31_in16100_att0	chrX	68	33	0	0	
+SRP058443	SRR2568697	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/SRP058443/97/SRR2568697/sra_mouse_v1_31_in16258_att0	chrX	48	558	0	0	
+SRP063063	SRR2226019	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP063063/19/SRR2226019/sra_mouse_v1_31_in15801_att0	chr6	2	0	0	0	
+SRP063063	SRR2226156	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP063063/56/SRR2226156/sra_mouse_v1_31_in15938_att0	chrM	5862	324	0	0	
+SRP068453	SRR3101469	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/53/SRP068453/69/SRR3101469/sra_mouse_v1_31_in17050_att0	chrY	208900	3486539	1082	1	JH584304.1
+SRP070835	SRR3188804	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP070835/04/SRR3188804/sra_mouse_v1_51_in13660_att1	chrX	760	12	0	0	
+SRP070835	SRR3188870	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP070835/70/SRR3188870/sra_mouse_v1_51_in13726_att2	chrX	275	9	0	0	
+SRP070835	SRR3188937	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP070835/37/SRR3188937/sra_mouse_v1_51_in13793_att1	chrX	668	7	0	0	
+SRP070835	SRR3189009	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP070835/09/SRR3189009/sra_mouse_v1_51_in13865_att0	chrX	2032	48	0	0	
+SRP070835	SRR3189075	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP070835/75/SRR3189075/sra_mouse_v1_51_in13931_att0	chrX	787	10	0	0	
+SRP073495	SRR3402224	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/95/SRP073495/24/SRR3402224/sra_mouse_v1_51_in14442_att1	chrY	3701	1012	0	0	
+SRP074765	SRR3495032	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/65/SRP074765/32/SRR3495032/sra_mouse_v1_51_in14729_att3	chrX	430	8	0	0	
+SRP078465	SRR3951868	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/65/SRP078465/68/SRR3951868/sra_mouse_v1_51_in15156_att1	chr12	412	5268	0	0	
+SRP082573	SRR4050220	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP082573/20/SRR4050220/sra_mouse_v1_31_in19160_att0	chrX	1632	26	0	0	
+SRP083073	SRR4069617	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP083073/17/SRR4069617/sra_mouse_v1_31_in19175_att0	chrX	4301	248	0	0	
+SRP092523	SRR4874498	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/23/SRP092523/98/SRR4874498/sra_mouse_v1_31_in20057_att0	chr12	13	1	0	0	
+SRP095033	SRR5102083	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/33/SRP095033/83/SRR5102083/sra_mouse_v1_31_in20933_att0	chrX	4805	371	0	0	
+SRP095033	SRR5103025	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/33/SRP095033/25/SRR5103025/sra_mouse_v1_31_in21874_att0	chrY	14801	1368	0	0	
+SRP096595	SRR5168861	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/95/SRP096595/61/SRR5168861/sra_mouse_v1_51_in17307_att0	chrY	77025	4100740	291	7	GL456233.1
+SRP100463	SRR5276697	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP100463/97/SRR5276697/sra_mouse_v1_31_in23399_att0	chrM	15032	9971	0	0	
+SRP102515	SRR5379106	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/15/SRP102515/06/SRR5379106/sra_mouse_v1_51_in17906_att0	chrX	4883	725	0	0	
+SRP117795	SRR6047155	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/95/SRP117795/55/SRR6047155/sra_mouse_v1_51_in19536_att0	chrY	199631	2969191	314	1	GL456233.1
+SRP121515	SRR6219444	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/15/SRP121515/44/SRR6219444/sra_mouse_v1_51_in20497_att1	chr15	3	3	2	2	chr17
+SRP121515	SRR6219494	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/15/SRP121515/94/SRR6219494/sra_mouse_v1_51_in20547_att0	chr15	4	1	1	1	chr17
+SRP124513	SRR5993491	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/13/SRP124513/91/SRR5993491/sra_mouse_v1_31_in26331_att2	chr18	5	1	0	0	
+SRP124513	SRR5994003	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/13/SRP124513/03/SRR5994003/sra_mouse_v1_31_in26843_att2	chr16	2	0	0	0	
+SRP124513	SRR5994680	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/13/SRP124513/80/SRR5994680/sra_mouse_v1_31_in27520_att2	chrX	495	30	0	0	
+SRP124513	SRR5995127	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/13/SRP124513/27/SRR5995127/sra_mouse_v1_31_in27967_att3	chrX	42	0	0	0	
+SRP124513	SRR5995307	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/13/SRP124513/07/SRR5995307/sra_mouse_v1_31_in28147_att2	chrX	465	27	0	0	
+SRP127053	SRR6389824	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/53/SRP127053/24/SRR6389824/sra_mouse_v1_31_in31877_att3	chrY	36921	542883	69	0	GL456233.1
+SRP127383	SRR6411331	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/83/SRP127383/31/SRR6411331/sra_mouse_v1_31_in32003_att2	chrM	18415	120979	0	0	
+SRP132375	SRR6681253	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP132375/53/SRR6681253/sra_mouse_v1_51_in21641_att1	chrM	131	6	0	0	
+SRP132375	SRR6681482	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP132375/82/SRR6681482/sra_mouse_v1_51_in21870_att0	chrX	62	2	0	0	
+SRP132375	SRR6681788	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP132375/88/SRR6681788/sra_mouse_v1_51_in22176_att1	chrX	404	5	0	0	
+SRP132493	SRR6691227	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/93/SRP132493/27/SRR6691227/sra_mouse_v1_31_in32482_att2	chrY	1279	3	0	0	
+SRP132493	SRR6691598	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/93/SRP132493/98/SRR6691598/sra_mouse_v1_31_in32853_att2	chrX	2886	8	0	0	
+SRP142535	SRR7060907	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP142535/07/SRR7060907/sra_mouse_v1_51_in23178_att1	chrM	250	414	0	0	
+SRP150473	SRR7312375	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/75/SRR7312375/sra_mouse_v1_31_in35536_att2	chrX	269	377	1	0	ERCC-00002
+SRP150473	SRR7316232	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/32/SRR7316232/sra_mouse_v1_31_in39393_att0	chrX	439	683	0	0	
+SRP150473	SRR7320032	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/32/SRR7320032/sra_mouse_v1_31_in43193_att2	chrM	665	5047	3	0	ERCC-00002
+SRP150473	SRR7322900	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/00/SRR7322900/sra_mouse_v1_31_in46061_att2	chrX	38	4	0	0	
+SRP150473	SRR7322959	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/59/SRR7322959/sra_mouse_v1_31_in46120_att2	chrY	70	9	0	0	
+SRP150473	SRR7323028	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/28/SRR7323028/sra_mouse_v1_31_in46189_att2	chrX	58	44	11	0	ERCC-00074
+SRP150473	SRR7323115	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/15/SRR7323115/sra_mouse_v1_31_in46276_att2	chrX	108	23	0	0	
+SRP150473	SRR7323182	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/82/SRR7323182/sra_mouse_v1_31_in46343_att0	chr19	73	8	1	0	ERCC-00130
+SRP150473	SRR7323244	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/44/SRR7323244/sra_mouse_v1_31_in46405_att0	chrX	56	12	2	0	ERCC-00002
+SRP150473	SRR7323308	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/08/SRR7323308/sra_mouse_v1_31_in46469_att2	chrX	61	5	0	0	
+SRP150473	SRR7323374	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/74/SRR7323374/sra_mouse_v1_31_in46535_att2	chrY	164	19	0	0	
+SRP150473	SRR7323440	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/40/SRR7323440/sra_mouse_v1_31_in46601_att2	chrX	38	1	0	0	
+SRP150473	SRR7323503	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/03/SRR7323503/sra_mouse_v1_31_in46664_att2	chrX	37	6	0	0	
+SRP150473	SRR7323571	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/71/SRR7323571/sra_mouse_v1_31_in46732_att2	chrY	81	21	8	0	ERCC-00074
+SRP150473	SRR7323635	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/35/SRR7323635/sra_mouse_v1_31_in46796_att2	chrX	120	12	0	0	
+SRP150473	SRR7323691	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/91/SRR7323691/sra_mouse_v1_31_in46852_att2	chrX	101	22	0	0	
+SRP150473	SRR7323746	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/46/SRR7323746/sra_mouse_v1_31_in46907_att2	chrX	75	9	0	0	
+SRP150473	SRR7323799	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/99/SRR7323799/sra_mouse_v1_31_in46960_att2	chrX	45	9	0	0	
+SRP150473	SRR7323852	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/52/SRR7323852/sra_mouse_v1_31_in47013_att2	chrX	66	7	0	0	
+SRP150473	SRR7323906	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/06/SRR7323906/sra_mouse_v1_31_in47067_att2	chrX	56	6	1	1	chrY
+SRP150473	SRR7323960	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/60/SRR7323960/sra_mouse_v1_31_in47121_att1	chrX	52	6	0	0	
+SRP150473	SRR7324015	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/15/SRR7324015/sra_mouse_v1_31_in47176_att2	chrY	77	5	0	0	
+SRP150473	SRR7324072	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/72/SRR7324072/sra_mouse_v1_31_in47233_att2	chrX	131	16	0	0	
+SRP150473	SRR7324123	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/23/SRR7324123/sra_mouse_v1_31_in47284_att2	chrX	79	11	0	0	
+SRP150473	SRR7324180	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/80/SRR7324180/sra_mouse_v1_31_in47341_att2	chrX	60	3	0	0	
+SRP150473	SRR7324242	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/42/SRR7324242/sra_mouse_v1_31_in47403_att2	chrX	38	5	0	0	
+SRP150473	SRR7324319	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/19/SRR7324319/sra_mouse_v1_31_in47480_att2	chrX	52	10	0	0	
+SRP150473	SRR7324564	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/64/SRR7324564/sra_mouse_v1_31_in47725_att2	chrY	361	38	0	0	
+SRP150473	SRR7329137	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/37/SRR7329137/sra_mouse_v1_31_in52298_att2	chrX	73	15	5	0	ERCC-00004
+SRP150473	SRR7334691	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/73/SRP150473/91/SRR7334691/sra_mouse_v1_31_in57849_att2	chrY	1077	109	0	0	
+SRP151505	SRR7444608	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/05/SRP151505/08/SRR7444608/sra_mouse_v1_51_in24578_att0	chrY	174603	3141587	1032	0	JH584304.1
+SRP159855	SRR7793060	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/60/SRR7793060/sra_mouse_v1_51_in25648_att0	chr11	1	0	0	0	
+SRP159855	SRR7794104	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/04/SRR7794104/sra_mouse_v1_51_in26692_att1	chrX	184	14	0	0	
+SRP159855	SRR7794308	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/08/SRR7794308/sra_mouse_v1_51_in26896_att1	chr5	1	0	0	0	
+SRP159855	SRR7794546	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/46/SRR7794546/sra_mouse_v1_51_in27134_att0	chr8	1	0	0	0	
+SRP159855	SRR7794808	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/08/SRR7794808/sra_mouse_v1_51_in27396_att0	chrX	228	15	0	0	
+SRP159855	SRR7794883	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/83/SRR7794883/sra_mouse_v1_51_in27471_att0	chr19	33	2	0	0	
+SRP159855	SRR7794992	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/92/SRR7794992/sra_mouse_v1_51_in27580_att0	chr18	2	0	0	0	
+SRP159855	SRR7795060	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/60/SRR7795060/sra_mouse_v1_51_in27648_att0	chr10	1	0	0	0	
+SRP159855	SRR7795124	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/55/SRP159855/24/SRR7795124/sra_mouse_v1_51_in27712_att2	chr17	1	0	0	0	
+SRP165225	SRR8034240	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/25/SRP165225/40/SRR8034240/sra_mouse_v1_51_in28188_att1	chr17	2441	151407	0	0	
+SRP165935	SRR8066967	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP165935/67/SRR8066967/sra_mouse_v1_51_in28952_att1	chr9	8	3	3	3	chr13
+SRP165935	SRR8067090	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP165935/90/SRR8067090/sra_mouse_v1_51_in29075_att1	chrX	96	14	0	0	
+SRP165935	SRR8067150	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP165935/50/SRR8067150/sra_mouse_v1_51_in29135_att1	chr8	3	0	0	0	
+SRP165935	SRR8067203	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP165935/03/SRR8067203/sra_mouse_v1_51_in29188_att1	chr15	6	1	0	0	
+SRP165935	SRR8067327	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP165935/27/SRR8067327/sra_mouse_v1_51_in29312_att1	chr15	11	1	0	0	
+SRP165935	SRR8067482	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP165935/82/SRR8067482/sra_mouse_v1_51_in29467_att1	chrX	10	1	0	0	
+SRP166435	SRR8091569	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/35/SRP166435/69/SRR8091569/sra_mouse_v1_51_in30863_att1	chrX	2	0	0	0	
+SRP167975	SRR8166425	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP167975/25/SRR8166425/sra_mouse_v1_51_in31414_att1	chrX	831	41	0	0	
+SRP167975	SRR8166503	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP167975/03/SRR8166503/sra_mouse_v1_51_in31492_att1	chrX	1930	157	0	0	
+SRP167975	SRR8166654	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP167975/54/SRR8166654/sra_mouse_v1_51_in31643_att1	chrX	864	22	0	0	
+SRP167975	SRR8166972	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/75/SRP167975/72/SRR8166972/sra_mouse_v1_51_in31961_att1	chrX	913	51	0	0	
+SRP170963	SRR8249520	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP170963/20/SRR8249520/sra_mouse_v1_31_in64886_att2	chrX	3793	30836	0	0	
+SRP189343	SRR8782041	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/43/SRP189343/41/SRR8782041/sra_mouse_v1_31_in66974_att2	chrX	84	0	0	0	
+SRP216863	SRR9863421	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/21/SRR9863421/sra_mouse_v1_31_in68181_att2	chr17	7	0	0	0	
+SRP216863	SRR9863572	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/72/SRR9863572/sra_mouse_v1_31_in68332_att2	chr14	6	1	0	0	
+SRP216863	SRR9863738	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/38/SRR9863738/sra_mouse_v1_31_in68498_att2	chrX	4	1	0	0	
+SRP216863	SRR9863924	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/24/SRR9863924/sra_mouse_v1_31_in68684_att2	chr17	6	4	0	0	
+SRP216863	SRR9864084	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/84/SRR9864084/sra_mouse_v1_31_in68844_att0	chr19	3	0	0	0	
+SRP216863	SRR9864471	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/71/SRR9864471/sra_mouse_v1_31_in69231_att2	chr17	9	1	0	0	
+SRP216863	SRR9864725	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_3/63/SRP216863/25/SRR9864725/sra_mouse_v1_31_in69485_att2	chr19	78	20	0	0	
+SRP216915	SRR9869875	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/15/SRP216915/75/SRR9869875/sra_mouse_v1_51_in36757_att1	chrX	52	2	0	0	
+SRP226645	SRR10327259	/dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_5/45/SRP226645/59/SRR10327259/sra_mouse_v1_51_in8076_att0	chr17	51	5	0	0	
