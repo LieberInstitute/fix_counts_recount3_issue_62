@@ -25,6 +25,11 @@
 ## runs whose exon sums and BigWig files in the backups are both incomplete)
 ## use their realigned files instead of the backups. They are listed in
 ## realigned_runs.tsv.
+##
+## ONLY_RUNS (runs separated by commas) unifies only those runs of the
+## project, into <output directory>_only_<runs>. It is used to remake the
+## junctions of one sample of a project too large to remake whole (see
+## ../05_junctions/04_patch_junctions.sh).
 
 set -e
 
@@ -64,6 +69,9 @@ OUTDIR="${MAINDIR}/processed-data/02_unify/01_unify/${LO}/${PROJECT}"
 ## everything to processed-data/05_junctions/01_unify_junctions instead
 if [[ -n "${WITH_JUNCTIONS}" ]]; then
     OUTDIR="${MAINDIR}/processed-data/05_junctions/01_unify_junctions/${LO}/${PROJECT}"
+fi
+if [[ -n "${ONLY_RUNS}" ]]; then
+    OUTDIR="${OUTDIR}_only_${ONLY_RUNS//,/_}"
 fi
 if [[ -f "${OUTDIR}/01_unify_done.txt" ]]; then
     echo "Already done: ${OUTDIR}/01_unify_done.txt exists"
@@ -107,6 +115,15 @@ curl -sSfL "${RECOUNT3_URL}/metadata/${LO}/${PROJECT}/sra.sra.${PROJECT}.MD.gz" 
     zcat |
     awk -F'\t' 'NR == 1 { for (i = 1; i <= NF; i++) col[$i] = i; next }
         { print $col["study"] "\t" $col["external_id"] }' > "${SCRATCH}/samples_recount3.tsv"
+if [[ -n "${ONLY_RUNS}" ]]; then
+    awk -F'\t' -v runs="${ONLY_RUNS}" 'BEGIN { n = split(runs, r, ","); for (i = 1; i <= n; i++) keep[r[i]] = 1 }
+        $2 in keep' "${SCRATCH}/samples_recount3.tsv" > "${SCRATCH}/samples_only.tsv"
+    if [[ $(wc -l < "${SCRATCH}/samples_only.tsv") -ne $(tr ',' '\n' <<< "${ONLY_RUNS}" | wc -l) ]]; then
+        echo "Some of ${ONLY_RUNS} are not in the recount3 metadata of ${PROJECT}"
+        exit 1
+    fi
+    mv "${SCRATCH}/samples_only.tsv" "${SCRATCH}/samples_recount3.tsv"
+fi
 echo "Samples in recount3: $(wc -l < "${SCRATCH}/samples_recount3.tsv")"
 
 ## Find the recount-pump outputs for each run: one backup directory with

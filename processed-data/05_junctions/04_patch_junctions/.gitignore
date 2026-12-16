@@ -1,0 +1,6 @@
+## Temporary files of ../../../code/05_junctions/04_patch_junctions.R, and
+## the junction files of its check on SRP200633 (their md5 sums are in
+## validate_SRP200633/comparisons)
+tmp_*/
+validate_*/release/
+validate_*/complete/
