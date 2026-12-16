@@ -1,6 +1,6 @@
 # Plan: checking the human recount3 projects
 
-Status: proposed on 2026-12-16. Phase 0 and step 1.1 are done.
+Status: proposed on 2026-12-16. Phase 0 and step 1.1 are done, and step 1.4 for the samples missing from the junction files.
 
 ## What we know
 
@@ -74,6 +74,7 @@ Each check gets its own script, results folder and commit. Ordered from cheapest
    * Scan the merged 2020 junction table (`all.sjs.merged.annotated.latest.tsv.gz`, local) for impossible counts, such as a count equal to one of the junction's coordinates or larger than the sample's total reads. The 2 mouse bogus counts would have been caught this way.
    * For the samples that 1.1 finds missing from the junction files, check whether their STAR files have junctions.
    * For the samples whose STAR files 1.2 finds cut off or malformed, download their projects' published junction files and compare.
+   * Done on 2026-12-16 for the samples missing from the junction files (`code/human/02_junctions/01_missing_samples_sjout.sh`): the STAR junction files of all 969 samples (the 698 missing from `ALL.ID` files and the 271 of the 14 projects without junction files) are empty, so they were left out on purpose, as recount3 does for samples without junctions. Their BAM files have at most 7 junctions, which STAR filters out. So no human sample is missing from the junction files; the 22 and 10 extra samples of BSP2_DLPFC and BSP2_HIPPO remain to be explained.
 5. **Sources without files at JHPCE** (TCGA if not found, LIBD, ega, ANSWER_ALS, TARGET_ALS). Checks 1.1 and 1.3 still work with the remote BigWig files. Ask Chris where their per-run files are.
 
 Then a summary of what is wrong, if anything, before deciding on any fix.
