@@ -1,0 +1,104 @@
+# Plan: checking the human recount3 projects
+
+Status: proposed on 2026-12-16, nothing run yet.
+
+## What we know
+
+The human gene counts are very likely free of the mouse problem, but this has not been proven. The check in recount3 ([`data-raw/wrong_counts_projects`](https://github.com/LieberInstitute/recount3/tree/devel/data-raw/wrong_counts_projects)) compared the chrM gene counts (G026) of the first and last sample of each project with their BigWig files:
+
+* 8,775 of the 8,882 human projects were checked and none was affected. In mouse, affected projects had at least 27 of 74 chrM counts wrong, and the shift reached chrM in every affected sample. In human, every project had 0 wrong counts except SRP007605 and SRP151026, which had 1 each.
+* 107 projects could not be checked: 105 SRA projects have no BigWig files on S3, and the BigWig files of ANSWER_ALS and ANSWER_ALS_V5 are not where recount3 expects them.
+
+What that check does not cover:
+
+* **Exon counts.** In mouse, the exon counts were wrong in the same projects as the gene counts, since both come from the same per-run files. So the human exon counts are probably fine too, but nothing has checked them.
+* **Samples other than the first and last of each project**, chromosomes other than chrM, and the annotations other than G026 (human has 6 gene and 6 exon annotations: G026, G029, R109, F006, ERCC and SIRV).
+* **Samples missing from the published files.** In mouse, 38 samples in 28 projects were missing from the gene, exon and junction files, which made `create_rse()` fail.
+* **Junction counts.** In mouse, 7 STAR junction files were cut off in 2020, which left their samples with incomplete junction counts, and 2 junctions had bogus counts (133,294,088 instead of 27, and 51,464,263 instead of 51).
+
+### Lessons from mouse
+
+Each mouse problem suggests a human check:
+
+| Mouse problem | Human check |
+|---|---|
+| Shifted gene and exon counts (tranches 3 and 5) | Every sample's chrM gene and exon counts against its BigWig file (step 1.3) |
+| Samples missing from the published files | Metadata samples against the columns of every published file (step 1.1) |
+| Truncated per-run `exon_bw_count` files, some with missing blocks and glued lines | Scan of every per-run file (step 1.2) |
+| Cut-off STAR junction files and glued last lines | Scan of every `sjout` file, and of the merged junction table for impossible counts (steps 1.2 and 1.4) |
+| Qser1 gets the counts of BX908741.1 with the 2020 unifier | Only matters if we remake files: look for genes with identical coordinates in each human annotation before a pilot (phase 2) |
+| Download timeouts, the unifier's attempt-name clash, junction files too large to remake | Already fixed in the mouse code, which phase 2 reuses |
+
+## Human data
+
+| Source | Projects | Samples | Per-run files at JHPCE |
+|---|---|---|---|
+| sra | 8,802 | 329,276 | Yes: `/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_{0..9}`, about 320,600 runs with `all.exon_bw_count.zst`, `sjout.zst` and BigWig files |
+| gtex | 32 | 19,214 | Yes: `gtex_monorail_output/recount_pump_output/gtexv8` (and `gtexv6`) |
+| tcga | 33 | 11,348 | Not found yet: `tcga_monorail_output` has unifier outputs, but no per-run folders were obvious |
+| LIBD, ega, ANSWER_ALS, TARGET_ALS | 15 | 12,898 | Not found: probably processed later (ask Chris) |
+
+Also at JHPCE (`/dcs04/hansen/data/recount3`):
+
+* The tranche-level unifier outputs of 2020 for SRA (`srav3_human_gene_sums`, `srav3_human_exons`, and `srav3_human_junctions/all.sjs.merged.annotated.latest.tsv.gz`, 138 GB), and for GTEx and TCGA (`*_monorail_output/recount_unify_output`).
+* What we would need to remake files: the hg38 recount-pump references (`monorail-external/hg38`), the hg38 unifier references (`monorail-external/hg38_unify`) and the recount-rs5 images.
+
+Published files per project: 6 gene and 6 exon files, and the junction files `ALL.ID`, `ALL.RR` and `ALL.MM` (no `UNIQUE` files, as in mouse). For a 75-sample project, the exon files of the 6 annotations take 425 MB, so all human exon files would be about 1.9 TB: the checks below avoid downloading them all.
+
+## Phase 0: separate mouse and human in this repository
+
+Move the mouse work into its own folders, so human gets the same layout next to it:
+
+* `code/<step>` → `code/mouse/<step>`, and `processed-data/<step>` → `processed-data/mouse/<step>` (on JHPCE, `mv` within `/dcs07` is instant for the 424 GB of results). `plots/` likewise.
+* Update the paths in the scripts (`here("processed-data", ...)` and `${MAINDIR}/processed-data/...`). The absolute paths stored in `realigned_runs.tsv` would also need updating, or a note that they point to the old location.
+* The top-level README becomes an overview; the mouse details move to `code/mouse/README.md`.
+* Commits: the renames alone first (easy to review), then the path changes, then the README. Check by running `03_final_check.sh` on the moved mouse results, which reads every project's outputs.
+
+Alternative with less churn: leave mouse where it is and put human under `code/human` and `processed-data/human`. The layout would then be lopsided, so I recommend the full split.
+
+## Phase 1: checks, without remaking anything
+
+Each check gets its own script, results folder and commit. Ordered from cheapest to most expensive.
+
+1. **Samples in every published file.** For each of the 8,882 projects, compare the samples of its recount3 metadata with the columns of its 12 gene and exon files and its junction `ALL.ID` file. Only the header lines are needed, which can be streamed from the start of each file and then cut off, so this downloads about 1 MB per file instead of the whole file. Also compare with the sample counts of `available_projects()`. Output: every missing sample, and in which files it is missing.
+2. **Scan of the per-run files** (SRA and GTEx, and TCGA if its files are found). Reuses the mouse checks:
+   * `all` and `unique` `exon_bw_count` files: decompress fully, have one row per hg38 disjoint exon, no malformed or glued lines.
+   * `bamcount_auc.tsv`: not empty.
+   * `sjout`: malformed lines, the last chromosome, and for files that end before the unplaced contigs, the junction reads after it in `bamcount_jx.tsv.zst` (as `05_junctions/02_scan_sjout.sh` and `03_check_sjout_ends.sh` do for mouse).
+   This reads about 1 million files on DCS04, so it runs as an array job with few tasks at a time.
+3. **Every sample's chrM counts against its BigWig file, for genes and exons.** For each project, stream the published G026 gene and exon files (not stored, about 400 GB of transfer in total) and keep only the chrM rows. Compare them with the chrM coverage of every sample's local BigWig file (megadepth on files at JHPCE is much faster than on remote files). Also compare each sample's totals with its `recount_qc` AUC. This extends the recount3 check from 2 samples per project to all of them, and from genes to exons. The other annotations come from the same per-run files, so they get the header check (1.1) plus a full check on a random set of projects.
+4. **Junctions.**
+   * Scan the merged 2020 junction table (`all.sjs.merged.annotated.latest.tsv.gz`, local) for impossible counts, such as a count equal to one of the junction's coordinates or larger than the sample's total reads. The 2 mouse bogus counts would have been caught this way.
+   * For the samples that 1.1 finds missing from the junction files, check whether their STAR files have junctions.
+   * For the samples whose STAR files 1.2 finds cut off or malformed, download their projects' published junction files and compare.
+5. **Sources without files at JHPCE** (TCGA if not found, LIBD, ega, ANSWER_ALS, TARGET_ALS). Checks 1.1 and 1.3 still work with the remote BigWig files. Ask Chris where their per-run files are.
+
+Then a summary of what is wrong, if anything, before deciding on any fix.
+
+## Phase 2: fixes, only for what phase 1 finds
+
+* **Missing samples with complete per-run files:** unify their projects with recount-unify 1.1.1 and the hg38 references, reorder to the published files' layout for all 6 annotations, and add the samples, including to the junction files. The mouse scripts would need to handle the 6 annotations, hg38, and the file naming of GTEx and TCGA.
+* **Truncated per-run files:** rebuild them from the BigWig files (with the megadepth controls of `01_unify.sh`) or realign the runs with the recount-rs5 image and the hg38 references. Each batch of downloads gets your approval first.
+* **Cut-off STAR junction files or bogus counts:** realign and replace those samples' junction counts (`04_patch_junctions.R` for projects too large to remake).
+* Start with a pilot that includes control projects with correct published counts, as in mouse. Check for identical-coordinate genes like Qser1 in each human annotation before writing anything.
+
+## Phase 3: release
+
+Final check, release manifest and md5 sums, and an email to Chris et al., like for mouse. Human files would go to `release/human/...`, next to the mouse ones.
+
+## Rough costs
+
+| Step | Work | Estimate |
+|---|---|---|
+| 0 | Renames and path changes | A few hours |
+| 1.1 | About 115,000 streamed file headers | A few hours |
+| 1.2 | About 1 million files read on DCS04 | About a day |
+| 1.3 | About 400 GB streamed, about 350,000 local BigWig reads | 1 to 2 days |
+| 1.4 | One 138 GB local file, plus the flagged projects' junction files | Hours |
+| 2 | Depends on phase 1 | Unknown |
+
+## Decisions needed
+
+* The repository layout: the full mouse/human split (recommended) or human next to the current mouse layout.
+* Whether to check the 4 large annotations in full (1.3), or G026 in full plus a random set of projects for the others (proposed).
+* Whether to ask Chris now about the per-run files of TCGA and the sources added after the original release.
