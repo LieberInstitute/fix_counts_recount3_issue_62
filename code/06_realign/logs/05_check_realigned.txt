@@ -1,13 +1,15 @@
 **** Job starts ****
-Tue Dec 15 04:35:40 PM EST 2026
+Tue Dec 15 08:40:23 PM EST 2026
 Statuses by file:
-     29 all.exon_bw_count.zst	matches
-     19 bamcount_auc.tsv	identical
+      6 all.exon_bw_count.zst	identical
+     30 all.exon_bw_count.zst	matches
+     26 bamcount_auc.tsv	identical
      10 bamcount_auc.tsv	matches
-     17 bamcount_frag.tsv	identical
-     12 bamcount_frag.tsv	matches
+     20 bamcount_frag.tsv	identical
+     16 bamcount_frag.tsv	matches
      28 sjout.zst	identical
-      1 sjout.zst	matches
-     29 unique.exon_bw_count.zst	matches
+      8 sjout.zst	matches
+      6 unique.exon_bw_count.zst	identical
+     30 unique.exon_bw_count.zst	matches
 **** Job ends ****
-Tue Dec 15 04:37:18 PM EST 2026
+Tue Dec 15 08:44:28 PM EST 2026

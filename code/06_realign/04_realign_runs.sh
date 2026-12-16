@@ -49,7 +49,9 @@ module load singularity/3.11.4
 module list
 
 MAINDIR=$(git rev-parse --show-toplevel)
-RUNS_FILE="${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv"
+## 03_list_runs.sh by default; 08_list_cut_sjout.sh with
+## RUNS_FILE=.../08_list_cut_sjout/runs.tsv (and -o to keep the logs apart)
+RUNS_FILE="${RUNS_FILE:-${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv}"
 read -r STUDY RUN < <(awk -F'\t' -v i="${SLURM_ARRAY_TASK_ID}" 'NR == i + 1 { print $1 "\t" $2 }' "${RUNS_FILE}")
 if [[ -z "${RUN}" ]]; then
     echo "No run for task ${SLURM_ARRAY_TASK_ID} in ${RUNS_FILE}"

@@ -41,7 +41,11 @@ date
 
 MAINDIR=$(git rev-parse --show-toplevel)
 BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/mouse_tranche_backups
-RUNS_FILE="${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv"
+## Runs of 03_list_runs.sh and 08_list_cut_sjout.sh
+RUNS_FILES=("${MAINDIR}/processed-data/06_realign/03_list_runs/runs.tsv")
+if [[ -f "${MAINDIR}/processed-data/06_realign/08_list_cut_sjout/runs.tsv" ]]; then
+    RUNS_FILES+=("${MAINDIR}/processed-data/06_realign/08_list_cut_sjout/runs.tsv")
+fi
 INDIR="${MAINDIR}/processed-data/06_realign/04_realign_runs"
 OUTDIR="${MAINDIR}/processed-data/06_realign/05_check_realigned"
 mkdir -p "${OUTDIR}"
@@ -57,7 +61,7 @@ content() {
 }
 
 echo -e "project\trun\tattempt_2020\tfile\tstatus\tlines_2020\tlines_new\tlines_found\tlines_malformed\tlines_differing" > "${OUTDIR}/check.tsv"
-tail -n +2 "${RUNS_FILE}" | while IFS=$'\t' read -r STUDY RUN reason; do
+for f in "${RUNS_FILES[@]}"; do tail -n +2 "${f}"; done | while IFS=$'\t' read -r STUDY RUN reason; do
     new_dir="${INDIR}/${STUDY: -2}/${STUDY}/${RUN: -2}/${RUN}/realigned_att0"
     prefix="${RUN}!${STUDY}!grcm38!sra"
     if [[ ! -f "${new_dir}.done" ]]; then

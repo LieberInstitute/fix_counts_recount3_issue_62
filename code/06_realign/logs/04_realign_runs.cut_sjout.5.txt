@@ -1,0 +1,18 @@
+**** Job starts ****
+Tue Dec 15 08:16:01 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38337023
+Job name: 04_realign_runs
+Node name: compute-168
+Task id: 5
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Run: SRR8066677 (SRP165933)
+Image: /dcs04/hansen/data/recount3/refs/recount-rs5_1.0.2.sif
+Image md5: 7dff11ba23fd0a78b0e4500ecd25a524
+Already done: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/06_realign/04_realign_runs/33/SRP165933/77/SRR8066677/realigned_att0.done exists

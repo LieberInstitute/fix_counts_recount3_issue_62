@@ -31,7 +31,15 @@
 ## The only published counts allowed to change are those of the STAR
 ## junction lines that 01_unify.sh repaired (repaired_sjout.tsv; so far only
 ## one line of SRR6378535 in SRP126833, published with a count of 133294088
-## instead of 27). They are listed in junctions_repaired_counts.tsv.
+## instead of 27), listed in junctions_repaired_counts.tsv, and those of
+## "replaced" samples: published samples that 01_unify.sh (REALIGNED=1) took
+## from runs realigned by 06_realign/04_realign_runs.sh, because their 2020
+## STAR file was cut off (06_realign/08_list_cut_sjout.sh), so their
+## published junction counts are incomplete. For each replaced sample, every
+## published count has to be in the new files, all but at most one (the
+## junction of the glued last line of the 2020 STAR file) with the same
+## value, and the sample has as many junctions as its realigned STAR file.
+## They are listed in junctions_replaced_samples.tsv.
 ##
 ## Usage: Rscript 01_sync_junctions.R SRP170963
 
@@ -151,10 +159,55 @@ stopifnot(
     "Unifier MM entries are not sorted by row" = !is.unsorted(mm_new$mm$i)
 )
 
-## Every count of the published samples has to be the same
+## Runs realigned by 06_realign/04_realign_runs.sh that 01_unify.sh used
+## (REALIGNED=1). Published ones are replaced samples.
+realigned_file <- file.path(dir_new, "realigned_runs.tsv")
+realigned <- if (file.exists(realigned_file)) fread(realigned_file) else data.table(run = character(0), realigned_directory = character(0))
+## Lines of the realigned STAR file of each realigned run
+realigned[, n_junctions_star := vapply(seq_len(.N), function(i) {
+    sj <- file.path(realigned_directory[i], paste0(run[i], "!", project, "!grcm38!sra.sjout.zst"))
+    stopifnot(file.exists(sj))
+    as.integer(system2("bash", c("-c", shQuote(paste("zstd -dc", shQuote(sj), "| wc -l"))), stdout = TRUE))
+}, integer(1))]
+samples_replaced <- intersect(realigned$run, s_pub)
+message(Sys.time(), " Samples replaced: ", paste(samples_replaced, collapse = ", "))
+
+## Every count of the other published samples has to be the same
 col_of_pub <- match(s_pub, s_new) ## new column of each published column
 a <- mm_pub$mm[, .(i = row_of_pub[i], j = col_of_pub[j], x)]
 b <- mm_new$mm[j %in% col_of_pub]
+replaced <- data.table()
+if (length(samples_replaced) > 0) {
+    replaced <- rbindlist(lapply(samples_replaced, function(smp) {
+        jj <- match(smp, s_new)
+        ap <- a[j == jj]
+        bn <- b[j == jj]
+        m <- merge(ap, bn, by = c("i", "j"), all = TRUE, suffixes = c("_published", "_new"))
+        m_diff <- m[!is.na(x_published) & !is.na(x_new) & x_published != x_new]
+        data.table(
+            project = project,
+            sample = smp,
+            n_junctions_published = nrow(ap),
+            n_junctions_new = nrow(bn),
+            n_junctions_star = realigned$n_junctions_star[match(smp, realigned$run)],
+            n_same = sum(!is.na(m$x_published) & !is.na(m$x_new) & m$x_published == m$x_new),
+            n_different = sum(!is.na(m$x_published) & !is.na(m$x_new) & m$x_published != m$x_new),
+            n_published_only = sum(is.na(m$x_new)),
+            n_new_only = sum(is.na(m$x_published)),
+            different = if (nrow(m_diff) > 0) paste(paste0(k_new[m_diff$i], " ", m_diff$x_published, " -> ", m_diff$x_new), collapse = "; ") else ""
+        )
+    }))
+    print(replaced)
+    stopifnot(
+        "Replaced samples with published counts missing from the new files" = all(replaced$n_published_only == 0),
+        "Replaced samples with more than 1 different published count" = all(replaced$n_different <= 1),
+        "Replaced samples with a different number of junctions than their realigned STAR files" = all(replaced$n_junctions_new == replaced$n_junctions_star)
+    )
+    fwrite(replaced, file.path(dir_out, "junctions_replaced_samples.tsv"), sep = "\t")
+    keep_cols <- col_of_pub[!s_pub %in% samples_replaced]
+    a <- a[j %in% keep_cols]
+    b <- b[j %in% keep_cols]
+}
 setkey(a, i, j)
 setkey(b, i, j)
 d <- merge(a, b, by = c("i", "j"), all = TRUE, suffixes = c("_published", "_new"))
@@ -184,6 +237,8 @@ if (nrow(repaired) > 0) {
 }
 n_repaired <- if (nrow(repaired) > 0) sum(!is.na(d$x_expected)) else 0L
 n_samples_repaired <- if (nrow(repaired) > 0) uniqueN(d$j[!is.na(d$x_expected)]) else 0L
+## Columns (in the unifier's order) with a repaired count
+repaired_cols <- if (nrow(repaired) > 0) d$j[!is.na(d$x_expected)] else integer(0)
 stopifnot("Published samples have different counts" = identical(n_pub_diff, 0L))
 rm(a, b, d)
 
@@ -200,18 +255,9 @@ star$star_file <- "2020"
 ## Runs realigned by 06_realign/04_realign_runs.sh (used by 01_unify.sh with
 ## REALIGNED=1) are checked against their realigned STAR file: the 2020 file
 ## can be truncated (the one of SRR8066677 in SRP165933 ends in chr17)
-realigned_file <- file.path(dir_new, "realigned_runs.tsv")
-realigned <- if (file.exists(realigned_file)) fread(realigned_file) else data.table(run = character(0), realigned_directory = character(0))
-for (i in seq_len(nrow(realigned))) {
-    sj <- file.path(realigned$realigned_directory[i], paste0(realigned$run[i], "!", project, "!grcm38!sra.sjout.zst"))
-    stopifnot(file.exists(sj))
-    n <- as.integer(system2("bash", c("-c", shQuote(paste("zstd -dc", shQuote(sj), "| wc -l"))), stdout = TRUE))
-    k <- match(realigned$run[i], star$run)
-    if (!is.na(k)) {
-        star$n_junctions[k] <- n
-        star$star_file[k] <- "realigned"
-    }
-}
+k <- match(realigned$run, star$run)
+star$n_junctions[k[!is.na(k)]] <- realigned$n_junctions_star[!is.na(k)]
+star$star_file[k[!is.na(k)]] <- "realigned"
 excluded <- fread(file.path(dir_new, "excluded_runs.tsv"))
 expected <- data.table(
     project = project,
@@ -243,9 +289,9 @@ stopifnot(
     "Added samples with a different number of junctions than their STAR files" = all(added$n_junctions == added$n_junctions_star)
 )
 
-## Nothing to write if no sample was added and no count was repaired: the
-## published files are right
-if (length(samples_added) == 0 && n_repaired == 0) {
+## Nothing to write if no sample was added or replaced and no count was
+## repaired: the published files are right
+if (length(samples_added) == 0 && length(samples_replaced) == 0 && n_repaired == 0) {
     message(Sys.time(), " No sample added and no count repaired: no files written")
     fwrite(
         data.table(
@@ -309,7 +355,7 @@ file_info <- rbindlist(lapply(names(out), function(x) {
         written = TRUE,
         n_samples = length(s_new),
         n_samples_added = length(samples_added),
-        n_samples_changed = n_samples_repaired,
+        n_samples_changed = length(union(samples_replaced, s_new[unique(repaired_cols)])),
         bytes = file.size(f),
         md5 = unname(tools::md5sum(f)),
         complete_source = "new",
@@ -331,7 +377,10 @@ fwrite(
         n_counts_published = nrow(mm_pub$mm),
         n_counts_new = nrow(mm_new$mm),
         n_published_counts_different = n_pub_diff,
-        n_counts_repaired = n_repaired
+        n_counts_repaired = n_repaired,
+        n_samples_replaced = length(samples_replaced),
+        n_counts_replaced_samples_published = sum(replaced$n_junctions_published),
+        n_counts_replaced_samples_new = sum(replaced$n_junctions_new)
     ),
     file.path(dir_out, "junctions_comparison.tsv"),
     sep = "\t"
