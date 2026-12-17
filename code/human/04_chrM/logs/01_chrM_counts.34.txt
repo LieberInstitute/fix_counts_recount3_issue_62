@@ -1,0 +1,16 @@
+**** Job starts ****
+Thu Dec 17 09:38:48 AM EST 2026
+Task id: 34
+Node name: compute-095
+chrM G026 genes: 37
+chrM disjoint exons: 162
+Projects: 89
+Attempts to read: 3264
+Projects skipped, without per-run files: 1; projects to stream: 88
+Published files by type and stream status:
+     88 exon_sums	0:0
+     88 gene_sums	0:0
+Per-run files read: 3264
+Per-run chrM rows: 525528
+**** Job ends ****
+Thu Dec 17 11:32:58 AM EST 2026
