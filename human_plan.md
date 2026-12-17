@@ -82,7 +82,9 @@ Each check gets its own script, results folder and commit. Ordered from cheapest
    * Written and tested on 2026-12-17 (`code/human/04_chrM`). Instead of megadepth on the BigWig files, the published sums are rebuilt from the chrM rows of each sample's `all.exon_bw_count` file (the coverage of the 162 chrM disjoint exons, made from the BigWig file by the pump, which the unifier summed into the published files). So they should be equal, and a shift of samples or rows, as in mouse, would show. The disjoint exons are disjoint only within each strand, so they are matched to genes and exons by strand (from `exons.w_header.bed.gz`, which has the rows in the same order). The AUC comparison is left out, as 1.2 already checked every `bamcount_auc.tsv`.
    * `00_published_sizes.sh`: the published G026 gene and exon files of the 8,882 projects add up to 340.5 GB (HEAD requests only): 294.5 GB for SRA, 24.5 GB for GTEx, 14.6 GB for TCGA and 6.8 GB for the rest. About 90% of it is the exon files.
    * Test on SRP149665, SRP133209 and SRP194624 (the files of these 3 projects, 62 MB, were streamed): all 37 chrM genes and 37 chrM exons of all 240 samples equal the rebuilt sums, including SRR6757165 and the samples without aligned reads. The samples without per-run files at JHPCE are listed as such.
-   * Next for 1.3: stream all 340.5 GB (`01_chrM_counts.sh`, 100 tasks, 20 at a time, keeping only the chrM rows) and compare (`02_compare_chrM.R`).
+   * Test on GTEx STUDY_NA and FALLOPIAN_TUBE and TCGA CHOL (95 MB streamed), after fixing how GTEx sample ids without a run accession are matched: all 187 samples match (133 + 7 in the GTEx v6 layout, 2 in the v8 layout, 45 in TCGA).
+   * The full run skips the projects without per-run files at JHPCE (the 125 SRA projects added after 2020, 14.4 GB, and LIBD, ega, ANSWER_ALS and TARGET_ALS, 6.9 GB), as there is nothing here to compare them with; they are listed in `skipped.<task>.tsv` and are left for item 5 (remote BigWig files).
+   * Next for 1.3: stream the 319.2 GB of the other projects (`01_chrM_counts.sh`, 100 tasks, 20 at a time, keeping only the chrM rows) and compare (`02_compare_chrM.R`).
 4. **Junctions.**
    * Scan the merged 2020 junction table (`all.sjs.merged.annotated.latest.tsv.gz`, local) for impossible counts, such as a count equal to one of the junction's coordinates or larger than the sample's total reads. The 2 mouse bogus counts would have been caught this way.
    * For the samples that 1.1 finds missing from the junction files, check whether their STAR files have junctions.
@@ -115,7 +117,7 @@ Final check, release manifest and md5 sums, and an email to Chris et al., like f
 | 0 | Renames and path changes | A few hours |
 | 1.1 | About 115,000 streamed file headers | A few hours |
 | 1.2 | About 1 million files read on DCS04 | About a day |
-| 1.3 | 340.5 GB streamed, about 360,000 local exon count files read | 1 to 2 days |
+| 1.3 | 319.2 GB streamed, about 360,000 local exon count files read | 1 to 2 days |
 | 1.4 | One 138 GB local file, plus the flagged projects' junction files | Hours |
 | 2 | Depends on phase 1 | Unknown |
 
