@@ -1,0 +1,19 @@
+**** Job starts ****
+Wed Dec 16 06:20:26 PM EST 2026
+Task id: 76
+Node name: compute-168
+hg38 disjoint exons: 2158139 (md5 of their coordinates: 879cd69fde1a2f447a524098163d456b)
+Samples: 3069
+Rows: 3075
+Backup directories per sample:
+     18 0
+   3045 1
+      6 2
+Exon files (all, unique) by status and coordinates match, and whether the run has coverage:
+     21 NA	NA	NA	NA	NA
+   3054 ok	yes	ok	yes	coverage
+Missing or empty bamcount_auc.tsv: 0
+STAR junction files by status:      21 NA    3054 ok 
+STAR junction files with malformed lines: 0
+**** Job ends ****
+Wed Dec 16 06:43:40 PM EST 2026
