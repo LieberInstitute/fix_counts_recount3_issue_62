@@ -38,6 +38,7 @@
 ## 04_star_splices.sh, from this directory: Rscript 05_summarize_scan.R
 ## For GTEx (the results of those scripts with SOURCE=gtex, written to
 ## 05_summarize_scan_gtex): Rscript 05_summarize_scan.R gtex
+## For TCGA: Rscript 05_summarize_scan.R tcga
 ## At JHPCE, run it on a compute node with: module load conda_R/4.6
 
 ## Load required packages first
@@ -47,9 +48,9 @@ library("sessioninfo") ## for reproducibility information
 
 source_name <- commandArgs(trailingOnly = TRUE)[1]
 if (is.na(source_name)) source_name <- "sra"
-stopifnot(source_name %in% c("sra", "gtex"))
+stopifnot(source_name %in% c("sra", "gtex", "tcga"))
 message("Source: ", source_name)
-sfx <- if (source_name == "gtex") "_gtex" else ""
+sfx <- if (source_name == "sra") "" else paste0("_", source_name)
 dir_scan <- here("processed-data", "human", "03_per_run", paste0("01_scan_runs", sfx))
 dir_ends <- here("processed-data", "human", "03_per_run", paste0("02_check_sjout_ends", sfx))
 dir_splices <- here("processed-data", "human", "03_per_run", paste0("04_star_splices", sfx))

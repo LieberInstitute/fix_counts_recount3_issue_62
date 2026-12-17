@@ -50,11 +50,17 @@
 ## task scans every 100th sample. Only the files listed above are read (no
 ## file with read sequences or variants).
 ##
+## With SOURCE=tcga, it scans the TCGA samples of 00_list_samples_tcga.sh in
+## tcga_monorail_output/recount_pump_output/ga/tcga/<last 2 characters of
+## the run>/<run>/<attempt> (files named <run>!tcga!hg38!gdc.*), into
+## processed-data/human/03_per_run/01_scan_runs_tcga/runs.<task>.tsv, every
+## 100th sample per task.
+##
 ## Usage: sbatch 01_scan_runs.sh (or, to test on some projects,
 ## sbatch --array=1 --export=ALL,PROJECTS="SRP194624 DRP001150" 01_scan_runs.sh,
 ## or, to scan some samples again, with SAMPLES_FILE set to a file with the
 ## columns of samples_sra.tsv.gz without a header, and SUFFIX to the name of
-## the output files). For GTEx:
+## the output files). For GTEx (and likewise for TCGA, with tcga):
 ## sbatch -o logs/01_scan_runs_gtex.%a.txt -e logs/01_scan_runs_gtex.%a.txt \
 ##     --export=ALL,SOURCE=gtex 01_scan_runs.sh
 
@@ -78,6 +84,10 @@ case "${SOURCE}" in
         SAMPLES="${MAINDIR}/processed-data/human/03_per_run/00_list_samples/samples_gtex.tsv.gz"
         OUTDIR="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs_gtex"
         ;;
+    tcga)
+        SAMPLES="${MAINDIR}/processed-data/human/03_per_run/00_list_samples/samples_tcga.tsv.gz"
+        OUTDIR="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs_tcga"
+        ;;
     *)
         echo "Unknown SOURCE: ${SOURCE}" >&2
         exit 1
@@ -86,6 +96,7 @@ esac
 BACKUPS="${RECOUNT3}/human_tranche_backups"
 GTEX6="${RECOUNT3}/gtex_monorail_output/recount_pump_output/gtexv6/82/SRP012682"
 GTEX8="${RECOUNT3}/gtex_monorail_output/recount_pump_output/gtexv8/v8/gtexv8"
+TCGA="${RECOUNT3}/tcga_monorail_output/recount_pump_output/ga/tcga"
 EXONS="${RECOUNT3}/monorail-external/hg38_unify/exons.w_header.bed.gz"
 N_TASKS=100
 mkdir -p "${OUTDIR}"
@@ -97,7 +108,7 @@ trap 'rm -rf "${TMP}"' EXIT
 NUM_EXONS=$(zcat "${EXONS}" | tail -n +2 | wc -l)
 EXONS_MD5=$(zcat "${EXONS}" | tail -n +2 | cut -f 1-3 | md5sum | cut -d ' ' -f 1)
 echo "hg38 disjoint exons: ${NUM_EXONS} (md5 of their coordinates: ${EXONS_MD5})"
-export SOURCE BACKUPS GTEX6 GTEX8 NUM_EXONS EXONS_MD5 TMP
+export SOURCE BACKUPS GTEX6 GTEX8 TCGA NUM_EXONS EXONS_MD5 TMP
 
 if [[ -n "${SAMPLES_FILE}" ]]; then
     suffix="${SUFFIX:?SUFFIX is needed with SAMPLES_FILE}"
@@ -106,7 +117,7 @@ elif [[ -n "${PROJECTS}" ]]; then
     suffix="test"
     zcat "${SAMPLES}" | awk -F'\t' -v p="${PROJECTS}" 'BEGIN { n = split(p, a, " "); for (i = 1; i <= n; i++) keep[a[i]] = 1 }
         NR > 1 && ($1 in keep)' > "${TMP}/samples.tsv"
-elif [[ "${SOURCE}" == "gtex" ]]; then
+elif [[ "${SOURCE}" == "gtex" || "${SOURCE}" == "tcga" ]]; then
     suffix="${SLURM_ARRAY_TASK_ID}"
     zcat "${SAMPLES}" | tail -n +2 | awk -v t="${SLURM_ARRAY_TASK_ID}" -v n="${N_TASKS}" '(NR - 1) % n == t - 1' > "${TMP}/samples.tsv"
 else
@@ -167,6 +178,9 @@ check_sample() {
         dirs=()
         [[ -d "${GTEX6}/${run: -2}/${run}" ]] && dirs+=("${GTEX6}/${run: -2}/${run}")
         [[ -n "${sample_id}" && -d "${GTEX8}/${sample_id: -2}/${sample_id}" ]] && dirs+=("${GTEX8}/${sample_id: -2}/${sample_id}")
+    elif [[ "${SOURCE}" == "tcga" ]]; then
+        dirs=()
+        [[ -d "${TCGA}/${run: -2}/${run}" ]] && dirs+=("${TCGA}/${run: -2}/${run}")
     else
         dirs=("${BACKUPS}"/sra_human_v3_*/"${project: -2}/${project}/${run: -2}/${run}")
     fi
@@ -185,6 +199,8 @@ check_sample() {
             a=${a%.done}
             if [[ "${d}" == "${GTEX8}"/* ]]; then
                 prefix="${a}/${sample_id}!gtexv8!hg38!rsync"
+            elif [[ "${d}" == "${TCGA}"/* ]]; then
+                prefix="${a}/${run}!tcga!hg38!gdc"
             elif [[ "${d}" == "${GTEX6}"/* ]]; then
                 prefix="${a}/${run}!SRP012682!hg38!sra"
             else

@@ -30,7 +30,7 @@
 ##
 ## Usage: sbatch 04_star_splices.sh (for GTEx, with SOURCE=gtex, which reads
 ## 01_scan_runs_gtex and 02_check_sjout_ends_gtex and writes to
-## 04_star_splices_gtex:
+## 04_star_splices_gtex, and likewise for TCGA with tcga:
 ## sbatch -o logs/04_star_splices_gtex.txt -e logs/04_star_splices_gtex.txt \
 ##     --export=ALL,SOURCE=gtex 04_star_splices.sh)
 
@@ -42,7 +42,7 @@ date
 MAINDIR=$(git rev-parse --show-toplevel)
 SOURCE="${SOURCE:-sra}"
 echo "Source: ${SOURCE}"
-[[ "${SOURCE}" == "gtex" ]] && sfx="_gtex" || sfx=""
+[[ "${SOURCE}" == "sra" ]] && sfx="" || sfx="_${SOURCE}"
 SCAN="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs${sfx}"
 ENDS="${MAINDIR}/processed-data/human/03_per_run/02_check_sjout_ends${sfx}"
 OUTDIR="${MAINDIR}/processed-data/human/03_per_run/04_star_splices${sfx}"
@@ -62,6 +62,8 @@ awk -F'\t' -v p="${projects}" 'BEGIN { n = split(p, a, " "); for (i = 1; i <= n;
     while IFS=$'\t' read -r project run d attempt last n_lines; do
         if [[ "${d}" == */gtexv8/* ]]; then
             prefix="${d}/${attempt}/$(basename "${d}")!gtexv8!hg38!rsync"
+        elif [[ "${d}" == */ga/tcga/* ]]; then
+            prefix="${d}/${attempt}/${run}!tcga!hg38!gdc"
         elif [[ "${d}" == */gtexv6/* ]]; then
             prefix="${d}/${attempt}/${run}!SRP012682!hg38!sra"
         else
