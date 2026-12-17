@@ -1,0 +1,59 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Source: gtex
+SRA projects with files made after 2020: 125
+Rows: 19254, samples: 19214
+STAR junction files checked for their end: 96, flagged by the mouse rule: 0, cut short: 0
+Empty data.table (0 rows and 10 cols): project,run,last_chromosome,sjout_lines,bamcount_jx_reads,after_main...
+Finished attempts without a directory: 40
+                            status     N
+                            <char> <int>
+1:                        complete 19214
+2: done marker without a directory    40
+Complete samples whose finished attempts have different AUCs: 0
+Samples with problems: 0 in 0 projects
+Empty data.table (0 rows and 9 cols): project,run,rail_id,n_rows,n_backup_dirs,n_finished_attempts...
+     status samples projects
+     <char>   <int>    <int>
+1: complete   19214       32
+[1] "Reproducibility information:"
+[1] "2026-12-16 23:03:21 EST"
+   user  system elapsed 
+  2.579   0.254   3.782 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-16
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
