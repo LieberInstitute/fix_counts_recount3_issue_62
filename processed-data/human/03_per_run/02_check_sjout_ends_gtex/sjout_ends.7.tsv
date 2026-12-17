@@ -1,0 +1,3 @@
+project	run	backup_dir	attempt	last_chromosome	sjout_lines	bamcount_jx_reads	bamcount_jx_reads_after	bamcount_jx_reads_after_main	chromosome_most_after
+BLOOD	SRR601581	/dcs04/hansen/data/recount3/gtex_monorail_output/recount_pump_output/gtexv6/82/SRP012682/81/SRR601581	gtex1_in6950_att1	chrY	235244	1709386	307	1	chrUn_KI270745v1
+HEART	SRR606939	/dcs04/hansen/data/recount3/gtex_monorail_output/recount_pump_output/gtexv6/82/SRP012682/39/SRR606939	gtex1_in7555_att2	chrY	250880	2675676	1053	238	chr11_KI270721v1_random
