@@ -1,0 +1,57 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+trying URL 'https://raw.githubusercontent.com/LieberInstitute/brainseq_phase2/master/BrainSeq_Phase2_phenotype_data_small_n900.csv'
+Content type 'text/plain; charset=utf-8' length 49955 bytes (48 KB)
+==================================================
+downloaded 48 KB
+
+Rail ids used by both projects: 291
+  from the same donor: 0
+  with RNums ending in the same 2 digits: 291
+Donors with a sample of each region: 316, with the same rail id: 0
+Rail ids of the RNums ending in 12, in each project:
+      project                                  rail_ids
+       <char>                                    <char>
+1: BSP2_DLPFC 829604, 829605, 1659210, 1659211, 3318420
+2: BSP2_HIPPO 829604, 829605, 1659210, 1659211, 3318420
+[1] "Reproducibility information:"
+[1] "2026-12-17 16:22:45 EST"
+   user  system elapsed 
+  0.363   0.084   0.860 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-17
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
