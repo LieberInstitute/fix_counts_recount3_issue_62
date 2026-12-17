@@ -17,8 +17,8 @@
 ## gave 2 junctions bogus counts (see code/mouse/README.md).
 ##
 ## For each backup directory of each sample of 00_list_samples (several if
-## its run is backed up in several tranches), in its finished attempt
-## directory (*_att*.done):
+## its run is backed up in several tranches), in each finished attempt
+## directory (*_att*.done; some runs have up to 4):
 ## * all and unique exon_bw_count files: whether zstd decompresses them
 ##   fully, their number of rows, and whether their first 3 columns are
 ##   exactly the hg38 disjoint exons of the unifier references
@@ -39,7 +39,10 @@
 ## Each task scans every 100th project.
 ##
 ## Usage: sbatch 01_scan_runs.sh (or, to test on some projects,
-## sbatch --array=1 --export=ALL,PROJECTS="SRP194624 DRP001150" 01_scan_runs.sh)
+## sbatch --array=1 --export=ALL,PROJECTS="SRP194624 DRP001150" 01_scan_runs.sh,
+## or, to scan some samples again, with SAMPLES_FILE set to a file with the
+## columns of samples_sra.tsv.gz without a header, and SUFFIX to the name of
+## the output files)
 
 set -e
 
@@ -65,7 +68,10 @@ EXONS_MD5=$(zcat "${EXONS}" | tail -n +2 | cut -f 1-3 | md5sum | cut -d ' ' -f 1
 echo "hg38 disjoint exons: ${NUM_EXONS} (md5 of their coordinates: ${EXONS_MD5})"
 export BACKUPS NUM_EXONS EXONS_MD5 TMP
 
-if [[ -n "${PROJECTS}" ]]; then
+if [[ -n "${SAMPLES_FILE}" ]]; then
+    suffix="${SUFFIX:?SUFFIX is needed with SAMPLES_FILE}"
+    cp "${SAMPLES_FILE}" "${TMP}/samples.tsv"
+elif [[ -n "${PROJECTS}" ]]; then
     suffix="test"
     zcat "${SAMPLES}" | awk -F'\t' -v p="${PROJECTS}" 'BEGIN { n = split(p, a, " "); for (i = 1; i <= n; i++) keep[a[i]] = 1 }
         NR > 1 && ($1 in keep)' > "${TMP}/samples.tsv"
@@ -117,7 +123,8 @@ check_sjout() {
         END { printf "%d\t%d\t%s\t%s\t%s\t%s", NR, nbad, (nbad ? fl : "NA"), (nbad ? fline : "NA"), (NR ? first : "NA"), (NR ? last : "NA") }')"
 }
 
-## One row per backup directory of a sample (or one row if it has none)
+## One row per finished attempt of each backup directory of a sample (or one
+## row if it has none)
 check_sample() {
     local project rail_id run dirs d attempts a prefix auc n_dirs
     IFS=$'\t' read -r project rail_id run <<< "$1"
@@ -130,17 +137,19 @@ check_sample() {
     fi
     for d in "${dirs[@]}"; do
         attempts=("${d}"/*_att*.done)
-        if [[ ${#attempts[@]} -ne 1 ]]; then
-            echo -e "${project}\t${run}\t${rail_id}\t${n_dirs}\t${d}\t${#attempts[@]}\tNA$(printf '\tNA%.0s' {1..14})"
+        if [[ ${#attempts[@]} -eq 0 ]]; then
+            echo -e "${project}\t${run}\t${rail_id}\t${n_dirs}\t${d}\t0\tNA$(printf '\tNA%.0s' {1..14})"
             continue
         fi
-        a=${attempts[0]%.done}
-        prefix="${a}/${run}!${project}!hg38!sra"
-        auc=NA
-        if [[ -e "${prefix}.bamcount_auc.tsv" ]]; then
-            auc=$(awk -F'\t' '$1 == "ALL_READS_ALL_BASES" { print $2; f = 1 } END { if (!f) print "empty" }' "${prefix}.bamcount_auc.tsv")
-        fi
-        echo -e "${project}\t${run}\t${rail_id}\t${n_dirs}\t${d}\t1\t$(basename "${a}")\t$(check_exon "${prefix}.all.exon_bw_count.zst")\t$(check_exon "${prefix}.unique.exon_bw_count.zst")\t${auc}\t$(check_sjout "${prefix}.sjout.zst" "${TMP}/bad.${run}" "${project}" "${run}")"
+        for a in "${attempts[@]}"; do
+            a=${a%.done}
+            prefix="${a}/${run}!${project}!hg38!sra"
+            auc=NA
+            if [[ -e "${prefix}.bamcount_auc.tsv" ]]; then
+                auc=$(awk -F'\t' '$1 == "ALL_READS_ALL_BASES" { print $2; f = 1 } END { if (!f) print "empty" }' "${prefix}.bamcount_auc.tsv")
+            fi
+            echo -e "${project}\t${run}\t${rail_id}\t${n_dirs}\t${d}\t${#attempts[@]}\t$(basename "${a}")\t$(check_exon "${prefix}.all.exon_bw_count.zst")\t$(check_exon "${prefix}.unique.exon_bw_count.zst")\t${auc}\t$(check_sjout "${prefix}.sjout.zst" "${TMP}/bad.${run}" "${project}" "${run}")"
+        done
     done
 }
 export -f check_exon check_sjout check_sample
@@ -161,7 +170,7 @@ echo "Backup directories per sample:"
 tail -n +2 "${runs}" | awk -F'\t' '!s[$2]++ { print $4 }' | sort | uniq -c
 echo "Exon files (all, unique) by status and coordinates match, and whether the run has coverage:"
 tail -n +2 "${runs}" | awk -F'\t' -v OFS='\t' '{ print $8, $10, $11, $13, ($14 == "NA" || $14 == "empty" ? $14 : ($14 > 0 ? "coverage" : "no coverage")) }' | sort | uniq -c
-echo "Missing or empty bamcount_auc.tsv: $(tail -n +2 "${runs}" | awk -F'\t' '$6 == 1 && ($14 == "NA" || $14 == "empty")' | wc -l)"
+echo "Missing or empty bamcount_auc.tsv: $(tail -n +2 "${runs}" | awk -F'\t' '$6 > 0 && ($14 == "NA" || $14 == "empty")' | wc -l)"
 echo "STAR junction files by status: $(tail -n +2 "${runs}" | cut -f 15 | sort | uniq -c | tr '\n' ' ')"
 echo "STAR junction files with malformed lines: $(tail -n +2 "${runs}" | awk -F'\t' '$17 != "NA" && $17 > 0' | wc -l)"
 
