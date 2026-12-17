@@ -20,3 +20,7 @@ processed-data/human/04_chrM/01_chrM_counts/per_run.*.tsv.gz
 ## Published exon files of 2 projects downloaded by
 ## code/human/04_chrM/05_other_annotations.sh
 processed-data/human/04_chrM/05_other_annotations/published/
+
+## Published BSP2 junction and metadata files used by
+## code/human/02_junctions/04_bsp2_junctions.R
+processed-data/human/02_junctions/04_bsp2/published/

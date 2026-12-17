@@ -1,0 +1,172 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Metadata samples: 794; rail ids in both projects: 291
+BSP2_DLPFC: ALL.MM 5937665 x 500 x 121131040 (junctions, columns, entries); ALL.ID 420 rail ids; ALL.RR 5937665 junctions; entries read 121131040; columns with entries 420 (max 500)
+BSP2_HIPPO: ALL.MM 5262465 x 452 x 110610803 (junctions, columns, entries); ALL.ID 406 rail ids; ALL.RR 5262465 junctions; entries read 110610803; columns with entries 406 (max 452)
+
+Columns by whether they have a rail id and a sample:
+       project has_rail has_entries sample_here sample_other     N
+        <char>   <lgcl>      <lgcl>      <lgcl>       <lgcl> <int>
+ 1: BSP2_DLPFC     TRUE        TRUE        TRUE         TRUE   260
+ 2: BSP2_DLPFC     TRUE        TRUE        TRUE        FALSE    80
+ 3: BSP2_DLPFC     TRUE       FALSE        TRUE         TRUE    31
+ 4: BSP2_DLPFC     TRUE       FALSE        TRUE        FALSE    27
+ 5: BSP2_DLPFC     TRUE        TRUE       FALSE         TRUE    11
+ 6: BSP2_DLPFC     TRUE        TRUE       FALSE        FALSE     6
+ 7: BSP2_DLPFC     TRUE       FALSE       FALSE        FALSE     2
+ 8: BSP2_DLPFC     TRUE       FALSE       FALSE         TRUE     3
+ 9: BSP2_DLPFC    FALSE        TRUE       FALSE        FALSE    63
+10: BSP2_DLPFC    FALSE       FALSE       FALSE        FALSE    17
+11: BSP2_HIPPO     TRUE        TRUE        TRUE         TRUE   260
+12: BSP2_HIPPO     TRUE       FALSE        TRUE         TRUE    31
+13: BSP2_HIPPO     TRUE        TRUE        TRUE        FALSE    96
+14: BSP2_HIPPO     TRUE       FALSE        TRUE        FALSE     9
+15: BSP2_HIPPO     TRUE        TRUE       FALSE         TRUE     3
+16: BSP2_HIPPO     TRUE       FALSE       FALSE        FALSE     2
+17: BSP2_HIPPO     TRUE        TRUE       FALSE        FALSE     4
+18: BSP2_HIPPO     TRUE       FALSE       FALSE         TRUE     1
+19: BSP2_HIPPO    FALSE        TRUE       FALSE        FALSE    43
+20: BSP2_HIPPO    FALSE       FALSE       FALSE        FALSE     3
+       project has_rail has_entries sample_here sample_other     N
+        <char>   <lgcl>      <lgcl>      <lgcl>       <lgcl> <int>
+
+Metadata samples: published junction totals against recount_qc:
+      project samples junction_count_equal junction_coverage_equal no_entries
+       <char>   <int>                <int>                   <int>      <int>
+1: BSP2_DLPFC     398                   26                      26         58
+2: BSP2_HIPPO     396                    5                       5         40
+    rail_id     j    project junctions    reads sample_here qc_junction_count
+      <int> <int>     <char>     <int>    <num>      <char>             <int>
+ 1:  829607    27 BSP2_DLPFC        NA       NA      R12413            290807
+ 2:  829608    28 BSP2_DLPFC    290807  8383923      R12314            333421
+ 3:  829609    29 BSP2_DLPFC    333421 16315824      R12414            304347
+ 4:  829611    30 BSP2_DLPFC    304347 11872569      R12515            292486
+ 5:  829612    31 BSP2_DLPFC        NA       NA      R12316            281696
+ 6:  829613    32 BSP2_DLPFC    292486  9504857      R12416            277903
+ 7:  829614    33 BSP2_DLPFC    281696  7163693      R12317            280081
+ 8:  829615    34 BSP2_DLPFC    277903  5195931      R12417            258709
+ 9:  829616    35 BSP2_DLPFC    280081  7861786      R12318            281599
+10:  829617    36 BSP2_DLPFC    258709  5066142      R12418            240577
+11:  829618    37 BSP2_DLPFC    281599  8810679      R12319            323652
+12:  829619    38 BSP2_DLPFC    240577  4463917      R12419            247919
+13:  829728    39 BSP2_DLPFC    323652 14464680      R12320            309551
+14:  829729    40 BSP2_DLPFC    247919  4641696      R12420            275194
+15:  829730    41 BSP2_DLPFC    309551 11498610      R12321            274552
+16:  829731    42 BSP2_DLPFC    275194  6835377      R12421            326411
+17:  829732    43 BSP2_DLPFC    274552  6517845      R12322            269343
+18:  829733    44 BSP2_DLPFC    326411 14030121      R12422            269729
+19:  829734    45 BSP2_DLPFC    269343  7478165      R12323            271721
+20:  829735    46 BSP2_DLPFC    269729  8650560      R12423            344487
+    rail_id     j    project junctions    reads sample_here qc_junction_count
+      <int> <int>     <char>     <int>    <num>      <char>             <int>
+    qc_junction_coverage sample_other
+                   <int>       <char>
+ 1:              8383923        R4813
+ 2:             16315824       R11214
+ 3:             11872569        R4714
+ 4:              9504857        R4715
+ 5:              7163693       R11216
+ 6:              5195931        R2216
+ 7:              7861786       R11217
+ 8:              5066142        R4717
+ 9:              8810679       R11218
+10:              4463917        R4718
+11:             14464680       R11219
+12:              4641696        R4719
+13:             11498610        R4720
+14:              6835377        R4820
+15:              6517845        R4721
+16:             14030121        R4821
+17:              7478165       R11222
+18:              8650560        R3722
+19:              7063814       R11223
+20:             16274987        R4723
+    qc_junction_coverage sample_other
+                   <int>       <char>
+
+Junction totals of the metadata samples against recount_qc, by how the columns are matched:
+      project samples recount3_equal_qc recount3_empty_column
+       <char>   <int>             <int>                 <int>
+1: BSP2_DLPFC     398                26                    58
+2: BSP2_HIPPO     396                 5                    40
+   columns_with_counts_equal_qc
+                          <int>
+1:                          398
+2:                          396
+
+Rail ids in both ALL.ID files: 249
+ junctions_dlpfc  junctions_hippo  junctions_both     same_count   
+ Min.   :128241   Min.   :198201   Min.   :114780   Min.   : 2256  
+ 1st Qu.:271952   1st Qu.:258188   1st Qu.:189549   1st Qu.:18084  
+ Median :289752   Median :271358   Median :196894   Median :20160  
+ Mean   :293539   Mean   :272129   Mean   :196260   Mean   :19751  
+ 3rd Qu.:310512   3rd Qu.:283861   3rd Qu.:204293   3rd Qu.:21966  
+ Max.   :416065   Max.   :387836   Max.   :223139   Max.   :25156  
+Key: <rail_id>
+    rail_id junctions_dlpfc junctions_hippo junctions_both same_count
+      <int>           <int>           <int>          <int>      <int>
+ 1:  829472          242384          234725         174875      18210
+ 2:  829473          279776          265850         194652      23202
+ 3:  829474          310512          300711         201023      18778
+ 4:  829475          260587          283683         192348      21918
+ 5:  829476          305161          310788         208964      21062
+ 6:  829480          278541          266183         193111      19742
+ 7:  829482          262867          250239         184218      21107
+ 8:  829483          280369          267943         194973      21340
+ 9:  829484          262849          275483         189668      19461
+10:  829485          236868          271658         180365      17582
+    sample_dlpfc sample_hippo
+          <char>       <char>
+ 1:       R12200       R11200
+ 2:       R12300        R4800
+ 3:       R12301       R11201
+ 4:       R12401        R4801
+ 5:       R12302        R4802
+ 6:       R12304       R11204
+ 7:       R12305       R11205
+ 8:       R12405        R4805
+ 9:       R12306       R11206
+10:       R12406        R4806
+[1] "Reproducibility information:"
+[1] "2026-12-17 16:05:00 EST"
+   user  system elapsed 
+358.869  25.289 366.623 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-17
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ bit           4.6.0    2025-03-06 [2] CRAN (R 4.6.1)
+ bit64         4.8.4    2026-08-20 [2] CRAN (R 4.6.1)
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
