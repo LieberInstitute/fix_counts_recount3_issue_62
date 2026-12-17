@@ -1,0 +1,17 @@
+**** Job starts ****
+Thu Dec 17 12:20:54 AM EST 2026
+Task id: 17
+Node name: compute-168
+Source: tcga
+hg38 disjoint exons: 2158139 (md5 of their coordinates: 879cd69fde1a2f447a524098163d456b)
+Samples: 114
+Rows: 114
+Backup directories per sample:
+    114 1
+Exon files (all, unique) by status and coordinates match, and whether the run has coverage:
+    114 ok	yes	ok	yes	coverage
+Missing or empty bamcount_auc.tsv: 0
+STAR junction files by status:     114 ok 
+STAR junction files with malformed lines: 0
+**** Job ends ****
+Thu Dec 17 12:22:15 AM EST 2026
