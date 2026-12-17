@@ -6,3 +6,7 @@
 ## Per-project results of 02_junction_samples.sh, combined into summary.tsv
 ## and missing_samples.tsv
 processed-data/mouse/04_explore/02_junction_samples/per_project/
+
+## Published junction files downloaded by
+## code/human/02_junctions/02_cut_sjout_sample.R
+processed-data/human/02_junctions/02_cut_sjout_sample/published/

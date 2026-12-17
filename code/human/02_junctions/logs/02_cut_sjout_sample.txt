@@ -1,0 +1,194 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Junctions: 377844, samples: 36, column of SRR6757165: 9
+Published junctions of SRR6757165: 50147 with 466370 reads; last chromosome: chr7
+sjout lines: 50147, with 9 fields: 50146
+[1] "chr7\t99409246\t99410036\t1\t1\t0\t1\t0\t19chr7\t99409246\t99410036\t1\t1\t0\t1\t0\t19"
+Published junctions not in the sjout file: 0, sjout lines not published: 0
+Of the 50147 junctions in both, published count equals sjout unique + multi for 50147, unique for 46540
+Published count of the glued last junction (chr7:99409246-99410036):
+Key: <chromosome, start, end>
+   chromosome    start      end count unique multi
+       <char>    <int>    <int> <num>  <int> <int>
+1:       chr7 99409246 99410036     1      1     0
+    chromosome published_junctions published_reads sjout_lines sjout_unique
+        <char>               <int>           <num>       <int>        <int>
+ 1:       chr1               12438          102463       12438        96744
+ 2:       chr2                9971           90050        9971        86588
+ 3:       chr3                7669           66398        7669        65665
+ 4:       chr4                4917           62717        4917        52639
+ 5:       chr5                5767           58153        5767        56675
+ 6:       chr6                6027           51416        6027        47870
+ 7:       chr7                3358           35173        3358        30766
+ 8:       chr8                   0               0           0            0
+ 9:       chr9                   0               0           0            0
+10:      chr10                   0               0           0            0
+11:      chr11                   0               0           0            0
+12:      chr12                   0               0           0            0
+13:      chr13                   0               0           0            0
+14:      chr14                   0               0           0            0
+15:      chr15                   0               0           0            0
+16:      chr16                   0               0           0            0
+17:      chr17                   0               0           0            0
+18:      chr18                   0               0           0            0
+19:      chr19                   0               0           0            0
+20:      chr20                   0               0           0            0
+21:      chr21                   0               0           0            0
+22:      chr22                   0               0           0            0
+23:       chrX                   0               0           0            0
+24:       chrY                   0               0           0            0
+25:       chrM                   0               0           0            0
+    chromosome published_junctions published_reads sjout_lines sjout_unique
+        <char>               <int>           <num>       <int>        <int>
+    sjout_multi bamcount_jx_reads chr_pos
+          <int>             <int>   <int>
+ 1:        5719             40707       1
+ 2:        3462             36868       2
+ 3:         733             27973       3
+ 4:       10078             23627       4
+ 5:        1478             24434       5
+ 6:        3546             19366       6
+ 7:        4407             21611       7
+ 8:           0             25232       8
+ 9:           0             20028       9
+10:           0             31288      10
+11:           0             26498      11
+12:           0             28637      12
+13:           0             11673      13
+14:           0             14791      14
+15:           0             17262      15
+16:           0             12477      16
+17:           0             24676      17
+18:           0              5728      18
+19:           0             19422      19
+20:           0              8402      20
+21:           0              5044      21
+22:           0              7419      22
+23:           0             14730      23
+24:           0                 1      24
+25:           0               149      25
+    sjout_multi bamcount_jx_reads chr_pos
+          <int>             <int>   <int>
+    rail_id published_reads published_reads_after_chr7 share_after_chr7
+      <int>           <num>                      <num>            <num>
+ 1: 2501814          466370                          0           0.0000
+ 2: 1251727         1263607                     723819           0.5728
+ 3: 1251694          369521                     211828           0.5733
+ 4: 1251661         1349225                     773848           0.5736
+ 5: 1251711         1268395                     728607           0.5744
+ 6: 1251677          379304                     217984           0.5747
+ 7: 1251647         1346911                     774141           0.5748
+ 8: 2501848         1154956                     664964           0.5757
+ 9: 2506769          345929                     199162           0.5757
+10: 2501912          315553                     181699           0.5758
+11: 1251742          352517                     203047           0.5760
+12: 2501880          320105                     184550           0.5765
+13: 2503184         1076541                     623084           0.5788
+14: 2502960         1059343                     613969           0.5796
+15: 2503216          289050                     167568           0.5797
+16: 1251631          300586                     174396           0.5802
+17: 2502425         1183848                     688668           0.5817
+18: 2502267         1418674                     825755           0.5821
+19: 2502454         1185220                     690055           0.5822
+20: 2502677          330992                     192784           0.5824
+21: 2502395          319129                     185941           0.5827
+22: 2502298          383752                     223698           0.5829
+23: 2502329          371165                     216463           0.5832
+24: 2502361         1362954                     794923           0.5832
+25: 2502774         1418842                     831385           0.5860
+26: 2502171         1501217                     880085           0.5862
+27: 2501946         1480577                     868200           0.5864
+28: 2502743         1422484                     834467           0.5866
+29: 2502203          407351                     239284           0.5874
+30: 2502235          411360                     241646           0.5874
+31: 2502804          389266                     228637           0.5874
+32: 2502710          398325                     234125           0.5878
+33: 2502898          403963                     239569           0.5930
+34: 2502868         1432784                     850064           0.5933
+35: 2502930          391640                     232377           0.5933
+36: 2502837         1451248                     861102           0.5934
+    rail_id published_reads published_reads_after_chr7 share_after_chr7
+      <int>           <num>                      <num>            <num>
+    is_cut_sample
+           <lgcl>
+ 1:          TRUE
+ 2:         FALSE
+ 3:         FALSE
+ 4:         FALSE
+ 5:         FALSE
+ 6:         FALSE
+ 7:         FALSE
+ 8:         FALSE
+ 9:         FALSE
+10:         FALSE
+11:         FALSE
+12:         FALSE
+13:         FALSE
+14:         FALSE
+15:         FALSE
+16:         FALSE
+17:         FALSE
+18:         FALSE
+19:         FALSE
+20:         FALSE
+21:         FALSE
+22:         FALSE
+23:         FALSE
+24:         FALSE
+25:         FALSE
+26:         FALSE
+27:         FALSE
+28:         FALSE
+29:         FALSE
+30:         FALSE
+31:         FALSE
+32:         FALSE
+33:         FALSE
+34:         FALSE
+35:         FALSE
+36:         FALSE
+    is_cut_sample
+           <lgcl>
+[1] "Reproducibility information:"
+[1] "2026-12-16 22:46:42 EST"
+   user  system elapsed 
+  6.282   0.477   6.899 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-16
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ lattice       0.23-1   2026-08-12 [3] CRAN (R 4.6.1)
+ Matrix      * 1.7-6    2026-07-25 [3] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
