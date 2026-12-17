@@ -1,0 +1,22 @@
+**** Job starts ****
+Thu Dec 17 12:23:05 AM EST 2026
+Files by HTTP code:
+  17764 200
+GB by source and type:
+ANSWER_ALS	exon_sums	4 files	2.8 GB
+ANSWER_ALS	gene_sums	4 files	0.3 GB
+ega	exon_sums	3 files	1.0 GB
+ega	gene_sums	3 files	0.1 GB
+gtex	exon_sums	32 files	22.6 GB
+gtex	gene_sums	32 files	1.9 GB
+LIBD	exon_sums	3 files	1.5 GB
+LIBD	gene_sums	3 files	0.1 GB
+sra	exon_sums	8802 files	270.5 GB
+sra	gene_sums	8802 files	24.0 GB
+TARGET_ALS	exon_sums	5 files	0.9 GB
+TARGET_ALS	gene_sums	5 files	0.1 GB
+tcga	exon_sums	33 files	13.4 GB
+tcga	gene_sums	33 files	1.2 GB
+Total GB: 340.5
+**** Job ends ****
+Thu Dec 17 12:26:58 AM EST 2026
