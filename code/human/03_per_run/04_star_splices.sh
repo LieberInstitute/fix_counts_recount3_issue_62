@@ -28,7 +28,11 @@
 ## (project, run, backup_dir, attempt, last_chromosome, sjout_lines,
 ## sjout_unique_reads, star_splices_total, ratio)
 ##
-## Usage: sbatch 04_star_splices.sh
+## Usage: sbatch 04_star_splices.sh (for GTEx, with SOURCE=gtex, which reads
+## 01_scan_runs_gtex and 02_check_sjout_ends_gtex and writes to
+## 04_star_splices_gtex:
+## sbatch -o logs/04_star_splices_gtex.txt -e logs/04_star_splices_gtex.txt \
+##     --export=ALL,SOURCE=gtex 04_star_splices.sh)
 
 set -e
 
@@ -36,9 +40,12 @@ echo "**** Job starts ****"
 date
 
 MAINDIR=$(git rev-parse --show-toplevel)
-SCAN="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs"
-ENDS="${MAINDIR}/processed-data/human/03_per_run/02_check_sjout_ends"
-OUTDIR="${MAINDIR}/processed-data/human/03_per_run/04_star_splices"
+SOURCE="${SOURCE:-sra}"
+echo "Source: ${SOURCE}"
+[[ "${SOURCE}" == "gtex" ]] && sfx="_gtex" || sfx=""
+SCAN="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs${sfx}"
+ENDS="${MAINDIR}/processed-data/human/03_per_run/02_check_sjout_ends${sfx}"
+OUTDIR="${MAINDIR}/processed-data/human/03_per_run/04_star_splices${sfx}"
 CHRNAMES=$(readlink -f "${MAINDIR}/raw-data/recount3")/monorail-external/hg38/star_idx/chrName.txt
 mkdir -p "${OUTDIR}"
 out="${OUTDIR}/ratios.tsv"
@@ -53,7 +60,13 @@ awk -F'\t' -v p="${projects}" 'BEGIN { n = split(p, a, " "); for (i = 1; i <= n;
     FNR > 1 && ($1 in keep) && $15 == "ok" && $16 > 0 { print $1 "\t" $2 "\t" $5 "\t" $7 "\t" $21 "\t" $16 }' \
     "${SCAN}"/runs.*.tsv | sort |
     while IFS=$'\t' read -r project run d attempt last n_lines; do
-        prefix="${d}/${attempt}/${run}!${project}!hg38!sra"
+        if [[ "${d}" == */gtexv8/* ]]; then
+            prefix="${d}/${attempt}/$(basename "${d}")!gtexv8!hg38!rsync"
+        elif [[ "${d}" == */gtexv6/* ]]; then
+            prefix="${d}/${attempt}/${run}!SRP012682!hg38!sra"
+        else
+            prefix="${d}/${attempt}/${run}!${project}!hg38!sra"
+        fi
         unique=$(zstd -dc "${prefix}.sjout.zst" | awk -F'\t' '{ s += $7 } END { print s + 0 }')
         splices=$(grep -m 1 "Number of splices: Total" "${prefix}.align.log" | awk -F'|' '{ gsub(/[ \t]/, "", $2); print $2 }')
         awk -v x="${project}\t${run}\t${d}\t${attempt}\t${last}\t${n_lines}" -v u="${unique}" -v t="${splices:-NA}" \

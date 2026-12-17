@@ -6,6 +6,7 @@ The following object is masked from ‘package:base’:
 
     %notin%
 
+Source: sra
 SRA projects with files made after 2020: 125
 Rows: 333894, samples: 329290
 STAR junction files checked for their end: 23147, flagged by the mouse rule: 13, cut short: 1
@@ -69,9 +70,9 @@ Samples with problems: 2 in 2 projects
 3:            no reads aligned     141       23
 4:                     problem       2        2
 [1] "Reproducibility information:"
-[1] "2026-12-16 20:32:42 EST"
+[1] "2026-12-16 23:05:48 EST"
    user  system elapsed 
- 54.226   1.806  70.429 
+100.936   4.198 130.423 
 ─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
  setting  value
  version  R version 4.6.1 Patched (2026-08-26 r90448)

@@ -36,6 +36,8 @@
 ##
 ## Run it after 01_scan_runs.sh, 02_check_sjout_ends.sh and
 ## 04_star_splices.sh, from this directory: Rscript 05_summarize_scan.R
+## For GTEx (the results of those scripts with SOURCE=gtex, written to
+## 05_summarize_scan_gtex): Rscript 05_summarize_scan.R gtex
 ## At JHPCE, run it on a compute node with: module load conda_R/4.6
 
 ## Load required packages first
@@ -43,15 +45,20 @@ library("here") ## for using relative paths across the whole project
 library("data.table") ## for reading and summarizing the tables
 library("sessioninfo") ## for reproducibility information
 
-dir_scan <- here("processed-data", "human", "03_per_run", "01_scan_runs")
-dir_ends <- here("processed-data", "human", "03_per_run", "02_check_sjout_ends")
-dir_splices <- here("processed-data", "human", "03_per_run", "04_star_splices")
-dir_out <- here("processed-data", "human", "03_per_run", "05_summarize_scan")
+source_name <- commandArgs(trailingOnly = TRUE)[1]
+if (is.na(source_name)) source_name <- "sra"
+stopifnot(source_name %in% c("sra", "gtex"))
+message("Source: ", source_name)
+sfx <- if (source_name == "gtex") "_gtex" else ""
+dir_scan <- here("processed-data", "human", "03_per_run", paste0("01_scan_runs", sfx))
+dir_ends <- here("processed-data", "human", "03_per_run", paste0("02_check_sjout_ends", sfx))
+dir_splices <- here("processed-data", "human", "03_per_run", paste0("04_star_splices", sfx))
+dir_out <- here("processed-data", "human", "03_per_run", paste0("05_summarize_scan", sfx))
 dir.create(dir_out, showWarnings = FALSE, recursive = TRUE)
 n_exons <- 2158139L
 
 ## Samples and chromosome order of the STAR index
-samples <- fread(here("processed-data", "human", "03_per_run", "00_list_samples", "samples_sra.tsv.gz"),
+samples <- fread(here("processed-data", "human", "03_per_run", "00_list_samples", paste0("samples_", source_name, ".tsv.gz")),
     colClasses = "character"
 )
 chr_names <- readLines(here("raw-data", "recount3", "monorail-external", "hg38", "star_idx", "chrName.txt"))
@@ -67,20 +74,20 @@ headers <- rbindlist(lapply(
 added <- headers[file_source == "sra" & substr(date_generated, 1, 4) > "2020", unique(project)]
 message("SRA projects with files made after 2020: ", length(added))
 
-## Scan results: the 100 tasks, with the runs of runs.multi_attempt.tsv
-## replaced by their rows there
+## Scan results: the 100 tasks, with the runs of runs.multi_attempt.tsv (if
+## any) replaced by their rows there
 n_tasks <- 100
 f_runs <- file.path(dir_scan, paste0("runs.", seq_len(n_tasks), ".tsv"))
 f_multi <- file.path(dir_scan, "runs.multi_attempt.tsv")
-stopifnot(all(file.exists(f_runs)), file.exists(f_multi))
+stopifnot(all(file.exists(f_runs)))
 read_runs <- function(f) fread(f, colClasses = "character", na.strings = "NA")
 runs <- rbindlist(lapply(f_runs, read_runs))
-multi <- read_runs(f_multi)
-multi_samples <- fread(file.path(dir_scan, "multi_attempt_samples.tsv"),
-    header = FALSE, col.names = c("project", "rail_id", "run"), colClasses = "character"
-)
-stopifnot(setequal(multi$run, multi_samples$run))
-runs <- rbind(runs[!run %in% multi_samples$run], multi)
+if (file.exists(f_multi)) {
+    multi <- read_runs(f_multi)
+    multi_runs <- fread(file.path(dir_scan, "multi_attempt_samples.tsv"), header = FALSE, colClasses = "character")$V3
+    stopifnot(setequal(multi$run, multi_runs))
+    runs <- rbind(runs[!run %in% multi_runs], multi)
+}
 stopifnot(setequal(runs$run, samples$run), !anyNA(runs$n_backup_dirs))
 num_cols <- c(
     "n_backup_dirs", "n_finished_attempts", "exon_all_rows", "exon_unique_rows",
@@ -97,7 +104,12 @@ ends <- rbindlist(lapply(f_ends, fread, colClasses = "character"))
 ends[, after_main := suppressWarnings(as.integer(bamcount_jx_reads_after_main))]
 ends[, flagged := match(last_chromosome, chr_names) <= 23 & !is.na(after_main) & after_main > 100]
 ## Share of STAR's splices in the file, and its median in the project
-ratios <- fread(file.path(dir_splices, "ratios.tsv"), colClasses = list(character = c("project", "run", "attempt")))
+f_ratios <- file.path(dir_splices, "ratios.tsv")
+ratios <- if (file.exists(f_ratios)) {
+    fread(f_ratios, colClasses = list(character = c("project", "run", "attempt")))
+} else {
+    data.table(project = character(), run = character(), backup_dir = character(), attempt = character(), star_splices_total = integer(), ratio = numeric())
+}
 ratios[, project_median := median(ratio, na.rm = TRUE), by = project]
 ends <- merge(ends, ratios[, .(project, run, backup_dir, attempt, star_splices_total, ratio, project_median)],
     by = c("project", "run", "backup_dir", "attempt"), all.x = TRUE, sort = FALSE
