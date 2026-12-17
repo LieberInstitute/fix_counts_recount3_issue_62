@@ -1,0 +1,86 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Unifier chrM rows: 97, sample columns: 32095
+Samples whose rebuilt / published chrM exon sums are a column of the unifier table:
+   status samples rebuilt_found published_found
+   <char>   <int>         <int>           <int>
+1:  match   16559         16014           16067
+2: differ   15472         15470           15472
+Column offset (published column - rebuilt column), samples with unique values:
+   status offset     N
+   <char>  <int> <int>
+1:  match      0 15640
+2: differ      1 15348
+3: differ -16681     1
+4: differ  -2546     1
+5: differ -16782     1
+6: differ   -402     1
+Rebuilt columns by status:
+   status min_col max_col     n
+   <char>   <int>   <int> <int>
+1:  match       2   16621 16014
+2: differ      18   32094 15470
+Samples around the start of the shift and at the end of the table:
+      project        run status col_rebuilt col_published unique_vector
+       <char>     <char> <char>       <int>         <int>        <lgcl>
+ 1: SRP157044 SRR7666884  match       16615         16615          TRUE
+ 2: SRP157044 SRR7667684  match       16616         16616          TRUE
+ 3: SRP157044 SRR7667184  match       16617         16617          TRUE
+ 4: SRP157044 SRR7667584  match       16619         16619          TRUE
+ 5: SRP157044 SRR7666584  match       16620         16620          TRUE
+ 6: SRP157044 SRR7667384  match       16621         16621          TRUE
+ 7: SRP092544 SRR4888684 differ       16622         16623          TRUE
+ 8: SRP092544 SRR4888784 differ       16623         16624          TRUE
+ 9: SRP098644 SRR5219784 differ       16624         16625          TRUE
+10: SRP141444 SRR7050684 differ       16625         16626          TRUE
+11: ERP113244 ERR3052384 differ       16626         16627          TRUE
+12: ERP113244 ERR3052684 differ       16627         16628          TRUE
+13: ERP113244 ERR3051984 differ       16628         16629          TRUE
+14: ERP020994 ERR1797299 differ       32090         32091          TRUE
+15: ERP020994 ERR1797399 differ       32091         32092          TRUE
+16: SRP200094 SRR9177699 differ       32092         32093          TRUE
+17: SRP028594  SRR949099 differ       32093         32094          TRUE
+18: SRP043694 SRR1502799 differ       32094            18          TRUE
+[1] "Reproducibility information:"
+[1] "2026-12-17 15:06:10 EST"
+   user  system elapsed 
+ 89.255   6.809  86.927 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-17
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ bit           4.6.0    2025-03-06 [2] CRAN (R 4.6.1)
+ bit64         4.8.4    2026-08-20 [2] CRAN (R 4.6.1)
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
