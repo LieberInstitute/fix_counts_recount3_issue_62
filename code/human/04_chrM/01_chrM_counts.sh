@@ -39,6 +39,10 @@
 ##   files read
 ## * files.<task>.tsv: project, file_source, type, status of the stream (exit
 ##   status of curl and gzip, 0:0 if complete), rows kept
+## * skipped.<task>.tsv: project, file_source of the projects without per-run
+##   files at JHPCE (the SRA projects added after 2020, LIBD, ega, ANSWER_ALS
+##   and TARGET_ALS), whose published files are not streamed, as there is
+##   nothing here to compare them with (21.3 GB)
 ## Each task handles every 100th project of
 ## ../../../processed-data/human/01_published/00_list_projects/projects.tsv.
 ##
@@ -97,6 +101,15 @@ for s in "" _gtex _tcga; do
     fi
 done | awk -F'\t' 'NR == FNR { keep[$1] = 1; next } ($1 in keep)' "${TMP}/projects.tsv" - > "${TMP}/attempts.tsv"
 echo "Attempts to read: $(wc -l < "${TMP}/attempts.tsv")"
+
+## Skip the projects without per-run files at JHPCE
+{
+    echo -e "project\tfile_source"
+    awk -F'\t' 'NR == FNR { has[$1] = 1; next } !($1 in has) { print $1 "\t" $2 }' "${TMP}/attempts.tsv" "${TMP}/projects.tsv"
+} > "${OUTDIR}/skipped.${suffix}.tsv"
+awk -F'\t' 'NR == FNR { has[$1] = 1; next } ($1 in has)' "${TMP}/attempts.tsv" "${TMP}/projects.tsv" > "${TMP}/projects_kept.tsv"
+mv "${TMP}/projects_kept.tsv" "${TMP}/projects.tsv"
+echo "Projects skipped, without per-run files: $(($(wc -l < "${OUTDIR}/skipped.${suffix}.tsv") - 1)); projects to stream: $(wc -l < "${TMP}/projects.tsv")"
 {
     echo -e "project\trun\tbackup_dir\tattempt"
     cat "${TMP}/attempts.tsv"

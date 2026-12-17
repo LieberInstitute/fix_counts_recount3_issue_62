@@ -8,8 +8,10 @@
 ## * an exon sum (exon id chromosome|start_1base|end_1base|strand) is the sum
 ##   of the coverage of the disjoint exons of the same strand inside the exon.
 ## A shift of samples or of rows in the published files, as for mouse, would
-## make them differ. The samples without per-run files at JHPCE (the SRA
-## projects added after 2020, LIBD, ega, ANSWER_ALS and TARGET_ALS) are
+## make them differ. The projects without per-run files at JHPCE (the SRA
+## projects added after 2020, LIBD, ega, ANSWER_ALS and TARGET_ALS) were not
+## streamed (skipped.<task>.tsv); their number is in summary.tsv, with
+## samples NA. Samples of the other projects without per-run files are
 ## listed as such.
 ##
 ## Writes, to processed-data/human/04_chrM/02_compare_chrM/:
@@ -62,7 +64,7 @@ message("Published chrM gene values: ", nrow(pub_genes), ", exon values: ", nrow
 gtex <- fread(here("raw-data", "recount3", "gtex_monorail_output", "gtexv2.samples.tsv"),
     select = c("external_id", "run_acc", "SAMPID"), colClasses = "character"
 )
-gtex[, run := ifelse(run_acc == "NA" | run_acc == "", SAMPID, run_acc)]
+gtex[, run := fifelse(is.na(run_acc) | run_acc == "" | run_acc == "NA", SAMPID, run_acc)]
 add_run <- function(x) {
     x[, run := sample]
     x[file_source == "gtex", run := gtex$run[match(sample, gtex$external_id)]]
@@ -118,7 +120,12 @@ samples[, n_attempts := by_attempt[samples, on = .(project, run), .N, by = .EACH
 samples[, status := fcase(is.na(match), "no per-run files", match, "match", default = "differ")]
 fwrite(samples, file.path(dir_out, "samples.tsv.gz"), sep = "\t")
 
-summary_status <- samples[, .(samples = .N, projects = uniqueN(project)), by = .(file_source, status)][order(file_source, status)]
+skipped <- read_all("skipped")
+skipped[, status := "project not streamed, no per-run files"]
+summary_status <- rbind(
+    samples[, .(samples = .N, projects = uniqueN(project)), by = .(file_source, status)],
+    skipped[, .(samples = NA_integer_, projects = .N), by = .(file_source, status)]
+)[order(file_source, status)]
 fwrite(summary_status, file.path(dir_out, "summary.tsv"), sep = "\t")
 print(summary_status)
 
