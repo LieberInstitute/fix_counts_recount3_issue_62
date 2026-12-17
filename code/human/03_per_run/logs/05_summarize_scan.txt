@@ -1,0 +1,105 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+SRA projects with files made after 2020: 125
+Rows: 333894, samples: 329290
+STAR junction files checked for their end: 23147, flagged by the mouse rule: 13, cut short: 1
+      project        run last_chromosome sjout_lines bamcount_jx_reads
+       <char>     <char>          <char>      <char>            <char>
+ 1: SRP132535 SRR6701785            chr9          76               337
+ 2: ERP017126 ERR1632515           chr19           8               121
+ 3: SRP121075 SRR6205990            chr9         209             24540
+ 4: SRP132535 SRR6701798            chr5          37               305
+ 5: SRP133209 SRR6757165            chr7       50147            468714
+ 6: SRP091981 SRR5009413           chr20          66            503519
+ 7: SRP132535 SRR6701814            chr9          75               575
+ 8: SRP132535 SRR6701865            chr9          63               143
+ 9: SRP132535 SRR6701716            chr9          92               473
+10: SRP091981 SRR5009461           chr22          66            483735
+11: SRP068660 SRR3535183            chrX        3019              5292
+12: SRP068660 SRR3535184            chrX        4125              4906
+13: SRP068660 SRR3535185            chrX        6535             10896
+    after_main star_splices_total  ratio project_median    cut
+         <int>              <int>  <num>          <num> <lgcl>
+ 1:        204               1401 0.9479        0.84955  FALSE
+ 2:        120                290 0.0552        0.93990  FALSE
+ 3:      11619              82236 0.9760        0.93560  FALSE
+ 4:        229               1143 0.9134        0.84955  FALSE
+ 5:     273457            1431712 0.3052        0.77960   TRUE
+ 6:        664            1101288 0.5224        0.55990  FALSE
+ 7:        511               2099 0.8804        0.84955  FALSE
+ 8:        116                533 0.9118        0.84955  FALSE
+ 9:        133               1439 0.7679        0.84955  FALSE
+10:       2468            1030803 0.6285        0.55990  FALSE
+11:       1470              13734 0.7075        1.07210  FALSE
+12:       1393              11975 0.8109        1.07210  FALSE
+13:       1614              27952 0.8065        1.07210  FALSE
+Finished attempts without a directory: 1636
+                            status      N
+                            <char>  <int>
+1:                        complete 319266
+2:     no backup, added after 2020  12847
+3:                no reads aligned    141
+4:                         problem      2
+5: done marker without a directory   1636
+6:             no finished attempt      2
+Complete samples whose finished attempts have different AUCs: 56
+Samples with problems: 2 in 2 projects
+     project        run rail_id n_rows n_backup_dirs n_finished_attempts
+      <char>     <char>  <char>  <int>         <int>               <int>
+1: SRP133209 SRR6757165 2501814      1             1                   1
+2: SRP131037 SRR6496905 1151066      1             1                   1
+    status n_auc
+    <char> <int>
+1: problem     1
+2: problem     0
+                                                                                                                                                                                                                                                                                                                  reasons
+                                                                                                                                                                                                                                                                                                                   <char>
+1: problem: STAR junction file has 1 malformed lines (first at line 50147); STAR junction file is cut short: it ends in chr7, bamcount_jx has 273457 reads with junctions in later chromosomes from chr1 to chrM, and it has 31% of the splices in STAR's log (median of the project: 78%) (sra_human_v3_91_in19077_att0)
+2:                                                                                                                                                                                                                          problem: unique exon file: zstd_error; bamcount_auc.tsv: empty (sra_human_v3_71_in18131_att2)
+                        status samples projects
+                        <char>   <int>    <int>
+1:                    complete  316300     8674
+2: no backup, added after 2020   12847      125
+3:            no reads aligned     141       23
+4:                     problem       2        2
+[1] "Reproducibility information:"
+[1] "2026-12-16 20:32:42 EST"
+   user  system elapsed 
+ 54.226   1.806  70.429 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-16
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
