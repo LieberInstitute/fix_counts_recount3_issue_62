@@ -27,6 +27,11 @@
 ## junctions (all, in later chromosomes, and in later main chromosomes), and
 ## the chromosome where most of the later ones are. It reads every runs.*.tsv
 ## file of 01_scan_runs.sh, including runs.multi_attempt.tsv.
+##
+## With SOURCE=gtex, it reads 01_scan_runs_gtex and writes to
+## 02_check_sjout_ends_gtex. Usage for GTEx:
+## sbatch -o logs/02_check_sjout_ends_gtex.%a.txt -e logs/02_check_sjout_ends_gtex.%a.txt \
+##     --export=ALL,SOURCE=gtex 02_check_sjout_ends.sh
 
 set -e
 
@@ -35,8 +40,15 @@ date
 echo "Task id: ${SLURM_ARRAY_TASK_ID}"
 
 MAINDIR=$(git rev-parse --show-toplevel)
-SCAN="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs"
-OUTDIR="${MAINDIR}/processed-data/human/03_per_run/02_check_sjout_ends"
+SOURCE="${SOURCE:-sra}"
+echo "Source: ${SOURCE}"
+if [[ "${SOURCE}" == "gtex" ]]; then
+    SCAN="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs_gtex"
+    OUTDIR="${MAINDIR}/processed-data/human/03_per_run/02_check_sjout_ends_gtex"
+else
+    SCAN="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs"
+    OUTDIR="${MAINDIR}/processed-data/human/03_per_run/02_check_sjout_ends"
+fi
 CHRNAMES=$(readlink -f "${MAINDIR}/raw-data/recount3")/monorail-external/hg38/star_idx/chrName.txt
 N_MAIN=25
 mkdir -p "${OUTDIR}"
@@ -50,7 +62,13 @@ awk -F'\t' -v n="${N_MAIN}" 'NR == FNR { if (FNR <= n) early[$1] = 1; next }
     "${CHRNAMES}" "${SCAN}"/runs.*.tsv |
     sort | awk -v t="${SLURM_ARRAY_TASK_ID}" -v n="${N_TASKS}" '(NR - 1) % n == t - 1' |
     while IFS=$'\t' read -r project run d attempt last n_lines; do
-        jx="${d}/${attempt}/${run}!${project}!hg38!sra.bamcount_jx.tsv.zst"
+        if [[ "${d}" == */gtexv8/* ]]; then
+            jx="${d}/${attempt}/$(basename "${d}")!gtexv8!hg38!rsync.bamcount_jx.tsv.zst"
+        elif [[ "${d}" == */gtexv6/* ]]; then
+            jx="${d}/${attempt}/${run}!SRP012682!hg38!sra.bamcount_jx.tsv.zst"
+        else
+            jx="${d}/${attempt}/${run}!${project}!hg38!sra.bamcount_jx.tsv.zst"
+        fi
         if [[ ! -e "${jx}" ]]; then
             echo -e "${project}\t${run}\t${d}\t${attempt}\t${last}\t${n_lines}\tno bamcount_jx file\t\t\t" >> "${out}"
             continue

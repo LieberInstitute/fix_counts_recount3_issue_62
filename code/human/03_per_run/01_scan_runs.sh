@@ -38,11 +38,25 @@
 ## Results: processed-data/human/03_per_run/01_scan_runs/runs.<task>.tsv.
 ## Each task scans every 100th project.
 ##
+## With SOURCE=gtex, it scans instead the GTEx samples of
+## 00_list_samples_gtex.sh, in
+## gtex_monorail_output/recount_pump_output/gtexv6/82/SRP012682/<last 2
+## characters of the run>/<run>/<attempt> (files named
+## <run>!SRP012682!hg38!sra.*) or in
+## gtex_monorail_output/recount_pump_output/gtexv8/v8/gtexv8/<last 2
+## characters of the sample id>/<sample id>/<attempt> (files named
+## <sample id>!gtexv8!hg38!rsync.*), into
+## processed-data/human/03_per_run/01_scan_runs_gtex/runs.<task>.tsv. Each
+## task scans every 100th sample. Only the files listed above are read (no
+## file with read sequences or variants).
+##
 ## Usage: sbatch 01_scan_runs.sh (or, to test on some projects,
 ## sbatch --array=1 --export=ALL,PROJECTS="SRP194624 DRP001150" 01_scan_runs.sh,
 ## or, to scan some samples again, with SAMPLES_FILE set to a file with the
 ## columns of samples_sra.tsv.gz without a header, and SUFFIX to the name of
-## the output files)
+## the output files). For GTEx:
+## sbatch -o logs/01_scan_runs_gtex.%a.txt -e logs/01_scan_runs_gtex.%a.txt \
+##     --export=ALL,SOURCE=gtex 01_scan_runs.sh
 
 set -e
 
@@ -52,10 +66,27 @@ echo "Task id: ${SLURM_ARRAY_TASK_ID}"
 echo "Node name: ${HOSTNAME}"
 
 MAINDIR=$(git rev-parse --show-toplevel)
-SAMPLES="${MAINDIR}/processed-data/human/03_per_run/00_list_samples/samples_sra.tsv.gz"
-BACKUPS=$(readlink -f "${MAINDIR}/raw-data/recount3")/human_tranche_backups
-EXONS=$(readlink -f "${MAINDIR}/raw-data/recount3")/monorail-external/hg38_unify/exons.w_header.bed.gz
-OUTDIR="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs"
+RECOUNT3=$(readlink -f "${MAINDIR}/raw-data/recount3")
+SOURCE="${SOURCE:-sra}"
+echo "Source: ${SOURCE}"
+case "${SOURCE}" in
+    sra)
+        SAMPLES="${MAINDIR}/processed-data/human/03_per_run/00_list_samples/samples_sra.tsv.gz"
+        OUTDIR="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs"
+        ;;
+    gtex)
+        SAMPLES="${MAINDIR}/processed-data/human/03_per_run/00_list_samples/samples_gtex.tsv.gz"
+        OUTDIR="${MAINDIR}/processed-data/human/03_per_run/01_scan_runs_gtex"
+        ;;
+    *)
+        echo "Unknown SOURCE: ${SOURCE}" >&2
+        exit 1
+        ;;
+esac
+BACKUPS="${RECOUNT3}/human_tranche_backups"
+GTEX6="${RECOUNT3}/gtex_monorail_output/recount_pump_output/gtexv6/82/SRP012682"
+GTEX8="${RECOUNT3}/gtex_monorail_output/recount_pump_output/gtexv8/v8/gtexv8"
+EXONS="${RECOUNT3}/monorail-external/hg38_unify/exons.w_header.bed.gz"
 N_TASKS=100
 mkdir -p "${OUTDIR}"
 TMP=$(mktemp -d "/tmp/${USER}_01_scan_runs_${SLURM_ARRAY_TASK_ID}_XXXXXX")
@@ -66,7 +97,7 @@ trap 'rm -rf "${TMP}"' EXIT
 NUM_EXONS=$(zcat "${EXONS}" | tail -n +2 | wc -l)
 EXONS_MD5=$(zcat "${EXONS}" | tail -n +2 | cut -f 1-3 | md5sum | cut -d ' ' -f 1)
 echo "hg38 disjoint exons: ${NUM_EXONS} (md5 of their coordinates: ${EXONS_MD5})"
-export BACKUPS NUM_EXONS EXONS_MD5 TMP
+export SOURCE BACKUPS GTEX6 GTEX8 NUM_EXONS EXONS_MD5 TMP
 
 if [[ -n "${SAMPLES_FILE}" ]]; then
     suffix="${SUFFIX:?SUFFIX is needed with SAMPLES_FILE}"
@@ -75,6 +106,9 @@ elif [[ -n "${PROJECTS}" ]]; then
     suffix="test"
     zcat "${SAMPLES}" | awk -F'\t' -v p="${PROJECTS}" 'BEGIN { n = split(p, a, " "); for (i = 1; i <= n; i++) keep[a[i]] = 1 }
         NR > 1 && ($1 in keep)' > "${TMP}/samples.tsv"
+elif [[ "${SOURCE}" == "gtex" ]]; then
+    suffix="${SLURM_ARRAY_TASK_ID}"
+    zcat "${SAMPLES}" | tail -n +2 | awk -v t="${SLURM_ARRAY_TASK_ID}" -v n="${N_TASKS}" '(NR - 1) % n == t - 1' > "${TMP}/samples.tsv"
 else
     suffix="${SLURM_ARRAY_TASK_ID}"
     zcat "${SAMPLES}" | tail -n +2 | cut -f 1 | sort -u |
@@ -126,10 +160,16 @@ check_sjout() {
 ## One row per finished attempt of each backup directory of a sample (or one
 ## row if it has none)
 check_sample() {
-    local project rail_id run dirs d attempts a prefix auc n_dirs
-    IFS=$'\t' read -r project rail_id run <<< "$1"
+    local project rail_id run sample_id dirs d attempts a prefix auc n_dirs
+    IFS=$'\t' read -r project rail_id run sample_id <<< "$1"
     shopt -s nullglob
-    dirs=("${BACKUPS}"/sra_human_v3_*/"${project: -2}/${project}/${run: -2}/${run}")
+    if [[ "${SOURCE}" == "gtex" ]]; then
+        dirs=()
+        [[ -d "${GTEX6}/${run: -2}/${run}" ]] && dirs+=("${GTEX6}/${run: -2}/${run}")
+        [[ -n "${sample_id}" && -d "${GTEX8}/${sample_id: -2}/${sample_id}" ]] && dirs+=("${GTEX8}/${sample_id: -2}/${sample_id}")
+    else
+        dirs=("${BACKUPS}"/sra_human_v3_*/"${project: -2}/${project}/${run: -2}/${run}")
+    fi
     n_dirs=${#dirs[@]}
     if [[ ${n_dirs} -eq 0 ]]; then
         echo -e "${project}\t${run}\t${rail_id}\t0\tNA\t0\tNA$(printf '\tNA%.0s' {1..14})"
@@ -143,7 +183,13 @@ check_sample() {
         fi
         for a in "${attempts[@]}"; do
             a=${a%.done}
-            prefix="${a}/${run}!${project}!hg38!sra"
+            if [[ "${d}" == "${GTEX8}"/* ]]; then
+                prefix="${a}/${sample_id}!gtexv8!hg38!rsync"
+            elif [[ "${d}" == "${GTEX6}"/* ]]; then
+                prefix="${a}/${run}!SRP012682!hg38!sra"
+            else
+                prefix="${a}/${run}!${project}!hg38!sra"
+            fi
             auc=NA
             if [[ -e "${prefix}.bamcount_auc.tsv" ]]; then
                 auc=$(awk -F'\t' '$1 == "ALL_READS_ALL_BASES" { print $2; f = 1 } END { if (!f) print "empty" }' "${prefix}.bamcount_auc.tsv")
