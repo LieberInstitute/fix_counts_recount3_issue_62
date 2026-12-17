@@ -1,0 +1,112 @@
+Loading conda_R/4.6
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Published files: 17484
+        type status     N
+      <char> <char> <int>
+1: gene_sums    0:0  8742
+2: exon_sums    0:0  8742
+Published chrM gene values: 12839185, exon values: 12839185, per-run chrM rows: 56672460
+   file_source                                 status samples projects
+        <char>                                 <char>   <int>    <int>
+1:  ANSWER_ALS project not streamed, no per-run files      NA        4
+2:        LIBD project not streamed, no per-run files      NA        3
+3:  TARGET_ALS project not streamed, no per-run files      NA        5
+4:         ega project not streamed, no per-run files      NA        3
+5:        gtex                                  match   19214       32
+6:         sra                                 differ   15472      467
+7:         sra                                  match  300971     8238
+8:         sra project not streamed, no per-run files      NA      125
+9:        tcga                                  match   11348       33
+Samples that differ: 15472 in 467 projects; differing values: 561503
+      project        run                      attempt            feature
+       <char>     <char>                       <char>             <char>
+ 1: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|10059|10404|+
+ 2: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|10405|10469|+
+ 3: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|10470|10766|+
+ 4: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|10760|12137|+
+ 5: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|12138|12206|+
+ 6: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|12207|12265|+
+ 7: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|12266|12336|+
+ 8: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|12337|14148|+
+ 9: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|14149|14673|-
+10: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|14674|14742|-
+11: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|14747|15887|+
+12: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|15888|15953|+
+13: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1 chrM|15956|16023|-
+14: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|1602|1670|+
+15: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|1671|3229|+
+16: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|3230|3304|+
+17: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|3307|4262|+
+18: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|4263|4331|+
+19: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|4329|4400|-
+20: SRP124954 SRR6289300 sra_human_v3_41_in17004_att1   chrM|4402|4469|+
+      project        run                      attempt            feature
+       <char>     <char>                       <char>             <char>
+    published  rebuilt
+        <num>    <num>
+ 1:    729036  1887863
+ 2:     11143     4074
+ 3:    811801  2662611
+ 4:   6541110 16426827
+ 5:     16036     4549
+ 6:     16093     2423
+ 7:     22886     2236
+ 8:   7089728  6050356
+ 9:   2443368  1815615
+10:     53491    74845
+11:   4313103  8240902
+12:     15104    14098
+13:     13048    17919
+14:      8415     3646
+15:  11517492  4622588
+16:     56118    44360
+17:   2179980  5797562
+18:      6212     5615
+19:      4464     2246
+20:      4198     1337
+    published  rebuilt
+        <num>    <num>
+[1] "Reproducibility information:"
+[1] "2026-12-17 13:16:13 EST"
+   user  system elapsed 
+156.237  12.613 212.765 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-17
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ bit           4.6.0    2025-03-06 [2] CRAN (R 4.6.1)
+ bit64         4.8.4    2026-08-20 [2] CRAN (R 4.6.1)
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

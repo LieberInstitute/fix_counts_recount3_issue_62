@@ -1,0 +1,10 @@
+file_source	status	samples	projects
+ANSWER_ALS	project not streamed, no per-run files		4
+LIBD	project not streamed, no per-run files		3
+TARGET_ALS	project not streamed, no per-run files		5
+ega	project not streamed, no per-run files		3
+gtex	match	19214	32
+sra	differ	15472	467
+sra	match	300971	8238
+sra	project not streamed, no per-run files		125
+tcga	match	11348	33
