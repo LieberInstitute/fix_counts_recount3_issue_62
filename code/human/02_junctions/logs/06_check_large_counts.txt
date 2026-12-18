@@ -1,0 +1,14 @@
+**** Job starts ****
+Fri Dec 18 11:40:20 AM EST 2026
+Rails with large counts: 2070
+Rails with a complete attempt: 2070
+type	n
+large_counts	8183
+no_per_run_files	0
+junction_not_in_sjout	0
+count_equals_unique_plus_multi	8183
+count_equals_unique	0
+count_differs	0
+count_above_input_reads	0
+**** Job ends ****
+Fri Dec 18 11:40:58 AM EST 2026
