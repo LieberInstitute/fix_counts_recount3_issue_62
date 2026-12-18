@@ -113,10 +113,17 @@ Then a summary of what is wrong, if anything, before deciding on any fix.
 
 ## Phase 2: fixes, only for what phase 1 finds
 
-* **Missing samples with complete per-run files:** unify their projects with recount-unify 1.1.1 and the hg38 references, reorder to the published files' layout for all 6 annotations, and add the samples, including to the junction files. The mouse scripts would need to handle the 6 annotations, hg38, and the file naming of GTEx and TCGA.
-* **Truncated per-run files:** rebuild them from the BigWig files (with the megadepth controls of `01_unify.sh`) or realign the runs with the recount-rs5 image and the hg38 references. Each batch of downloads gets your approval first.
-* **Cut-off STAR junction files or bogus counts:** realign and replace those samples' junction counts (`04_patch_junctions.R` for projects too large to remake).
-* Start with a pilot that includes control projects with correct published counts, as in mouse. Check for identical-coordinate genes like Qser1 in each human annotation before writing anything.
+Phase 1 found 4 problems to fix (the other checks found nothing wrong). Gene sums and BigWig files need no changes. All fixes go to one release folder with the mouse files (phase 3).
+
+1. **Exon sums of the 467 tranche 4 projects** (15,472 samples with the values of the next sample, in all 6 annotations). The 2020 unifier table (`srav3_human_exons/all.exon_counts.rejoined.4.tsv.gz`, 57 GB at JHPCE) has the right values, so the fix takes each sample's own column from it instead of remaking anything (code in `code/human/05_fix_exons`):
+   * `01_split_rejoined4.sh`: reads the unifier table and writes one file per project with its samples' own columns (`col_rebuilt` of `04_tranche4_shift/columns.tsv.gz`), for all the samples of the 467 projects (affected or not), keyed by exon id.
+   * `02_make_exon_sums.R`: writes the 6 exon files of each project in the published layout (same 2 `##` lines, same rows in the same order, same sample columns), by exon id.
+   * Checks: the samples that are not affected (16,559 in tranche 4, 1 or more in the 28 partly affected projects) must be identical to their published values, and every sample's chrM exon sums must equal the ones rebuilt from its per-run file in step 1.3. A pilot with SRP026454 (3 affected samples) and SRP150244 (3 affected samples and 1 that is not) compares the full files of all 6 annotations first.
+   * Checked on 2026-12-18 (instead of the Qser1 check, which was about gene sums, which this does not remake): the published exon files have many rows with the same exon id (for example 730,576 of 1,377,602 rows in G029, and 3,042,146 of 4,304,592 in F006), since exons of several transcripts share coordinates, but such rows always have the same values (in SRP150244, all 4 annotations with repeated ids), and the row order is the same in every project (SRP026454 and SRP150244 have identical row ids in G029). So filling the rows by exon id is safe.
+   * Size: about 88 GB of new exon files (about 5.7 MB per sample for the 6 annotations).
+2. **Junction files of BSP1_DLPFC, BSP2_DLPFC and BSP2_HIPPO**: drop the empty columns of `ALL.MM`, so that column k has the counts of the k-th rail id of `ALL.ID`, after checking BSP1_DLPFC against its `recount_qc` totals like BSP2 (about 0.5 GB to download for BSP1_DLPFC).
+3. **SRR6757165** (SRP133209): realign it with the recount-rs5 image and the hg38 references (as in `code/mouse/06_realign`; its FASTQ files need your approval to download), then replace its junctions in the SRP133209 junction files (`04_patch_junctions.R`, or remake the 3 files for this 36-sample project).
+4. **SRR6496905** (SRP131037): its `bamcount_auc.tsv` is blank, so its `recount_qc` `bc_auc` values are 0. Compute them from its BigWig files (as the other samples' AUC values match their BigWig files; to check on a few samples first) and fix the SRP131037 `recount_qc` metadata file.
 
 ## Phase 3: release
 
@@ -131,7 +138,7 @@ Final check, release manifest and md5 sums, and an email to Chris et al., like f
 | 1.2 | About 1 million files read on DCS04 | About a day |
 | 1.3 | 319.2 GB streamed, about 360,000 local exon count files read | 1 to 2 days |
 | 1.4 | One 138 GB local file, plus the flagged projects' junction files | Hours |
-| 2 | Depends on phase 1 | Unknown |
+| 2 | Exon files: one pass over the 57 GB unifier table and 88 GB written; the rest is small | A few days |
 
 ## Decisions needed
 
