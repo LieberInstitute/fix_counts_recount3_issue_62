@@ -24,3 +24,6 @@ processed-data/human/04_chrM/05_other_annotations/published/
 ## Published BSP2 junction and metadata files used by
 ## code/human/02_junctions/04_bsp2_junctions.R
 processed-data/human/02_junctions/04_bsp2/published/
+
+## Per-project columns of the tranche 4 unifier table (code/human/05_fix_exons)
+processed-data/human/05_fix_exons/01_split_rejoined4/*.tsv.gz
