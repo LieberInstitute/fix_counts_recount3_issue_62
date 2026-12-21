@@ -18,7 +18,7 @@
 ##   (not in git)
 ## * comparisons/<project>.tsv: for each annotation and sample, the rows, the
 ##   rows whose value changed, and whether the sample was affected (status
-##   "differ" in 04_tranche4_shift/columns.tsv.gz).
+##   "differ" in 04_match_candidates/columns.tsv.gz).
 ##
 ## Usage: Rscript 02_make_exon_sums.R SRP150244
 
@@ -40,7 +40,7 @@ dir.create(file.path(dir_out, "comparisons"), showWarnings = FALSE)
 dir_tmp <- tempfile(paste0(project, "_"), tmpdir = dir_out)
 dir.create(dir_tmp)
 
-cols <- fread(here("processed-data", "human", "04_chrM", "04_tranche4_shift", "columns.tsv.gz"))[project == get("project", envir = globalenv())]
+cols <- fread(here("processed-data", "human", "05_fix_exons", "04_match_candidates", "columns.tsv.gz"))[project == get("project", envir = globalenv())]
 f_u <- here("processed-data", "human", "05_fix_exons", "01_split_rejoined4", paste0(project, ".tsv.gz"))
 u_head <- names(fread(f_u, nrows = 0, sep = "\t"))
 stopifnot(setequal(u_head[-1], cols$run))

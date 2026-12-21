@@ -1,0 +1,66 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+     block first  last  from    to
+    <char> <int> <int> <int> <num>
+ 1:     04     2  4165     1  4165
+ 2:     14  4166  9212  4166  9212
+ 3:     24  9213 11239  9213 11239
+ 4:     34 11240 13130 11240 13130
+ 5:     44 13131 17215 13131 17215
+ 6:     54 17216 19076 17216 19076
+ 7:     64 19077 21422 19077 21422
+ 8:     74 21423 26257 21423 26257
+ 9:     84 26258 29015 26258 29015
+10:     94 29016 32094 29016 32095
+Columns without a certain sample: 1052
+Uncertain samples in the 467 projects: 206 (affected 69, no column 2), in 11 projects
+    block status samples candidates_min candidates_max
+   <char> <char>   <int>          <int>          <int>
+1:     44  match     137            174            174
+2:     44 differ      17            174            174
+3:     64 differ       8              8              8
+4:     74 differ      18             18             18
+5:     84 differ      18             19             19
+6:     94 differ       8              9              9
+Columns to extract: 443
+[1] "Reproducibility information:"
+[1] "2026-12-21 12:03:09 EST"
+   user  system elapsed 
+  0.307   0.051   0.530 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-21
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

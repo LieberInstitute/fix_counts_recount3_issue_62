@@ -13,7 +13,7 @@
 ## (code/human/04_chrM/04_tranche4_shift.R), whose own values are right. This
 ## takes, from that table (srav3_human_exons/all.exon_counts.rejoined.4.tsv.gz,
 ## read in full), each sample's own column (col_rebuilt of
-## processed-data/human/04_chrM/04_tranche4_shift/columns.tsv.gz), so
+## processed-data/human/05_fix_exons/04_match_candidates/columns.tsv.gz), so
 ## 02_make_exon_sums.R can write the exon files of the 6 annotations.
 ##
 ## Writes processed-data/human/05_fix_exons/01_split_rejoined4/<project>.tsv.gz
@@ -34,7 +34,9 @@ date
 echo "Task id: ${SLURM_ARRAY_TASK_ID}"
 
 MAINDIR=$(git rev-parse --show-toplevel)
-COLUMNS="${MAINDIR}/processed-data/human/04_chrM/04_tranche4_shift/columns.tsv.gz"
+## The columns of 04_tranche4_shift, with the uncertain ones resolved by
+## 04_match_candidates.R
+COLUMNS="${MAINDIR}/processed-data/human/05_fix_exons/04_match_candidates/columns.tsv.gz"
 UNIFIER="${MAINDIR}/raw-data/recount3/srav3_human_exons/all.exon_counts.rejoined.4.tsv.gz"
 OUTDIR="${MAINDIR}/processed-data/human/05_fix_exons/01_split_rejoined4"
 N_TASKS=${SLURM_ARRAY_TASK_COUNT:-8}
