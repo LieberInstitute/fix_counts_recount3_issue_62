@@ -6,18 +6,18 @@ The following object is masked from ‘package:base’:
 
     %notin%
 
-2026-12-18 14:31:15.538807 SRP149084: unifier rows 1709834, samples 768 (affected 768)
-2026-12-18 14:31:45.35304 G026: rows 1299686, not in the unifier table 0
-2026-12-18 14:40:40.589926 G029: rows 1377601, not in the unifier table 0
-2026-12-18 14:48:34.732064 F006: rows 4304591, not in the unifier table 0
-2026-12-18 15:04:44.051426 R109: rows 1947096, not in the unifier table 0
-2026-12-18 15:12:58.75349 ERCC: rows 92, not in the unifier table 0
-2026-12-18 15:15:09.14068 SIRV: rows 357, not in the unifier table 0
-2026-12-18 15:18:43.885232 Not affected but changed: 0; affected and unchanged: 1495 (ERCC, SIRV)
+2026-12-21 15:11:07.682647 SRP149084: unifier rows 1709834, samples 768 (affected 768)
+2026-12-21 15:11:22.453323 G026: rows 1299686, not in the unifier table 0
+2026-12-21 15:16:40.541111 G029: rows 1377601, not in the unifier table 0
+2026-12-21 15:22:21.819837 F006: rows 4304591, not in the unifier table 0
+2026-12-21 15:33:15.465843 R109: rows 1947096, not in the unifier table 0
+2026-12-21 15:38:27.159429 ERCC: rows 92, not in the unifier table 0
+2026-12-21 15:40:04.81065 SIRV: rows 357, not in the unifier table 0
+2026-12-21 15:41:52.268405 Not affected but changed: 0; affected and unchanged: 1496 (ERCC, SIRV)
 [1] "Reproducibility information:"
-[1] "2026-12-18 15:18:43 EST"
+[1] "2026-12-21 15:41:52 EST"
     user   system  elapsed 
-2789.946  269.138 2899.539 
+1903.260  156.020 1874.335 
 ─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
  setting  value
  version  R version 4.6.1 Patched (2026-08-26 r90448)
@@ -28,7 +28,7 @@ The following object is masked from ‘package:base’:
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       US/Eastern
- date     2026-12-18
+ date     2026-12-21
  pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
  quarto   NA
 
