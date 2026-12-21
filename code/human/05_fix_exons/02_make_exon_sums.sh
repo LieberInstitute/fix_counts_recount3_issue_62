@@ -13,7 +13,8 @@
 ## the largest to the smallest. Each project's log goes to
 ## logs/02_make_exon_sums/<project>.txt.
 ##
-## Usage: sbatch --array=1-20 02_make_exon_sums.sh
+## Usage: sbatch --array=1-20 02_make_exon_sums.sh (or, for some projects,
+## sbatch --array=21-24 --export=ALL,PROJECTS="SRP026454 SRP150244" 02_make_exon_sums.sh)
 
 set -e
 
@@ -27,8 +28,13 @@ N_TASKS=${SLURM_ARRAY_TASK_COUNT:-20}
 mkdir -p logs/02_make_exon_sums
 
 ## Projects by number of samples, largest first, dealt out to the tasks
-cut -f1 "${MAINDIR}"/processed-data/human/05_fix_exons/01_split_rejoined4/columns.[0-9]*.tsv | sort | uniq -c | sort -k1,1nr -k2,2 |
-    awk -v t="${SLURM_ARRAY_TASK_ID}" -v n="${N_TASKS}" '(NR - 1) % n == t - 1 { print $2 }' > "logs/02_make_exon_sums/projects.${SLURM_ARRAY_TASK_ID}.txt"
+## (or only those in PROJECTS). A project split again by a later run of
+## 01_split_rejoined4.sh is in 2 columns.*.tsv files, so samples are counted
+## once.
+T=$((SLURM_ARRAY_TASK_ID - ${SLURM_ARRAY_TASK_MIN:-1} + 1))
+cut -f1,2 "${MAINDIR}"/processed-data/human/05_fix_exons/01_split_rejoined4/columns.[0-9]*.tsv | sort -u | cut -f1 | uniq -c | sort -k1,1nr -k2,2 |
+    awk -v p="${PROJECTS}" 'BEGIN { k = split(p, a, " "); for (i = 1; i <= k; i++) keep[a[i]] = 1 } p == "" || $2 in keep' |
+    awk -v t="${T}" -v n="${N_TASKS}" '(NR - 1) % n == t - 1 { print $2 }' > "logs/02_make_exon_sums/projects.${SLURM_ARRAY_TASK_ID}.txt"
 
 while read -r project; do
     if Rscript 02_make_exon_sums.R "${project}" > "logs/02_make_exon_sums/${project}.txt" 2>&1; then
