@@ -1,0 +1,51 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-18 15:39:13.885092 SRP189464: unifier rows 1709834, samples 10 (affected 10)
+2026-12-18 15:39:18.060226 G026: rows 1299686, not in the unifier table 0
+2026-12-18 15:39:42.368535 G029: rows 1377601, not in the unifier table 0
+2026-12-18 15:40:07.76942 F006: rows 4304591, not in the unifier table 0
+2026-12-18 15:40:50.038786 R109: rows 1947096, not in the unifier table 0
+2026-12-18 15:41:06.898627 ERCC: rows 92, not in the unifier table 0
+2026-12-18 15:41:11.062022 SIRV: rows 357, not in the unifier table 0
+2026-12-18 15:41:14.219688 Not affected but changed: 0; affected and unchanged: 10 (SIRV)
+[1] "Reproducibility information:"
+[1] "2026-12-18 15:41:14 EST"
+   user  system elapsed 
+127.805   6.962 130.050 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-18
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
