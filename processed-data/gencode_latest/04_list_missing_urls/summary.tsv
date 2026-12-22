@@ -1,0 +1,10 @@
+organism	source	http_code	samples	projects	gb
+human	ANSWER_ALS	200	1398	3	414.7
+human	ANSWER_ALS	404	831	2	0.0
+human	ega	200	8783	3	59.9
+human	LIBD	200	1203	3	341.2
+human	sra	200	2239	21	205.3
+human	sra	404	10609	105	0.0
+human	TARGET_ALS	200	683	5	228.8
+mouse	sra	200	639	14	34.8
+mouse	sra	404	705	23	0.0

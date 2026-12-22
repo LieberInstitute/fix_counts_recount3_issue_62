@@ -51,3 +51,10 @@ processed-data/human/07_realign/04_patch_junctions/complete/
 processed-data/human/07_realign/04_patch_junctions/release/
 processed-data/gencode_latest/01_bigwig_inventory/
 processed-data/gencode_latest/02_bigwig_summary/samples.tsv.gz
+processed-data/gencode_latest/04_list_missing_urls/metadata/
+processed-data/gencode_latest/04_list_missing_urls/urls.tsv.gz
+processed-data/gencode_latest/04_list_missing_urls/wanted.tsv
+processed-data/gencode_latest/05_get_annotations/
+processed-data/gencode_latest/06_make_beds/
+processed-data/gencode_latest/07_annotation_files/release/
+processed-data/gencode_latest/07_annotation_files/same_exons.*.tsv.gz
