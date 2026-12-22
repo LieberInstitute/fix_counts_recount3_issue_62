@@ -1,0 +1,181 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Loading required package: GenomicRanges
+Loading required package: stats4
+Loading required package: BiocGenerics
+Loading required package: generics
+
+Attaching package: ‘generics’
+
+The following objects are masked from ‘package:base’:
+
+    as.difftime, as.factor, as.ordered, intersect, is.element, setdiff,
+    setequal, union
+
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, is.unsorted, lapply, Map, mapply, match, mget,
+    order, paste, pmax, pmax.int, pmin, pmin.int, Position, rank,
+    rbind, Reduce, rownames, sapply, saveRDS, table, tapply, unique,
+    unsplit, which.max, which.min
+
+Loading required package: S4Vectors
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:data.table’:
+
+    first, second
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:data.table’:
+
+    shift
+
+Loading required package: Seqinfo
+2026-12-21 20:26:26.80689 SRR6496931
+2026-12-21 20:26:49.442255 SRR6496874
+2026-12-21 20:27:05.817546 SRR6496903
+2026-12-21 20:27:21.428529 SRR6496909
+2026-12-21 20:27:32.872468 SRR6496905
+                                       [,1]         [,2]         [,3]        
+run                                    "SRR6496931" "SRR6496874" "SRR6496903"
+all_reads_all_bases                    "4601639538" "3883443676" "3100635859"
+unique_reads_all_bases                 "3702416943" "3060088729" "2574534798"
+all_reads_annotated_bases_exon_file    "6282908420" "5097324182" "4154872540"
+all_reads_annotated_bases_bw           "6282908420" "5097324182" "4154872540"
+unique_reads_annotated_bases_bw        "5418986695" "4433711550" "3703482279"
+unique_reads_annotated_bases_exon_file "5418986695" "4433711550" "3703482279"
+auc_file.all_reads_annotated_bases     "6282908420" "5097324182" "4154872540"
+auc_file.unique_reads_annotated_bases  "5418986695" "4433711550" "3703482279"
+auc_file.all_reads_all_bases           "4601639538" "3883443676" "3100635859"
+auc_file.unique_reads_all_bases        "3702416943" "3060088729" "2574534798"
+qc.all_reads_all_bases                 "4601639538" "3883443676" "3100635859"
+qc.all_reads_annotated_bases           "6282908420" "5097324182" "4154872540"
+qc.unique_reads_all_bases              "3702416943" "3060088729" "2574534798"
+qc.unique_reads_annotated_bases        "5418986695" "4433711550" "3703482279"
+                                       [,4]         [,5]        
+run                                    "SRR6496909" "SRR6496905"
+all_reads_all_bases                    "2122311170" "2598364532"
+unique_reads_all_bases                 "1620897732" "2153478191"
+all_reads_annotated_bases_exon_file    "2706788941" "3569650825"
+all_reads_annotated_bases_bw           "2706788941" "3569650825"
+unique_reads_annotated_bases_bw        "2334941660" "3159899400"
+unique_reads_annotated_bases_exon_file "2334941660" NA          
+auc_file.all_reads_annotated_bases     "2706788941" NA          
+auc_file.unique_reads_annotated_bases  "2334941660" NA          
+auc_file.all_reads_all_bases           "2122311170" NA          
+auc_file.unique_reads_all_bases        "1620897732" NA          
+qc.all_reads_all_bases                 "2122311170" "         0"
+qc.all_reads_annotated_bases           "2706788941" "         0"
+qc.unique_reads_all_bases              "1620897732" "         0"
+qc.unique_reads_annotated_bases        "2334941660" "         0"
+The 4 controls match their published values with every definition
+The 3 percentage formulas give the published values of the other 84 samples
+         bc_auc.all_reads_all_bases    bc_auc.all_reads_annotated_bases 
+                       "2598364532"                        "3569650825" 
+      bc_auc.unique_reads_all_bases bc_auc.unique_reads_annotated_bases 
+                       "2153478191"                        "3159899400" 
+                       bc_auc.all_%                     bc_auc.unique_% 
+                           "137.38"                            "146.73" 
+                       intron_sum_% 
+                             "2.73" 
+Wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/06_fix_auc/01_auc_from_bigwig/release/sra/metadata/37/SRP131037/sra.recount_qc.SRP131037.MD.gz; only the 7 values of SRR6496905 differ from the published file
+[1] "Reproducibility information:"
+[1] "2026-12-21 20:27:43 EST"
+   user  system elapsed 
+ 69.000   3.663  83.851 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-21
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package              * version   date (UTC) lib source
+ abind                  1.4-8     2024-09-12 [2] CRAN (R 4.6.1)
+ Biobase                2.72.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocGenerics         * 0.58.1    2026-05-14 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocIO                 1.22.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ BiocParallel           1.46.0    2026-04-29 [2] Bioconductor 3.23 (R 4.6.1)
+ Biostrings             2.80.1    2026-05-22 [2] Bioconductor 3.23 (R 4.6.1)
+ bit                    4.6.0     2025-03-06 [2] CRAN (R 4.6.1)
+ bit64                  4.8.4     2026-08-20 [2] CRAN (R 4.6.1)
+ bitops                 1.1-0     2026-07-30 [2] CRAN (R 4.6.1)
+ cigarillo              1.2.1     2026-07-14 [2] Bioconductor 3.23 (R 4.6.1)
+ cli                    3.6.6     2026-04-09 [2] CRAN (R 4.6.1)
+ codetools              0.2-20    2024-03-31 [3] CRAN (R 4.6.1)
+ crayon                 1.5.3     2024-06-20 [2] CRAN (R 4.6.1)
+ curl                   8.0.0     2026-08-25 [2] CRAN (R 4.6.1)
+ data.table           * 1.18.6.1  2026-08-24 [2] CRAN (R 4.6.1)
+ DelayedArray           0.38.2    2026-05-26 [2] Bioconductor 3.23 (R 4.6.1)
+ generics             * 0.1.4     2025-05-09 [2] CRAN (R 4.6.1)
+ GenomicAlignments      1.48.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ GenomicRanges        * 1.64.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ here                 * 1.0.2     2025-09-15 [2] CRAN (R 4.6.1)
+ httr                   1.4.8     2026-02-13 [2] CRAN (R 4.6.1)
+ IRanges              * 2.46.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ lattice                0.23-1    2026-08-12 [3] CRAN (R 4.6.1)
+ Matrix                 1.7-6     2026-07-25 [3] CRAN (R 4.6.1)
+ MatrixGenerics         1.24.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ matrixStats            1.5.0     2025-01-07 [2] CRAN (R 4.6.1)
+ R.methodsS3            1.8.2     2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo                   1.27.1    2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils                2.13.0    2025-02-24 [2] CRAN (R 4.6.1)
+ R6                     2.6.1     2025-02-15 [2] CRAN (R 4.6.1)
+ RCurl                  1.98-1.20 2026-08-21 [2] CRAN (R 4.6.1)
+ restfulr               0.0.17    2026-06-11 [2] CRAN (R 4.6.1)
+ rjson                  0.2.23    2024-09-16 [2] CRAN (R 4.6.1)
+ rprojroot              2.1.1     2025-08-26 [2] CRAN (R 4.6.1)
+ Rsamtools              2.28.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ rtracklayer          * 1.72.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ S4Arrays               1.12.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ S4Vectors            * 0.50.2    2026-08-23 [2] Bioconductor 3.23 (R 4.6.1)
+ Seqinfo              * 1.2.0     2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ sessioninfo          * 1.2.4     2026-06-04 [2] CRAN (R 4.6.1)
+ SparseArray            1.12.2    2026-05-01 [2] Bioconductor 3.23 (R 4.6.1)
+ SummarizedExperiment   1.42.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ XML                    3.99-0.24 2026-08-21 [2] CRAN (R 4.6.1)
+ XVector                0.52.0    2026-04-28 [2] Bioconductor 3.23 (R 4.6.1)
+ yaml                   2.3.12    2025-12-10 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

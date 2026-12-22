@@ -35,3 +35,6 @@ processed-data/human/02_junctions/08_bsp1/published/
 processed-data/human/02_junctions/08_bsp_fix_mm/release/
 ## code/human/02_junctions/09_bsp_fix_unique.R
 processed-data/human/02_junctions/09_bsp_unique/published/
+## code/human/06_fix_auc/01_auc_from_bigwig.R
+processed-data/human/06_fix_auc/published/
+processed-data/human/06_fix_auc/01_auc_from_bigwig/release/
