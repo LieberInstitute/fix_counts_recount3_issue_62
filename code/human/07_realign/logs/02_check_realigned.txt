@@ -1,0 +1,19 @@
+2020 files: /dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_9/09/SRP133209/65/SRR6757165/sra_human_v3_91_in19077_att0
+Realigned files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/07_realign/01_realign_SRR6757165/realigned_att0
+check	result
+all.exon_bw_count.zst	identical (2158139 lines)
+unique.exon_bw_count.zst	identical (2158139 lines)
+all.gene_fc_count.zst	identical (26328 lines)
+unique.gene_fc_count.zst	identical (25723 lines)
+all.exon_fc_count.zst	identical (759984 lines)
+unique.exon_fc_count.zst	identical (759984 lines)
+bamcount_auc.tsv	identical
+bamcount_frag.tsv (sorted)	identical
+align.log statistics	identical
+sjout: first 50146 lines of the 2020 file (all but its glued last line)	identical
+sjout: 2020 last line	chr7 99409246 99410036 1 1 0 1 0 19chr7 99409246 99410036 1 1 0 1 0 19
+sjout: realigned line 50147	chr7 99409246 99410036 1 1 0 1 0 19
+sjout: lines	2020 50147, realigned 123612
+sjout: realigned lines and reads (unique + multi) after line 50146	73466 682404
+sjout: realigned reads (unique + multi) in all lines	1148773
+sjout: realigned chromosomes after line 50146	chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 chr20 chr21 chr22 chrX chrY chrM chr1_KI270706v1_random chr1_KI270711v1_random chr1_KI270713v1_random chr3_GL000221v1_random chr4_GL000008v2_random chr9_KI270718v1_random chr11_KI270721v1_random chr14_GL000009v2_random chr14_KI270722v1_random chr14_GL000194v1_random chr16_KI270728v1_random chr17_GL000205v2_random chr22_KI270733v1_random chr22_KI270734v1_random chrUn_KI270395v1 chrUn_GL000195v1 chrUn_GL000219v1 chrUn_GL000220v1 chrUn_GL000224v1 chrUn_KI270743v1 chrUn_KI270744v1 chrUn_KI270745v1 chrUn_KI270747v1 chrUn_KI270754v1 chrUn_KI270742v1 chrUn_GL000218v1 

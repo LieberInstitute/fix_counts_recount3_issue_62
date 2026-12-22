@@ -38,3 +38,5 @@ processed-data/human/02_junctions/09_bsp_unique/published/
 ## code/human/06_fix_auc/01_auc_from_bigwig.R
 processed-data/human/06_fix_auc/published/
 processed-data/human/06_fix_auc/01_auc_from_bigwig/release/
+## code/human/07_realign/01_realign_SRR6757165.sh
+processed-data/human/07_realign/01_realign_SRR6757165/realigned_att0/
