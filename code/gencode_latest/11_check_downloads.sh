@@ -10,6 +10,8 @@
 ## gencode_latest_counts_plan.md, step 1.2: sums up 10_download_bigwigs.sh. Every
 ## file on S3 must be there, with its size.
 ##
+## Writes summary.tsv and not_ok.tsv in that folder.
+##
 ## Usage: sbatch 11_check_downloads.sh
 
 set -e -o pipefail
@@ -34,8 +36,25 @@ zcat "${URLS}" | awk -F'\t' -v OFS='\t' '
     END { for (k in n) printf "%s\t%d\t%.1f\n", k, n[k], gb[k] | "sort" }' "${OUTDIR}/found.tmp" - |
     tee "${OUTDIR}/summary.tsv"
 find "${OUTDIR}/found.tmp" -delete
-echo "Not ok:"
-awk -F'\t' '$6 != "ok"' "${OUTDIR}"/status.*.tsv | head -50
+## Files that S3 has, but are not BigWig files: are they all zeros?
+export OUTDIR
+{
+    echo -e "organism\tsource\tproject\trun\tbytes\tstatus\tall_zeros"
+    awk -F'\t' '$6 != "ok"' "${OUTDIR}"/status.*.tsv | sort | cut -f1-7 |
+        while IFS=$'\t' read -r organism source project run bytes status file; do
+            zeros="not downloaded"
+            if [[ -f "${file}.bad" ]]; then
+                zeros="no"
+                cmp -s -n "$(stat -c %s "${file}.bad")" "${file}.bad" /dev/zero && zeros="yes"
+            fi
+            echo -e "${organism}\t${source}\t${project}\t${run}\t${bytes}\t${status}\t${zeros}"
+        done
+} > "${OUTDIR}/not_ok.tsv"
+echo "Not ok, by project:"
+awk -F'\t' 'NR > 1 { n[$1 " " $3 " " $6 ", all zeros: " $7]++ } END { for (k in n) print n[k], k | "sort -k3" }' "${OUTDIR}/not_ok.tsv"
+echo "Of these, samples whose file at JHPCE is not a BigWig file either:"
+zcat "${MAINDIR}/processed-data/gencode_latest/02_bigwig_summary/samples.tsv.gz" |
+    awk -F'\t' 'NR == FNR { if (FNR > 1) bad[$3 FS $4] = 1; next } ($3 FS $4) in bad { n[$NF]++ } END { for (k in n) print n[k], k }' "${OUTDIR}/not_ok.tsv" -
 echo "Partial files: $(find "${OUTDIR}/bigwigs" -name "*.part" -o -name "*.bad" | wc -l)"
 
 echo "**** Job ends ****"

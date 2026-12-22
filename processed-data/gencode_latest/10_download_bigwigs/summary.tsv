@@ -1,0 +1,8 @@
+organism	source	status	samples	gb
+human	ANSWER_ALS	ok	1398	414.7
+human	ega	ok	8783	59.9
+human	LIBD	ok	1203	341.2
+human	sra	ok	2239	205.3
+human	TARGET_ALS	ok	683	228.8
+mouse	sra	missing	237	9.0
+mouse	sra	ok	402	25.8

@@ -1,0 +1,12 @@
+**** Job starts ****
+Tue Dec 22 05:31:49 AM EST 2026
+compute-099.cm.cluster
+    349 human	ANSWER_ALS	ok
+   2196 human	ega	ok
+    301 human	LIBD	ok
+    560 human	sra	ok
+    170 human	TARGET_ALS	ok
+     59 mouse	sra	not a BigWig file
+    101 mouse	sra	ok
+**** Job ends ****
+Tue Dec 22 07:23:45 AM EST 2026

@@ -1,0 +1,26 @@
+**** Job starts ****
+Tue Dec 22 06:47:35 PM EST 2026
+organism	source	status	samples	gb
+human	ANSWER_ALS	ok	1398	414.7
+human	ega	ok	8783	59.9
+human	LIBD	ok	1203	341.2
+human	sra	ok	2239	205.3
+human	TARGET_ALS	ok	683	228.8
+mouse	sra	missing	237	9.0
+mouse	sra	ok	402	25.8
+Not ok, by project:
+22 mouse SRP002888 not a BigWig file, all zeros: yes
+2 mouse SRP011988 not a BigWig file, all zeros: yes
+1 mouse SRP019988 not a BigWig file, all zeros: yes
+36 mouse SRP031888 not a BigWig file, all zeros: yes
+90 mouse SRP049508 not a BigWig file, all zeros: yes
+6 mouse SRP164888 not a BigWig file, all zeros: yes
+35 mouse SRP165908 not a BigWig file, all zeros: yes
+27 mouse SRP188988 not a BigWig file, all zeros: yes
+18 mouse SRP223888 not a BigWig file, all zeros: yes
+Of these, samples whose file at JHPCE is not a BigWig file either:
+5 empty BigWig file
+232 not a BigWig file
+Partial files: 237
+**** Job ends ****
+Tue Dec 22 06:47:57 PM EST 2026
