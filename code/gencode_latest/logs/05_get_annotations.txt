@@ -1,0 +1,45 @@
+**** Job starts ****
+Tue Dec 22 05:02:08 AM EST 2026
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (c7u)r lF:a i(l7e)d  Ftaoi lceodn nteoc tc otnon efcttp .teob if.tapc..eubki .paocr.tu k4 4p3o:r tC o4n4n3e:c tCioonnn ercetfiuosne dr
+efused
+curl: c(56) uOrple:n S(SL5 6S)S L_OrpeeandS:S Le rSrSoLr_:r0eAa0d0:0 1e2r6r:oSrS:L0 Ar0o0u0t1i2n6e:sS:S:Lu nreoxupteicnteesd: :euonfe xwpheicltee dr eeaodfi nwgh,i leer rrneoa d0i
+ng, errno 0
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+curl: (7) Failed to connect to ftp.ebi.ac.uk port 443: Connection refused
+gencode.v26.chr_patch_hapl_scaff.annotation.gtf.gz: OK
+gencode.v50.chr_patch_hapl_scaff.annotation.gtf.gz: OK
+gencode.v50.primary_assembly.annotation.gtf.gz: OK
+gencode.vM23.primary_assembly.annotation.gtf.gz: OK
+gencode.vM25.primary_assembly.annotation.gtf.gz: OK
+gencode:
+total 343088
+-rw-rw----+ 1 lcollado lieber_lcolladotor  40680074 Dec 22 05:02 gencode.v26.chr_patch_hapl_scaff.annotation.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 128722279 Dec 22 05:04 gencode.v50.chr_patch_hapl_scaff.annotation.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 124650284 Dec 22 05:05 gencode.v50.primary_assembly.annotation.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  28446037 Dec 22 05:02 gencode.vM23.primary_assembly.annotation.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  28556861 Dec 22 05:02 gencode.vM25.primary_assembly.annotation.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor     11403 Dec 22 05:06 MD5SUMS.all
+-rw-rw----+ 1 lcollado lieber_lcolladotor       415 Dec 22 05:06 MD5SUMS.wanted
+
+reannotation:
+total 38
+-rw-rw----+ 1 lcollado lieber_lcolladotor 8742 Dec 22 05:02 exons_from_GTF2monorail_input_BED_file.py
+-rw-rw----+ 1 lcollado lieber_lcolladotor 4991 Dec 22 05:02 reannotate.sh
+-rw-rw----+ 1 lcollado lieber_lcolladotor 8294 Dec 22 05:02 sum_by_gene_and_exon.py
+
+recount3:
+total 74663
+-rw-rw----+ 1 lcollado lieber_lcolladotor 43420290 Dec 22 05:02 human.exon_sums.G026.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  1842619 Dec 22 05:02 human.gene_sums.G026.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 29254831 Dec 22 05:02 mouse.exon_sums.M023.gtf.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor  1811022 Dec 22 05:02 mouse.gene_sums.M023.gtf.gz
+**** Job ends ****
+Tue Dec 22 05:06:18 AM EST 2026

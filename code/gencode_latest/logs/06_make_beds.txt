@@ -1,0 +1,15 @@
+**** Job starts ****
+Tue Dec 22 05:06:21 EST 2026
+Python 3.9.18
+Tue Dec 22 05:07:48 EST 2026
+Tue Dec 22 05:07:58 EST 2026
+gencode.v26.chr_patch_hapl_scaff: 742552 unique exons, 1208430 BED rows, 916629 unique intervals
+gencode.v50.chr_patch_hapl_scaff: 1402208 unique exons, 2410889 BED rows, 1929967 unique intervals
+gencode.v50.primary_assembly: 1322941 unique exons, 2283946 BED rows, 1832960 unique intervals
+gencode.vM23.primary_assembly: 527252 unique exons, 832532 BED rows, 619113 unique intervals
+gencode.vM25.primary_assembly: 527826 unique exons, 833421 BED rows, 619701 unique intervals
+Check: the script on all the exon rows of 1 chromosome gives the same gene segments and exons
+gencode.vM23.primary_assembly chr19: same (29227 rows with all the exon rows, 27837 with unique exons)
+gencode.v26.chr_patch_hapl_scaff chr21: same (12602 rows with all the exon rows, 11992 with unique exons)
+**** Job ends ****
+Tue Dec 22 05:08:34 EST 2026
