@@ -1,0 +1,6 @@
+organism	source	file_type	samples	timed	mean_seconds	core_hours	intercept_seconds	seconds_per_gb	r_squared
+human	gtex	bw	19214	10	68.8	367	55.3	92.5	0.994
+human	sra	bw	316442	10	52.6	4621	48.6	73.4	0.813
+human	tcga	bw	11348	10	72.6	229	55.7	99.7	0.993
+mouse	sra	bw	386240	10	15.8	1700	12.5	88.5	0.984
+mouse	sra	zst	30382	10	16.2	136	11.8	95.6	0.974
