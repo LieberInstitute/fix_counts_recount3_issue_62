@@ -1,0 +1,18 @@
+**** Job starts ****
+Mon Dec 21 08:12:01 PM EST 2026
+ANSWER_ALS	columns_equal_rail_ids	4
+ega	columns_equal_rail_ids	3
+file_source	comparison	projects
+gtex	columns_equal_rail_ids	32
+LIBD	more_columns_than_rail_ids	3
+sra	columns_equal_rail_ids	125
+sra	no_mm_file (http_404)	8677
+TARGET_ALS	columns_equal_rail_ids	5
+tcga	columns_equal_rail_ids	33
+Projects whose UNIQUE.MM columns differ from their UNIQUE.ID rail ids:
+project	file_source	mm_status	mm_rows	mm_columns	mm_entries	id_rail_ids
+BSP1_DLPFC	LIBD	ok	6071330	494	126586070	409
+BSP2_DLPFC	LIBD	ok	5937665	500	121131040	420
+BSP2_HIPPO	LIBD	ok	5262465	452	110610803	406
+**** Job ends ****
+Mon Dec 21 08:17:10 PM EST 2026

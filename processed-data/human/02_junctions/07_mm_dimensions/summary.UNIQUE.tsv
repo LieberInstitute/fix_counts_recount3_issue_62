@@ -1,0 +1,9 @@
+ANSWER_ALS	columns_equal_rail_ids	4
+ega	columns_equal_rail_ids	3
+file_source	comparison	projects
+gtex	columns_equal_rail_ids	32
+LIBD	more_columns_than_rail_ids	3
+sra	columns_equal_rail_ids	125
+sra	no_mm_file (http_404)	8677
+TARGET_ALS	columns_equal_rail_ids	5
+tcga	columns_equal_rail_ids	33
