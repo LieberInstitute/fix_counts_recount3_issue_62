@@ -1,6 +1,6 @@
 # Plan: gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Phase 1 ran on 2026-12-22, except for the downloads of step 1.2, and so did the timing of megadepth (part of step 2.2).
+Status: proposed on 2026-12-21. Phase 1 ran on 2026-12-22, except for the conversion of the RefSeq GTF file, and so did the timing of megadepth (part of step 2.2).
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -67,7 +67,7 @@ Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a diffe
 
 1. **BigWig inventory** (`code/gencode_latest/01_bigwig_inventory.sh` and `02_bigwig_summary.sh`). For every sample of the recount3 metadata, look for its `all.bw` file at JHPCE (or `all.bw.zst`), in the folders that the earlier scans used (`code/human/03_per_run`; for mouse, the realigned runs of `code/mouse/06_realign` first, then the backups), or in any other attempt folder of the run. Only the first 4 bytes of each file are read, to check that it starts as a BigWig (or zstd) file. Only `all.bw` is needed: the counts come from all reads, and GTEx keeps `unique.bw` only as `.zst`. Done on 2026-12-22; results in [the table above](#which-samples-have-bigwig-files-at-jhpce).
 2. **Samples without BigWig files at JHPCE** (human and mouse). recount3 serves the BigWig files of every sample on its mirrors (`.../base_sums/...`). Download the `all.bw` file of each of them to JHPCE (decided on 2026-12-21). First list their URLs and sizes with HEAD requests (the total goes in this plan before downloading), then download with resumable, checked transfers, as for the FASTQ files of `code/human/07_realign`. They are the human samples of LIBD, ega, ANSWER_ALS, TARGET_ALS and the 125 SRA projects added after 2020, and any human or mouse samples that 1.1 finds without files. The ANSWER_ALS BigWig files are not where recount3 expects them, which we need to check with Chris.
-   * Listed on 2026-12-22 with HEAD requests to S3 (`code/gencode_latest/04_list_missing_urls.sh`; not downloaded yet). 14,945 of the 27,090 samples have their `all.bw` file on S3, about 1.28 TB:
+   * Listed on 2026-12-22 with HEAD requests to S3 (`code/gencode_latest/04_list_missing_urls.sh`). 14,945 of the 27,090 samples have their `all.bw` file on S3, about 1.28 TB:
 
      | Source | On S3 | GB | Not on S3 |
      |---|---|---|---|
@@ -79,6 +79,9 @@ Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a diffe
      | mouse sra | 639 (14 projects) | 34.8 | 705 (23 projects) |
 
    * All the SRA projects that are not on S3 were added to recount3 after 2020: the 105 human projects are among the 125 above, and the files of the 23 mouse projects were made from 2021 to 2025. IDIES has less data than S3, so only Chris may have these 12,145 files.
+   * Downloaded on 2026-12-22 (`10_download_bigwigs.sh` and `11_check_downloads.sh`), with checks of the size, the S3 checksum and the BigWig magic number: 14,708 of the 14,945 files are complete (1.28 TB), including all the human ones.
+   * **The other 237 files are broken on S3 too**: they are all zeros, or empty (`10_download_bigwigs/not_ok.tsv`). They are exactly the 232 zeroed and 5 empty mouse files at JHPCE, from 9 projects (SRP002888, SRP011988, SRP019988, SRP031888, SRP049508, SRP164888, SRP165908, SRP188988 and SRP223888), so the BigWig files that recount3 serves for these samples have been unusable since they were uploaded. They need to be realigned from their FASTQ files, as in `code/mouse/06_realign`, both for `M025` and to replace the public files.
+   * In total, 361,310 of the 372,750 human samples and 417,024 of the 417,966 mouse samples now have a BigWig file at JHPCE. Without one: 11,440 human samples (10,609 SRA and 831 ANSWER_ALS) and 942 mouse samples (705 not on S3 and the 237 broken ones).
 3. **Annotation files.**
    * Find which GENCODE GTF file `G026` and `M023` were made from (reference chromosomes only, with the scaffolds, or with the patches and haplotypes), by comparing their genes with the published recount3 GTF files, and use the same kind of file for the new release.
    * Download the GTF files: human v50, 124.5 MB for the reference chromosomes; mouse M25, 28.5 MB; and v26 and M23 for the checks of phase 2.
@@ -160,4 +163,4 @@ Still open:
 
 1. Timing: release the fixes of `human_plan.md` and the mouse fix first, or wait and send one update with the fixes and the new annotation? The new annotation adds files and changes none, and the package change can go to `RELEASE_3_24` too (see [Phase 4](#phase-4-release)), so the wait is about compute: megadepth alone needs about 7,000 core hours for the samples at JHPCE (see [step 2.2](#phase-2-checks-of-the-method-on-a-pilot)), plus phase 1 (downloads, annotation files), the pilot checks and the aggregation.
 2. Repeated exons: v50 has 5,087,789 exon rows, 3.9 times those of `G026`, but only 1,122,047 unique exons. With one row per transcript, as in `G026`, the exon counts of a 75-sample project take about 1.5 GB of memory as integers. `create_rse()` works with either, so one row per unique exon would make the files and objects 4.5 times smaller, but the transcript ids of each exon would need another place.
-3. The latest human RefSeq (`GCF_000001405.40-RS_2026_11`, GRCh38.p14, GTF file of 54 MB): reconsidered on 2026-12-22, as it adds little compute time if it runs together with v50. It needs its own conversion (RefSeq chromosome names, and no GENCODE exon ids or gene types).
+3. The latest human RefSeq (`GCF_000001405.40-RS_2026_11`, GRCh38.p14, GTF file of 54 MB, downloaded with `12_get_refseq.sh`): reconsidered on 2026-12-22, as it adds little compute time if it runs together with v50. It needs its own conversion (RefSeq chromosome names, and no GENCODE exon ids or gene types).
