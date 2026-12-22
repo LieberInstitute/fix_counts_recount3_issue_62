@@ -1,0 +1,15 @@
+**** Job starts ****
+Tue Dec 22 05:31:49 AM EST 2026
+./GCF_000001405.40_GRCh38.p14_genomic.gtf.gz: OK
+./GCF_000001405.40_GRCh38.p14_assembly_report.txt: OK
+CDS 1855432
+exon 2323728
+gene 67532
+start_codon 146563
+stop_codon 146150
+transcript 203093
+NC_000001.11	BestRefSeq	exon	11874	12227	.	+	.	gene_id "DDX11L1"; transcript_id "NR_046018.2"; db_xref "GeneID:100287102"; db_xref "GenBank:NR_046018.2"; db_xref "HGNC:HGNC:37102"; gene "DDX11L1"; product "DEAD/H-box helicase 11 like 1 (pseudogene)"; pseudo "true"; transcript_biotype "transcript"; exon_number "1"; 
+NC_000001.11	BestRefSeq	exon	12613	12721	.	+	.	gene_id "DDX11L1"; transcript_id "NR_046018.2"; db_xref "GeneID:100287102"; db_xref "GenBank:NR_046018.2"; db_xref "HGNC:HGNC:37102"; gene "DDX11L1"; product "DEAD/H-box helicase 11 like 1 (pseudogene)"; pseudo "true"; transcript_biotype "transcript"; exon_number "2"; 
+NC_000001.11	BestRefSeq	exon	13221	14409	.	+	.	gene_id "DDX11L1"; transcript_id "NR_046018.2"; db_xref "GeneID:100287102"; db_xref "GenBank:NR_046018.2"; db_xref "HGNC:HGNC:37102"; gene "DDX11L1"; product "DEAD/H-box helicase 11 like 1 (pseudogene)"; pseudo "true"; transcript_biotype "transcript"; exon_number "3"; 
+**** Job ends ****
+Tue Dec 22 05:32:31 AM EST 2026
