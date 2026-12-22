@@ -7,6 +7,8 @@ Fix the recount3 files affected by [LieberInstitute/recount3#62](https://github.
 * Mouse: done. The gene, exon and junction files of the 1,843 affected projects were remade on 2026-12-15 and 16, and are ready to upload. See [`code/mouse/README.md`](code/mouse/README.md).
 * Human: being checked. See the plan in [`human_plan.md`](human_plan.md).
 
+Counts for the latest GENCODE releases, from the BigWig files of every sample: see the plan in [`gencode_latest_counts_plan.md`](gencode_latest_counts_plan.md).
+
 ## Layout
 
 Each organism has its own folders, with numbered steps:
