@@ -8,9 +8,9 @@
 #SBATCH -e logs/02_bigwig_summary.txt
 
 ## gencode_latest_counts_plan.md, step 1: sums up the BigWig inventory of
-## 01_bigwig_inventory.sh. A sample counts as having its BigWig files if both
-## all.bw and unique.bw are found and are not empty (and, for SRA, start with
-## the BigWig magic number).
+## 01_bigwig_inventory.sh. A sample counts as having its BigWig file if its
+## all.bw (or all.bw.zst) file is found, is not empty, and starts with the
+## BigWig (or zstd) magic number.
 ##
 ## Writes, in processed-data/gencode_latest/02_bigwig_summary:
 ## * samples.tsv.gz: all the per-sample rows, with a status column
@@ -33,15 +33,16 @@ n_tasks=$(find "${INDIR}" -name "samples.*.tsv" | wc -l)
 echo "Inventory files: ${n_tasks}"
 [[ "${n_tasks}" == "20" ]] || { echo "Expected 20 inventory files"; exit 1; }
 
-## organism source project run dir all_bytes all_magic unique_bytes unique_magic status
+## organism source project run dir all_bw_file all_bw_bytes all_bw_magic attempt_dirs status
 awk -F'\t' -v OFS='\t' '
     FNR == 1 { if (NR == 1) print $0, "status"; next }
     {
         if ($5 == "NA") status = "no folder at JHPCE"
-        else if ($6 == "NA" || $8 == "NA") status = "no BigWig file"
-        else if ($6 == 0 || $8 == 0) status = "empty BigWig file"
-        else if ($7 == "no" || $9 == "no") status = "not a BigWig file"
-        else status = "BigWig files"
+        else if ($6 == "NA") status = "no BigWig file"
+        else if ($7 == 0) status = "empty BigWig file"
+        else if ($8 != "yes") status = "not a BigWig file"
+        else if ($6 == "zst") status = "BigWig file (zstd)"
+        else status = "BigWig file"
         print $0, status
     }' "${INDIR}"/samples.*.tsv | gzip > "${OUTDIR}/samples.tsv.gz.tmp"
 mv "${OUTDIR}/samples.tsv.gz.tmp" "${OUTDIR}/samples.tsv.gz"
@@ -56,16 +57,16 @@ zcat "${OUTDIR}/samples.tsv.gz" | awk -F'\t' -v OFS='\t' '
         key = $1 "\t" $2 "\t" $10
         n[key]++
         if (!((key "\t" $3) in seen)) { seen[key "\t" $3] = 1; p[key]++ }
-        bytes[key] += ($6 == "NA" ? 0 : $6) + ($8 == "NA" ? 0 : $8)
+        bytes[key] += ($7 == "NA" ? 0 : $7)
     }
     END {
-        print "organism", "source", "status", "samples", "projects", "bigwig_gb"
+        print "organism", "source", "status", "samples", "projects", "all_bw_gb"
         for (k in n) printf "%s\t%d\t%d\t%.1f\n", k, n[k], p[k], bytes[k] / 1e9
     }' | sort -t$'\t' -k1,1 -k2,2 -k3,3 > "${OUTDIR}/summary.tsv"
 cat "${OUTDIR}/summary.tsv"
 
 zcat "${OUTDIR}/samples.tsv.gz" | awk -F'\t' -v OFS='\t' '
-    NR > 1 { key = $1 "\t" $2 "\t" $3; n[key]++; if ($10 != "BigWig files") { m[key]++; s[key "\t" $10]++ } }
+    NR > 1 { key = $1 "\t" $2 "\t" $3; n[key]++; if ($10 !~ /^BigWig file/) { m[key]++; s[key "\t" $10]++ } }
     END {
         print "organism", "source", "project", "samples", "without_bigwig", "statuses"
         for (k in m) {

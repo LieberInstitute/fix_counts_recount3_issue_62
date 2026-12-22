@@ -13,11 +13,16 @@
 ## from them (the per-run exon sums of 2020 only cover the exons of the 2020
 ## annotations).
 ##
-## For every sample, this looks for its all.bw and unique.bw files and their
-## sizes. For SRA (human and mouse), it also checks that they start with the
-## BigWig magic number (bytes 26 fc 8f 88): only the first 4 bytes are read.
-## The GTEx and TCGA files (dbGaP) are not opened, only listed: their
-## magic column is "not_read".
+## For every sample, this looks for its all.bw file: recount3's sums come from
+## all the reads, so unique.bw is not needed. Some backups only have it
+## compressed (all.bw.zst; all the mouse ones of some tranches, for example),
+## which megadepth can use after decompressing it on the node's local disk.
+## Only the first 4 bytes of each file are read, to check that it starts with
+## the BigWig magic number (26 fc 8f 88) or, for all.bw.zst, the zstd one
+## (28 b5 2f fd). The GTEx and TCGA BigWig files are public on the recount3
+## mirrors, so they can be opened too (decided on 2026-12-21).
+## Runs can have several attempts: every attempt folder with a .done marker is
+## tried, and the first one with a good all.bw (or else all.bw.zst) is used.
 ## * human (sra, gtex, tcga): the backup folder and attempt of each sample, as
 ##   found by code/human/03_per_run/01_scan_runs.sh (runs.*.tsv); samples
 ##   without one are listed as "no backup"
@@ -72,48 +77,65 @@ fi
 while [[ ! -s "${LIST}" ]]; do sleep 30; done
 echo "Samples: $(wc -l < "${LIST}")"
 
+magic_of() {
+    head -c 4 "$1" | od -An -tx1 | tr -d ' \n'
+}
+export -f magic_of
+
 check_sample() {
-    local organism=$1 source=$2 project=$3 run=$4 dir=$5 bw f size magic out=""
-    if [[ "${dir}" == glob:* ]]; then
-        local base="${dir#glob:}"
-        dir=NA
-        for done_file in "${base}"/*_att*.done; do
-            [[ -e "${done_file}" && -d "${done_file%.done}" ]] && { dir="${done_file%.done}"; break; }
-        done
-    elif [[ "${dir}" == "find" ]]; then
-        dir=NA
+    local organism=$1 source=$2 project=$3 run=$4 dir=$5 d f base
+    local -a cands=()
+    if [[ "${dir}" == "find" ]]; then
         local realigned="${MOUSE_REALIGNED}/${project: -2}/${project}/${run: -2}/${run}/realigned_att0"
-        if [[ -f "${realigned}.done" ]]; then
-            dir="${realigned}"
-        else
-            for done_file in "${MOUSE_BACKUPS}"/sra_mouse_v1_*/"${project: -2}/${project}/${run: -2}/${run}"/*_att*.done; do
-                [[ -e "${done_file}" && -d "${done_file%.done}" ]] && { dir="${done_file%.done}"; break; }
-            done
-        fi
+        [[ -f "${realigned}.done" && -d "${realigned}" ]] && cands+=("${realigned}")
+        for done_file in "${MOUSE_BACKUPS}"/sra_mouse_v1_*/"${project: -2}/${project}/${run: -2}/${run}"/*_att*.done; do
+            [[ -e "${done_file}" && -d "${done_file%.done}" ]] && cands+=("${done_file%.done}")
+        done
+    elif [[ "${dir}" != "NA" ]]; then
+        ## the attempt found by the scan, then the other attempts of the run
+        base="${dir#glob:}"
+        [[ "${dir}" != glob:* ]] && { [[ -d "${dir}" ]] && cands+=("${dir}"); base=$(dirname "${dir}"); }
+        for done_file in "${base}"/*_att*.done; do
+            [[ -e "${done_file}" && -d "${done_file%.done}" && "${done_file%.done}" != "${dir}" ]] && cands+=("${done_file%.done}")
+        done
     fi
-    for bw in all unique; do
-        size=NA; magic=NA
-        if [[ "${dir}" != "NA" ]]; then
-            f=$(compgen -G "${dir}/*.${bw}.bw" | head -n 1 || true)
-            if [[ -n "${f}" ]]; then
-                size=$(stat -c %s "${f}")
-                if [[ "${source}" == "sra" ]]; then
-                    magic=no
-                    [[ "$(head -c 4 "${f}" | od -An -tx1 | tr -d ' \n')" == "26fc8f88" ]] && magic=yes
-                else
-                    magic=not_read
-                fi
-            fi
+    if [[ "${#cands[@]}" == "0" ]]; then
+        echo -e "${organism}\t${source}\t${project}\t${run}\tNA\tNA\tNA\tNA\t0"
+        return
+    fi
+    ## first pass: all.bw that starts as a BigWig file; second: all.bw.zst
+    ## that starts as a zstd file; otherwise report the first file found
+    local best="" first=""
+    for d in "${cands[@]}"; do
+        f=$(compgen -G "${d}/*.all.bw" | head -n 1 || true)
+        if [[ -n "${f}" ]]; then
+            [[ -z "${first}" ]] && first="${d}\tbw\t$(stat -c %s "${f}")\t$(magic_of "${f}")"
+            [[ "$(magic_of "${f}")" == "26fc8f88" ]] && { best="${d}\tbw\t$(stat -c %s "${f}")\tyes"; break; }
         fi
-        out="${out}\t${size}\t${magic}"
     done
-    echo -e "${organism}\t${source}\t${project}\t${run}\t${dir}${out}"
+    if [[ -z "${best}" ]]; then
+        for d in "${cands[@]}"; do
+            f=$(compgen -G "${d}/*.all.bw.zst" | head -n 1 || true)
+            if [[ -n "${f}" ]]; then
+                [[ -z "${first}" ]] && first="${d}\tzst\t$(stat -c %s "${f}")\t$(magic_of "${f}")"
+                [[ "$(magic_of "${f}")" == "28b52ffd" ]] && { best="${d}\tzst\t$(stat -c %s "${f}")\tyes"; break; }
+            fi
+        done
+    fi
+    if [[ -n "${best}" ]]; then
+        echo -e "${organism}\t${source}\t${project}\t${run}\t${best}\t${#cands[@]}"
+    elif [[ -n "${first}" ]]; then
+        echo -e "${organism}\t${source}\t${project}\t${run}\t${first}\t${#cands[@]}" |
+            awk -F'\t' -v OFS='\t' '{ $8 = "no"; print }'
+    else
+        echo -e "${organism}\t${source}\t${project}\t${run}\t${cands[0]}\tNA\tNA\tNA\t${#cands[@]}"
+    fi
 }
 export -f check_sample
 export MOUSE_BACKUPS MOUSE_REALIGNED
 
 {
-    echo -e "organism\tsource\tproject\trun\tdir\tall_bw_bytes\tall_bw_magic\tunique_bw_bytes\tunique_bw_magic"
+    echo -e "organism\tsource\tproject\trun\tdir\tall_bw_file\tall_bw_bytes\tall_bw_magic\tattempt_dirs"
     awk -F'\t' -v t="${SLURM_ARRAY_TASK_ID}" -v n="${N_TASKS}" '(NR - 1) % n == t - 1' "${LIST}" |
         parallel -j "${SLURM_CPUS_PER_TASK:-8}" --colsep '\t' -k check_sample {1} {2} {3} {4} {5}
 } > "${OUTDIR}/samples.${SLURM_ARRAY_TASK_ID}.tsv.tmp"
