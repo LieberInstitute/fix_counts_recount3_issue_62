@@ -1,0 +1,82 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-21 22:13:46.453074 Project: SRP133209, sample: SRR6757165
+2026-12-21 22:13:47.505975 Downloaded the published files
+2026-12-21 22:13:55.563752 377844 published junctions, 2702 new ones
+2026-12-21 22:13:55.629924 Pass 1 over the published MM file
+     project     sample n_junctions_published n_junctions_new n_junctions_star
+      <char>     <char>                 <int>           <int>            <int>
+1: SRP133209 SRR6757165                 50147          123612           123612
+   n_same n_different n_published_only n_new_only different
+    <int>       <int>            <int>      <int>    <char>
+1:  50147           0                0      73465          
+2026-12-21 22:13:57.542313 Pass 2: writing the MM file
+2026-12-21 22:14:04.663049 Pass 3: checking the MM file
+         nnz            n     unsorted out_of_range      n_other    sum_other 
+     4079586      4079586            0            0      3955974     28856334 
+     project      type annotation
+      <char>    <char>     <char>
+1: SRP133209 junctions     ALL.ID
+2: SRP133209 junctions     ALL.RR
+3: SRP133209 junctions     ALL.MM
+                                                                              file
+                                                                            <char>
+1: human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.ID.gz
+2: human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.RR.gz
+3: human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.MM.gz
+   written n_samples n_samples_added n_samples_changed    bytes
+    <lgcl>     <int>           <int>             <int>    <num>
+1:    TRUE        36               0                 1      138
+2:    TRUE        36               0                 1  4798966
+3:    TRUE        36               0                 1 11969574
+                                md5 complete_source complete_bytes
+                             <char>          <char>          <num>
+1: 6868273ce9e4e13bbd86d55c7f4f0679             new            138
+2: a4560cf3e76b1dcc40a37ff1e7dca9aa             new        4798966
+3: 00cd2b6e2ff2cccc950e4794bb8a22b1             new       11969574
+                       complete_md5
+                             <char>
+1: 6868273ce9e4e13bbd86d55c7f4f0679
+2: a4560cf3e76b1dcc40a37ff1e7dca9aa
+3: 00cd2b6e2ff2cccc950e4794bb8a22b1
+[1] "Reproducibility information:"
+[1] "2026-12-21 22:14:07 EST"
+   user  system elapsed 
+ 26.255   1.301  21.558 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-21
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

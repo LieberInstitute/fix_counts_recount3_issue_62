@@ -1,0 +1,4 @@
+project	type	annotation	file	written	n_samples	n_samples_added	n_samples_changed	bytes	md5	complete_source	complete_bytes	complete_md5
+SRP133209	junctions	ALL.ID	human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.ID.gz	TRUE	36	0	1	138	6868273ce9e4e13bbd86d55c7f4f0679	new	138	6868273ce9e4e13bbd86d55c7f4f0679
+SRP133209	junctions	ALL.RR	human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.RR.gz	TRUE	36	0	1	4798966	a4560cf3e76b1dcc40a37ff1e7dca9aa	new	4798966	a4560cf3e76b1dcc40a37ff1e7dca9aa
+SRP133209	junctions	ALL.MM	human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.MM.gz	TRUE	36	0	1	11969574	00cd2b6e2ff2cccc950e4794bb8a22b1	new	11969574	00cd2b6e2ff2cccc950e4794bb8a22b1
