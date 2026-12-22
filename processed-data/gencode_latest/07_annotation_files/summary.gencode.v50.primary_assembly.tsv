@@ -1,0 +1,2 @@
+annotation	genes	genes_not_on_chromosomes	transcripts	exon_rows	unique_exons	bed_rows	unique_bed_intervals	exon_ids_in_2_or_more_genes	genes_with_wrong_bed_length
+gencode.v50.primary_assembly	78941	208	646577	5087789	1122047	2283946	1832960	0	0

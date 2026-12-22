@@ -1,0 +1,2 @@
+annotation	genes	genes_not_on_chromosomes	transcripts	exon_rows	unique_exons	bed_rows	unique_bed_intervals	exon_ids_in_2_or_more_genes	genes_with_wrong_bed_length
+gencode.v26.chr_patch_hapl_scaff	63856	5637	217780	1299686	626403	1208430	916629	503	0

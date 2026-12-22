@@ -1,0 +1,56 @@
+**** Job starts ****
+Tue Dec 22 05:08:35 AM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 05:08:35.769255 reading gencode.v26.chr_patch_hapl_scaff
+                            [,1]                              
+annotation                  "gencode.v26.chr_patch_hapl_scaff"
+genes                       "63856"                           
+genes_not_on_chromosomes    "5637"                            
+transcripts                 "217780"                          
+exon_rows                   "1299686"                         
+unique_exons                "626403"                          
+bed_rows                    "1208430"                         
+unique_bed_intervals        "916629"                          
+exon_ids_in_2_or_more_genes "503"                             
+genes_with_wrong_bed_length "0"                               
+   annotation   type published_rows rebuilt_rows same_rows same_bp_length
+       <char> <char>          <int>        <int>     <int>          <int>
+1:       G026   gene          63856        63856     63817          63817
+2:       G026   exon        1299686      1299686   1299686             NA
+2026-12-22 05:10:02.045131 done
+R version 4.6.1 Patched (2026-08-26 r90448)
+Platform: x86_64-pc-linux-gnu
+Running under: Rocky Linux 9.4 (Blue Onyx)
+
+Matrix products: default
+BLAS:   /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/lib/libRblas.so 
+LAPACK: /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/lib/libRlapack.so;  LAPACK version 3.12.1
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: US/Eastern
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.18.6.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.1
+**** Job ends ****
+Tue Dec 22 05:10:02 AM EST 2026

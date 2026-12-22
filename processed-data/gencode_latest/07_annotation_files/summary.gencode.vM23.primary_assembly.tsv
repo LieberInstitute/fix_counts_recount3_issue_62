@@ -1,0 +1,2 @@
+annotation	genes	genes_not_on_chromosomes	transcripts	exon_rows	unique_exons	bed_rows	unique_bed_intervals	exon_ids_in_2_or_more_genes	genes_with_wrong_bed_length
+gencode.vM23.primary_assembly	55421	86	142446	841916	447558	832532	619113	0	0

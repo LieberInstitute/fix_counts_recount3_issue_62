@@ -1,0 +1,70 @@
+**** Job starts ****
+Tue Dec 22 05:08:35 AM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 05:08:35.963938 reading gencode.v50.primary_assembly
+                            [,1]                          
+annotation                  "gencode.v50.primary_assembly"
+genes                       "78941"                       
+genes_not_on_chromosomes    "208"                         
+transcripts                 "646577"                      
+exon_rows                   "5087789"                     
+unique_exons                "1122047"                     
+bed_rows                    "2283946"                     
+unique_bed_intervals        "1832960"                     
+exon_ids_in_2_or_more_genes "0"                           
+genes_with_wrong_bed_length "0"                           
+45 of 70 sequences renamed
+45 of 70 sequences renamed
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/07_annotation_files/release/human/annotations/gene_sums/human.gene_sums.G050.gtf.gz: 2372860 bytes
+/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/07_annotation_files/release/human/annotations/exon_sums/human.exon_sums.G050.gtf.gz: 92094657 bytes
+2026-12-22 05:18:28.018989 reading gencode.v26.chr_patch_hapl_scaff
+         gene_type                            status genes annotation
+            <char>                            <char> <int>     <char>
+ 1:            all                   different exons 27205       G050
+ 2:            all gene id not in the new annotation  1726       G050
+ 3:            all                        same exons 29288       G050
+ 4:            all                          new gene 22448       G050
+ 5: protein_coding                   different exons 18471       G050
+ 6: protein_coding gene id not in the new annotation   139       G050
+ 7: protein_coding                        same exons  1225       G050
+ 8:         lncRNA                   different exons  7391       G050
+ 9:         lncRNA                        same exons  5981       G050
+10: protein_coding                          new gene   435       G050
+11:         lncRNA                          new gene 21648       G050
+2026-12-22 05:20:49.758939 done
+R version 4.6.1 Patched (2026-08-26 r90448)
+Platform: x86_64-pc-linux-gnu
+Running under: Rocky Linux 9.4 (Blue Onyx)
+
+Matrix products: default
+BLAS:   /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/lib/libRblas.so 
+LAPACK: /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/lib/libRlapack.so;  LAPACK version 3.12.1
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: US/Eastern
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.18.6.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.1
+**** Job ends ****
+Tue Dec 22 05:20:50 AM EST 2026

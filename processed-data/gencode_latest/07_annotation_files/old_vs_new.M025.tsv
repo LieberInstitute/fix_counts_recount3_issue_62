@@ -1,0 +1,76 @@
+gene_type	status	genes	annotation
+all	same exons	55270	M025
+all	different exons	136	M025
+all	gene id not in the new annotation	15	M025
+all	new gene	81	M025
+protein_coding	same exons	21828	M025
+lincRNA	same exons	5617	M025
+polymorphic_pseudogene	same exons	89	M025
+transcribed_unprocessed_pseudogene	same exons	258	M025
+protein_coding	different exons	99	M025
+antisense	same exons	2986	M025
+processed_transcript	same exons	772	M025
+processed_pseudogene	same exons	9995	M025
+antisense	different exons	2	M025
+TEC	same exons	3238	M025
+transcribed_unitary_pseudogene	same exons	22	M025
+transcribed_processed_pseudogene	same exons	299	M025
+bidirectional_promoter_lncRNA	same exons	198	M025
+unprocessed_pseudogene	same exons	2679	M025
+unitary_pseudogene	same exons	49	M025
+pseudogene	same exons	61	M025
+transcribed_unitary_pseudogene	different exons	3	M025
+sense_overlapping	same exons	29	M025
+unprocessed_pseudogene	different exons	6	M025
+sense_intronic	same exons	328	M025
+Mt_tRNA	same exons	22	M025
+Mt_rRNA	same exons	2	M025
+snoRNA	same exons	1507	M025
+snRNA	same exons	1385	M025
+misc_RNA	same exons	562	M025
+rRNA	same exons	353	M025
+miRNA	same exons	2207	M025
+lincRNA	different exons	8	M025
+3prime_overlapping_ncRNA	same exons	3	M025
+IG_V_pseudogene	same exons	158	M025
+transcribed_unprocessed_pseudogene	different exons	8	M025
+IG_V_gene	same exons	218	M025
+TR_V_gene	same exons	144	M025
+TR_J_gene	same exons	70	M025
+TR_C_gene	same exons	8	M025
+IG_LV_gene	same exons	4	M025
+IG_J_gene	same exons	14	M025
+IG_C_gene	same exons	13	M025
+IG_D_gene	same exons	19	M025
+TR_J_pseudogene	same exons	10	M025
+protein_coding	gene id not in the new annotation	3	M025
+ribozyme	same exons	22	M025
+macro_lncRNA	same exons	2	M025
+TR_V_pseudogene	same exons	34	M025
+lncRNA	gene id not in the new annotation	9	M025
+scaRNA	same exons	51	M025
+processed_transcript	different exons	4	M025
+translated_unprocessed_pseudogene	same exons	1	M025
+TR_D_gene	same exons	4	M025
+IG_D_pseudogene	same exons	3	M025
+processed_pseudogene	gene id not in the new annotation	2	M025
+sRNA	same exons	2	M025
+IG_pseudogene	same exons	2	M025
+IG_C_pseudogene	same exons	1	M025
+rRNA	different exons	1	M025
+translated_unprocessed_pseudogene	different exons	1	M025
+processed_pseudogene	different exons	1	M025
+scRNA	same exons	1	M025
+unitary_pseudogene	different exons	3	M025
+unprocessed_pseudogene	gene id not in the new annotation	1	M025
+unprocessed_pseudogene	new gene	38	M025
+unitary_pseudogene	new gene	9	M025
+processed_pseudogene	new gene	7	M025
+protein_coding	new gene	9	M025
+antisense	new gene	3	M025
+processed_transcript	new gene	3	M025
+transcribed_unprocessed_pseudogene	new gene	5	M025
+lincRNA	new gene	4	M025
+transcribed_processed_pseudogene	new gene	1	M025
+transcribed_unitary_pseudogene	new gene	1	M025
+pseudogene	new gene	1	M025

@@ -1,0 +1,102 @@
+gene_type	status	genes	annotation
+all	different exons	27205	G050
+all	gene id not in the new annotation	1726	G050
+all	same exons	29288	G050
+all	new gene	22448	G050
+protein_coding	different exons	18471	G050
+transcribed_unitary_pseudogene	gene id not in the new annotation	1	G050
+protein_coding	gene id not in the new annotation	139	G050
+protein_coding	same exons	1225	G050
+transcribed_unprocessed_pseudogene	same exons	765	G050
+processed_pseudogene	same exons	9435	G050
+transcribed_unprocessed_pseudogene	different exons	728	G050
+lncRNA	different exons	7391	G050
+lncRNA	same exons	5981	G050
+transcribed_unitary_pseudogene	different exons	152	G050
+transcribed_processed_pseudogene	same exons	822	G050
+unprocessed_pseudogene	same exons	1819	G050
+antisense	gene id not in the new annotation	324	G050
+unprocessed_pseudogene	different exons	57	G050
+transcribed_processed_pseudogene	different exons	309	G050
+lincRNA	gene id not in the new annotation	877	G050
+processed_transcript	gene id not in the new annotation	61	G050
+IG_V_pseudogene	same exons	187	G050
+unitary_pseudogene	different exons	16	G050
+transcribed_unprocessed_pseudogene	gene id not in the new annotation	15	G050
+processed_pseudogene	gene id not in the new annotation	46	G050
+unprocessed_pseudogene	gene id not in the new annotation	66	G050
+unitary_pseudogene	same exons	62	G050
+processed_pseudogene	different exons	13	G050
+transcribed_unitary_pseudogene	same exons	36	G050
+TR_V_pseudogene	same exons	32	G050
+3prime_overlapping_ncRNA	gene id not in the new annotation	3	G050
+IG_V_gene	same exons	133	G050
+snRNA	same exons	1889	G050
+miRNA	same exons	1876	G050
+misc_RNA	same exons	2206	G050
+snoRNA	same exons	940	G050
+rRNA_pseudogene	same exons	490	G050
+rRNA	same exons	46	G050
+snRNA	different exons	11	G050
+rRNA	gene id not in the new annotation	7	G050
+vault_RNA	same exons	3	G050
+snoRNA	different exons	2	G050
+TR_V_gene	different exons	3	G050
+Mt_tRNA	same exons	22	G050
+Mt_rRNA	same exons	2	G050
+IG_C_gene	same exons	6	G050
+IG_J_gene	same exons	17	G050
+IG_V_gene	different exons	13	G050
+IG_J_gene	different exons	1	G050
+TR_J_gene	same exons	79	G050
+TR_C_gene	same exons	5	G050
+TR_V_gene	same exons	103	G050
+TR_J_pseudogene	same exons	4	G050
+IG_C_gene	different exons	8	G050
+IG_D_gene	same exons	37	G050
+transcribed_processed_pseudogene	gene id not in the new annotation	15	G050
+ribozyme	same exons	7	G050
+IG_C_pseudogene	same exons	9	G050
+snoRNA	gene id not in the new annotation	2	G050
+sense_intronic	gene id not in the new annotation	68	G050
+TR_D_gene	same exons	4	G050
+sense_overlapping	gene id not in the new annotation	23	G050
+TEC	same exons	982	G050
+IG_J_pseudogene	same exons	3	G050
+unitary_pseudogene	gene id not in the new annotation	2	G050
+TR_V_pseudogene	different exons	1	G050
+scaRNA	same exons	49	G050
+TEC	different exons	12	G050
+translated_processed_pseudogene	different exons	1	G050
+miRNA	gene id not in the new annotation	4	G050
+protein_coding	new gene	435	G050
+vault_RNA	different exons	1	G050
+misc_RNA	new gene	10	G050
+artifact	different exons	13	G050
+rRNA	new gene	7	G050
+processed_pseudogene	new gene	38	G050
+sRNA	same exons	5	G050
+snRNA	new gene	10	G050
+artifact	same exons	6	G050
+misc_RNA	gene id not in the new annotation	4	G050
+pseudogene	new gene	4	G050
+ribozyme	different exons	1	G050
+TR_C_gene	different exons	1	G050
+TEC	gene id not in the new annotation	50	G050
+pseudogene	gene id not in the new annotation	18	G050
+non_coding	gene id not in the new annotation	1	G050
+IG_pseudogene	same exons	1	G050
+lncRNA	new gene	21648	G050
+transcribed_unprocessed_pseudogene	new gene	91	G050
+unprocessed_pseudogene	new gene	75	G050
+transcribed_unitary_pseudogene	new gene	18	G050
+unitary_pseudogene	new gene	12	G050
+transcribed_processed_pseudogene	new gene	17	G050
+translated_processed_pseudogene	new gene	1	G050
+TEC	new gene	25	G050
+rRNA_pseudogene	new gene	7	G050
+snoRNA	new gene	43	G050
+TR_V_gene	new gene	1	G050
+TR_D_gene	new gene	1	G050
+miRNA	new gene	2	G050
+scaRNA	new gene	3	G050
