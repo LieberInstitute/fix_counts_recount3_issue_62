@@ -1,6 +1,6 @@
 # Plan: gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Step 1.1 (BigWig inventory) and a first timing of megadepth (part of step 2.2) ran on 2026-12-22.
+Status: proposed on 2026-12-21. Phase 1 ran on 2026-12-22, except for the downloads of step 1.2, and so did the timing of megadepth (part of step 2.2).
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -67,13 +67,41 @@ Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a diffe
 
 1. **BigWig inventory** (`code/gencode_latest/01_bigwig_inventory.sh` and `02_bigwig_summary.sh`). For every sample of the recount3 metadata, look for its `all.bw` file at JHPCE (or `all.bw.zst`), in the folders that the earlier scans used (`code/human/03_per_run`; for mouse, the realigned runs of `code/mouse/06_realign` first, then the backups), or in any other attempt folder of the run. Only the first 4 bytes of each file are read, to check that it starts as a BigWig (or zstd) file. Only `all.bw` is needed: the counts come from all reads, and GTEx keeps `unique.bw` only as `.zst`. Done on 2026-12-22; results in [the table above](#which-samples-have-bigwig-files-at-jhpce).
 2. **Samples without BigWig files at JHPCE** (human and mouse). recount3 serves the BigWig files of every sample on its mirrors (`.../base_sums/...`). Download the `all.bw` file of each of them to JHPCE (decided on 2026-12-21). First list their URLs and sizes with HEAD requests (the total goes in this plan before downloading), then download with resumable, checked transfers, as for the FASTQ files of `code/human/07_realign`. They are the human samples of LIBD, ega, ANSWER_ALS, TARGET_ALS and the 125 SRA projects added after 2020, and any human or mouse samples that 1.1 finds without files. The ANSWER_ALS BigWig files are not where recount3 expects them, which we need to check with Chris.
+   * Listed on 2026-12-22 with HEAD requests to S3 (`code/gencode_latest/04_list_missing_urls.sh`; not downloaded yet). 14,945 of the 27,090 samples have their `all.bw` file on S3, about 1.28 TB:
+
+     | Source | On S3 | GB | Not on S3 |
+     |---|---|---|---|
+     | human sra | 2,239 (21 projects) | 205.3 | 10,609 (105 projects) |
+     | human ANSWER_ALS | 1,398 | 414.7 | 831 (ANSWER_ALS and ANSWER_ALS_V5) |
+     | human LIBD | 1,203 | 341.2 | 0 |
+     | human TARGET_ALS | 683 | 228.8 | 0 |
+     | human ega | 8,783 | 59.9 | 0 |
+     | mouse sra | 639 (14 projects) | 34.8 | 705 (23 projects) |
+
+   * All the SRA projects that are not on S3 were added to recount3 after 2020: the 105 human projects are among the 125 above, and the files of the 23 mouse projects were made from 2021 to 2025. IDIES has less data than S3, so only Chris may have these 12,145 files.
 3. **Annotation files.**
    * Find which GENCODE GTF file `G026` and `M023` were made from (reference chromosomes only, with the scaffolds, or with the patches and haplotypes), by comparing their genes with the published recount3 GTF files, and use the same kind of file for the new release.
    * Download the GTF files: human v50, 124.5 MB for the reference chromosomes; mouse M25, 28.5 MB; and v26 and M23 for the checks of phase 2.
    * Make the BED files with step 1 of the workflow.
    * Count genes, transcripts, exons and exon segments by gene type. This gives the size of the new files: for a 75-sample project, today's 6 human exon files take 425 MB.
    * Compare with `G026`: which genes are new, which are gone, and which have the same exons in both. The last group is the basis of check 2.3.
+   * Done on 2026-12-22 (`05_get_annotations.sh`, `06_make_beds.sh` and `07_annotation_files.sh`):
+     * `G026` was made from the `chr_patch_hapl_scaff` file of v26, and `M023` from the `primary_assembly` file of M23: they have the same genes and exon rows.
+     * 5,637 genes of `G026` are on scaffolds, patches and haplotypes, with GENCODE names that are not in the genome we aligned to. They have no counts in the 2 projects checked (SRP149665 and SRP133209), and cannot have any. So `G050` uses the `primary_assembly` file of v50, with the scaffolds renamed as in that genome (`chr16_KI270728v1_random` for `KI270728.1`).
+     * Sizes:
+
+       | | v26 (`G026`) | v50 (`G050`) | M23 (`M023`) | M25 (`M025`) |
+       |---|---|---|---|---|
+       | Genes | 63,856 | 78,941 | 55,421 | 55,487 |
+       | Transcripts | 217,780 | 646,577 | 142,446 | 142,699 |
+       | Exon rows (one per exon and transcript) | 1,299,686 | 5,087,789 | 841,916 | 843,712 |
+       | Unique exons | 626,403 | 1,122,047 | 447,558 | 447,978 |
+
+     * v50 against the v26 genes on chromosomes: 29,288 genes have the same exons, 27,205 have different exons, 22,448 are new (21,648 of them lncRNA), and 1,726 gene ids are gone. M25 against M23: 55,270 the same, 136 different, 81 new and 15 gone.
 4. **recount3 output for the annotation itself.** Write the gene and exon GTF files that recount3 reads (`human/annotations/gene_sums/human.gene_sums.G050.gtf.gz` and `.../exon_sums/human.exon_sums.G050.gtf.gz`), with the columns of the current files (such as `bp_length`, the length of the union of a gene's exons) and the same rules for exon ids and repeated exons.
+
+   * Done on 2026-12-22 (`07_annotation_files.R`). The same code rebuilds all the exon rows of the published `G026` and `M023` GTF files. The gene rows are the same but for the `bp_length` of 39 human genes and 1 mouse gene, which in the published files is not the length of the union of their exons (ENSG00000273071.1 has 1,027 instead of 573; the unifier's disjoint exons also give 573). This affects RPKM and TPM values of these genes, not their counts.
+   * `create_rse()` needs the count rows in the same order as the GTF rows. The files are written with one exon row per transcript, as in `G026`; see the open question on repeated exons.
 
 ## Phase 2: checks of the method, on a pilot
 
@@ -93,7 +121,9 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
      | mouse sra (`.zst`, with decompression) | 30,382 | 16.2 | 11.8 s | 96 s | 136 |
      | **Total** | 763,626 | | | | **7,053** |
 
-   * The fixed part is reading the BED file, and grows with its rows: about 23 µs per row in human and 17 µs in mouse. The current BED files have the exons of every recount3 annotation; a BED file with only v50 (or M25) may be smaller, which would lower the time. Step 1.3 gives its rows.
+   * The fixed part is reading the BED file, and grows with its rows: about 23 µs per row in human and 17 µs in mouse. The current BED files have the exons of every recount3 annotation; the BED file that the workflow makes for v50 has 2,283,946 rows, and for M25 833,421, both more than the current ones.
+   * **Disjoint exons** (`08_disjoint_exons.sh`), as in the unifier: splitting all the exons of v50 at every exon start and end gives 1,203,460 pieces that do not overlap, and each exon or gene sum is the sum of its pieces. On 3 samples (30 MB, 317 MB and 1.5 GB), all the exon and gene sums are the same as with the BED file of the workflow, and megadepth takes 46 instead of 71 seconds (34% less). So the full run should use disjoint exons, which would lower the human part to about 3,600 core hours.
+   * **RefSeq too** (`09_time_refseq.sh`), with RefSeq 109 as a stand-in for the latest release: v50 and RefSeq 109 together have 1,396,744 disjoint exons (16% more), and take 48.4 instead of 46.7 seconds per sample (about 160 core hours more for the 347,004 human samples at JHPCE).
    * About 7,000 core hours is about 1.5 days with 200 cores at a time, or 3 days with 100, before the aggregation into project matrices and the checks. The downloads of phase 1.2 add about 27,000 samples (some 400 core hours more at these rates).
 3. **New annotation.**
    * Run the pilot with v50 and M25.
@@ -129,3 +159,5 @@ Decided on 2026-12-21: mouse uses M25; the GTEx and TCGA BigWig files at JHPCE c
 Still open:
 
 1. Timing: release the fixes of `human_plan.md` and the mouse fix first, or wait and send one update with the fixes and the new annotation? The new annotation adds files and changes none, and the package change can go to `RELEASE_3_24` too (see [Phase 4](#phase-4-release)), so the wait is about compute: megadepth alone needs about 7,000 core hours for the samples at JHPCE (see [step 2.2](#phase-2-checks-of-the-method-on-a-pilot)), plus phase 1 (downloads, annotation files), the pilot checks and the aggregation.
+2. Repeated exons: v50 has 5,087,789 exon rows, 3.9 times those of `G026`, but only 1,122,047 unique exons. With one row per transcript, as in `G026`, the exon counts of a 75-sample project take about 1.5 GB of memory as integers. `create_rse()` works with either, so one row per unique exon would make the files and objects 4.5 times smaller, but the transcript ids of each exon would need another place.
+3. The latest human RefSeq (`GCF_000001405.40-RS_2026_11`, GRCh38.p14, GTF file of 54 MB): reconsidered on 2026-12-22, as it adds little compute time if it runs together with v50. It needs its own conversion (RefSeq chromosome names, and no GENCODE exon ids or gene types).
