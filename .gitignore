@@ -40,3 +40,12 @@ processed-data/human/06_fix_auc/published/
 processed-data/human/06_fix_auc/01_auc_from_bigwig/release/
 ## code/human/07_realign/01_realign_SRR6757165.sh
 processed-data/human/07_realign/01_realign_SRR6757165/realigned_att0/
+## code/human/07_realign: unifier references and outputs, and patched junction files
+processed-data/human/07_realign/00_get_unify_refs/hg38_unify/
+processed-data/human/07_realign/03_unify_SRR6757165/exon_sums/
+processed-data/human/07_realign/03_unify_SRR6757165/gene_sums/
+processed-data/human/07_realign/03_unify_SRR6757165/junctions/
+processed-data/human/07_realign/03_unify_SRR6757165/run_files/
+processed-data/human/07_realign/03_unify_SRR6757165/failed_*/
+processed-data/human/07_realign/04_patch_junctions/complete/
+processed-data/human/07_realign/04_patch_junctions/release/
