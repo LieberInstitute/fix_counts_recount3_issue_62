@@ -58,3 +58,5 @@ processed-data/gencode_latest/05_get_annotations/
 processed-data/gencode_latest/06_make_beds/
 processed-data/gencode_latest/07_annotation_files/release/
 processed-data/gencode_latest/07_annotation_files/same_exons.*.tsv.gz
+processed-data/gencode_latest/10_download_bigwigs/bigwigs/
+processed-data/gencode_latest/10_download_bigwigs/status.*.tsv
