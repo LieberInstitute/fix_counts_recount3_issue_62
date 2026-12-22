@@ -1,0 +1,67 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+BSP1_DLPFC: ALL.MM 6071330 x 494 (126586070 entries), columns with counts 409, ALL.ID rail ids 409, recount_qc samples 409
+  recount_qc samples with equal totals: published 3 of 409, columns with counts 409 of 409
+  wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/02_junctions/08_bsp_fix_mm/release/LIBD/junctions/FC/BSP1_DLPFC/LIBD.junctions.BSP1_DLPFC.ALL.MM.gz (409 MB); read back: 409 of 409 equal
+BSP2_DLPFC: ALL.MM 5937665 x 500 (121131040 entries), columns with counts 420, ALL.ID rail ids 420, recount_qc samples 398
+  recount_qc samples with equal totals: published 26 of 398, columns with counts 398 of 398
+  wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/02_junctions/08_bsp_fix_mm/release/LIBD/junctions/FC/BSP2_DLPFC/LIBD.junctions.BSP2_DLPFC.ALL.MM.gz (384 MB); read back: 398 of 398 equal
+BSP2_HIPPO: ALL.MM 5262465 x 452 (110610803 entries), columns with counts 406, ALL.ID rail ids 406, recount_qc samples 396
+  recount_qc samples with equal totals: published 5 of 396, columns with counts 396 of 396
+  wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/02_junctions/08_bsp_fix_mm/release/LIBD/junctions/PO/BSP2_HIPPO/LIBD.junctions.BSP2_HIPPO.ALL.MM.gz (347 MB); read back: 396 of 396 equal
+      project    rows columns_published columns_with_counts rail_ids   entries
+       <char>   <num>             <num>               <int>    <int>     <num>
+1: BSP1_DLPFC 6071330               494                 409      409 126586070
+2: BSP2_DLPFC 5937665               500                 420      420 121131040
+3: BSP2_HIPPO 5262465               452                 406      406 110610803
+   qc_samples qc_equal_published qc_empty_published qc_equal_fixed
+        <int>              <int>              <int>          <int>
+1:        409                  3                 74            409
+2:        398                 26                 58            398
+3:        396                  5                 40            396
+   rail_ids_without_qc size_mb
+                 <int>   <num>
+1:                   0     409
+2:                  22     384
+3:                  10     347
+[1] "Reproducibility information:"
+[1] "2026-12-21 20:06:36 EST"
+   user  system elapsed 
+873.967  53.968 417.891 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-21
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
