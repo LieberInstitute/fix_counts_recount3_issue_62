@@ -1,0 +1,67 @@
+here() starts at /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+BSP1_DLPFC: UNIQUE.MM 6071330 x 494 (126586070 entries), ALL.MM 126586070 entries, columns with counts 409, rail ids 409
+  UNIQUE entries without an ALL entry: 0; larger than ALL: 0; smaller: 16011365; zero: 8556815
+  wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/02_junctions/08_bsp_fix_mm/release/LIBD/junctions/FC/BSP1_DLPFC/LIBD.junctions.BSP1_DLPFC.UNIQUE.MM.gz (405 MB)
+BSP2_DLPFC: UNIQUE.MM 5937665 x 500 (121131040 entries), ALL.MM 121131040 entries, columns with counts 420, rail ids 420
+  UNIQUE entries without an ALL entry: 0; larger than ALL: 0; smaller: 15263156; zero: 10072813
+  wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/02_junctions/08_bsp_fix_mm/release/LIBD/junctions/FC/BSP2_DLPFC/LIBD.junctions.BSP2_DLPFC.UNIQUE.MM.gz (381 MB)
+BSP2_HIPPO: UNIQUE.MM 5262465 x 452 (110610803 entries), ALL.MM 110610803 entries, columns with counts 406, rail ids 406
+  UNIQUE entries without an ALL entry: 0; larger than ALL: 0; smaller: 13371516; zero: 8899692
+  wrote /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/02_junctions/08_bsp_fix_mm/release/LIBD/junctions/PO/BSP2_HIPPO/LIBD.junctions.BSP2_HIPPO.UNIQUE.MM.gz (344 MB)
+      project    rows columns_published columns_with_counts rail_ids   entries
+       <char>   <num>             <num>               <int>    <int>     <num>
+1: BSP1_DLPFC 6071330               494                 409      409 126586070
+2: BSP2_DLPFC 5937665               500                 420      420 121131040
+3: BSP2_HIPPO 5262465               452                 406      406 110610803
+   entries_without_all entries_larger_than_all entries_smaller_than_all
+                 <int>                   <int>                    <int>
+1:                   0                       0                 16011365
+2:                   0                       0                 15263156
+3:                   0                       0                 13371516
+   entries_zero size_mb
+          <int>   <num>
+1:      8556815     405
+2:     10072813     381
+3:      8899692     344
+[1] "Reproducibility information:"
+[1] "2026-12-21 20:17:27 EST"
+   user  system elapsed 
+500.701  44.219 297.342 
+─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.1 Patched (2026-08-26 r90448)
+ os       Rocky Linux 9.4 (Blue Onyx)
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       US/Eastern
+ date     2026-12-21
+ pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
+ quarto   NA
+
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+ package     * version  date (UTC) lib source
+ cli           3.6.6    2026-04-09 [2] CRAN (R 4.6.1)
+ data.table  * 1.18.6.1 2026-08-24 [2] CRAN (R 4.6.1)
+ here        * 1.0.2    2025-09-15 [2] CRAN (R 4.6.1)
+ R.methodsS3   1.8.2    2022-06-13 [2] CRAN (R 4.6.1)
+ R.oo          1.27.1   2025-05-02 [2] CRAN (R 4.6.1)
+ R.utils       2.13.0   2025-02-24 [2] CRAN (R 4.6.1)
+ rprojroot     2.1.1    2025-08-26 [2] CRAN (R 4.6.1)
+ sessioninfo * 1.2.4    2026-06-04 [2] CRAN (R 4.6.1)
+
+ [1] /users/lcollado/R/4.6
+ [2] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/site-library
+ [3] /jhpce/shared/community/core/conda_R/4.6/R/lib64/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

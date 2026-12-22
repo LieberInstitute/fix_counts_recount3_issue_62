@@ -1,0 +1,4 @@
+project	rows	columns_published	columns_with_counts	rail_ids	entries	entries_without_all	entries_larger_than_all	entries_smaller_than_all	entries_zero	size_mb
+BSP1_DLPFC	6071330	494	409	409	126586070	0	0	16011365	8556815	405
+BSP2_DLPFC	5937665	500	420	420	121131040	0	0	15263156	10072813	381
+BSP2_HIPPO	5262465	452	406	406	110610803	0	0	13371516	8899692	344
