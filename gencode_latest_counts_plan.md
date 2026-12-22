@@ -1,6 +1,6 @@
 # Plan: gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Only step 1.1 (BigWig inventory) has run.
+Status: proposed on 2026-12-21. Step 1.1 (BigWig inventory) and a first timing of megadepth (part of step 2.2) ran on 2026-12-22.
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -46,17 +46,26 @@ Known difference: BigWig files store coverage as 32-bit floats, so megadepth can
 
 ## Which samples have BigWig files at JHPCE
 
-| Organism | Source | Samples in recount3 | With BigWig files at JHPCE |
-|---|---|---|---|
-| human | sra | 329,290 | _step 1.1_ |
-| human | gtex | 19,214 | _step 1.1_ |
-| human | tcga | 11,348 | _step 1.1_ |
-| human | LIBD, ega, ANSWER_ALS, TARGET_ALS | 12,898 | none: no per-run files at JHPCE |
-| mouse | sra | 417,966 | _step 1.1_ |
+From step 1.1, on 2026-12-22 (`processed-data/gencode_latest/02_bigwig_summary/summary.tsv`). A sample counts as having a BigWig file if its `all.bw` file (or `all.bw.zst`) starts as a BigWig file.
+
+| Organism | Source | Samples in recount3 | With a BigWig file at JHPCE | Size of these files | Without |
+|---|---|---|---|---|---|
+| human | sra | 329,290 | 316,442 (8,677 projects) | 17.2 TB | 12,848 |
+| human | gtex | 19,214 | 19,214 | 2.8 TB | 0 |
+| human | tcga | 11,348 | 11,348 | 1.9 TB | 0 |
+| human | LIBD, ega, ANSWER_ALS, TARGET_ALS | 12,898 | none: no per-run files at JHPCE | | 12,898 |
+| mouse | sra | 417,966 | 416,622 (30,382 of them only as `.all.bw.zst`) | 15.8 TB | 1,344 |
+
+The samples without a BigWig file at JHPCE (`missing_by_project.tsv`, 163 projects):
+
+* human SRA: 12,847 samples of the 125 projects added after 2020, which have no files at JHPCE, and 1 sample of SRP090849 whose file is not a BigWig file;
+* mouse: 1,107 samples of 28 projects with no folder at JHPCE; 232 samples of 9 projects whose `all.bw` files are all zeros (SRP002888, SRP011988, SRP019988, SRP031888, SRP049508, SRP164888, SRP165908, SRP188988, SRP223888: the files were decompressed in 2020 and the decompression failed; the `.zst` files are gone); 5 samples with an empty file.
+
+Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a different attempt folder than the one the earlier scans picked (that folder no longer exists); the inventory uses any attempt folder that has the file.
 
 ## Phase 1: inventory and annotation
 
-1. **BigWig inventory** (`code/gencode_latest/01_bigwig_inventory.sh` and `02_bigwig_summary.sh`). For every sample of the recount3 metadata, look for its `all.bw` and `unique.bw` files at JHPCE, in the folders that the earlier scans used (`code/human/03_per_run`; for mouse, the realigned runs of `code/mouse/06_realign` first). For SRA, only the first 4 bytes are read, to check that the file starts as a BigWig file. The GTEx and TCGA files were only listed, not opened; since 2026-12-21 they can be used, as the same BigWig files are public on the recount3 mirrors, so the pilot checks that they open.
+1. **BigWig inventory** (`code/gencode_latest/01_bigwig_inventory.sh` and `02_bigwig_summary.sh`). For every sample of the recount3 metadata, look for its `all.bw` file at JHPCE (or `all.bw.zst`), in the folders that the earlier scans used (`code/human/03_per_run`; for mouse, the realigned runs of `code/mouse/06_realign` first, then the backups), or in any other attempt folder of the run. Only the first 4 bytes of each file are read, to check that it starts as a BigWig (or zstd) file. Only `all.bw` is needed: the counts come from all reads, and GTEx keeps `unique.bw` only as `.zst`. Done on 2026-12-22; results in [the table above](#which-samples-have-bigwig-files-at-jhpce).
 2. **Samples without BigWig files at JHPCE** (human and mouse). recount3 serves the BigWig files of every sample on its mirrors (`.../base_sums/...`). Download the `all.bw` file of each of them to JHPCE (decided on 2026-12-21). First list their URLs and sizes with HEAD requests (the total goes in this plan before downloading), then download with resumable, checked transfers, as for the FASTQ files of `code/human/07_realign`. They are the human samples of LIBD, ega, ANSWER_ALS, TARGET_ALS and the 125 SRA projects added after 2020, and any human or mouse samples that 1.1 finds without files. The ANSWER_ALS BigWig files are not where recount3 expects them, which we need to check with Chris.
 3. **Annotation files.**
    * Find which GENCODE GTF file `G026` and `M023` were made from (reference chromosomes only, with the scaffolds, or with the patches and haplotypes), by comparing their genes with the published recount3 GTF files, and use the same kind of file for the new release.
@@ -71,7 +80,21 @@ Known difference: BigWig files store coverage as 32-bit floats, so megadepth can
 Pilot projects: as in mouse, a few dozen projects of each source and size, including the largest samples (for the float rounding), samples without aligned reads, SRR6757165 and SRR6496905.
 
 1. **Same method, old annotation.** Run the workflow with the GENCODE v26 GTF (human) and M23 (mouse), and compare with the published `G026` and `M023` gene and exon sums. For the projects fixed in this repository, compare with the fixed files instead. The sums should be equal, apart from float rounding above 16,777,216. Any other difference means the workflow does not compute sums the way recount3 does (for example, segments shared by overlapping genes, or exons in more than one gene), and must be understood before going on.
-2. **Time and space.** Time megadepth per sample with the v50 BED file, and estimate the full run. Chris's README says a few seconds to 1 to 2 minutes per sample: at 1 minute, the about 778,000 samples at JHPCE take about 13,000 core hours. Also estimate the size of the new files.
+2. **Time and space.** Time megadepth per sample with the v50 BED file, and estimate the full run. Also estimate the size of the new files.
+   * First timing, on 2026-12-22 (`code/gencode_latest/03_time_megadepth.sh`): megadepth 1.2.0 (`--annotation --sums-only`) with the current unifier exon BED files (hg38: 2,158,139 rows; GRCm38: 710,078 rows), on 10 samples of each group, picked across file sizes from the smallest to the largest. All 50 runs worked, including the GTEx, TCGA and `.zst` files.
+   * The time per sample is about a fixed part plus a part per GB of BigWig file (linear fits with R² from 0.81 to 0.99):
+
+     | Group | Samples | Seconds per sample (mean of the 10) | Fixed part | Per GB | Core hours |
+     |---|---|---|---|---|---|
+     | human sra | 316,442 | 52.6 | 48.6 s | 73 s | 4,621 |
+     | human gtex | 19,214 | 68.8 | 55.3 s | 93 s | 367 |
+     | human tcga | 11,348 | 72.6 | 55.7 s | 100 s | 229 |
+     | mouse sra (`bw`) | 386,240 | 15.8 | 12.5 s | 89 s | 1,700 |
+     | mouse sra (`.zst`, with decompression) | 30,382 | 16.2 | 11.8 s | 96 s | 136 |
+     | **Total** | 763,626 | | | | **7,053** |
+
+   * The fixed part is reading the BED file, and grows with its rows: about 23 µs per row in human and 17 µs in mouse. The current BED files have the exons of every recount3 annotation; a BED file with only v50 (or M25) may be smaller, which would lower the time. Step 1.3 gives its rows.
+   * About 7,000 core hours is about 1.5 days with 200 cores at a time, or 3 days with 100, before the aggregation into project matrices and the checks. The downloads of phase 1.2 add about 27,000 samples (some 400 core hours more at these rates).
 3. **New annotation.**
    * Run the pilot with v50 and M25.
    * Genes with the same exons in v26 and v50 must have the same sums in both.
@@ -95,7 +118,7 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
 * recount3 R package:
   * add `gencode_v50 = "G050"` (human) and `gencode_v25 = "M025"` (mouse) to the annotations of the recount3 servers (`.builtin_annotations()` in `R/utils-organisms.R`, which `annotation_options()` lists);
   * update the documentation, NEWS and tests.
-  * The package only lets users pick the annotations it lists for the recount3 servers, so the new files are only usable with a version that lists them. As a new feature, it would go to Bioconductor devel, and reach most users with the next Bioconductor release. The fixes, in contrast, reach every user as soon as the files are replaced, with no package update.
+  * The package only lets users pick the annotations it lists for the recount3 servers, so the new files are only usable with a version that lists them. The change can go to both Bioconductor devel and the current release branch (`RELEASE_3_24`), so users get it with a package update within days of the files being uploaded, without waiting for the next Bioconductor release. The fixes reach every user as soon as the files are replaced, with no package update.
 * Documentation at <https://rna.recount.bio> (the annotations table and the GTF files), and an email draft to Chris et al.
 * Pull request to `monorail-external/reannotation` with the aggregation step (and any fixes to the earlier steps that phase 2 finds).
 
@@ -105,4 +128,4 @@ Decided on 2026-12-21: mouse uses M25; the GTEx and TCGA BigWig files at JHPCE c
 
 Still open:
 
-1. Timing: release the fixes of `human_plan.md` and the mouse fix first, or wait and send one update with the fixes and the new annotation? The new annotation adds files and changes none, and users only get it with a recount3 package release (see [Phase 4](#phase-4-release)), while the fixes reach users as soon as the files are uploaded.
+1. Timing: release the fixes of `human_plan.md` and the mouse fix first, or wait and send one update with the fixes and the new annotation? The new annotation adds files and changes none, and the package change can go to `RELEASE_3_24` too (see [Phase 4](#phase-4-release)), so the wait is about compute: megadepth alone needs about 7,000 core hours for the samples at JHPCE (see [step 2.2](#phase-2-checks-of-the-method-on-a-pilot)), plus phase 1 (downloads, annotation files), the pilot checks and the aggregation.
