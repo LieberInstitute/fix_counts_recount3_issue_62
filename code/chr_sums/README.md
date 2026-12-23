@@ -40,6 +40,8 @@ replace the ones of `code/human/05_fix_exons`, which are wrong.
 
 The set `published_genes` has the published gene files of the human projects. `14_check_bigwig.sh` compares the BigWig file of the only sample with wrong gene sums with its per-run file.
 
+`15_download_genes.sh`, `16_gene_maps.R` and `17_remake_genes.sh` remake the gene files of its project.
+
 The results are in `human_plan.md` and `code/mouse/README.md`.
 
 On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this
