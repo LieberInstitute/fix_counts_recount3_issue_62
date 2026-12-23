@@ -18,6 +18,7 @@ MAINDIR=$(git rev-parse --show-toplevel)
 D="${MAINDIR}/processed-data/gencode_latest"
 OUTDIR="${D}/15_list_samples"
 REALIGNED="${MAINDIR}/processed-data/mouse/06_realign/04_realign_runs"
+HUMAN_REALIGNED="${MAINDIR}/processed-data/human/07_realign/05_realign_SRR3647494"
 mkdir -p "${OUTDIR}"
 
 ## project, run, external_id of the GTEx samples, matched by rail_id
@@ -41,7 +42,10 @@ wc -l "${OUTDIR}/gtex_ids.tsv"
     echo -e "organism\tsource\tproject\trun\twhere\tfrom\tsample"
     {
         zcat "${D}/02_bigwig_summary/samples.tsv.gz" |
-            awk -F'\t' -v OFS='\t' 'NR > 1 && $NF ~ /^BigWig file/ { print $1, $2, $3, $4, $5, "backup" }'
+            awk -F'\t' -v OFS='\t' 'NR > 1 && $NF ~ /^BigWig file/ && $4 != "SRR3647494" { print $1, $2, $3, $4, $5, "backup" }'
+        ## Its BigWig file was damaged (code/chr_sums/14_check_bigwig.sh)
+        [[ -f "${HUMAN_REALIGNED}/realigned_att0.done" ]]
+        printf 'human\tsra\tSRP076277\tSRR3647494\t%s\trealigned\n' "${HUMAN_REALIGNED}/realigned_att0"
         cat "${D}"/10_download_bigwigs/status.*.tsv |
             awk -F'\t' -v OFS='\t' '$6 == "ok" { print $1, $2, $3, $4, $7, "download" }'
         awk -F'\t' -v OFS='\t' -v d="${REALIGNED}" 'NR > 1 {
