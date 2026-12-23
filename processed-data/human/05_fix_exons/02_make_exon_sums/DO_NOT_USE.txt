@@ -1,0 +1,3 @@
+2026-12-23: the files in release/ are wrong in chr1 to chr5:34,905,000 (about) and chr10 to
+chr22 for the 15,472 affected samples. The published files are right there, and wrong in
+the rest. See human_plan.md and code/chr_sums. They have to be made again.
