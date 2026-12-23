@@ -1,0 +1,119 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+1159 of 1159 projects made
+5538 files
+         set annotation    chr expected projects samples       rows first_start
+      <char>     <char> <char>   <lgcl>    <int>   <int>      <num>       <int>
+ 1:   mouse8  exon.M023   chrY     TRUE      354    9468     332991    90422417
+ 2:   mouse8  gene.M023   chrY     TRUE      354    9464      39174    90401248
+ 3: tranche4  exon.F006   chr5     TRUE      467   15472 1806178729    34890160
+ 4: tranche4  exon.F006   chr6     TRUE      467   15472 2267447575      131107
+ 5: tranche4  exon.F006   chr7     TRUE      467   15472 1970389692       19526
+ 6: tranche4  exon.F006   chr8     TRUE      467   15472 1551423136      191752
+ 7: tranche4  exon.F006   chr9     TRUE      467   15472 1864888866       10298
+ 8: tranche4  exon.F006   chrM     TRUE      467   15472     948297           1
+ 9: tranche4  exon.F006   chrX     TRUE      467   15472 1262234423       14015
+10: tranche4  exon.F006   chrY     TRUE      467   15468   23914712     2786855
+11: tranche4  exon.G026   chr5     TRUE      467   15472  493470374    34905264
+12: tranche4  exon.G026   chr6     TRUE      467   15472  520897626       95124
+13: tranche4  exon.G026   chr7     TRUE      467   15472  557999416       12704
+14: tranche4  exon.G026   chr8     TRUE      467   15472  418566021       64091
+15: tranche4  exon.G026   chr9     TRUE      467   15472  435071327       12134
+16: tranche4  exon.G026   chrM     TRUE      467   15472     561503         577
+17: tranche4  exon.G026   chrX     TRUE      467   15472  349613324      253743
+18: tranche4  exon.G026   chrY     TRUE      467   15446    8952360     2784749
+19: tranche4  exon.G029   chr5     TRUE      467   15472  517156901    34905264
+20: tranche4  exon.G029   chr6     TRUE      467   15472  557525193       95124
+21: tranche4  exon.G029   chr7     TRUE      467   15472  596154536       12704
+22: tranche4  exon.G029   chr8     TRUE      467   15472  433202509       64091
+23: tranche4  exon.G029   chr9     TRUE      467   15472  463292198       12134
+24: tranche4  exon.G029   chrM     TRUE      467   15472     561503         577
+25: tranche4  exon.G029   chrX     TRUE      467   15472  393193672      253743
+26: tranche4  exon.G029   chrY     TRUE      467   15446    9002578     2784749
+27: tranche4  exon.R109   chr5     TRUE      467   15472  694081145    34905260
+28: tranche4  exon.R109   chr6     TRUE      467   15472  929177960      105919
+29: tranche4  exon.R109   chr7     TRUE      467   15472  810129144       13605
+30: tranche4  exon.R109   chr8     TRUE      467   15472  700986669       63888
+31: tranche4  exon.R109   chr9     TRUE      467   15472  836570878       11987
+32: tranche4  exon.R109   chrM     TRUE      467   15471     360762         577
+33: tranche4  exon.R109   chrX     TRUE      467   15472  532339974      276324
+34: tranche4  exon.R109   chrY     TRUE      466   15425   36065523     2786855
+35: tranche9  exon.F006   chrY     TRUE      337    7306     153482    25723344
+36: tranche9  exon.G026   chrY     TRUE      337    7506      98368    25455294
+37: tranche9  exon.G029   chrY     TRUE      337    7506      98368    25455294
+38: tranche9  exon.R109   chrY     TRUE      335    7271      51347    25455311
+         set annotation    chr expected projects samples       rows first_start
+      <char>     <char> <char>   <lgcl>    <int>   <int>      <num>       <int>
+     last_end
+        <int>
+ 1:  90844040
+ 2:  90844040
+ 3: 181325468
+ 4: 170638092
+ 5: 159294939
+ 6: 145069118
+ 7: 138252994
+ 8:     16569
+ 9: 156022236
+10:  56885317
+11: 181472430
+12: 170745977
+13: 159233377
+14: 145056030
+15: 138286430
+16:     16023
+17: 156027877
+18:  56855488
+19: 181472430
+20: 170745977
+21: 159233377
+22: 145066685
+23: 138286430
+24:     16023
+25: 156027877
+26:  56855488
+27: 181370030
+28: 170735875
+29: 159144957
+30: 145065864
+31: 138321334
+32:     16023
+33: 156028183
+34:  56856370
+35:  56885317
+36:  56855488
+37:  56855488
+38:  56856370
+     last_end
+        <int>
+0 unexpected changes
+Samples found by the previous checks, and changed:
+        set  found changed     N
+     <char> <lgcl>  <lgcl> <int>
+1:   mouse8   TRUE    TRUE  9468
+2: tranche4   TRUE    TRUE 15472
+3: tranche9   TRUE    TRUE  7568
+4: tranche9     NA    TRUE   183
+                              file    rows samples samples_differ rows_differ
+                            <char>   <int>   <int>          <int>       <int>
+1: sra.exon_sums.SRP101669.G026.gz 1299686       4              0           0
+2: sra.exon_sums.SRP178269.G026.gz 1299686       7              0           0
+3: sra.exon_sums.SRP136989.G026.gz 1299686      16              0           0
+4: sra.exon_sums.SRP002888.M023.gz  841916      22              0           0
+5: sra.exon_sums.SRP019988.M023.gz  841916       1              0           0
+6: sra.gene_sums.SRP002888.M023.gz   55421      22              2           1
+7: sra.gene_sums.SRP019988.M023.gz   55421       1              0           0
+               examples
+                 <char>
+1:                     
+2:                     
+3:                     
+4:                     
+5:                     
+6: ENSMUSG00000074994.5
+7:                     

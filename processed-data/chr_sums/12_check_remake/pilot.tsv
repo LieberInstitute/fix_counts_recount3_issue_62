@@ -1,0 +1,8 @@
+file	rows	samples	samples_differ	rows_differ	examples
+sra.exon_sums.SRP101669.G026.gz	1299686	4	0	0	""
+sra.exon_sums.SRP178269.G026.gz	1299686	7	0	0	""
+sra.exon_sums.SRP136989.G026.gz	1299686	16	0	0	""
+sra.exon_sums.SRP002888.M023.gz	841916	22	0	0	""
+sra.exon_sums.SRP019988.M023.gz	841916	1	0	0	""
+sra.gene_sums.SRP002888.M023.gz	55421	22	2	1	ENSMUSG00000074994.5
+sra.gene_sums.SRP019988.M023.gz	55421	1	0	0	""

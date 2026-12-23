@@ -40,10 +40,10 @@ ch <- rbindlist(lapply(seq_len(nrow(projects)), function(i) {
 ch[, expected := (set == "tranche4" & (chr %in% paste0("chr", c(6:9, "X", "Y", "M")) | (chr == "chr5" & start > 34500000L))) |
     (set == "tranche9" & chr == "chrY" & start >= 25000000L) |
     (set == "mouse8" & chr == "chrY" & start >= 90300000L)]
-print(ch[, .(projects = uniqueN(project), samples = uniqueN(sample), rows = sum(rows_changed), first_start = min(start), last_end = max(end)), by = .(set, annotation, chr, expected)][order(set, annotation, chr)], nrows = 200)
+print(ch[, .(projects = uniqueN(project), samples = uniqueN(sample), rows = sum(as.numeric(rows_changed)), first_start = min(start), last_end = max(end)), by = .(set, annotation, chr, expected)][order(set, annotation, chr)], nrows = 200)
 fwrite(ch[expected == FALSE], file.path(dir_out, "unexpected.tsv"), sep = "\t")
 message(sum(!ch$expected), " unexpected changes")
-fwrite(ch[, .(projects = uniqueN(project), samples = uniqueN(sample), rows = sum(rows_changed)), by = .(set, annotation)], file.path(dir_out, "summary.tsv"), sep = "\t")
+fwrite(ch[, .(projects = uniqueN(project), samples = uniqueN(sample), rows = sum(as.numeric(rows_changed))), by = .(set, annotation)], file.path(dir_out, "summary.tsv"), sep = "\t")
 
 ## The samples that the previous checks found
 found <- rbind(

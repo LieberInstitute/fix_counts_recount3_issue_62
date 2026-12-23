@@ -1,0 +1,30 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+805 of 805 files read
+remade_2: 80 per-run files
+extra: 20 per-run files
+Samples by status of their per-run file:
+   status     N
+   <char> <int>
+1:     ok 27658
+2:  empty     3
+     type files samples compared without_per_run bad_per_run projects_differ
+   <char> <int>   <int>    <int>           <int>       <int>           <int>
+1:   exon   805   27661    27661               0           0               0
+   samples_differ
+            <int>
+1:              0
+Warning messages:
+1: In max(abs(published - expected)) :
+  no non-missing arguments to max; returning -Inf
+2: In max(rel_diff) : no non-missing arguments to max; returning -Inf
+Differences by chromosome:
+Empty data.table (0 rows and 6 cols): type,chr,projects,samples,median_rel_diff,max_rel_diff
+Warning message:
+In max(rel_diff) : no non-missing arguments to max; returning -Inf
+Empty data.table (0 rows and 7 cols): source,project,type,samples,max_diff,max_rel_diff...
