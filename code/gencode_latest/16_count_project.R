@@ -61,6 +61,10 @@ sum_sample <- function(i) {
         "/recount-unify/rejoin/megadepth120", shQuote(f), "--annotation", shQuote(bed), "--sums-only"
     ), stdout = paste0(local, ".sums"), stderr = paste0(local, ".log"), stdin = "/dev/null")
     if (status != 0) stop("megadepth failed: ", f, "\n", paste(tail(readLines(paste0(local, ".log")), 5), collapse = "\n"))
+    ## megadepth ends with status 0 when parts of the BigWig file cannot be read, and
+    ## their sums are 0 or incomplete (SRR3647494, code/chr_sums/14_check_bigwig.sh)
+    errors <- grep("error", readLines(paste0(local, ".log")), ignore.case = TRUE, value = TRUE)
+    if (length(errors)) stop("megadepth could not read all of ", f, ": ", length(errors), " errors such as ", errors[1])
     x <- fread(paste0(local, ".sums"), header = FALSE)[[1]]
     if (length(x) != n_pieces || anyNA(x)) stop("wrong number of sums: ", f)
     cs <- c(0, cumsum(as.numeric(x)))
