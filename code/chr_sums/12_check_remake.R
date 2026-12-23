@@ -26,6 +26,8 @@ message(sum(file.exists(projects$changes)), " of ", nrow(projects), " projects m
 projects <- projects[file.exists(changes)]
 files <- data.table(f = list.files(file.path(dir_r, "release"), "\\.gz$", recursive = TRUE))
 files[, project := basename(dirname(f))]
+## Not the gene files of SRP076277 (17_remake_genes.sh), which has its own checks
+files <- files[project %in% projects$project]
 n <- files[projects, on = "project", .N, by = .EACHI]$N
 stopifnot(all(n == ifelse(projects$organism == "human", 6L, 2L)), sum(n) == nrow(files))
 message(nrow(files), " files")

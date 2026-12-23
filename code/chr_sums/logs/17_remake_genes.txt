@@ -1,0 +1,34 @@
+Loading conda_R/4.6
+
+Attaching package: 'data.table'
+
+The following object is masked from 'package:base':
+
+    %notin%
+
+G026: 63856 genes
+G029: 64837 genes
+F006: 124047 genes
+R109: 54042 genes
+ERCC: 92 genes
+SIRV: 7 genes
+28 samples
+annotation	sample	chr	rows_changed	start	end	published	new
+gene.G026	SRR3647494	chr21	11	39380244	46445769	56288	3486983
+gene.G026	SRR3647494	chr22	77	17580157	50628173	0	14158216
+gene.G026	SRR3647494	chrX	30	2486414	50099235	0	2675783
+gene.G029	SRR3647494	chr21	10	40010999	46445769	0	3376990
+gene.G029	SRR3647494	chr22	79	17580157	50628173	0	16893016
+gene.G029	SRR3647494	chrX	29	2486414	50099235	0	2732314
+gene.F006	SRR3647494	chr22	4	21103016	40390463	0	487713
+gene.F006	SRR3647494	chrX	3	18162931	48120686	0	93408
+gene.R109	SRR3647494	chr21	11	39380244	46445769	54171	3431183
+gene.R109	SRR3647494	chr22	68	17580157	50628173	0	15182110
+gene.R109	SRR3647494	chrX	28	2486414	50099235	0	2291677
+total 3
+-rw-rw----+ 1 lcollado lieber_lcolladotor    5406 Dec 23 13:44 sra.gene_sums.SRP076277.ERCC.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 5342201 Dec 23 13:44 sra.gene_sums.SRP076277.F006.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 3062749 Dec 23 13:44 sra.gene_sums.SRP076277.G026.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 3095008 Dec 23 13:44 sra.gene_sums.SRP076277.G029.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor 2590527 Dec 23 13:44 sra.gene_sums.SRP076277.R109.gz
+-rw-rw----+ 1 lcollado lieber_lcolladotor     180 Dec 23 13:44 sra.gene_sums.SRP076277.SIRV.gz
