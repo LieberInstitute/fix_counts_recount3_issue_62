@@ -1,0 +1,14 @@
+**** Job starts ****
+Tue Dec 22 08:00:06 PM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+M023: 1 of 55421 genes with another bp_length in the GTF file
+old_mouse: 476048 disjoint exons
+**** Job ends ****
+Tue Dec 22 08:00:55 PM EST 2026

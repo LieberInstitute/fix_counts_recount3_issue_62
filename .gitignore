@@ -63,3 +63,10 @@ processed-data/gencode_latest/10_download_bigwigs/status.*.tsv
 processed-data/gencode_latest/13_unique_exons/release/
 processed-data/gencode_latest/13_unique_exons/*.disjoint.bed
 processed-data/gencode_latest/13_unique_exons/*_map.tsv.gz
+processed-data/gencode_latest/14_count_maps/
+processed-data/gencode_latest/15_list_samples/bigwigs.tsv.gz
+processed-data/gencode_latest/15_list_samples/gtex_ids.tsv
+processed-data/gencode_latest/15_list_samples/projects.tsv
+processed-data/gencode_latest/16_count_projects/*/human/
+processed-data/gencode_latest/16_count_projects/*/mouse/
+processed-data/gencode_latest/17_compare_published/published/
