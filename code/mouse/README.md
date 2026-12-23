@@ -196,3 +196,11 @@ All 1,843 affected projects and the 2 pilot controls were unified and synced on 
 * Runs without BigWig files cannot be rebuilt. For example, the backup folder of SRR8249377 (SRP170963) has no `all.bw` file; its `exon_bw_count` files are complete, so it does not need a rebuild. Such runs would be left out and listed in `excluded_runs.tsv`; in the full run, every run left out was realigned.
 * How the 2020 unifier grouped projects, to confirm why projects without truncated files of their own have wrong counts (see [Pilot results](#pilot-results)).
 
+## Errors at the end of chrY in 354 other projects
+
+[`code/chr_sums`](../chr_sums) compared the sums by chromosome of the published gene and exon files of all the 10,093 mouse projects with those of the per-run files (2026-12-23, 416,803 samples; the other 402 published samples have no per-run files at JHPCE):
+
+* The new files of the 1,843 projects are right in every chromosome (104,256 samples), and the published files of all 1,843 have errors.
+* **354 other projects have errors too, only at the end of chrY**: 9,468 of their samples, in both the gene and exon sums. They are all in tranche 8 (projects ending in 8). In 947 of these samples, the errors are in the exons from chrY:90,422,417 to the end (67 of the 73 exons; the other 6 have no reads), and all the exons before are right. The genes there are `Gm20837`, `Gm29503`, `Gm28300`, `Gm28301`, `Gm21860`, `Mid1-ps1`, `Gm47283`, `Gm21748` and `Gm21742`. The list is in `processed-data/chr_sums/07_mouse_chrY/projects.tsv`, and these projects have to be remade.
+* The published values of SRR6329241 (SRP120006) are right: this run was processed twice, and they are those of its other copy, in tranche 6.
+* The other 7891 projects are right, and 5 could not be compared, because none of their samples have per-run files at JHPCE.
