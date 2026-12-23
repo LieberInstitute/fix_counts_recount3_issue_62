@@ -1,6 +1,6 @@
 # Plan: gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The 237 mouse samples with broken BigWig files are being realigned.
+Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The pilot (phase 2) and the realignment of the 237 mouse samples with broken BigWig files finished on the same day.
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -82,7 +82,7 @@ Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a diffe
 
    * All the SRA projects that are not on S3 were added to recount3 after 2020: the 105 human projects are among the 125 above, and the files of the 23 mouse projects were made from 2021 to 2025. IDIES has less data than S3, so only Chris may have these 12,145 files.
    * Downloaded on 2026-12-22 (`10_download_bigwigs.sh` and `11_check_downloads.sh`), with checks of the size, the S3 checksum and the BigWig magic number: 14,708 of the 14,945 files are complete (1.28 TB), including all the human ones.
-   * **The other 237 files are broken on S3 too**: they are all zeros, or empty (`10_download_bigwigs/not_ok.tsv`). They are exactly the 232 zeroed and 5 empty mouse files at JHPCE, from 9 projects (SRP002888, SRP011988, SRP019988, SRP031888, SRP049508, SRP164888, SRP165908, SRP188988 and SRP223888), so the BigWig files that recount3 serves for these samples have been unusable since they were uploaded. They need to be realigned, both for `M025` and to replace the public files: started on 2026-12-22 with `code/mouse/06_realign/04_realign_runs.sh` (runs of `10_list_broken_bigwigs.sh`, 355 GB of `.sra` files), to be checked against their other 2020 files with `11_check_rebuilt_bigwigs.sh`.
+   * **The other 237 files are broken on S3 too**: they are all zeros, or empty (`10_download_bigwigs/not_ok.tsv`). They are exactly the 232 zeroed and 5 empty mouse files at JHPCE, from 9 projects (SRP002888, SRP011988, SRP019988, SRP031888, SRP049508, SRP164888, SRP165908, SRP188988 and SRP223888), so the BigWig files that recount3 serves for these samples have been unusable since they were uploaded. They need to be realigned, both for `M025` and to replace the public files: started on 2026-12-22 with `code/mouse/06_realign/04_realign_runs.sh` (runs of `10_list_broken_bigwigs.sh`, 355 GB of `.sra` files), checked against their other 2020 files with `11_check_rebuilt_bigwigs.sh`. All 237 have the same exon sums, junctions and AUC file as in 2020, and a BigWig file with the same total coverage (19 differ by 1 to 5 bases out of 409 million or more, from float rounding).
    * In total, 361,310 of the 372,750 human samples and 417,024 of the 417,966 mouse samples now have a BigWig file at JHPCE. Without one: 11,440 human samples (10,609 SRA and 831 ANSWER_ALS) and 942 mouse samples (705 not on S3 and the 237 broken ones).
 3. **Annotation files.**
    * Find which GENCODE GTF file `G026` and `M023` were made from (reference chromosomes only, with the scaffolds, or with the patches and haplotypes), by comparing their genes with the published recount3 GTF files, and use the same kind of file for the new release.
@@ -124,6 +124,12 @@ Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a diffe
 Pilot projects: as in mouse, a few dozen projects of each source and size, including the largest samples (for the float rounding), samples without aligned reads, SRR6757165 and SRR6496905.
 
 1. **Same method, old annotation.** Run the workflow with the GENCODE v26 GTF (human) and M23 (mouse), and compare with the published `G026` and `M023` gene and exon sums. For the projects fixed in this repository, compare with the fixed files instead. The sums should be equal, apart from float rounding above 16,777,216. Any other difference means the workflow does not compute sums the way recount3 does (for example, segments shared by overlapping genes, or exons in more than one gene), and must be understood before going on.
+   * Done on 2026-12-22 for 46 projects, 4,080 samples (`15_list_samples.sh` picks them, `14_count_maps.R` and `16_count_project.R` make the counts, and `17_compare_published.R` compares them). `16_count_project.R` replaces the workflow: it sums the disjoint exons with megadepth and writes the gene and exon files of a project in the recount3 format.
+   * In 31 projects, every gene and exon sum of every sample is the published one. The differences in the other 15 are:
+     * Float rounding above 16,777,216, of up to 16, in SRP219514.
+     * `ENSMUSG00000074994.5`, in 8 mouse projects: its published sum includes chr2:104,794,504-104,794,657, an exon of only `ENSMUSG00000118575.1`, whose published `bp_length` is wrong (checked in the 49 samples of 2 projects). It also differs in 2 samples of SRP002888.
+     * SRP113763 has the wrong counts of issue 62. Its new gene sums are those of the file remade in `code/mouse/02_unify`.
+     * **An error of the published files at the end of chrY**, in SRP101669, SRP136989 and SRP178269 (exons), and SRP002888 and SRP019988 (genes and exons, mouse). The per-run files have the new values. See `human_plan.md` for the human projects.
 2. **Time and space.** Time megadepth per sample with the v50 BED file, and estimate the full run. Also estimate the size of the new files.
    * First timing, on 2026-12-22 (`code/gencode_latest/03_time_megadepth.sh`): megadepth 1.2.0 (`--annotation --sums-only`) with the current unifier exon BED files (hg38: 2,158,139 rows; GRCm38: 710,078 rows), on 10 samples of each group, picked across file sizes from the smallest to the largest. All 50 runs worked, including the GTEx, TCGA and `.zst` files.
    * The time per sample is about a fixed part plus a part per GB of BigWig file (linear fits with R² from 0.81 to 0.99):
@@ -141,11 +147,13 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
    * **Disjoint exons** (`08_disjoint_exons.sh`), as in the unifier: splitting all the exons of v50 at every exon start and end gives 1,203,460 pieces that do not overlap, and each exon or gene sum is the sum of its pieces. On 3 samples (30 MB, 317 MB and 1.5 GB), all the exon and gene sums are the same as with the BED file of the workflow, and megadepth takes 46 instead of 71 seconds (34% less). So the full run should use disjoint exons, which would lower the human part to about 3,600 core hours.
    * **RefSeq too** (`09_time_refseq.sh`), with RefSeq 109 as a stand-in for the latest release: v50 and RefSeq 109 together have 1,396,744 disjoint exons (16% more), and take 48.4 instead of 46.7 seconds per sample (about 160 core hours more for the 347,004 human samples at JHPCE).
    * About 7,000 core hours is about 1.5 days with 200 cores at a time, or 3 days with 100, before the aggregation into project matrices and the checks. The downloads of phase 1.2 add about 27,000 samples (some 400 core hours more at these rates).
+   * Pilot: 30 core hours of megadepth for 4,080 samples with the new annotations (26 seconds per sample).
 3. **New annotation.**
    * Run the pilot with v50 and M25.
    * Genes with the same exons in v26 and v50 must have the same sums in both.
    * Each sample's total must fit its `recount_qc` AUC.
    * `recount3::create_rse()` must load each project with all its samples, through `recount3_url` pointing to a local copy of the recount3 layout, as in the mouse test.
+   * Done on 2026-12-22 for `G050`, `R202611` and `M025` (`18_test_create_rse.R`). The gene and exon files of 4 human projects (SRA, GTEx and TCGA) and 2 mouse projects load with `create_rse_manual()`, with the new annotation names added to `annotation_options()` and `annotation_ext()` of recount3 1.22.0, and `transform_counts()` works. The 29,494 genes with the same exons in v26 and v50, and the 55,272 in M23 and M25, have the same counts. The comparison with the `recount_qc` AUC is still to be done.
 
 ## Phase 3: full run
 
