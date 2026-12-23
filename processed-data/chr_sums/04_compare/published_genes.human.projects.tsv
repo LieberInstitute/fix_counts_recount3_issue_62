@@ -1,0 +1,6 @@
+source	project	type	samples	max_diff	max_rel_diff	chromosomes
+gtex	BLOOD	gene	5	14	1.69532751252909e-09	chr11
+sra	SRP125233	gene	2	3	7.83916427012549e-10	chr11
+sra	SRP189166	gene	1	5	4.41801988032532e-10	chr16
+sra	SRP169819	gene	1	5	5.52670610669313e-10	chr16
+sra	SRP076277	gene	1	14158216	0.145744420993724	chr21,chr22,chrX

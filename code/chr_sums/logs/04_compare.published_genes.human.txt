@@ -1,0 +1,36 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+8742 of 8742 files read
+human: 200 per-run files
+other: 40 per-run files
+Samples by status of their per-run file:
+   status      N
+   <char>  <int>
+1:     ok 346863
+2:  empty    141
+     type files samples compared without_per_run bad_per_run projects_differ
+   <char> <int>   <int>    <int>           <int>       <int>           <int>
+1:   gene  8742  347005   347004               1           0               5
+   samples_differ
+            <int>
+1:             10
+Differences by chromosome:
+     type    chr projects samples median_rel_diff max_rel_diff
+   <char> <char>    <int>   <int>           <num>        <num>
+1:   gene  chr11        2       7    7.839164e-10 1.695328e-09
+2:   gene  chr16        2       2    4.972363e-10 5.526706e-10
+3:   gene  chr21        1       1    8.894853e-02 8.894853e-02
+4:   gene  chr22        1       1    1.457444e-01 1.457444e-01
+5:   gene   chrX        1       1    2.232063e-02 2.232063e-02
+   source   project   type samples max_diff max_rel_diff      chromosomes
+   <char>    <char> <char>   <int>    <num>        <num>           <char>
+1:   gtex     BLOOD   gene       5       14 1.695328e-09            chr11
+2:    sra SRP125233   gene       2        3 7.839164e-10            chr11
+3:    sra SRP189166   gene       1        5 4.418020e-10            chr16
+4:    sra SRP169819   gene       1        5 5.526706e-10            chr16
+5:    sra SRP076277   gene       1 14158216 1.457444e-01 chr21,chr22,chrX
