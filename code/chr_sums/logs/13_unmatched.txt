@@ -1,0 +1,39 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+Key: <result>
+                          result     0     1     2     3     4     5     6
+                          <char> <int> <int> <int> <int> <int> <int> <int>
+1:                      no reads    14     2    16    13    78    30    30
+2:                         right   136    39    26    74    35    66    63
+3: right after the shift in chr5     0     0     0     0   141     0     0
+4:          right except in chrY     0     0     0     0     0     0     0
+5:       right, in another table     0     0     0     0     0     0     0
+       7     8     9
+   <int> <int> <int>
+1:    23     3     1
+2:    32   202    23
+3:     0     0     0
+4:     0     0    22
+5:     0     0   297
+                    result table_all table_not_chrY     N
+                    <char>     <int>          <int> <int>
+1:                no reads         0              0     1
+2: right, in another table         0              0   297
+3:    right except in chrY        NA              9     8
+4:                   right         9              9    23
+5:    right except in chrY         9              9    14
+0 samples not explained
+Projects with errors that are not in the list to remake:
+     project samples
+      <char>   <int>
+1: ERP111489       2
+2: SRP181079      11
+3: SRP188769      57
+4: SRP087349       5
+5: SRP087799       5
+6: SRP109039       2
