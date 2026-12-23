@@ -185,7 +185,8 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
 
 Decided on 2026-12-21: mouse uses M25; the GTEx and TCGA BigWig files at JHPCE can be used; the BigWig files of samples without files at JHPCE can be downloaded; no newer RefSeq (`R109`) or FANTOM6 (`F006`) annotations for now.
 
+Decided on 2026-12-23: the new RefSeq annotation is `R202611` in recount3.
+
 Still open:
 
 1. Timing: release the fixes of `human_plan.md` and the mouse fix first, or wait and send one update with the fixes and the new annotation? The new annotation adds files and changes none, and the package change can go to `RELEASE_3_24` too (see [Phase 4](#phase-4-release)), so the wait is about compute: megadepth alone needs about 7,000 core hours for the samples at JHPCE (see [step 2.2](#phase-2-checks-of-the-method-on-a-pilot)), plus phase 1 (downloads, annotation files), the pilot checks and the aggregation.
-2. The name of the new RefSeq annotation in recount3 (`R202611` for now).
