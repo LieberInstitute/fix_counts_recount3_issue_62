@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:57:32 PM EST 2026
+mouse sra SRP201139: 376 samples (nearly empty BigWig files)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+gene: 376 published samples, 376 new, 376 in both
+exon: 376 published samples, 376 new, 376 in both
+     type samples equal differ differ_below_2_24 max_diff max_rel_diff
+   <char>   <int> <int>  <int>             <int>    <num>        <num>
+1:   gene     376   376      0                 0        0            0
+2:   exon     376   376      0                 0        0            0
+**** Job ends ****
+Tue Dec 22 08:58:58 PM EST 2026

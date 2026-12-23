@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:46:30 PM EST 2026
+mouse sra SRP109609: 9 samples (random)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+gene: 9 published samples, 9 new, 9 in both
+exon: 9 published samples, 9 new, 9 in both
+     type samples equal differ differ_below_2_24 max_diff max_rel_diff
+   <char>   <int> <int>  <int>             <int>    <num>        <num>
+1:   gene       9     8      1                 1        2 2.443136e-05
+2:   exon       9     9      0                 0        0 0.000000e+00
+**** Job ends ****
+Tue Dec 22 08:46:36 PM EST 2026

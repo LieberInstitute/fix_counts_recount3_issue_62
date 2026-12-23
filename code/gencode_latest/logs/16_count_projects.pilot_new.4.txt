@@ -1,0 +1,21 @@
+**** Job starts ****
+Tue Dec 22 08:03:30 PM EST 2026
+compute-178.cm.cluster
+human ega SPORADIC_ALS_EGAD00001006022: 19 samples (ega)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:41.368166 SPORADIC_ALS_EGAD00001006022: 19 samples, 8 cores
+2026-12-22 20:05:51.921006 chunk 1 of 1
+ega.gene_sums.SPORADIC_ALS_EGAD00001006022.G050.gz: 3484272 bytes
+ega.exon_sums.SPORADIC_ALS_EGAD00001006022.G050.gz: 50064973 bytes
+ega.gene_sums.SPORADIC_ALS_EGAD00001006022.R202611.gz: 2679341 bytes
+ega.exon_sums.SPORADIC_ALS_EGAD00001006022.R202611.gz: 18556799 bytes
+2026-12-22 20:05:55.32657 done
+**** Job ends ****
+Tue Dec 22 08:05:55 PM EST 2026

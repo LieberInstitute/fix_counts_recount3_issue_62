@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:10:58 PM EST 2026
+compute-169.cm.cluster
+mouse sra SRP237439: 12 samples (only has zst files)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:11:06.074284 SRP237439: 12 samples, 8 cores
+2026-12-22 20:12:02.539639 chunk 1 of 1
+sra.gene_sums.SRP237439.M025.gz: 1412228 bytes
+sra.exon_sums.SRP237439.M025.gz: 12757428 bytes
+2026-12-22 20:12:03.397009 done
+**** Job ends ****
+Tue Dec 22 08:12:03 PM EST 2026

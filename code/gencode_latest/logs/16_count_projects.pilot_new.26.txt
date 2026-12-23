@@ -1,0 +1,21 @@
+**** Job starts ****
+Tue Dec 22 08:06:08 PM EST 2026
+compute-169.cm.cluster
+human tcga CHOL: 45 samples (TCGA)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:06:20.162993 CHOL: 45 samples, 8 cores
+2026-12-22 20:10:08.148706 chunk 1 of 1
+tcga.gene_sums.CHOL.G050.gz: 5439878 bytes
+tcga.exon_sums.CHOL.G050.gz: 78854475 bytes
+tcga.gene_sums.CHOL.R202611.gz: 4380205 bytes
+tcga.exon_sums.CHOL.R202611.gz: 29569490 bytes
+2026-12-22 20:10:14.722727 done
+**** Job ends ****
+Tue Dec 22 08:10:14 PM EST 2026

@@ -1,0 +1,3 @@
+organism	source	project	sample	type	rows	nonzero	differ	differ_below_2_24	max_diff	max_rel_diff	worst	sum_published	sum_new	published_only	new_only
+mouse	sra	SRP019988	SRR797053	gene	55421	28688	5	5	531647	1	ENSMUSG00000096768.8	4914384463	4914978286	0	0
+mouse	sra	SRP019988	SRR797053	exon	841916	647656	39	39	374600	1	chrY|90790451|90793680|+	14013687169	14015981786	0	0

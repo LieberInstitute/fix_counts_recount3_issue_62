@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:46:30 PM EST 2026
+human ega SPORADIC_ALS_EGAD00001006022: 19 samples (ega)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+gene: 19 published samples, 19 new, 19 in both
+exon: 19 published samples, 19 new, 19 in both
+     type samples equal differ differ_below_2_24 max_diff max_rel_diff
+   <char>   <int> <int>  <int>             <int>    <num>        <num>
+1:   gene      19    19      0                 0        0            0
+2:   exon      19    19      0                 0        0            0
+**** Job ends ****
+Tue Dec 22 08:46:37 PM EST 2026

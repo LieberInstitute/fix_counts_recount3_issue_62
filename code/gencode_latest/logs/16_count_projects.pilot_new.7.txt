@@ -1,0 +1,21 @@
+**** Job starts ****
+Tue Dec 22 08:03:30 PM EST 2026
+compute-178.cm.cluster
+human sra DRP005468: 7 samples (random)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:41.427946 DRP005468: 7 samples, 8 cores
+2026-12-22 20:04:20.290589 chunk 1 of 1
+sra.gene_sums.DRP005468.G050.gz: 1029475 bytes
+sra.exon_sums.DRP005468.G050.gz: 17634366 bytes
+sra.gene_sums.DRP005468.R202611.gz: 801066 bytes
+sra.exon_sums.DRP005468.R202611.gz: 7033799 bytes
+2026-12-22 20:04:21.934352 done
+**** Job ends ****
+Tue Dec 22 08:04:22 PM EST 2026

@@ -1,0 +1,22 @@
+**** Job starts ****
+Tue Dec 22 08:03:30 PM EST 2026
+compute-096.cm.cluster
+human ANSWER_ALS ANSWER_ALS_V2: 306 samples (ANSWER ALS)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:39.89838 ANSWER_ALS_V2: 306 samples, 8 cores
+2026-12-22 20:11:34.933372 chunk 1 of 4
+2026-12-22 20:19:29.184847 chunk 2 of 4
+2026-12-22 20:27:21.574343 chunk 3 of 4
+2026-12-22 20:27:59.181409 chunk 4 of 4
+ANSWER_ALS.gene_sums.ANSWER_ALS_V2.G026.gz: 32538373 bytes
+ANSWER_ALS.exon_sums.ANSWER_ALS_V2.G026.gz: 353296452 bytes
+2026-12-22 20:28:24.596458 done
+**** Job ends ****
+Tue Dec 22 08:28:24 PM EST 2026

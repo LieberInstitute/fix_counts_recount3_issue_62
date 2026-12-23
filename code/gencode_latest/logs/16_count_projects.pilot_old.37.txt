@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:06:58 PM EST 2026
+compute-178.cm.cluster
+mouse sra SRP120994: 6 samples (random)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:07:06.362766 SRP120994: 6 samples, 8 cores
+2026-12-22 20:07:32.253533 chunk 1 of 1
+sra.gene_sums.SRP120994.M023.gz: 678449 bytes
+sra.exon_sums.SRP120994.M023.gz: 7643929 bytes
+2026-12-22 20:07:32.959425 done
+**** Job ends ****
+Tue Dec 22 08:07:33 PM EST 2026

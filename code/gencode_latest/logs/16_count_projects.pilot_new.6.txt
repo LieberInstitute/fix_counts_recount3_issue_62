@@ -1,0 +1,21 @@
+**** Job starts ****
+Tue Dec 22 08:03:30 PM EST 2026
+compute-178.cm.cluster
+human gtex FALLOPIAN_TUBE: 9 samples (GTEx)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:41.382365 FALLOPIAN_TUBE: 9 samples, 8 cores
+2026-12-22 20:05:01.545869 chunk 1 of 1
+gtex.gene_sums.FALLOPIAN_TUBE.G050.gz: 1529288 bytes
+gtex.exon_sums.FALLOPIAN_TUBE.G050.gz: 23735448 bytes
+gtex.gene_sums.FALLOPIAN_TUBE.R202611.gz: 1184950 bytes
+gtex.exon_sums.FALLOPIAN_TUBE.R202611.gz: 9294419 bytes
+2026-12-22 20:05:03.574622 done
+**** Job ends ****
+Tue Dec 22 08:05:03 PM EST 2026

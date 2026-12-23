@@ -1,0 +1,25 @@
+**** Job starts ****
+Tue Dec 22 08:03:30 PM EST 2026
+compute-178.cm.cluster
+human LIBD BSP1_DLPFC: 409 samples (LIBD)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:41.411248 BSP1_DLPFC: 409 samples, 8 cores
+2026-12-22 20:12:04.559442 chunk 1 of 5
+2026-12-22 20:19:48.871975 chunk 2 of 5
+2026-12-22 20:27:20.456784 chunk 3 of 5
+2026-12-22 20:34:27.406454 chunk 4 of 5
+2026-12-22 20:35:23.179007 chunk 5 of 5
+LIBD.gene_sums.BSP1_DLPFC.G050.gz: 52739897 bytes
+LIBD.exon_sums.BSP1_DLPFC.G050.gz: 758775622 bytes
+LIBD.gene_sums.BSP1_DLPFC.R202611.gz: 42037733 bytes
+LIBD.exon_sums.BSP1_DLPFC.R202611.gz: 273478334 bytes
+2026-12-22 20:36:17.082519 done
+**** Job ends ****
+Tue Dec 22 08:36:17 PM EST 2026

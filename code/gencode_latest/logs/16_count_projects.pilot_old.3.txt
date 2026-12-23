@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:03:30 PM EST 2026
+compute-169.cm.cluster
+human TARGET_ALS TALS_Spinal_Cord_Thoracic: 75 samples (TARGET ALS)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:38.727734 TALS_Spinal_Cord_Thoracic: 75 samples, 8 cores
+2026-12-22 20:08:18.568089 chunk 1 of 1
+TARGET_ALS.gene_sums.TALS_Spinal_Cord_Thoracic.G026.gz: 8460211 bytes
+TARGET_ALS.exon_sums.TALS_Spinal_Cord_Thoracic.G026.gz: 95531786 bytes
+2026-12-22 20:08:24.577261 done
+**** Job ends ****
+Tue Dec 22 08:08:24 PM EST 2026

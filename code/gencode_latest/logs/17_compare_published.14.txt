@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:46:30 PM EST 2026
+human sra SRP101669: 4 samples (large BigWig files)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+gene: 4 published samples, 4 new, 4 in both
+exon: 4 published samples, 4 new, 4 in both
+     type samples equal differ differ_below_2_24 max_diff max_rel_diff
+   <char>   <int> <int>  <int>             <int>    <num>        <num>
+1:   gene       4     4      0                 0        0            0
+2:   exon       4     0    127               127     3569            1
+**** Job ends ****
+Tue Dec 22 08:46:35 PM EST 2026

@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:10:23 PM EST 2026
+compute-175.cm.cluster
+mouse sra SRP173622: 8 samples (large BigWig files)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:10:30.600008 SRP173622: 8 samples, 8 cores
+2026-12-22 20:11:12.259077 chunk 1 of 1
+sra.gene_sums.SRP173622.M025.gz: 1204254 bytes
+sra.exon_sums.SRP173622.M025.gz: 11011921 bytes
+2026-12-22 20:11:13.077898 done
+**** Job ends ****
+Tue Dec 22 08:11:13 PM EST 2026

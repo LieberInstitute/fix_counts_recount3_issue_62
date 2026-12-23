@@ -1,0 +1,21 @@
+**** Job starts ****
+Tue Dec 22 08:03:31 PM EST 2026
+compute-093.cm.cluster
+human sra ERP125124: 9 samples (added after 2020)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:03:49.508473 ERP125124: 9 samples, 8 cores
+2026-12-22 20:06:04.209465 chunk 1 of 1
+sra.gene_sums.ERP125124.G050.gz: 1524356 bytes
+sra.exon_sums.ERP125124.G050.gz: 24346415 bytes
+sra.gene_sums.ERP125124.R202611.gz: 1173729 bytes
+sra.exon_sums.ERP125124.R202611.gz: 9385840 bytes
+2026-12-22 20:06:08.017493 done
+**** Job ends ****
+Tue Dec 22 08:06:08 PM EST 2026

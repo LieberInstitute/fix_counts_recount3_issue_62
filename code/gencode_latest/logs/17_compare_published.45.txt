@@ -1,0 +1,19 @@
+**** Job starts ****
+Tue Dec 22 08:46:30 PM EST 2026
+mouse sra SRP237439: 12 samples (only has zst files)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+gene: 12 published samples, 12 new, 12 in both
+exon: 12 published samples, 12 new, 12 in both
+     type samples equal differ differ_below_2_24 max_diff max_rel_diff
+   <char>   <int> <int>  <int>             <int>    <num>        <num>
+1:   gene      12     3      9                 9     4487  0.005930807
+2:   exon      12    12      0                 0        0  0.000000000
+**** Job ends ****
+Tue Dec 22 08:46:37 PM EST 2026

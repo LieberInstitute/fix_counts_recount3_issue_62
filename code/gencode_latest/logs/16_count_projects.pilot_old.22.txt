@@ -1,0 +1,27 @@
+**** Job starts ****
+Tue Dec 22 08:04:38 PM EST 2026
+compute-166.cm.cluster
+human sra SRP216404: 864 samples (random, about 1,000 samples)
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-22 20:04:46.482648 SRP216404: 864 samples, 8 cores
+2026-12-22 20:09:22.007984 chunk 1 of 9
+2026-12-22 20:13:51.169334 chunk 2 of 9
+2026-12-22 20:18:14.210699 chunk 3 of 9
+2026-12-22 20:22:32.867428 chunk 4 of 9
+2026-12-22 20:26:44.889051 chunk 5 of 9
+2026-12-22 20:30:56.357189 chunk 6 of 9
+2026-12-22 20:35:09.304665 chunk 7 of 9
+2026-12-22 20:39:37.080813 chunk 8 of 9
+2026-12-22 20:42:19.513026 chunk 9 of 9
+sra.gene_sums.SRP216404.G026.gz: 33742641 bytes
+sra.exon_sums.SRP216404.G026.gz: 245365976 bytes
+2026-12-22 20:42:37.663911 done
+**** Job ends ****
+Tue Dec 22 08:42:37 PM EST 2026
