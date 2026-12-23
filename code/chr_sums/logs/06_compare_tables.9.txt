@@ -1,0 +1,24 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+0 samples without per-run sums. Status:
+   status     N
+   <char> <int>
+1:     ok 27679
+2:  empty     1
+27680 samples, 27386 columns in the table
+Matched by:
+     matched_by samples with_reads
+         <char>   <int>      <int>
+1:         chrM   25689      25689
+2:         <NA>     343        342
+3: chr1 to chrX    1648       1648
+49 columns not matched, 49 of them with reads
+27337 samples compared, 7733 differ
+      chr projects samples min_column max_column median_rel_diff
+   <char>    <int>   <int>      <int>      <int>           <num>
+1:   chrY      337    7733      18857      27386     0.001741427

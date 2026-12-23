@@ -1,0 +1,25 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+0 samples without per-run sums. Status:
+   status     N
+   <char> <int>
+1:     ok 34276
+2:  empty    16
+34292 samples, 34292 columns in the table
+Matched by:
+     matched_by samples with_reads
+         <char>   <int>      <int>
+1:         chrM   33954      33954
+2: chr1 to chrX     296        296
+3:         <NA>      42         26
+42 columns not matched, 26 of them with reads
+34250 samples compared, 0 differ
+Empty data.table (0 rows and 6 cols): chr,projects,samples,min_column,max_column,median_rel_diff
+Warning messages:
+1: In min(column) : no non-missing arguments to min; returning Inf
+2: In max(column) : no non-missing arguments to max; returning -Inf

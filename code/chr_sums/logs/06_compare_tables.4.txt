@@ -1,0 +1,45 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+0 samples without per-run sums. Status:
+   status     N
+   <char> <int>
+1:     ok 32036
+2:  empty    55
+32091 samples, 32095 columns in the table
+Matched by:
+     matched_by samples with_reads
+         <char>   <int>      <int>
+1:         chrM   31378      31378
+2: chr1 to chrX     459        459
+3:         <NA>     254        176
+258 columns not matched, 183 of them with reads
+31837 samples compared, 15328 differ
+       chr projects samples min_column max_column median_rel_diff
+    <char>    <int>   <int>      <int>      <int>           <num>
+ 1:   chr1      465   15328      16622      32094      0.64988119
+ 2:   chr2      465   15328      16622      32094      0.65654160
+ 3:   chr3      465   15328      16622      32094      0.65449432
+ 4:   chr4      465   15328      16622      32094      0.65698168
+ 5:   chr5      465   15326      16622      32094      0.06710875
+ 6:  chr10      465   15328      16622      32094      0.66413777
+ 7:  chr11      465   15328      16622      32094      0.64867149
+ 8:  chr12      465   15328      16622      32094      0.65148940
+ 9:  chr13      465   15328      16622      32094      0.66463163
+10:  chr14      465   15328      16622      32094      0.67889621
+11:  chr15      465   15328      16622      32094      0.65264522
+12:  chr16      465   15328      16622      32094      0.66415347
+13:  chr17      465   15328      16622      32094      0.64941359
+14:  chr18      465   15327      16622      32094      0.65881235
+15:  chr19      465   15328      16622      32094      0.66534846
+16:  chr20      465   15328      16622      32094      0.66075811
+17:  chr21      465   15328      16622      32094      0.62951723
+18:  chr22      465   15328      16622      32094      0.66482467
+19:   ERCC      304    5630      16628      32087      1.00000000
+20:  other       19      60      17938      31306      1.00000000
+       chr projects samples min_column max_column median_rel_diff
+    <char>    <int>   <int>      <int>      <int>           <num>
