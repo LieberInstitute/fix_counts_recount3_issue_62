@@ -1,6 +1,6 @@
 # Plan: gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The pilot (phase 2) and the realignment of the 237 mouse samples with broken BigWig files finished on the same day.
+Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The realignment of the 237 mouse samples with broken BigWig files finished on the same day, and the pilot (phase 2) on 2026-12-23.
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -154,7 +154,10 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
    * Genes with the same exons in v26 and v50 must have the same sums in both.
    * Each sample's total must fit its `recount_qc` AUC.
    * `recount3::create_rse()` must load each project with all its samples, through `recount3_url` pointing to a local copy of the recount3 layout, as in the mouse test.
-   * Done on 2026-12-22 for `G050`, `R202611` and `M025` (`18_test_create_rse.R`). The gene and exon files of 4 human projects (SRA, GTEx and TCGA) and 2 mouse projects load with `create_rse_manual()`, with the new annotation names added to `annotation_options()` and `annotation_ext()` of recount3 1.22.0, and `transform_counts()` works. The 29,494 genes with the same exons in v26 and v50, and the 55,272 in M23 and M25, have the same counts. The comparison with the `recount_qc` AUC is still to be done.
+   * Done on 2026-12-22 for `G050`, `R202611` and `M025` (`18_test_create_rse.R`). The gene and exon files of 4 human projects (SRA, GTEx and TCGA) and 2 mouse projects load with `create_rse_manual()`, with the new annotation names added to `annotation_options()` and `annotation_ext()` of recount3 1.22.0, and `transform_counts()` works. The 29,494 genes with the same exons in v26 and v50, and the 55,272 in M23 and M25, have the same counts.
+   * **Comparison with `recount_qc`**, done on 2026-12-23 (`19_bigwig_auc.sh` and `20_compare_auc.R`). The total coverage of the BigWig file of each sample was compared with its published `bc_auc.all_reads_all_bases`, which is a stricter check than the fit of the sums. They are **equal in 4,079 of the 4,080 samples**, of all the sources, without any rounding, and megadepth had no errors. The other one is SRR6496905, whose published value is 0 (`human_plan.md`, phase 2, item 4), and its total is the corrected value. So each file is the one of its sample, and complete.
+   * The sums over the disjoint exons fit these totals in every sample. Their median is 68% of the total coverage in human (59% with `G026`) and 78% in mouse (the same with `M023`).
+   * Large changes from the old to the new annotation come from ribosomal and other very abundant RNAs. In mouse, the sums are up to 25% lower with M25, which does not have 3 genes on the ribosomal RNA locus of chr17 (`Gm26917`, `Gm42418` and `AY036118`). In human, they are up to 2.6 times higher in SRP178269, because of `ENSG00000310376` (on `KI270733.1`, with ribosomal RNA repeats), `ENSG00000282885` (chr14, which overlaps `RN7SL2`, a 7SL RNA) and the ribosomal RNA genes of RefSeq (`RNA45SN4`, `RNA28SN4` and others). Users who compare library sizes between annotations need to know this, so it should be in the documentation of the release.
 
 ## Phase 3: full run
 
@@ -162,6 +165,7 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
   * The per-sample sums go to the node's local disk, and only the per-project matrices are kept, with md5 sums.
   * The run can be restarted project by project.
 * Check every project:
+  * the total coverage of the BigWig file of each sample is its published `bc_auc.all_reads_all_bases`, as in the pilot (`19_bigwig_auc.sh`), to find damaged or wrong files. It takes 4.1 seconds per sample, or about 900 core hours for all of them;
   * every sample of the metadata is a column, or is listed with the reason it is not;
   * the rows match the GTF files;
   * `create_rse()` reads the files, as `code/mouse/03_sync/03_final_check.sh` checks.
