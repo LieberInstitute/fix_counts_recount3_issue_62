@@ -60,3 +60,6 @@ processed-data/gencode_latest/07_annotation_files/release/
 processed-data/gencode_latest/07_annotation_files/same_exons.*.tsv.gz
 processed-data/gencode_latest/10_download_bigwigs/bigwigs/
 processed-data/gencode_latest/10_download_bigwigs/status.*.tsv
+processed-data/gencode_latest/13_unique_exons/release/
+processed-data/gencode_latest/13_unique_exons/*.disjoint.bed
+processed-data/gencode_latest/13_unique_exons/*_map.tsv.gz

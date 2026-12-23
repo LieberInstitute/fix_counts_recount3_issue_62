@@ -1,0 +1,3 @@
+annotation	genes_in_file	exon_rows_in_file	genes	genes_without_exon_rows	exon_rows	unique_exons	exons_of_2_or_more_genes	disjoint_exons_of_organism
+G050	78941	5087789	78941	0	5087789	1122047	12787	1336907
+R202611	67532	2323728	59274	15546	2142048	388596	2844	1336907
