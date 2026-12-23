@@ -101,3 +101,7 @@ processed-data/gencode_latest/20_compare_auc/samples.tsv.gz
 processed-data/gencode_latest/21_all_auc/
 processed-data/gencode_latest/22_get_recount_qc/
 processed-data/gencode_latest/23_compare_all_auc/samples.tsv.gz
+## code/gencode_latest/25 and 26
+processed-data/gencode_latest/25_download_sra/
+processed-data/gencode_latest/26_realign/
+processed-data/gencode_latest/27_check_realigned/tmp.*
