@@ -90,3 +90,7 @@ processed-data/chr_sums/11_remake/changes/
 processed-data/chr_sums/11_remake/tmp/
 processed-data/chr_sums/11_remake/samples.tsv
 processed-data/chr_sums/12_check_remake/samples.tsv
+processed-data/chr_sums/15_fix_genes/published/
+## code/human/07_realign/05_realign_SRR3647494.sh
+processed-data/human/07_realign/05_realign_SRR3647494/realigned_att0/
+processed-data/human/07_realign/05_realign_SRR3647494/sra/

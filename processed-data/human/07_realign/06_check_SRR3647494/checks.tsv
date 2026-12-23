@@ -1,0 +1,17 @@
+check	result
+all.exon_bw_count.zst	identical (2158139 lines)
+unique.exon_bw_count.zst	identical (2158139 lines)
+all.gene_fc_count.zst	different (31941 lines)
+unique.gene_fc_count.zst	identical (31311 lines)
+all.exon_fc_count.zst	identical (991346 lines)
+unique.exon_fc_count.zst	identical (991346 lines)
+sjout.zst	identical (256776 lines)
+bamcount_auc.tsv	identical
+bamcount_frag.tsv (sorted)	identical
+align.log statistics	identical
+2019 all.bw	76554 megadepth errors; 47748 of 2158139 exons differ (by up to 4564409); total coverage , expected 5262772224
+2019 unique.bw	0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 5028427913, expected 5028427913
+new all.bw	0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 5262772224, expected 5262772224
+new unique.bw	0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 5028427913, expected 5028427913
+size of all.bw	2019 107893326, new 129153852
+size of unique.bw	2019 127165622, new 127165622
