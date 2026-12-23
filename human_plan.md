@@ -159,7 +159,7 @@ Phase 1 found 4 problems to fix (the other checks found nothing wrong). Gene sum
 
 ## Phase 3: release
 
-The release takes the files of the 1,159 projects of `processed-data/chr_sums/11_remake/release` (human and mouse), and not those of `processed-data/human/05_fix_exons/02_make_exon_sums/release`. The email sent to Chris on 2026-12-18 says that the 15,472 samples of tranche 4 have all the exon sums of another sample and that the 2020 unifier table is right, which needs a correction.
+The release takes the files of the 1,159 projects of `processed-data/chr_sums/11_remake/release` (human and mouse), and not those of `processed-data/human/05_fix_exons/02_make_exon_sums/release`. The email sent to Chris on 2026-12-18 says that the 15,472 samples of tranche 4 have all the exon sums of another sample and that the 2020 unifier table is right, which needs a correction. Decided on 2026-12-23: the correction email goes after the GENCODE v50, RefSeq and M25 counts of `gencode_latest_counts_plan.md` are finished.
 
 Final check, release manifest and md5 sums, and an email to Chris et al., like for mouse. Human files would go to `release/human/...`, next to the mouse ones.
 
