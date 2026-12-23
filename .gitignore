@@ -70,3 +70,7 @@ processed-data/gencode_latest/15_list_samples/projects.tsv
 processed-data/gencode_latest/16_count_projects/*/human/
 processed-data/gencode_latest/16_count_projects/*/mouse/
 processed-data/gencode_latest/17_compare_published/published/
+processed-data/gencode_latest/16_count_projects/tmp/
+processed-data/gencode_latest/18_test_create_rse/release/
+processed-data/human/08_chrY_exons/01_table_rows/
+processed-data/human/08_chrY_exons/02_per_run_rows/
