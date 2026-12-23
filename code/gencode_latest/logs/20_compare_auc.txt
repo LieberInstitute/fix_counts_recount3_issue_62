@@ -1,0 +1,59 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+4080 samples of 46 projects; the pilot has 4080 of 46
+Megadepth errors: 0 samples; 4.7 core hours
+Samples without recount_qc: 0; without new sums: 0; without old sums: 0
+Total coverage of the BigWig file and recount_qc:
+Key: <organism, source>
+   organism     source different equal
+     <char>     <char>     <int> <int>
+1:    human ANSWER_ALS         0   306
+2:    human       LIBD         0   409
+3:    human TARGET_ALS         0    75
+4:    human        ega         0    19
+5:    human       gtex         0    30
+6:    human        sra         1  1174
+7:    human       tcga         0    93
+8:    mouse        sra         0  1973
+Empty data.table (0 rows and 4 cols): samples,max_diff,max_rel_diff,min_auc
+Warning messages:
+1: In max(abs(diff)) : no non-missing arguments to max; returning -Inf
+2: In max(rel_diff) : no non-missing arguments to max; returning -Inf
+3: In min(auc) : no non-missing arguments to min; returning Inf
+Key: <organism, source, project, sample>
+   organism source   project     sample        auc    qc rel_diff
+     <char> <char>    <char>     <char>      <num> <num>    <num>
+1:    human    sra SRP131037 SRR6496905 2598364532     0        1
+Outside of the bounds (new or old): 0; no coverage: 188, with sums above 0: 0
+Sum over the disjoint exons / total coverage:
+Key: <organism>
+   organism annotation     n   min    q1 median   q99   max
+     <char>     <char> <int> <num> <num>  <num> <num> <num>
+1:    human        new  2107   0.1 0.508  0.676 0.979 0.986
+2:    mouse        new  1785   0.0 0.176  0.781 0.932 0.991
+Key: <organism>
+   organism annotation     n   min    q1 median   q99   max
+     <char>     <char> <int> <num> <num>  <num> <num> <num>
+1:    human        old  2107 0.044 0.321  0.588 0.956 0.967
+2:    mouse        old  1785 0.000 0.176  0.781 0.931 0.991
+New / old:
+Key: <organism>
+   organism     n   min    q1 median   q99   max
+     <char> <int> <num> <num>  <num> <num> <num>
+1:    human  2107 1.014 1.021  1.146 1.879 2.557
+2:    mouse  1785 0.747 0.902  1.000 1.000 1.006
+     project     sample         auc        old        new
+      <char>     <char>       <num>      <num>      <num>
+1: SRP002888  SRR060756   311173585  135173996  100947768
+2: SRP076710 SRR3679880  2699425895  677795610  532620079
+3: SRP076710 SRR3679882  3455467992  882239084  694314250
+4: SRP002888  SRR060749   252868315  116058124   91777885
+5: SRP178269 SRR8429975 28565379013 3022061695 6780028233
+6: SRP178269 SRR8429973 16014782358  701647269 1596948778
+7: SRP178269 SRR8434340  5750219309 1102043677 2613556401
+8: SRP178269 SRR8434343  4749902409  368580169  942574734

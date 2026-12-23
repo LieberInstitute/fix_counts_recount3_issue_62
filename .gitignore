@@ -94,3 +94,6 @@ processed-data/chr_sums/15_fix_genes/published/
 ## code/human/07_realign/05_realign_SRR3647494.sh
 processed-data/human/07_realign/05_realign_SRR3647494/realigned_att0/
 processed-data/human/07_realign/05_realign_SRR3647494/sra/
+## code/gencode_latest/20_compare_auc.R
+processed-data/gencode_latest/20_compare_auc/recount_qc/
+processed-data/gencode_latest/20_compare_auc/samples.tsv.gz
