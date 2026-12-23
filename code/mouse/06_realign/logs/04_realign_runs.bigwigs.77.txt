@@ -1,0 +1,102 @@
+**** Job starts ****
+Tue Dec 22 07:51:44 PM EST 2026
+**** JHPCE info ****
+User: lcollado
+Job id: 38582298
+Job name: 04_realign_runs
+Node name: compute-096
+Task id: 77
+
+Currently Loaded Modules:
+  1) JHPCE_ROCKY9_DEFAULT_ENV   2) JHPCE_tools/3.0   3) singularity/3.11.4
+
+ 
+
+Run: SRR1639830 (SRP049508)
+Image: /dcs04/hansen/data/recount3/refs/recount-rs5_1.0.2.sif
+Image md5: 7dff11ba23fd0a78b0e4500ecd25a524
+Copied 22 reference sequences from /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/mouse/06_realign/07_get_refseq/refseq
+Downloaded SRR1639830.sra: 78624 bytes, md5 002fe9d3601a60bafba4893facef5d11
+total 204
+-rw-rw---- 1 lcollado lieber_jaffe 208282 Dec 22 19:51 SRR1639830_0.fastq
+SRR1639830,SRP049508,grcm38,local,/container-mounts/recount/temp/input/SRR1639830_0.fastq
+recount-pump exit status: 0
+COUNT_BwSize 4911
+                                                                               /container-mounts/recount/temp/SRR1639830_bamcount.jxs.tsv :1300.00%   (     0 =>     13 bytes, /container-mounts/recount/output/SRR1639830!SRP049508!grcm38!local.bamcount_jx.tsv.zst) 
+
+real	0m0.002s
+user	0m0.000s
+sys	0m0.002s
+COUNT_CoJxSize 13
+Read : 11 / 17 MB ==> 24.31%                                                                               /container-mounts/recount/temp/SRR1639830_bamcount.all.tsv : 24.46%   (18399081 => 4500746 bytes, /container-mounts/recount/output/SRR1639830!SRP049508!grcm38!local.all.exon_bw_count.zst) 
+
+real	0m0.265s
+user	0m0.255s
+sys	0m0.008s
+COUNT_BwQuantSize 4500746
+Read : 11 / 17 MB ==> 24.30%                                                                               /container-mounts/recount/temp/SRR1639830_bamcount.unique.tsv : 24.47%   (18399033 => 4501575 bytes, /container-mounts/recount/output/SRR1639830!SRP049508!grcm38!local.unique.exon_bw_count.zst) 
+
+real	0m0.260s
+user	0m0.251s
+sys	0m0.008s
+COUNT_BwQuantSize 4501575
+COUNT_BamcountComplete 1
+[Tue Dec 22 19:53:14 2026]
+Finished job 4.
+13 of 17 steps (76%) done
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error message
+Complete log: /container-mounts/recount/temp/snakemake-wd/.snakemake/log/2026-12-22T195152.329982.snakemake.log
++ popd
+/tmp/lcollado_pump_SRR1639830_dp21Rr
++ echo SUCCESS
+SUCCESS
+rcm38!sra.all.bw.zst : 0 B...     38!sra.unique.bw.zst : 0 B...     total 23
+-rw-rw----+ 1 lcollado lieber_jaffe   17299 Dec 22 19:52 SRR1639830!SRP049508!grcm38!local~sorted.bam
+-rw-rw----+ 1 lcollado lieber_jaffe 1168088 Dec 22 19:52 SRR1639830!SRP049508!grcm38!local~sorted.bam.bai
+-rw-rw----+ 1 lcollado lieber_jaffe   16749 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.align.log
+-rw-rw----+ 1 lcollado lieber_jaffe     627 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.align_unmapped.log
+-rw-rw----+ 1 lcollado lieber_jaffe    8059 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.all.bw
+-rw-rw----+ 1 lcollado lieber_jaffe 4500746 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.all.exon_bw_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     367 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.all.exon_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe    3729 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.all.exon_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     368 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.all.gene_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe   17161 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.all.gene_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     122 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.bamcount_auc.tsv
+-rw-rw----+ 1 lcollado lieber_jaffe     132 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.bamcount_frag.tsv
+-rw-rw----+ 1 lcollado lieber_jaffe      13 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.bamcount_jx.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe    2101 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.bamcount.log
+-rw-rw----+ 1 lcollado lieber_jaffe     916 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.bamcount_nonref.csv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     704 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.Chimeric.out.junction.zst
+-rw-rw----+ 1 lcollado lieber_jaffe    2288 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.Chimeric.out.sam.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       0 Dec 22 19:51 SRR1639830!SRP049508!grcm38!sra.download.log
+-rw-rw----+ 1 lcollado lieber_jaffe    4040 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.exon_fc_count_all.log
+-rw-rw----+ 1 lcollado lieber_jaffe    4046 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.exon_fc_count_unique.log
+-rw-rw----+ 1 lcollado lieber_jaffe     387 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.extract_jx.log
+-rw-rw----+ 1 lcollado lieber_jaffe     264 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.fastq_check.log
+-rw-rw----+ 1 lcollado lieber_jaffe    6210 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.fastq_check.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe    4121 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.gene_fc_count_all.log
+-rw-rw----+ 1 lcollado lieber_jaffe    4127 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.gene_fc_count_unique.log
+-rw-rw----+ 1 lcollado lieber_jaffe    3284 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.idxstats
+-rw-rw----+ 1 lcollado lieber_jaffe     366 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.salmon.log
+-rw-rw----+ 1 lcollado lieber_jaffe       0 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.salmon_split3.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe 1097950 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.salmon.tsv.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     315 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.sjout.zst
+-rw-rw----+ 1 lcollado lieber_jaffe       0 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.sort.log
+-rw-rw----+ 1 lcollado lieber_jaffe    7404 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.unique.bw
+-rw-rw----+ 1 lcollado lieber_jaffe 4501575 Dec 22 19:53 SRR1639830!SRP049508!grcm38!sra.unique.exon_bw_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     367 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unique.exon_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe    3729 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unique.exon_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     368 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unique.gene_fc_count.summary
+-rw-rw----+ 1 lcollado lieber_jaffe   16459 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unique.gene_fc_count.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     562 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped.extract_jx.log
+-rw-------+ 1 lcollado lieber_jaffe   17114 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped.fastq.zst
+-rw-rw----+ 1 lcollado lieber_jaffe     506 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped.idxstats
+-rw-rw----+ 1 lcollado lieber_jaffe     554 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped.jx_bed.zst
+-rw-rw----+ 1 lcollado lieber_jaffe    1364 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped~sorted.bam
+-rw-rw----+ 1 lcollado lieber_jaffe     272 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped~sorted.bam.bai
+-rw-rw----+ 1 lcollado lieber_jaffe       0 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped.sort.log
+-rw-rw----+ 1 lcollado lieber_jaffe       0 Dec 22 19:52 SRR1639830!SRP049508!grcm38!sra.unmapped_split3.fastq.zst
+-rw-rw----+ 1 lcollado lieber_jaffe   39817 Dec 22 19:53 std.out
+**** Job ends ****
+Tue Dec 22 07:53:14 PM EST 2026
