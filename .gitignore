@@ -74,3 +74,10 @@ processed-data/gencode_latest/16_count_projects/tmp/
 processed-data/gencode_latest/18_test_create_rse/release/
 processed-data/human/08_chrY_exons/01_table_rows/
 processed-data/human/08_chrY_exons/02_per_run_rows/
+## code/chr_sums: rows, lists and sums of every sample
+processed-data/chr_sums/00_rows/*.tsv
+!processed-data/chr_sums/00_rows/*.groups.tsv
+processed-data/chr_sums/01_list_files/
+processed-data/chr_sums/02_published/
+processed-data/chr_sums/03_per_run/
+processed-data/chr_sums/05_human_tables/

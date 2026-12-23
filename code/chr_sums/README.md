@@ -1,0 +1,24 @@
+# Sums by chromosome of the published counts
+
+Do the published gene and exon sums of each sample have the values of its own
+per-run file, in every chromosome? The errors that we found so far were shifts
+between samples in a part of the rows (issue 62, tranche 4, and the end of chrY
+in tranche 9), so they change the sum of a chromosome.
+
+A published exon sum is the sum of its disjoint exons. So the sum of a sample
+over all the published exons of a chromosome is the sum of its disjoint exons
+(`*.all.exon_bw_count.zst`), each multiplied by the number of published exons that
+contain it. The same is true for genes. `chr_sums.c` calculates both sums in one
+pass over each file, and they must be identical.
+
+1. `00_rows.{R,sh}`: the rows and weights that `chr_sums.c` needs.
+2. `01_list_files.sh`: the files to check.
+3. `02_published.sh`: sums of the published files, streamed from S3 (298 GB, only
+   the sums and the rows of chrY are saved), and of our remade files.
+4. `03_per_run.sh`: the expected sums, from the per-run files at JHPCE.
+5. `04_compare.R`: compares them.
+6. `05_human_tables.sh` and `06_compare_tables.R`: the same check for the 2020
+   unifier tables, which the human SRA exon files were made from.
+
+On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this
+finds the known errors and nothing else.
