@@ -83,3 +83,9 @@ processed-data/chr_sums/03_per_run/
 processed-data/chr_sums/05_human_tables/
 processed-data/chr_sums/04_compare/*.samples.tsv.gz
 processed-data/chr_sums/06_compare_tables/*.gz
+processed-data/chr_sums/09_download/
+processed-data/chr_sums/10_row_maps/
+processed-data/chr_sums/11_remake/release/
+processed-data/chr_sums/11_remake/changes/
+processed-data/chr_sums/11_remake/tmp/
+processed-data/chr_sums/11_remake/samples.tsv
