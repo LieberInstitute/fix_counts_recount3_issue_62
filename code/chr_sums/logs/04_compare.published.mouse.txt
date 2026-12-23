@@ -1,0 +1,150 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+20186 of 20186 files read
+mouse: 200 per-run files
+Samples by status of their per-run file:
+         status      N
+         <char>  <int>
+1:           ok 416529
+2:   other rows     51
+3:        empty    274
+4:   fewer rows      4
+5: not a number      1
+     type files samples compared without_per_run bad_per_run projects_differ
+   <char> <int>   <int>    <int>           <int>       <int>           <int>
+1:   exon 10093  417205   416803             402           0            2198
+2:   gene 10093  417205   416803             402           0            2198
+   samples_differ
+            <int>
+1:         112244
+2:         112238
+Differences by chromosome:
+      type    chr projects samples median_rel_diff max_rel_diff
+    <char> <char>    <int>   <int>           <num>        <num>
+ 1:   exon   chr2      805   63992       0.4937103            1
+ 2:   exon   chr3      805   63988       0.5091538            1
+ 3:   exon   chr4     1162   75674       0.4866089            1
+ 4:   exon   chr5     1798   99786       0.5052011            1
+ 5:   exon   chr6     1798   99793       0.5894357            1
+ 6:   exon   chr7     1843  101690       0.5517346            1
+ 7:   exon   chr8     1843  102592       0.5630093            1
+ 8:   exon   chr9     1843  102618       0.5980169            1
+ 9:   exon  chr15      209   10898       0.3380959            1
+10:   exon  chr16      805   63890       0.1633608            1
+11:   exon  chr17      805   63996       0.4881670            1
+12:   exon  chr18      805   63974       0.5252878            1
+13:   exon  chr19      805   63975       0.4726182            1
+14:   exon   chrX     1844  102581       0.5936317            1
+15:   exon   chrY     2197  111264       0.8179122            1
+16:   exon   chrM     1843  102580       0.7048750            1
+17:   gene   chr2      805   63990       0.4834828            1
+18:   gene   chr3      805   63987       0.5010782            1
+19:   gene   chr4     1162   75674       0.4692827            1
+20:   gene   chr5     1798   99782       0.5018928            1
+21:   gene   chr6     1798   99786       0.5881715            1
+22:   gene   chr7     1843  101670       0.5406279            1
+23:   gene   chr8     1843  102588       0.5592596            1
+24:   gene   chr9     1843  102613       0.5915295            1
+25:   gene  chr15      209   10898       0.3220217            1
+26:   gene  chr16      805   63889       0.1387395            1
+27:   gene  chr17      805   63996       0.4836898            1
+28:   gene  chr18      805   63974       0.5044178            1
+29:   gene  chr19      805   63974       0.4973035            1
+30:   gene   chrX     1844  102572       0.5852969            1
+31:   gene   chrY     2197  111250       0.8072595            1
+32:   gene   chrM     1843  102580       0.7048750            1
+      type    chr projects samples median_rel_diff max_rel_diff
+    <char> <char>    <int>   <int>           <num>        <num>
+    source   project   type samples    max_diff max_rel_diff
+    <char>    <char> <char>   <int>       <num>        <num>
+ 1:    sra SRP150473   exon   28650  3944056811    1.0000000
+ 2:    sra SRP150473   gene   28650  3183620160    1.0000000
+ 3:    sra ERP112843   exon    6614  4838338820    1.0000000
+ 4:    sra ERP112843   gene    6614  4838338820    1.0000000
+ 5:    sra ERP008773   exon    2887  2230092495    1.0000000
+ 6:    sra ERP008773   gene    2887  2230092495    1.0000000
+ 7:    sra SRP159855   exon    2275  2653839248    1.0000000
+ 8:    sra SRP159855   gene    2273   834060056    1.0000000
+ 9:    sra SRP124513   exon    2188  3945659546    1.0000000
+10:    sra SRP124513   gene    2188  3945659546    1.0000000
+11:    sra SRP095033   exon    1955  6713867316    1.0000000
+12:    sra SRP095033   gene    1955  5083947713    1.0000000
+13:    sra SRP126053   exon    1708  3478572958    1.0000000
+14:    sra SRP126053   gene    1708  3326146267    1.0000000
+15:    sra SRP216863   exon    1533  7252749478    1.0000000
+16:    sra SRP216863   gene    1533  7252749478    1.0000000
+17:    sra ERP105045   exon    1421   723899035    1.0000000
+18:    sra ERP105045   gene    1421   273539111    1.0000000
+19:    sra ERP004375   exon    1279   924292869    1.0000000
+20:    sra ERP004375   gene    1279   306844435    1.0000000
+21:    sra ERP017365   exon    1140  7157375109    1.0000000
+22:    sra ERP017365   gene    1140   983892332    1.0000000
+23:    sra SRP057125   exon     897 11426319842    1.0000000
+24:    sra SRP057125   gene     897  1734851441    1.0000000
+25:    sra SRP132375   exon     847  3164108663    1.0000000
+26:    sra SRP132375   gene     847  1455648883    1.0000000
+27:    sra SRP058443   exon     804  5117201624    1.0000000
+28:    sra SRP058443   gene     804  1103000599    1.0000000
+29:    sra SRP226645   exon     768  2429529894    1.0000000
+30:    sra SRP216915   exon     768  1196424651    1.0000000
+31:    sra SRP165935   exon     768   771749571    1.0000000
+32:    sra SRP226645   gene     768   772843530    1.0000000
+33:    sra SRP216915   gene     768   405096826    1.0000000
+34:    sra SRP165935   gene     768   233190813    1.0000000
+35:    sra SRP166435   exon     758  3136149936    1.0000000
+36:    sra SRP166435   gene     758   550270029    1.0000000
+37:    sra SRP167975   exon     757   213348784    1.0000000
+38:    sra SRP167975   gene     757    74450720    1.0000000
+39:    sra SRP165988   exon     736     7540270    0.9998700
+40:    sra SRP165988   gene     733     2712213    0.9997188
+    source   project   type samples    max_diff max_rel_diff
+    <char>    <char> <char>   <int>       <num>        <num>
+                                                                             chromosomes
+                                                                                  <char>
+ 1: chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr15,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+ 2: chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr15,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+ 3:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+ 4:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+ 5: chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr15,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+ 6: chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr15,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+ 7:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 8:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 9:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+10:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+11:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+12:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+13:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+14:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+15:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+16:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+17:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+18:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+19:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+20:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+21:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+22:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+23:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+24:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+25:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+26:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+27:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+28:       chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+29:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+30:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+31:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+32:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+33:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+34:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+35:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+36:                                              chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+37:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+38:                                         chr4,chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+39:                                                                                 chrY
+40:                                                                                 chrY
+                                                                             chromosomes
+                                                                                  <char>

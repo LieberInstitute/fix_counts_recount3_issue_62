@@ -21,7 +21,7 @@ dir.create(dir_out, showWarnings = FALSE)
 groups <- fread(file.path(dir_d, "00_rows/human.groups.tsv"))$name
 G <- length(groups)
 
-tab <- as.matrix(fread(file.path(dir_d, "05_human_tables", paste0(tranche, ".tsv")), header = FALSE))[, -1]
+tab <- as.matrix(fread(file.path(dir_d, "05_human_tables", paste0(tranche, ".tsv")), header = FALSE, colClasses = "numeric"))[, -1]
 colnames(tab) <- groups
 samples <- fread(file.path(main, "processed-data/human/08_chrY_exons/03_compare", paste0("samples.", tranche, ".tsv.gz")), na.strings = "NA")[, .(project, sample = run, column)]
 list_all <- fread(file.path(main, "processed-data/human/08_chrY_exons/02_per_run_rows", paste0(tranche, ".list")), header = FALSE)[, .(project = V1, sample = V2)]

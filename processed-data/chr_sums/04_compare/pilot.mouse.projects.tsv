@@ -1,0 +1,7 @@
+source	project	type	samples	max_diff	max_rel_diff	chromosomes
+sra	SRP113763	exon	99	1635510576	1	chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+sra	SRP002888	exon	22	22638727	0.995565789116667	chrY
+sra	SRP019988	exon	1	2294617	0.734343942187405	chrY
+sra	SRP113763	gene	99	587804797	1	chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr16,chr17,chr18,chr19,chrX,chrY,chrM
+sra	SRP002888	gene	22	4953119	0.994317091404312	chrY
+sra	SRP019988	gene	1	593823	0.698118398081366	chrY

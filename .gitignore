@@ -81,3 +81,5 @@ processed-data/chr_sums/01_list_files/
 processed-data/chr_sums/02_published/
 processed-data/chr_sums/03_per_run/
 processed-data/chr_sums/05_human_tables/
+processed-data/chr_sums/04_compare/*.samples.tsv.gz
+processed-data/chr_sums/06_compare_tables/*.gz

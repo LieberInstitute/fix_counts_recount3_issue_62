@@ -1,0 +1,119 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+467 of 467 files read
+remade: 60 per-run files
+Samples by status of their per-run file:
+   status     N
+   <char> <int>
+1:     ok 18271
+2:  empty     2
+     type files samples compared without_per_run bad_per_run projects_differ
+   <char> <int>   <int>    <int>           <int>       <int>           <int>
+1:   exon   467   18273    18273               0           0             467
+   samples_differ
+            <int>
+1:          15472
+Differences by chromosome:
+     type    chr projects samples median_rel_diff max_rel_diff
+   <char> <char>    <int>   <int>           <num>        <num>
+1:   exon   chr5      467   15472       0.6329582            1
+2:   exon   chr6      467   15472       0.6823271            1
+3:   exon   chr7      467   15472       0.6708769            1
+4:   exon   chr8      467   15472       0.6713614            1
+5:   exon   chr9      467   15472       0.6751592            1
+6:   exon   chrX      467   15472       0.6617470            1
+7:   exon   chrY      467   15444       0.8422633            1
+8:   exon   chrM      467   15471       0.7040905            1
+    source   project   type samples    max_diff max_rel_diff
+    <char>    <char> <char>   <int>       <num>        <num>
+ 1:    sra SRP162774   exon     911  2828872866    1.0000000
+ 2:    sra SRP149374   exon     786  1249857870    0.9989616
+ 3:    sra SRP149084   exon     768   243631490    1.0000000
+ 4:    sra SRP074274   exon     503  2990534738    0.9937230
+ 5:    sra SRP213794   exon     480  8101163644    1.0000000
+ 6:    sra SRP090674   exon     458 17632966518    0.9989277
+ 7:    sra SRP157974   exon     448  1618910260    1.0000000
+ 8:    sra SRP141364   exon     413  3611340248    1.0000000
+ 9:    sra SRP101294   exon     382  1641448806    0.9976531
+10:    sra SRP149174   exon     295  3026631588    1.0000000
+11:    sra ERP104464   exon     295  8366077692    1.0000000
+12:    sra ERP020994   exon     252  4443746977    1.0000000
+13:    sra SRP162654   exon     240  1800201461    0.9983205
+14:    sra SRP081654   exon     229  3790657346    1.0000000
+15:    sra SRP157044   exon     225   793523059    1.0000000
+16:    sra SRP079684   exon     192  1196014887    1.0000000
+17:    sra SRP078984   exon     192 10702501142    1.0000000
+18:    sra SRP167864   exon     177  1484976782    0.9992789
+19:    sra SRP149794   exon     168  1242418117    0.9965425
+20:    sra SRP003754   exon     156  2647294413    1.0000000
+21:    sra SRP135684   exon     156  2746502113    1.0000000
+22:    sra ERP104864   exon     154  1839637331    0.9984923
+23:    sra SRP071854   exon     144  1441253642    0.9999926
+24:    sra ERP113244   exon     128  1510426876    1.0000000
+25:    sra SRP014174   exon     121  5419971134    0.9992361
+26:    sra SRP193374   exon     119  4938418593    0.9968311
+27:    sra SRP101784   exon     119  4269545314    0.9999926
+28:    sra SRP019994   exon      99   958254234    0.9999321
+29:    sra SRP187984   exon      98  2245605267    1.0000000
+30:    sra SRP126064   exon      96  2511139259    0.9945210
+31:    sra ERP023564   exon      96  2781520562    0.9808830
+32:    sra SRP154984   exon      96  1991278565    1.0000000
+33:    sra SRP120974   exon      93  2636036131    0.9986585
+34:    sra SRP168354   exon      92  5341883011    0.9983485
+35:    sra SRP136694   exon      92  1400389453    0.9983847
+36:    sra SRP158994   exon      87  1611681312    0.9974166
+37:    sra SRP091854   exon      80  3211130215    0.9978158
+38:    sra SRP170684   exon      78  1942246299    0.9961527
+39:    sra SRP113754   exon      78  5761695045    0.9964711
+40:    sra SRP128564   exon      70  1820345442    0.9976619
+    source   project   type samples    max_diff max_rel_diff
+    <char>    <char> <char>   <int>       <num>        <num>
+                                chromosomes
+                                     <char>
+ 1: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 2: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 3: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 4: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 5: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 6: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 7: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 8: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+ 9: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+10: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+11: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+12: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+13: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+14: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+15: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+16: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+17: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+18: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+19: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+20: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+21: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+22: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+23: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+24: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+25: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+26: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+27: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+28: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+29: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+30: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+31: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+32: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+33: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+34: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+35: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+36: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+37: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+38: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+39: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+40: chr5,chr6,chr7,chr8,chr9,chrX,chrY,chrM
+                                chromosomes
+                                     <char>

@@ -1,0 +1,14 @@
+**** Job starts ****
+Wed Dec 23 10:37:03 AM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+55421 genes, 0 not in disjoint2exons2genes.bed: 
+mouse: 841916 exons, 710078 disjoint exons, 24 groups
+**** Job ends ****
+Wed Dec 23 10:37:11 AM EST 2026

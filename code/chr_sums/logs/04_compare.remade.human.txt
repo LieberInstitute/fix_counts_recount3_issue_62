@@ -1,0 +1,129 @@
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+467 of 467 files read
+remade: 60 per-run files
+Samples by status of their per-run file:
+   status     N
+   <char> <int>
+1:     ok 18271
+2:  empty     2
+     type files samples compared without_per_run bad_per_run projects_differ
+   <char> <int>   <int>    <int>           <int>       <int>           <int>
+1:   exon   467   18273    18273               0           0             467
+   samples_differ
+            <int>
+1:          15472
+Differences by chromosome:
+      type    chr projects samples median_rel_diff max_rel_diff
+    <char> <char>    <int>   <int>           <num>        <num>
+ 1:   exon   chr1      467   15472      0.66113032            1
+ 2:   exon   chr2      467   15472      0.67453476            1
+ 3:   exon   chr3      467   15472      0.66816136            1
+ 4:   exon   chr4      467   15471      0.67319806            1
+ 5:   exon   chr5      467   15468      0.05574444            1
+ 6:   exon  chr10      467   15472      0.67116879            1
+ 7:   exon  chr11      467   15472      0.66445925            1
+ 8:   exon  chr12      467   15471      0.66986265            1
+ 9:   exon  chr13      467   15472      0.68876800            1
+10:   exon  chr14      467   15472      0.67916204            1
+11:   exon  chr15      467   15469      0.67196397            1
+12:   exon  chr16      467   15472      0.68429422            1
+13:   exon  chr17      467   15472      0.66193573            1
+14:   exon  chr18      467   15471      0.66813540            1
+15:   exon  chr19      467   15472      0.69037991            1
+16:   exon  chr20      467   15472      0.66824613            1
+17:   exon  chr21      467   15472      0.64983647            1
+18:   exon  chr22      467   15472      0.68304150            1
+    source   project   type samples    max_diff max_rel_diff
+    <char>    <char> <char>   <int>       <num>        <num>
+ 1:    sra SRP162774   exon     911  3958805596    0.9996204
+ 2:    sra SRP149374   exon     786  6153601095    0.9885209
+ 3:    sra SRP149084   exon     768  7363773118    1.0000000
+ 4:    sra SRP074274   exon     503  8046888970    0.9343289
+ 5:    sra SRP213794   exon     480  5714115844    1.0000000
+ 6:    sra SRP090674   exon     458  2451035254    0.9965667
+ 7:    sra SRP157974   exon     448  5453931071    0.9980297
+ 8:    sra SRP141364   exon     413  7622638427    0.9997865
+ 9:    sra SRP101294   exon     382  4674227507    0.9738784
+10:    sra ERP104464   exon     295  5035131725    1.0000000
+11:    sra SRP149174   exon     295  3297919373    0.9999729
+12:    sra ERP020994   exon     252  2617862684    0.9987603
+13:    sra SRP162654   exon     240  4789739397    0.9936140
+14:    sra SRP081654   exon     229  6730283081    0.9762384
+15:    sra SRP157044   exon     225  7479098320    1.0000000
+16:    sra SRP078984   exon     192   455820236    1.0000000
+17:    sra SRP079684   exon     192  9528971141    1.0000000
+18:    sra SRP167864   exon     177  5921369905    0.9987466
+19:    sra SRP149794   exon     168  3165291934    0.9954209
+20:    sra SRP135684   exon     156  4362630706    0.9956634
+21:    sra SRP003754   exon     156 15886881878    0.9999986
+22:    sra ERP104864   exon     154  6950435874    0.9954038
+23:    sra SRP071854   exon     144 10962048799    0.9999983
+24:    sra ERP113244   exon     128  1449279285    1.0000000
+25:    sra SRP014174   exon     121  6666820040    0.9752748
+26:    sra SRP101784   exon     119  3265818377    0.9999994
+27:    sra SRP193374   exon     119 27520464541    0.9999937
+28:    sra SRP019994   exon      99 16168947822    0.9997933
+29:    sra SRP187984   exon      98 12380501823    0.9999968
+30:    sra ERP023564   exon      96 11845552715    1.0000000
+31:    sra SRP154984   exon      96  2516364124    0.9921706
+32:    sra SRP126064   exon      96  3421901444    0.9697705
+33:    sra SRP120974   exon      93  5201006071    0.9999098
+34:    sra SRP136694   exon      92  2114997498    0.9942396
+35:    sra SRP168354   exon      92  9707202832    0.9772353
+36:    sra SRP158994   exon      87  4192425816    0.9496721
+37:    sra SRP091854   exon      80  2475886467    0.9946495
+38:    sra SRP113754   exon      78  4783991148    0.9860807
+39:    sra SRP170684   exon      78  1496947489    0.9950831
+40:    sra SRP064464   exon      70  3030027620    0.9995828
+    source   project   type samples    max_diff max_rel_diff
+    <char>    <char> <char>   <int>       <num>        <num>
+                                                                                               chromosomes
+                                                                                                    <char>
+ 1: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 2: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 3: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 4: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 5: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 6: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 7: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 8: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+ 9: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+10: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+11: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+12: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+13: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+14: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+15: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+16: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+17: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+18: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+19: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+20: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+21: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+22: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+23: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+24: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+25: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+26: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+27: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+28: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+29: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+30: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+31: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+32: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+33: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+34: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+35: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+36: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+37: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+38: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+39: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+40: chr1,chr2,chr3,chr4,chr5,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22
+                                                                                               chromosomes
+                                                                                                    <char>

@@ -1,0 +1,4 @@
+source	project	type	samples	max_diff	max_rel_diff	chromosomes
+sra	SRP136989	exon	16	2438	0.00235903826654373	chrY
+sra	SRP101669	exon	4	6147	0.000288878061127513	chrY
+sra	SRP178269	exon	3	185319	0.0413784952032314	chrY

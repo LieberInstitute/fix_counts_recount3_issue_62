@@ -13,12 +13,19 @@ pass over each file, and they must be identical.
 
 1. `00_rows.{R,sh}`: the rows and weights that `chr_sums.c` needs.
 2. `01_list_files.sh`: the files to check.
-3. `02_published.sh`: sums of the published files, streamed from S3 (298 GB, only
+3. `02_published.sh`: sums of the published files, streamed from S3 (256 GB of mouse
+   and 42 GB of human, only
    the sums and the rows of chrY are saved), and of our remade files.
 4. `03_per_run.sh`: the expected sums, from the per-run files at JHPCE.
 5. `04_compare.R`: compares them.
 6. `05_human_tables.sh` and `06_compare_tables.R`: the same check for the 2020
    unifier tables, which the human SRA exon files were made from.
+
+7. `07_mouse_chrY.R`: the exons with errors in the mouse projects that were not
+   remade yet.
+8. `08_fix_sizes.sh`: sizes of the published files of the projects to remake.
+
+The results are in `human_plan.md` and `code/mouse/README.md`.
 
 On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this
 finds the known errors and nothing else.
