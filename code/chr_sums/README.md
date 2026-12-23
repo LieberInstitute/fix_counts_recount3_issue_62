@@ -38,6 +38,8 @@ replace the ones of `code/human/05_fix_exons`, which are wrong.
 
    `13_unmatched.R` explains the human samples that `06_compare_tables.R` could not match.
 
+The set `published_genes` has the published gene files of the human projects. `14_check_bigwig.sh` compares the BigWig file of the only sample with wrong gene sums with its per-run file.
+
 The results are in `human_plan.md` and `code/mouse/README.md`.
 
 On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this
