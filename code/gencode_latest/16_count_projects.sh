@@ -30,6 +30,11 @@ IFS=$'\t' read -r organism source project n reason < <(awk -v i="${SLURM_ARRAY_T
 echo "${organism} ${source} ${project}: ${n} samples (${reason})"
 if [[ -f "${OUTDIR}/checks/${organism}.${source}.${project}.tsv" ]]; then echo "Already done"; exit 0; fi
 
+## Temporary files go to the project disk, since /tmp was full in a node
+export TMPDIR="${D}/16_count_projects/tmp/${SLURM_JOB_ID}"
+mkdir -p "${TMPDIR}"
+trap 'find "${TMPDIR}" -delete' EXIT
+
 module load singularity/3.11.4
 module load conda_R/4.6
 Rscript 16_count_project.R "${KIND}_${organism}" "${organism}" "${source}" "${project}" "${OUTDIR}"

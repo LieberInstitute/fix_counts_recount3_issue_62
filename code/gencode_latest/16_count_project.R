@@ -82,7 +82,7 @@ sum_sample <- function(i) {
 chunks <- split(seq_len(nrow(samples)), ceiling(seq_len(nrow(samples)) / chunk_size))
 checks <- list()
 types <- c("gene", "exon")
-chunk_file <- function(id, type, k) file.path(tmp, sprintf("%s.%s.%06d.tsv", id, type, k))
+chunk_file <- function(id, type, k) file.path(tmp, sprintf("%s.%s.%06d.tsv.gz", id, type, k))
 for (k in seq_along(chunks)) {
     res <- mclapply(chunks[[k]], function(i) try(sum_sample(i)), mc.cores = cores, mc.preschedule = FALSE)
     bad <- vapply(res, function(r) is.null(r) || inherits(r, "try-error"), logical(1))
@@ -95,7 +95,7 @@ for (k in seq_along(chunks)) {
         for (type in types) {
             m <- lapply(res, function(r) r$sums[[id]][[type]])
             names(m) <- samples$sample[chunks[[k]]]
-            fwrite(m, chunk_file(id, type, k), sep = "\t", quote = FALSE, nThread = cores)
+            fwrite(m, chunk_file(id, type, k), sep = "\t", quote = FALSE, nThread = cores, compress = "gzip", compressLevel = 1L)
         }
     }
     message(Sys.time(), " chunk ", k, " of ", length(chunks))
@@ -116,7 +116,7 @@ write_counts <- function(id, type) {
     chunk_files <- vapply(seq_along(chunks), function(k) chunk_file(id, type, k), "")
     cmd <- sprintf(
         "set -o pipefail; { cat %s; paste %s %s; } | pigz -p %d > %s && mv %s %s",
-        head, ids, paste(chunk_files, collapse = " "), cores, shQuote(paste0(f, ".tmp")), shQuote(paste0(f, ".tmp")), shQuote(f)
+        head, ids, paste(sprintf("<(zcat %s)", chunk_files), collapse = " "), cores, shQuote(paste0(f, ".tmp")), shQuote(paste0(f, ".tmp")), shQuote(f)
     )
     script <- file.path(tmp, "paste.sh")
     writeLines(cmd, script)
