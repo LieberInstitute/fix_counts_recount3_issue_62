@@ -36,6 +36,8 @@ pass over each file, and they must be identical.
 The new files are in `processed-data/chr_sums/11_remake/release`. For tranche 4, they
 replace the ones of `code/human/05_fix_exons`, which are wrong.
 
+   `13_unmatched.R` explains the human samples that `06_compare_tables.R` could not match.
+
 The results are in `human_plan.md` and `code/mouse/README.md`.
 
 On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this
