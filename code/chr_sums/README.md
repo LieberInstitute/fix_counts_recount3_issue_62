@@ -25,6 +25,17 @@ pass over each file, and they must be identical.
    remade yet.
 8. `08_fix_sizes.sh`: sizes of the published files of the projects to remake.
 
+9. `09_download.sh`: downloads them (50.4 GB).
+10. `10_row_maps.R`: the disjoint exons of each row of the published files.
+11. `11_list_projects.sh` and `11_remake.sh` (`remake.c`): make the files of human
+    tranches 4 and 9 and mouse tranche 8 again from the per-run files, in the
+    format of the published ones, and list every change.
+12. `12_check_remake.R`: checks that only the rows with errors changed, and compares
+    the new files with the counts that the pilot made from the BigWig files.
+
+The new files are in `processed-data/chr_sums/11_remake/release`. For tranche 4, they
+replace the ones of `code/human/05_fix_exons`, which are wrong.
+
 The results are in `human_plan.md` and `code/mouse/README.md`.
 
 On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this

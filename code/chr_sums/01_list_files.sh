@@ -11,6 +11,7 @@
 ## * remade: our new files, for the projects of issue 62 and tranche 4
 ## * before_fix: the published G026 files of the tranche 4 projects, downloaded by
 ##   code/human/05_fix_exons/00_download_published.sh
+## * remade_2: the new G026 and M023 files of 11_remake.sh
 ##
 ## Usage: bash 01_list_files.sh (it takes a few seconds)
 
@@ -31,6 +32,9 @@ find "${D}/gencode_latest/17_compare_published/published" -name "*_sums.*.gz" | 
     find "${D}/human/05_fix_exons/02_make_exon_sums/release" -name "*_sums.*.G026.gz"
 } | from_paths > "${OUTDIR}/remade.tsv"
 find "${D}/human/05_fix_exons/published" -name "*_sums.*.G026.gz" | from_paths > "${OUTDIR}/before_fix.tsv"
+if [[ -d "${D}/chr_sums/11_remake/release" ]]; then
+    find "${D}/chr_sums/11_remake/release" -name "*_sums.*.G026.gz" -o -name "*_sums.*.M023.gz" | from_paths > "${OUTDIR}/remade_2.tsv"
+fi
 zcat "${D}/gencode_latest/15_list_samples/bigwigs.tsv.gz" | awk -F'\t' -v OFS='\t' -v s3="${S3}" '
     NR == 1 { next }
     { k = $1 OFS $2 OFS $3; n[k]++ }
@@ -44,7 +48,8 @@ zcat "${D}/gencode_latest/15_list_samples/bigwigs.tsv.gz" | awk -F'\t' -v OFS='\
             }
         }
     }' | sort > "${OUTDIR}/published.tsv"
-for s in pilot published remade before_fix; do
+for s in pilot published remade before_fix remade_2; do
+    [[ -e "${OUTDIR}/${s}.tsv" ]] || continue
     echo "${s}:"
     cut -f 1,2,4 "${OUTDIR}/${s}.tsv" | sort | uniq -c
 done
