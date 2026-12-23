@@ -1,0 +1,20 @@
+**** Job starts ****
+Wed Dec 23 09:04:40 AM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+27638 samples, 27626 with all their rows
+1718 exons, 27638 columns in the table
+58 exons skipped
+27205 samples matched, 0 with wrong chrY exons (0 projects), 0 of them with the values of another sample
+Warning message:
+In fwrite(res, file.path(dir_out, paste0("published.", tranche,  :
+  Input has no columns; creating an empty file at '/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/08_chrY_exons/03_compare/published.3.tsv' and exiting.
+Null data.table (0 rows and 0 cols)
+**** Job ends ****
+Wed Dec 23 09:04:58 AM EST 2026

@@ -1,0 +1,35 @@
+**** Job starts ****
+Wed Dec 23 09:04:49 AM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+27680 samples, 27679 with all their rows
+1718 exons, 27386 columns in the table
+58 exons skipped
+25689 samples matched, 7568 with wrong chrY exons (334 projects), 6614 of them with the values of another sample
+   exons    start      end
+   <int>    <int>    <int>
+1:   326 25455293 56885317
+   min_column max_column columns_in_range samples
+        <int>      <int>            <int>   <int>
+1:      18859      27386             8528    7568
+   offset     N
+    <int> <int>
+1:      1  6539
+2:     NA    NA
+3:     NA    NA
+4:     NA    NA
+5:     NA    NA
+     project exons samples wrong published_as_table
+      <char> <int>   <int> <int>              <int>
+1: SRP101669  1122       4     4                  4
+2: SRP133209  1122      36     0                 36
+3: SRP136989  1122      16    16                 16
+4: SRP178269  1122       7     3                  7
+**** Job ends ****
+Wed Dec 23 09:05:15 AM EST 2026

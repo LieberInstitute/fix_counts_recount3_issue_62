@@ -1,0 +1,20 @@
+**** Job starts ****
+Wed Dec 23 09:04:56 AM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+32091 samples, 32036 with all their rows
+1718 exons, 32095 columns in the table
+58 exons skipped
+31378 samples matched, 0 with wrong chrY exons (0 projects), 0 of them with the values of another sample
+     project exons samples wrong published_as_table
+      <char> <int>   <int> <int>              <int>
+1: SRP216404  1122     864     0                864
+2: SRP219514  1122      10     0                 10
+**** Job ends ****
+Wed Dec 23 09:06:24 AM EST 2026

@@ -26,6 +26,7 @@ pieces <- fread(file.path(dir_d, "02_per_run_rows", paste0("pieces.", tranche, "
 runs <- fread(file.path(dir_d, "02_per_run_rows", paste0(tranche, ".tsv.gz")), header = FALSE, sep = "\t", col.names = c("project", "run", "sums"), na.strings = "NA")
 n_all <- nrow(runs)
 runs <- runs[!is.na(sums)]
+stopifnot(n_all == length(readLines(file.path(dir_d, "02_per_run_rows", paste0(tranche, ".list")))))
 P <- matrix(as.numeric(unlist(strsplit(runs$sums, ",", fixed = TRUE))), nrow = nrow(pieces))
 runs[, sums := NULL]
 message(n_all, " samples, ", nrow(runs), " with all their rows")
@@ -36,14 +37,20 @@ tab <- as.matrix(tab[, -(1:6)])
 storage.mode(tab) <- "double"
 message(nrow(ex), " exons, ", ncol(tab), " columns in the table")
 
-## Each exon is a range of consecutive disjoint exons
+## Each exon is a range of consecutive disjoint exons. These were made by strand,
+## but the per-run files do not have it, so exons where disjoint exons of both
+## strands overlap are skipped.
 pieces[, i := .I]
-first <- pieces[ex, on = .(chr, start), i]
-last <- pieces[ex, on = .(chr, end), i]
+first <- pieces[ex, on = .(chr, start), i, mult = "first"]
+last <- pieces[ex, on = .(chr, end), i, mult = "last"]
+overlaps <- pieces[, start < shift(end, fill = 0L), by = chr]$V1
+n_overlaps <- c(0, cumsum(overlaps))
 ok <- !is.na(first) & !is.na(last)
+ok[ok] <- first[ok] <= last[ok]
 len <- c(0, cumsum(pieces$end - pieces$start))
-ok[ok] <- (len[last[ok] + 1] - len[first[ok]]) == (ex$end - ex$start)[ok]
-message(sum(!ok), " exons that are not made of disjoint exons, skipped")
+ok[ok] <- (len[last[ok] + 1] - len[first[ok]]) == (ex$end - ex$start)[ok] & n_overlaps[last[ok] + 1] == n_overlaps[first[ok] + 1]
+message(sum(!ok), " exons skipped")
+stopifnot(mean(ok) > 0.8)
 ex <- ex[ok]
 tab <- tab[ok, , drop = FALSE]
 cs <- rbind(0, apply(P, 2, cumsum))
