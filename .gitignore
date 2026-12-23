@@ -97,3 +97,7 @@ processed-data/human/07_realign/05_realign_SRR3647494/sra/
 ## code/gencode_latest/20_compare_auc.R
 processed-data/gencode_latest/20_compare_auc/recount_qc/
 processed-data/gencode_latest/20_compare_auc/samples.tsv.gz
+## code/gencode_latest/21 to 23
+processed-data/gencode_latest/21_all_auc/
+processed-data/gencode_latest/22_get_recount_qc/
+processed-data/gencode_latest/23_compare_all_auc/samples.tsv.gz
