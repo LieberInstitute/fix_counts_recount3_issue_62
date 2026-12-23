@@ -1,4 +1,5 @@
 human	SRP157044	tranche4	1533	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/05_fix_exons/published/44/SRP157044
+human	SRP188769	tranche9	1206	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 mouse	SRP172768	mouse8	955	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
 human	SRP162774	tranche4	911	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/05_fix_exons/published/74/SRP162774
 human	ERP113244	tranche4	839	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/05_fix_exons/published/44/ERP113244
@@ -419,6 +420,7 @@ mouse	SRP158188	mouse8	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_
 mouse	SRP159288	mouse8	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
 human	SRP162279	tranche9	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 mouse	SRP168398	mouse8	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
+human	SRP181079	tranche9	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	SRP185789	tranche9	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	SRP191569	tranche9	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 mouse	SRP193998	mouse8	16	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
@@ -897,6 +899,7 @@ human	SRP068289	tranche9	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts
 mouse	SRP074888	mouse8	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
 mouse	SRP077588	mouse8	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
 human	SRP082964	tranche4	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/05_fix_exons/published/64/SRP082964
+human	SRP087799	tranche9	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	SRP092599	tranche9	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	SRP095574	tranche4	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/05_fix_exons/published/74/SRP095574
 mouse	SRP109988	mouse8	5	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
@@ -1056,6 +1059,7 @@ human	ERP005274	tranche4	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts
 mouse	ERP106768	mouse8	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse
 human	ERP106999	tranche9	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	ERP109289	tranche9	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
+human	ERP111489	tranche9	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	ERP111699	tranche9	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/human
 human	ERP112444	tranche4	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/human/05_fix_exons/published/44/ERP112444
 mouse	ERP115598	mouse8	2	/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/chr_sums/09_download/mouse

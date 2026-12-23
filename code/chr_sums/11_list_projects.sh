@@ -16,7 +16,10 @@ OUT="${D}/chr_sums/11_remake"
 mkdir -p "${OUT}"
 {
     awk -F'\t' -v OFS='\t' -v d="${D}/human/05_fix_exons/published" '{ print $1, $3, "tranche4", d "/" substr($3, length($3) - 1) "/" $3 }' "${D}/chr_sums/01_list_files/before_fix.tsv"
-    cut -f 1,2 "${D}/chr_sums/08_fix_sizes/sizes.tsv" | sort -u | awk -F'\t' -v OFS='\t' -v d="${D}/chr_sums/09_download" '{ print $1, $2, ($1 == "human" ? "tranche9" : "mouse8"), d "/" $1 }'
+    ## The published files of SRP087349 and SRP109039 are right: remaking them changed
+    ## nothing. 13_unmatched.R couldn't tell, because other projects have samples with
+    ## the same sums
+    cut -f 1,2 "${D}/chr_sums/08_fix_sizes/sizes.tsv" | sort -u | grep -v -w -e SRP087349 -e SRP109039 | awk -F'\t' -v OFS='\t' -v d="${D}/chr_sums/09_download" '{ print $1, $2, ($1 == "human" ? "tranche9" : "mouse8"), d "/" $1 }'
 } > "${OUT}/list.tmp"
 zcat "${D}/gencode_latest/15_list_samples/bigwigs.tsv.gz" | awk -F'\t' -v OFS='\t' 'NR == FNR { k[$1 FS $2] = 1; next } $2 == "sra" && ($1 FS $3) in k { print $1, $3, $7, $5 }' "${OUT}/list.tmp" - > "${OUT}/samples.tsv"
 awk -F'\t' -v OFS='\t' 'NR == FNR { n[$1 FS $2]++; next } { print $1, $2, $3, n[$1 FS $2] + 0, $4 }' "${OUT}/samples.tsv" "${OUT}/list.tmp" | sort -t$'\t' -k4,4nr -k2,2 > "${OUT}/projects.tsv"

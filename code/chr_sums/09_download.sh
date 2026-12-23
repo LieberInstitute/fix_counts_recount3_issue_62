@@ -8,8 +8,8 @@
 #SBATCH -o logs/09_download.%a.txt
 #SBATCH -e logs/09_download.%a.txt
 
-## Downloads the published files of the projects to remake (08_fix_sizes.sh, 2,712
-## files, 50.4 GB), and checks their sizes and S3 checksums
+## Downloads the published files of the projects to remake (08_fix_sizes.sh, 2,748
+## files, 51.0 GB), and checks their sizes and S3 checksums
 ## (code/gencode_latest/s3_etag.py). Those of the tranche 4 projects were
 ## downloaded by code/human/05_fix_exons/00_download_published.sh.
 ##
