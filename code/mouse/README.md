@@ -212,3 +212,4 @@ The total coverage of every BigWig file was compared with `recount_qc` on 2026-1
 
 * 14 mouse runs of 7 projects have a damaged `all.bw` file, realigned in `code/gencode_latest/26_realign.sh`. The public files are the damaged ones, and have to be replaced. Their published gene and exon sums are right.
 * SRR7334195 (SRP150473) has 0 in the `bc_auc` columns of its published `recount_qc`, because its `bamcount_auc.tsv` is empty. [`01_fix_auc.sh`](07_fix_auc/01_fix_auc.sh) computes them from its BigWig and exon files, and writes the new `recount_qc` file, to be released with the other fixes.
+* The `recount_qc` files of 10,088 of the 10,116 mouse projects have a typo in a column name, `Iintron_sum_%` instead of `intron_sum_%`. [`02_fix_intron_name.sh`](07_fix_auc/02_fix_intron_name.sh) writes them with the right name, and checks that nothing else changes. Its SRP150473 file also has the new values of SRR7334195, so release that one and not the one by `01_fix_auc.sh`.

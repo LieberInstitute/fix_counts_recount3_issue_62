@@ -178,7 +178,7 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
 * **SRR7334195** (mouse, SRP150473): its `bamcount_auc.tsv` is empty, so its published `recount_qc` has 0 in 7 columns. Fixed in `code/mouse/07_fix_auc`. The other sample with 0 is SRR6496905, which `code/human/06_fix_auc` fixed.
 * **SRR6329241** (mouse, SRP120006) was aligned in tranches 5 and 6, and the published files are from tranche 6. `15_list_samples.sh` now uses that copy.
 * **56 runs of SRP150473** have files in the backups, but are not in its published metadata or count files. `15_list_samples.sh` now leaves them out, so 778,515 samples are listed.
-* The published `recount_qc` files of 10,088 mouse projects have a typo in a column name, `Iintron_sum_%`. The values are right. Not changed, since code may use the current name.
+* The published `recount_qc` files of 10,088 mouse projects have a typo in a column name, `Iintron_sum_%` instead of `intron_sum_%`. The values are right. The other 28 mouse projects and all the human projects have the right name. Fixed on 2026-12-24 in `code/mouse/07_fix_auc/02_fix_intron_name.sh`: the new files (96 MB) will be released with the other fixes. `recount3` 1.25.25 and 1.24.22 also rename the column when reading older copies of the files.
 
 ## Phase 3: full run
 
