@@ -107,3 +107,4 @@ processed-data/gencode_latest/26_realign/
 processed-data/gencode_latest/27_check_realigned/tmp.*
 ## code/mouse/07_fix_auc
 processed-data/mouse/07_fix_auc/01_fix_auc/release/
+processed-data/mouse/07_fix_auc/02_fix_intron_name/
