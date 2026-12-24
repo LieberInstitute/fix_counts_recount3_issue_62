@@ -10,6 +10,8 @@
 ##   realigned), and sample, the external_id of recount3, which names the
 ##   columns of the count files. It is the run, except in GTEx, where the
 ##   recount3 metadata has it (such as GTEX-1117F-0226-SM-5GZZ7.1).
+##   The runs of 24_list_damaged.sh have the BigWig files of 26_realign.sh, and
+##   the 56 runs of SRP150473 that are not in its published metadata are left out.
 ## * pilot.tsv: organism, source, project, samples, reason
 set -e -o pipefail
 export LC_ALL=C
@@ -38,6 +40,28 @@ if [[ ! -s "${OUTDIR}/gtex_ids.tsv" ]]; then
 fi
 wc -l "${OUTDIR}/gtex_ids.tsv"
 
+## Changes found by comparing the total coverage of every BigWig file with the
+## published recount_qc (23_compare_all_auc.R):
+## * damaged files, realigned by 26_realign.sh
+## * SRR6329241 was aligned in mouse tranches 5 and 6, with slightly different
+##   results, and the published data (recount_qc and BigWig file) are from tranche 6
+## * 56 runs of SRP150473 were never in its published metadata or count files
+DAMAGED="${D}/24_list_damaged/runs.tsv"
+QC="${D}/22_get_recount_qc/mouse/sra.recount_qc.SRP150473.MD.gz"
+T6=$(ls -d /dcs04/hansen/data/recount3/mouse_tranche_backups/sra_mouse_v1_6/06/SRP120006/41/SRR6329241/*_att1)
+while IFS=$'\t' read -r o p r _; do
+    [[ -f "${D}/26_realign/${o}/${p}/${r}/realigned_att0.done" ]] || { echo "Not realigned: ${r}"; exit 1; }
+done < "${DAMAGED}"
+fix_paths() {
+    awk -F'\t' -v OFS='\t' -v d="${D}/26_realign" -v t6="${T6}" '
+        FILENAME == ARGV[1] { damaged[$1, $3]; next }
+        FILENAME == ARGV[2] { published[$2]; next }
+        $3 == "SRP150473" && !($4 in published) { next }
+        $4 == "SRR6329241" { $5 = t6 }
+        ($1, $4) in damaged { $5 = d "/" $1 "/" $3 "/" $4 "/realigned_att0"; $6 = "realigned" }
+        { print }' "${DAMAGED}" <(zcat "${QC}") -
+}
+
 {
     echo -e "organism\tsource\tproject\trun\twhere\tfrom\tsample"
     {
@@ -51,7 +75,7 @@ wc -l "${OUTDIR}/gtex_ids.tsv"
         awk -F'\t' -v OFS='\t' -v d="${REALIGNED}" 'NR > 1 {
             print "mouse", "sra", $1, $2, d "/" substr($1, length($1) - 1) "/" $1 "/" substr($2, length($2) - 1) "/" $2 "/realigned_att0", "realigned"
         }' "${MAINDIR}/processed-data/mouse/06_realign/10_list_broken_bigwigs/runs.tsv"
-    } | sort | awk -F'\t' -v OFS='\t' 'NR == FNR { id[$1, $2] = $3; next }
+    } | fix_paths | sort | awk -F'\t' -v OFS='\t' 'NR == FNR { id[$1, $2] = $3; next }
         { s = $4; if ($2 == "gtex") { s = id[$3, $4]; if (s == "") exit 1 } print $0, s }' "${OUTDIR}/gtex_ids.tsv" -
 } | gzip > "${OUTDIR}/bigwigs.tsv.gz"
 zcat "${OUTDIR}/bigwigs.tsv.gz" | cut -f1,2,6 | sort | uniq -c
