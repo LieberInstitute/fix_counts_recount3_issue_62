@@ -105,6 +105,8 @@ processed-data/gencode_latest/23_compare_all_auc/samples.tsv.gz
 processed-data/gencode_latest/25_download_sra/
 processed-data/gencode_latest/26_realign/
 processed-data/gencode_latest/27_check_realigned/tmp.*
+## code/gencode_latest/30_count_all.sh
+processed-data/gencode_latest/30_count_all/
 ## code/mouse/07_fix_auc
 processed-data/mouse/07_fix_auc/01_fix_auc/release/
 processed-data/mouse/07_fix_auc/02_fix_intron_name/
