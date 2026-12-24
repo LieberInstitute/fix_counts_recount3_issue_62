@@ -166,7 +166,7 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
 | Result | Samples |
 | --- | --- |
 | Equal | 777,379 |
-| Different by at most 16 (rounding), and SRR6329241 | 1,106 |
+| Different by at most 15 (rounding), and SRR6329241 | 1,106 |
 | Damaged BigWig file | 28 |
 | Not in the published metadata | 56 |
 | Published value is 0 | 2 |
@@ -174,7 +174,7 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
 * No readable file has the coverage of another sample.
 * **28 damaged files**: 14 human (13 of SRP090849 and ERR2136250 of ERP104464) and 14 mouse (8 of SRP150473, and 1 each of SRP079238, SRP106908, SRP124513, SRP126053, SRP128877 and SRP170013). They were realigned from their `.sra` files (`24_list_damaged.sh` to `26_realign.sh`). In all 28, the new `exon_bw_count`, junction and `bamcount_auc.tsv` files and STAR statistics are identical to the original ones, and the new BigWig files have no errors, the same exon sums and the expected total coverage (`27_check_realigned.sh`). A few lines of the featureCounts files differ, which recount3 does not use.
 * **megadepth does not always report the damage**: with SRR6461393, SRR7313500 and SRR7322716, it gives wrong sums for 2,156 to 9,993 exons with no error and exit status 0. So the total coverage has to be checked, not only the log.
-* The public files of these runs have to be replaced in the release: `28_public_damaged/public.tsv` lists them, and if they are the damaged ones (same S3 checksum).
+* **15 of the public files are damaged too** (the 14 mouse ones and ERR2136250; same S3 checksums as the files at JHPCE), and have to be replaced in the release. The public files of the 13 SRP090849 runs are right: they are identical, byte by byte, to the realigned ones, so only the copies at JHPCE were damaged, after the upload. See `28_public_damaged/public.tsv`.
 * **SRR7334195** (mouse, SRP150473): its `bamcount_auc.tsv` is empty, so its published `recount_qc` has 0 in 7 columns. Fixed in `code/mouse/07_fix_auc`. The other sample with 0 is SRR6496905, which `code/human/06_fix_auc` fixed.
 * **SRR6329241** (mouse, SRP120006) was aligned in tranches 5 and 6, and the published files are from tranche 6. `15_list_samples.sh` now uses that copy.
 * **56 runs of SRP150473** have files in the backups, but are not in its published metadata or count files. `15_list_samples.sh` now leaves them out, so 778,515 samples are listed.

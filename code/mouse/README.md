@@ -210,5 +210,5 @@ All 1,843 affected projects and the 2 pilot controls were unified and synced on 
 
 The total coverage of every BigWig file was compared with `recount_qc` on 2026-12-23 (see "Check of every BigWig file" in [`gencode_latest_counts_plan.md`](../../gencode_latest_counts_plan.md)):
 
-* 14 mouse runs of 7 projects have a damaged `all.bw` file, realigned in `code/gencode_latest/26_realign.sh`. Their published gene and exon sums are right.
+* 14 mouse runs of 7 projects have a damaged `all.bw` file, realigned in `code/gencode_latest/26_realign.sh`. The public files are the damaged ones, and have to be replaced. Their published gene and exon sums are right.
 * SRR7334195 (SRP150473) has 0 in the `bc_auc` columns of its published `recount_qc`, because its `bamcount_auc.tsv` is empty. [`01_fix_auc.sh`](07_fix_auc/01_fix_auc.sh) computes them from its BigWig and exon files, and writes the new `recount_qc` file, to be released with the other fixes.
