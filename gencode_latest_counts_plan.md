@@ -1,6 +1,6 @@
 # Plan: gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The realignment of the 237 mouse samples with broken BigWig files finished on the same day, and the pilot (phase 2) on 2026-12-23.
+Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The realignment of the 237 mouse samples with broken BigWig files finished on the same day, and the pilot (phase 2) on 2026-12-23. The full run (phase 3) started on 2026-12-24.
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -190,7 +190,13 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
   * every sample of the metadata is a column, or is listed with the reason it is not;
   * the rows match the GTF files;
   * `create_rse()` reads the files, as `code/mouse/03_sync/03_final_check.sh` checks.
-* Then the samples of phase 1.2 that can be reached remotely.
+* Then the samples of phase 1.2 that can be reached remotely. Not needed: they were downloaded, so they are part of the run.
+* Started on 2026-12-24, for 778,515 samples of 18,869 projects:
+  * `29_list_tasks.sh` groups the projects into 654 tasks of about 1 hour with 8 cores. The largest projects have their own task, and go first.
+  * `30_count_all.sh` and `30_count_all.R` make the counts, with the method of the pilot. They run 25 tasks at a time (200 cores). A project that fails does not stop the others, and running a task again only does the projects that are left. A sample that fails is tried twice.
+  * Each file is read back after writing it (`30_check_counts.c`): it needs the ids of the annotation in the right order, a count for each sample in every row, and the sum that each sample had in memory.
+  * Test: the 130 files of 41 projects of the pilot (1,250 samples) are the same as those of the pilot (`31_compare_pilot.sh test`).
+  * After the run: `31_compare_pilot.sh all`, and check that all the projects are done.
 
 ## Phase 4: release
 
