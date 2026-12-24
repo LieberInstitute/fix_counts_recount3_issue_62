@@ -1,0 +1,13 @@
+organism	source	from	equal	no recount_qc	not read by megadepth	recount_qc is 0	rounding
+human	ANSWER_ALS	download	1398	0	0	0	0
+human	LIBD	download	1203	0	0	0	0
+human	TARGET_ALS	download	683	0	0	0	0
+human	ega	download	8783	0	0	0	0
+human	gtex	backup	19214	0	0	0	0
+human	sra	backup	315687	0	14	1	739
+human	sra	download	2237	0	0	0	2
+human	sra	realigned	1	0	0	0	0
+human	tcga	backup	11348	0	0	0	0
+mouse	sra	backup	416205	56	14	1	346
+mouse	sra	download	402	0	0	0	0
+mouse	sra	realigned	218	0	0	0	19
