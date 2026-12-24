@@ -1,0 +1,14 @@
+human	SRP090849	SRR4343894	all.exon_bw_count	identical (2158139 lines, 0 differ)
+human	SRP090849	SRR4343894	unique.exon_bw_count	identical (2158139 lines, 0 differ)
+human	SRP090849	SRR4343894	all.gene_fc_count	identical (25378 lines, 0 differ)
+human	SRP090849	SRR4343894	unique.gene_fc_count	identical (24781 lines, 0 differ)
+human	SRP090849	SRR4343894	all.exon_fc_count	different (871206 lines, 15 differ)
+human	SRP090849	SRR4343894	unique.exon_fc_count	different (871206 lines, 15 differ)
+human	SRP090849	SRR4343894	sjout	identical (165237 lines, 0 differ)
+human	SRP090849	SRR4343894	bamcount_auc.tsv	identical
+human	SRP090849	SRR4343894	bamcount_frag.tsv (sorted)	identical
+human	SRP090849	SRR4343894	align.log statistics	identical
+human	SRP090849	SRR4343894	original all.bw	exit status 0, 203860 megadepth errors; 90127 of 2158139 exons differ (by up to 1869937); total coverage NA, expected 1516166175
+human	SRP090849	SRR4343894	original unique.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 1463980247, expected 1463980247
+human	SRP090849	SRR4343894	new all.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 1516166175, expected 1516166175
+human	SRP090849	SRR4343894	new unique.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 1463980247, expected 1463980247
