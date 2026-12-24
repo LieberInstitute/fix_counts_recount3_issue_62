@@ -205,3 +205,10 @@ All 1,843 affected projects and the 2 pilot controls were unified and synced on 
   They were made again from the per-run files on 2026-12-23 (`code/chr_sums/11_remake.sh`). Only chrY changed, in the 9,468 samples, and all the sums by chromosome are now right. The 708 new files are in `processed-data/chr_sums/11_remake/release/mouse` (not in git), and have to be released with those of the 1,843 projects.
 * The published values of SRR6329241 (SRP120006) are right: this run was processed twice, and they are those of its other copy, in tranche 6.
 * The other 7891 projects are right, and 5 could not be compared, because none of their samples have per-run files at JHPCE.
+
+## Damaged BigWig files and QC values
+
+The total coverage of every BigWig file was compared with `recount_qc` on 2026-12-23 (see "Check of every BigWig file" in [`gencode_latest_counts_plan.md`](../../gencode_latest_counts_plan.md)):
+
+* 14 mouse runs of 7 projects have a damaged `all.bw` file, realigned in `code/gencode_latest/26_realign.sh`. Their published gene and exon sums are right.
+* SRR7334195 (SRP150473) has 0 in the `bc_auc` columns of its published `recount_qc`, because its `bamcount_auc.tsv` is empty. [`01_fix_auc.sh`](07_fix_auc/01_fix_auc.sh) computes them from its BigWig and exon files, and writes the new `recount_qc` file, to be released with the other fixes.

@@ -159,13 +159,34 @@ Pilot projects: as in mouse, a few dozen projects of each source and size, inclu
    * The sums over the disjoint exons fit these totals in every sample. Their median is 68% of the total coverage in human (59% with `G026`) and 78% in mouse (the same with `M023`).
    * Large changes from the old to the new annotation come from ribosomal and other very abundant RNAs. In mouse, the sums are up to 25% lower with M25, which does not have 3 genes on the ribosomal RNA locus of chr17 (`Gm26917`, `Gm42418` and `AY036118`). In human, they are up to 2.6 times higher in SRP178269, because of `ENSG00000310376` (on `KI270733.1`, with ribosomal RNA repeats), `ENSG00000282885` (chr14, which overlaps `RN7SL2`, a 7SL RNA) and the ribosomal RNA genes of RefSeq (`RNA45SN4`, `RNA28SN4` and others). Users who compare library sizes between annotations need to know this, so it should be in the documentation of the release.
 
+## Check of every BigWig file (done on 2026-12-23)
+
+Before the full run, the total coverage of the BigWig files of all 778,571 samples was compared with their published `bc_auc.all_reads_all_bases` (`21_all_auc.sh` to `23_compare_all_auc.R`; 779 core hours; tables in `processed-data/gencode_latest/23_compare_all_auc`):
+
+| Result | Samples |
+| --- | --- |
+| Equal | 777,379 |
+| Different by at most 16 (rounding), and SRR6329241 | 1,106 |
+| Damaged BigWig file | 28 |
+| Not in the published metadata | 56 |
+| Published value is 0 | 2 |
+
+* No readable file has the coverage of another sample.
+* **28 damaged files**: 14 human (13 of SRP090849 and ERR2136250 of ERP104464) and 14 mouse (8 of SRP150473, and 1 each of SRP079238, SRP106908, SRP124513, SRP126053, SRP128877 and SRP170013). They were realigned from their `.sra` files (`24_list_damaged.sh` to `26_realign.sh`). In all 28, the new `exon_bw_count`, junction and `bamcount_auc.tsv` files and STAR statistics are identical to the original ones, and the new BigWig files have no errors, the same exon sums and the expected total coverage (`27_check_realigned.sh`). A few lines of the featureCounts files differ, which recount3 does not use.
+* **megadepth does not always report the damage**: with SRR6461393, SRR7313500 and SRR7322716, it gives wrong sums for 2,156 to 9,993 exons with no error and exit status 0. So the total coverage has to be checked, not only the log.
+* The public files of these runs have to be replaced in the release: `28_public_damaged/public.tsv` lists them, and if they are the damaged ones (same S3 checksum).
+* **SRR7334195** (mouse, SRP150473): its `bamcount_auc.tsv` is empty, so its published `recount_qc` has 0 in 7 columns. Fixed in `code/mouse/07_fix_auc`. The other sample with 0 is SRR6496905, which `code/human/06_fix_auc` fixed.
+* **SRR6329241** (mouse, SRP120006) was aligned in tranches 5 and 6, and the published files are from tranche 6. `15_list_samples.sh` now uses that copy.
+* **56 runs of SRP150473** have files in the backups, but are not in its published metadata or count files. `15_list_samples.sh` now leaves them out, so 778,515 samples are listed.
+* The published `recount_qc` files of 10,088 mouse projects have a typo in a column name, `Iintron_sum_%`. The values are right. Not changed, since code may use the current name.
+
 ## Phase 3: full run
 
 * SLURM array jobs: one task per group of projects, as for `code/human/04_chrM`.
   * The per-sample sums go to the node's local disk, and only the per-project matrices are kept, with md5 sums.
   * The run can be restarted project by project.
 * Check every project:
-  * the total coverage of the BigWig file of each sample is its published `bc_auc.all_reads_all_bases`, as in the pilot (`19_bigwig_auc.sh`), to find damaged or wrong files. It takes 4.1 seconds per sample, or about 900 core hours for all of them;
+  * the total coverage of the BigWig file of each sample is its published `bc_auc.all_reads_all_bases`, as in the pilot (`19_bigwig_auc.sh`), to find damaged or wrong files. Done for all of them (see above);
   * every sample of the metadata is a column, or is listed with the reason it is not;
   * the rows match the GTF files;
   * `create_rse()` reads the files, as `code/mouse/03_sync/03_final_check.sh` checks.
