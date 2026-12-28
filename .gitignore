@@ -110,3 +110,7 @@ processed-data/gencode_latest/30_count_all/
 ## code/mouse/07_fix_auc
 processed-data/mouse/07_fix_auc/01_fix_auc/release/
 processed-data/mouse/07_fix_auc/02_fix_intron_name/
+processed-data/mouse/07_fix_auc/03_fix_added_qc/release/
+## code/gencode_latest/34 and 35
+processed-data/gencode_latest/34_test_create_rse/release/
+processed-data/gencode_latest/35_low_samples/list.tsv
