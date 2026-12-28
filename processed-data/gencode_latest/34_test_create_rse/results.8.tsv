@@ -1,0 +1,5 @@
+organism	source	project	annotation	type	rows	samples	zero_samples	na	transform_ok	same_exon_genes	same_counts
+human	sra	SRP427882	gencode_v50	gene	78941	12	0	0	TRUE	29494	29494
+human	sra	SRP427882	gencode_v50	exon	1122047	12	0	0	TRUE	NA	NA
+human	sra	SRP427882	refseq_202611	gene	59274	12	0	0	TRUE	NA	NA
+human	sra	SRP427882	refseq_202611	exon	388596	12	0	0	TRUE	NA	NA

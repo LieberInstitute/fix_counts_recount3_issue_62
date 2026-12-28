@@ -1,0 +1,5 @@
+organism	source	project	annotation	type	rows	samples	zero_samples	na	transform_ok	same_exon_genes	same_counts
+human	tcga	DLBC	gencode_v50	gene	78941	48	0	0	TRUE	29494	29494
+human	tcga	DLBC	gencode_v50	exon	1122047	48	0	0	TRUE	NA	NA
+human	tcga	DLBC	refseq_202611	gene	59274	48	0	0	TRUE	NA	NA
+human	tcga	DLBC	refseq_202611	exon	388596	48	0	0	TRUE	NA	NA

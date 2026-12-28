@@ -1,0 +1,3 @@
+organism	source	project	annotation	type	rows	samples	zero_samples	na	transform_ok	same_exon_genes	same_counts
+mouse	sra	SRP002888	gencode_v25	gene	55487	22	0	0	TRUE	55272	55272
+mouse	sra	SRP002888	gencode_v25	exon	447978	22	0	0	TRUE	NA	NA

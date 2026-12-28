@@ -1,0 +1,5 @@
+organism	source	project	annotation	type	rows	samples	zero_samples	na	transform_ok	same_exon_genes	same_counts
+human	ega	SPORADIC_ALS_EGAD00001006022	gencode_v50	gene	78941	19	0	0	TRUE	29494	29494
+human	ega	SPORADIC_ALS_EGAD00001006022	gencode_v50	exon	1122047	19	0	0	TRUE	NA	NA
+human	ega	SPORADIC_ALS_EGAD00001006022	refseq_202611	gene	59274	19	0	0	TRUE	NA	NA
+human	ega	SPORADIC_ALS_EGAD00001006022	refseq_202611	exon	388596	19	0	0	TRUE	NA	NA
