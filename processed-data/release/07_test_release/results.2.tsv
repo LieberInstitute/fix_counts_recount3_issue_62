@@ -1,0 +1,4 @@
+organism	source	project	type	rows	samples	metadata_samples	na	zero_samples	dropped_by_metadata	compared	differ	max_difference
+mouse	sra	SRP170963	gene	55421	369	369	0	0	0	55272	0	0
+mouse	sra	SRP170963	exon	841916	369	369	0	0	0	447280	0	0
+mouse	sra	SRP170963	jxn	201563	369	369	0	4	NA	369	0	NA
