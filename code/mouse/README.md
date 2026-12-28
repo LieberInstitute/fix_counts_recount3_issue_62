@@ -33,6 +33,8 @@ The per-run recount-pump outputs are at `/dcs04/hansen/data/recount3/mouse_tranc
   * [`05_check_realigned.sh`](06_realign/05_check_realigned.sh): compares the realigned files with the 2020 ones.
   * [`06_reunify.sh`](06_realign/06_reunify.sh): moves the earlier outputs of the projects aside and runs `01_unify.sh` (with `REALIGNED=1`) and the syncs again (with `JUNCTIONS_ONLY=1`, only the junction files).
 
+The files to upload are in the release folder with those of the other fixes: see [`release/README.md`](../../release/README.md).
+
 ## Test with SRP170963
 
 We ran the steps on SRP170963, the project reported in the issue. The latest run (SLURM jobs 38288716 and 38288717, about 4 and 2 minutes on `katun`) includes all 369 samples.

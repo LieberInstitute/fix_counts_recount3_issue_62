@@ -208,12 +208,12 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
 
 ## Phase 4: release
 
-* Add the 38 mouse samples to the overall `sra.recount_project.MD.gz` of mouse, which `available_projects()` uses for the number of samples.
-* Upload the new files next to the current ones (`release/human/...` and `release/mouse/...`), with a manifest and md5 sums, as for the fixes. Adding files does not touch any file that users have cached.
+* Done on 2026-12-28: the release folder has these files and all the fixes, with a manifest and md5 sums. See [`release/README.md`](release/README.md). It includes the overall `sra.recount_project.MD.gz` of mouse with the 38 samples added (`code/release/01_project_list.py`), which `available_projects()` uses for the number of samples.
+* To do: upload the files (`release/files`). Adding files does not touch any file that users have cached.
 * recount3 R package:
   * add `gencode_v50 = "G050"` (human) and `gencode_v25 = "M025"` (mouse) to the annotations of the recount3 servers (`.builtin_annotations()` in `R/utils-organisms.R`, which `annotation_options()` lists);
   * update the documentation, NEWS and tests.
-  * The package only lets users pick the annotations it lists for the recount3 servers, so the new files are only usable with a version that lists them. The change can go to both Bioconductor devel and the current release branch (`RELEASE_3_24`), so users get it with a package update within days of the files being uploaded, without waiting for the next Bioconductor release. The fixes reach every user as soon as the files are replaced, with no package update.
+  * The package only lets users pick the annotations it lists for the recount3 servers, so the new files are only usable with a version that lists them. The change can go to both Bioconductor devel and the current release branch (`RELEASE_3_24`), so users get it with a package update within days of the files being uploaded, without waiting for the next Bioconductor release. The fixes reach the users who had not downloaded the old files as soon as they are replaced. **recount3 does not check if the files in its cache have changed** (`BiocFileCache::bfcrpath()` returns the cached copy), so the others keep the old files until they remove them, for example with `recount3_cache_rm()`, or until a package update does it.
 * Documentation at <https://rna.recount.bio> (the annotations table and the GTF files), and an email draft to Chris et al.
 * Pull request to `monorail-external/reannotation` with the aggregation step (and any fixes to the earlier steps that phase 2 finds).
 
