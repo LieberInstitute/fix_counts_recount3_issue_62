@@ -1,0 +1,33 @@
+0 files uploaded in parts have the size of the public ones, but other contents
+136839 samples with changes:
+   human BigWig corrected 2
+   human exons corrected 23223
+   human genes corrected 1
+   human junctions corrected 1204
+   human recount_qc corrected 2
+   mouse BigWig corrected 262
+   mouse exons added 38
+   mouse exons corrected 112244
+   mouse genes added 38
+   mouse genes corrected 112240
+   mouse junctions added 38
+   mouse junctions corrected 6
+   mouse recount_qc corrected 45
+bigwigs	replace	human	2	2	0.13
+bigwigs	replace	mouse	262	27	11.55
+human_LIBD_junctions	replace	human	6	3	2.27
+human_SRP076277_genes	replace	human	4	1	0.01
+human_SRP133209_junctions	replace	human	3	1	0.02
+human_qc	replace	human	2	2	0.00
+human_tranche4_exons	replace	human	1868	467	61.83
+human_tranche9_exons	replace	human	1346	338	35.67
+mouse_issue62_counts	replace	mouse	3798	1843	53.95
+mouse_issue62_junctions	replace	mouse	99	33	4.88
+mouse_project_list	replace	mouse	1	0	0.00
+mouse_qc	replace	mouse	10088	10088	0.10
+mouse_tranche8_counts	replace	mouse	708	354	7.02
+new_annotations	add	human	4	0	0.05
+new_annotations	add	mouse	2	0	0.01
+new_counts	add	human	35104	8776	591.41
+new_counts	add	mouse	20186	10093	197.65
+73483 files, 966.6 GB
