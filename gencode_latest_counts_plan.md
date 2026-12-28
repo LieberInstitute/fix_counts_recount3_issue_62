@@ -196,10 +196,19 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
   * `30_count_all.sh` and `30_count_all.R` make the counts, with the method of the pilot. They run 25 tasks at a time (200 cores). A project that fails does not stop the others, and running a task again only does the projects that are left. A sample that fails is tried twice.
   * Each file is read back after writing it (`30_check_counts.c`): it needs the ids of the annotation in the right order, a count for each sample in every row, and the sum that each sample had in memory.
   * Test: the 130 files of 41 projects of the pilot (1,250 samples) are the same as those of the pilot (`31_compare_pilot.sh test`).
-  * After the run: `31_compare_pilot.sh all`, and check that all the projects are done.
+* Finished on 2026-12-25: 654 tasks, 5,382 core hours, no failures. The new files take 738 GB.
+* Checks after the run:
+  * `31_compare_pilot.sh all`: all 146 files of the pilot are the same.
+  * `33_check_samples.sh`: every project has all its files, with the samples of its published `recount_qc` file. It found 38 mouse samples of 28 projects that were not in the sample list, because the overall list of mouse samples of recount3 (`sra.recount_project.MD.gz`) does not have them. They are the samples that the mouse fixes add back to the published files. `15_list_samples.sh` now adds them, and the 28 projects (8,939 samples) were counted again on 2026-12-28. **The new files have 778,553 samples of 18,869 projects.** The only published samples of these projects that they do not have are 665 of ANSWER_ALS_V5, which have no BigWig files. They are part of the 12,145 samples of recount3 without BigWig files (11,440 human and 705 mouse, see phase 1.2), which are not in the new files.
+  * `36_added_auc.sh`: the BigWig files of the 38 samples can be read without errors.
+  * `32_check_totals.sh`: no sample has more counts than its total coverage. The exons have 87.0% of the human coverage and 82.5% of the mouse coverage. 16 samples with very little coverage have 0 counts (11 of SRP041796, 4 of SRP144485 and 1 of SRP144016). The 28 realigned samples were not compared.
+  * `35_low_samples.sh`: 778 samples have less than 5% of their coverage on the exons. Of the 772 that could be read, 759 have most of it on ERCC or SIRV spike-ins, which are not in the new annotations.
+  * `34_test_create_rse.sh`: `recount3` loads 14 projects, from all the data sources. In the 4 with older counts to compare, the genes with the same exons have the same counts.
+* The published `recount_qc` files have 0 in the intron and junction columns of the 38 samples, and 19 of them also in `bc_auc`, so `transform_counts()` could not scale them. `code/mouse/07_fix_auc/03_fix_added_qc.sh` fills them in, and updates the junction columns of 6 samples whose junctions were repaired. Its 33 files replace those of `01_fix_auc` and `02_fix_intron_name` in the release.
 
 ## Phase 4: release
 
+* Add the 38 mouse samples to the overall `sra.recount_project.MD.gz` of mouse, which `available_projects()` uses for the number of samples.
 * Upload the new files next to the current ones (`release/human/...` and `release/mouse/...`), with a manifest and md5 sums, as for the fixes. Adding files does not touch any file that users have cached.
 * recount3 R package:
   * add `gencode_v50 = "G050"` (human) and `gencode_v25 = "M025"` (mouse) to the annotations of the recount3 servers (`.builtin_annotations()` in `R/utils-organisms.R`, which `annotation_options()` lists);
