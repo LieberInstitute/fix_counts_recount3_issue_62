@@ -12,6 +12,9 @@
 ##   recount3 metadata has it (such as GTEX-1117F-0226-SM-5GZZ7.1).
 ##   The runs of 24_list_damaged.sh have the BigWig files of 26_realign.sh, and
 ##   the 56 runs of SRP150473 that are not in its published metadata are left out.
+##   38 mouse samples of 28 projects are added: they are in the metadata of their
+##   projects, but not in the recount_project file of all the mouse samples, that
+##   02_bigwig_summary.sh used, nor in the published count files (code/mouse/README.md).
 ## * pilot.tsv: organism, source, project, samples, reason
 set -e -o pipefail
 export LC_ALL=C
@@ -75,6 +78,18 @@ fix_paths() {
         awk -F'\t' -v OFS='\t' -v d="${REALIGNED}" 'NR > 1 {
             print "mouse", "sra", $1, $2, d "/" substr($1, length($1) - 1) "/" $1 "/" substr($2, length($2) - 1) "/" $2 "/realigned_att0", "realigned"
         }' "${MAINDIR}/processed-data/mouse/06_realign/10_list_broken_bigwigs/runs.tsv"
+        ## Realigned by code/mouse/06_realign/04_realign_runs.sh, or in the backups
+        while IFS=$'\t' read -r p r; do
+            w="${REALIGNED}/${p: -2}/${p}/${r: -2}/${r}/realigned_att0"
+            from=realigned
+            if [[ ! -f "${w}.done" ]]; then
+                f=$(ls /dcs04/hansen/data/recount3/mouse_tranche_backups/*/"${p: -2}/${p}/${r: -2}/${r}"/*/*.all.bw)
+                [[ $(wc -l <<< "${f}") == 1 ]]
+                w=$(dirname "${f}")
+                from=backup
+            fi
+            printf 'mouse\tsra\t%s\t%s\t%s\t%s\n' "${p}" "${r}" "${w}" "${from}"
+        done < "${OUTDIR}/added.tsv"
     } | fix_paths | sort | awk -F'\t' -v OFS='\t' 'NR == FNR { id[$1, $2] = $3; next }
         { s = $4; if ($2 == "gtex") { s = id[$3, $4]; if (s == "") exit 1 } print $0, s }' "${OUTDIR}/gtex_ids.tsv" -
 } | gzip > "${OUTDIR}/bigwigs.tsv.gz"
@@ -84,6 +99,10 @@ dups=$(zcat "${OUTDIR}/bigwigs.tsv.gz" | cut -f1-4 | uniq -d | wc -l)
 
 zcat "${OUTDIR}/bigwigs.tsv.gz" | awk -F'\t' -v OFS='\t' 'NR > 1 { n[$1 OFS $2 OFS $3]++ } END { for (k in n) print k, n[k] }' |
     sort > "${OUTDIR}/projects.tsv"
+
+## The pilot was picked before the 38 samples were added, which changes the sizes of
+## the projects
+if [[ -s "${OUTDIR}/pilot.tsv" ]]; then echo "Keeping the pilot"; exit 0; fi
 {
     while read -r project reason; do
         awk -F'\t' -v OFS='\t' -v p="${project}" -v r="${reason//_/ }" '$3 == p { print $0, r }' "${OUTDIR}/projects.tsv"
