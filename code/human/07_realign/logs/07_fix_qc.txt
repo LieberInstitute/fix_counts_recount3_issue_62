@@ -1,0 +1,13 @@
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+     project        run                column      published            new
+      <char>     <char>                <char>         <char>         <char>
+1: SRP133209 SRR6757165        junction_count          50147         123612
+2: SRP133209 SRR6757165     junction_coverage         466370        1148773
+3: SRP133209 SRR6757165 junction_avg_coverage 9.300057829980 9.293377665599

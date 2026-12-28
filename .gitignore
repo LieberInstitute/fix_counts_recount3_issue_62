@@ -114,3 +114,10 @@ processed-data/mouse/07_fix_auc/03_fix_added_qc/release/
 ## code/gencode_latest/34 and 35
 processed-data/gencode_latest/34_test_create_rse/release/
 processed-data/gencode_latest/35_low_samples/list.tsv
+## code/release: the files to upload, and lists that can be made again
+release/files/
+processed-data/release/01_project_list/release/
+processed-data/release/03_build/files.tsv
+processed-data/release/04_md5/
+processed-data/release/05_public_files/
+processed-data/human/07_realign/07_fix_qc/release/
