@@ -1,0 +1,23 @@
+organism	source	result	BigWig_files
+human	ANSWER_ALS	download: same size	1398
+human	LIBD	download: same size	1203
+human	LIBD	not in the list of samples	507
+human	TARGET_ALS	download: same size	683
+human	ega	download: same size	8783
+human	gtex	backup: same size	19214
+human	sra	backup: other size	2
+human	sra	backup: same size	316425
+human	sra	download: same size	2239
+human	sra	not in the list of samples	205
+human	sra	realigned: not compared, other folder	22
+human	sra	replaced by the release	2
+human	tcga	backup: same size	11348
+human	tcga	not in the list of samples	50
+mouse	sra	backup: not compared, other folder	10
+mouse	sra	backup: other size	5
+mouse	sra	backup: same size	416546
+mouse	sra	download: same size	402
+mouse	sra	not in the list of samples	139
+mouse	sra	realigned: not compared, other folder	18
+mouse	sra	replaced by the release	262
+

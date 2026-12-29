@@ -1,0 +1,8 @@
+organism	source	project_sample	bytes_at_JHPCE	public_bytes	path
+human	sra	SRP060362_SRR2094321	300284444	300284422	human/data_sources/sra/base_sums/62/SRP060362/21/sra.base_sums.SRP060362_SRR2094321.ALL.bw
+human	sra	SRP150582_SRR7345989	92189667	92189624	human/data_sources/sra/base_sums/82/SRP150582/89/sra.base_sums.SRP150582_SRR7345989.ALL.bw
+mouse	sra	ERP006000_ERR657455	78674005	78676691	mouse/data_sources/sra/base_sums/00/ERP006000/55/sra.base_sums.ERP006000_ERR657455.ALL.bw
+mouse	sra	ERP006000_ERR657456	64899404	64899402	mouse/data_sources/sra/base_sums/00/ERP006000/56/sra.base_sums.ERP006000_ERR657456.ALL.bw
+mouse	sra	ERP006000_ERR657466	86119720	86122183	mouse/data_sources/sra/base_sums/00/ERP006000/66/sra.base_sums.ERP006000_ERR657466.ALL.bw
+mouse	sra	SRP237268_SRR10673800	114125263	114126338	mouse/data_sources/sra/base_sums/68/SRP237268/00/sra.base_sums.SRP237268_SRR10673800.ALL.bw
+mouse	sra	SRP237268_SRR10673805	124699121	124699118	mouse/data_sources/sra/base_sums/68/SRP237268/05/sra.base_sums.SRP237268_SRR10673805.ALL.bw
