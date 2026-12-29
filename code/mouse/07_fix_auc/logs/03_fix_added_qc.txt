@@ -1,0 +1,109 @@
+Mon Dec 28 01:30:49 PM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+                                 column others others_same added added_same
+                                 <char>  <int>       <int> <int>      <int>
+ 1:          bc_auc.all_reads_all_bases  37634       37633    38         19
+ 2:    bc_auc.all_reads_annotated_bases  37634       37633    38         19
+ 3:       bc_auc.unique_reads_all_bases  37634       37633    38         19
+ 4: bc_auc.unique_reads_annotated_bases  37634       37633    38         19
+ 5:                        bc_auc.all_%  37634       37633    38         19
+ 6:                     bc_auc.unique_%  37634       37633    38         19
+ 7:                          intron_sum  37634       37633    38          0
+ 8:                        intron_sum_%  37634       37633    38          0
+ 9:                      junction_count  37634       37634    38          0
+10:                   junction_coverage  37634       37634    38          0
+11:               junction_avg_coverage  37634       37634    38          0
+    added_empty
+          <int>
+ 1:          19
+ 2:          19
+ 3:          19
+ 4:          19
+ 5:          19
+ 6:          19
+ 7:          38
+ 8:          38
+ 9:          38
+10:          38
+11:          38
+     project                              column others others_same
+      <char>                              <char>  <int>       <int>
+1: SRP150473          bc_auc.all_reads_all_bases  28649       28648
+2: SRP150473    bc_auc.all_reads_annotated_bases  28649       28648
+3: SRP150473       bc_auc.unique_reads_all_bases  28649       28648
+4: SRP150473 bc_auc.unique_reads_annotated_bases  28649       28648
+5: SRP150473                        bc_auc.all_%  28649       28648
+6: SRP150473                     bc_auc.unique_%  28649       28648
+7: SRP150473                          intron_sum  28649       28648
+8: SRP150473                        intron_sum_%  28649       28648
+   others_different added added_same added_empty
+             <char> <int>      <int>       <int>
+1:       SRR7334195     0          0           0
+2:       SRR7334195     0          0           0
+3:       SRR7334195     0          0           0
+4:       SRR7334195     0          0           0
+5:       SRR7334195     0          0           0
+6:       SRR7334195     0          0           0
+7:       SRR7334195     0          0           0
+8:       SRR7334195     0          0           0
+      project        run                column          published
+       <char>     <char>                <char>             <char>
+ 1: SRP029933  SRR985899        junction_count                  1
+ 2: SRP029933  SRR985899     junction_coverage                 19
+ 3: SRP029933  SRR985899 junction_avg_coverage    19.000000000000
+ 4: SRP118713 SRR6061526        junction_count              69511
+ 5: SRP118713 SRR6061526     junction_coverage            1347629
+ 6: SRP118713 SRR6061526 junction_avg_coverage    19.387276833882
+ 7: SRP126833 SRR6378535        junction_count               6135
+ 8: SRP126833 SRR6378535     junction_coverage          133412467
+ 9: SRP126833 SRR6378535 junction_avg_coverage 21746.123390383047
+10: SRP150473 SRR7319229        junction_count              21191
+11: SRP150473 SRR7319229     junction_coverage           51624481
+12: SRP150473 SRR7319229 junction_avg_coverage  2436.151243452409
+13: SRP200633 SRR9209733        junction_count              64611
+14: SRP200633 SRR9209733     junction_coverage            3077431
+15: SRP200633 SRR9209733 junction_avg_coverage    47.630140378573
+16: SRP201993 SRR9331755        junction_count              80034
+17: SRP201993 SRR9331755     junction_coverage            3416200
+18: SRP201993 SRR9331755 junction_avg_coverage    42.684359147362
+                new
+             <char>
+ 1:           16217
+ 2:          965857
+ 3: 59.558303015354
+ 4:          132506
+ 5:         2343255
+ 6: 17.684142604863
+ 7:          164389
+ 8:         4578286
+ 9: 27.850318451965
+10:           64686
+11:          511745
+12:  7.911217264941
+13:          159142
+14:         7697747
+15: 48.370304507924
+16:           98656
+17:         4234026
+18: 42.917065358417
+                                 column values empty
+                                 <char>  <int> <int>
+ 1:                      junction_count     44     0
+ 2:                   junction_coverage     44     0
+ 3:               junction_avg_coverage     44     0
+ 4:                          intron_sum     38     0
+ 5:                        intron_sum_%     38     0
+ 6:          bc_auc.all_reads_all_bases     19     0
+ 7:    bc_auc.all_reads_annotated_bases     19     0
+ 8:       bc_auc.unique_reads_all_bases     19     0
+ 9: bc_auc.unique_reads_annotated_bases     19     0
+10:                        bc_auc.all_%     19     0
+11:                     bc_auc.unique_%     19     0
+Mon Dec 28 01:39:09 PM EST 2026

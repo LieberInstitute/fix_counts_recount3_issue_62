@@ -1,0 +1,31 @@
+Wed Dec 23 10:26:16 PM EST 2026
+run	all_reads_all_bases	all_reads_annotated_bases	unique_reads_all_bases	unique_reads_annotated_bases
+SRR7334195	151083267	148169149	138992297	137818305
+SRR7326635	190947616	193009425	176660095	180118776
+SRR7319229	289264176	289362176	268281616	271249169
+SRR7313601	192910281	190545425	177556834	177047001
+SRR7334196	208552657	204648843	190563416	189073759
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+           all_reads_all_bases all_reads_annotated_bases unique_reads_all_bases
+SRR7334195               FALSE                     FALSE                  FALSE
+SRR7326635                TRUE                      TRUE                   TRUE
+SRR7319229                TRUE                      TRUE                   TRUE
+SRR7313601                TRUE                      TRUE                   TRUE
+SRR7334196                TRUE                      TRUE                   TRUE
+           unique_reads_annotated_bases
+SRR7334195                        FALSE
+SRR7326635                         TRUE
+SRR7319229                         TRUE
+SRR7313601                         TRUE
+SRR7334196                         TRUE
+Error in eval(jsub, SDenv, parent.frame()) : 
+  object 'intron_sum_%' not found
+Calls: [ -> [.data.table -> eval -> eval -> near
+Execution halted

@@ -1,15 +1,19 @@
 # fix_counts_recount3_issue_62
 
-Fix the recount3 files affected by [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), where the published counts of some samples belong to other samples. The recount3 documentation explains the issue at <https://rna.recount.bio/docs/raw-files.html#wrong-counts>. While fixing it, we also found samples missing from the published files and exon-exon junction counts made from incomplete per-run files.
+Fix the recount3 files affected by [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), where the published counts of some samples belong to other samples, and all the other errors that we found when checking every human and mouse project. The recount3 documentation explains the issue at <https://rna.recount.bio/docs/raw-files.html#wrong-counts>. While fixing it, we also found samples missing from the published files and exon-exon junction counts made from incomplete per-run files.
 
 ## Release
 
-All the new files are ready to upload, but not uploaded yet (2026-12-28). [`release/README.md`](release/README.md) explains everything that is new, with a list of the files and of the samples that change, and the versions of the recount3 R package they need. The scripts are in [`code/release`](code/release).
+All the new files are ready to upload, but not uploaded yet (2026-12-29). [`release/README.md`](release/README.md) explains everything that is new, with a list of the files and of the samples that change, and the versions of the recount3 R package they need. The scripts are in [`code/release`](code/release).
+
+## Are the files right now?
+
+Yes, with the release, as far as we can tell: [`CHECKS.md`](CHECKS.md) has all the checks, what they found, how sure we are about each type of file, and what we could not check.
 
 ## Organisms
 
 * Mouse: done. The gene, exon and junction files of the 1,843 affected projects were remade on 2026-12-15 and 16, and are ready to upload. See [`code/mouse/README.md`](code/mouse/README.md).
-* Human: done. The checks, what they found and the fixes are in [`human_plan.md`](human_plan.md).
+* Human: done. The checks, what they found and the fixes, step by step, are in [`human_plan.md`](human_plan.md).
 
 Counts for GENCODE v50, RefSeq R202611 (human) and GENCODE M25 (mouse), from the BigWig files of every sample: done, see [`gencode_latest_counts_plan.md`](gencode_latest_counts_plan.md).
 

@@ -1,15 +1,15 @@
-# Plan: checking the human recount3 projects
+# Checking the human recount3 projects
 
-Status: proposed on 2026-12-16. Phase 0 and steps 1.1 to 1.4 are done for the sources with per-run files at JHPCE.
+Status: done on 2026-12-29. This is the plan of 2026-12-16, with the results of each step added when it finished, so some early statements were corrected later (marked as such). For a summary of all the checks, with the last ones (every row of the other annotations, the junction files of all the projects, and the sources without per-run files), see [`CHECKS.md`](CHECKS.md).
 
-## What we know
+## What we knew at the start
 
 The human gene counts are very likely free of the mouse problem, but this has not been proven. The check in recount3 ([`data-raw/wrong_counts_projects`](https://github.com/LieberInstitute/recount3/tree/devel/data-raw/wrong_counts_projects)) compared the chrM gene counts (G026) of the first and last sample of each project with their BigWig files:
 
 * 8,775 of the 8,882 human projects were checked and none was affected. In mouse, affected projects had at least 27 of 74 chrM counts wrong, and the shift reached chrM in every affected sample. In human, every project had 0 wrong counts except SRP007605 and SRP151026, which had 1 each.
 * 107 projects could not be checked: 105 SRA projects have no BigWig files on S3, and the BigWig files of ANSWER_ALS and ANSWER_ALS_V5 are not where recount3 expects them.
 
-What that check does not cover:
+What that check did not cover (all of it was checked later, see [`CHECKS.md`](CHECKS.md)):
 
 * **Exon counts.** In mouse, the exon counts were wrong in the same projects as the gene counts, since both come from the same per-run files. So the human exon counts are probably fine too, but nothing has checked them.
 * **Samples other than the first and last of each project**, chromosomes other than chrM, and the annotations other than G026 (human has 6 gene and 6 exon annotations: G026, G029, R109, F006, ERCC and SIRV).
@@ -35,8 +35,8 @@ Each mouse problem suggests a human check:
 |---|---|---|---|
 | sra | 8,802 | 329,276 | Yes: `/dcs04/hansen/data/recount3/human_tranche_backups/sra_human_v3_{0..9}`, about 320,600 runs with `all.exon_bw_count.zst`, `sjout.zst` and BigWig files |
 | gtex | 32 | 19,214 | Yes: `gtex_monorail_output/recount_pump_output/gtexv8` (and `gtexv6`) |
-| tcga | 33 | 11,348 | Not found yet: `tcga_monorail_output` has unifier outputs, but no per-run folders were obvious |
-| LIBD, ega, ANSWER_ALS, TARGET_ALS | 15 | 12,898 | Not found: probably processed later (ask Chris) |
+| tcga | 33 | 11,348 | Yes (found on 2026-12-17): `tcga_monorail_output/recount_pump_output` |
+| LIBD, ega, ANSWER_ALS, TARGET_ALS | 15 | 12,898 | No: they were processed later. Their public BigWig files were used instead |
 
 Also at JHPCE (`/dcs04/hansen/data/recount3`):
 
@@ -105,7 +105,7 @@ Each check gets its own script, results folder and commit. Ordered from cheapest
      * LIBD, ega, ANSWER_ALS and TARGET_ALS have no per-run files at JHPCE, so their 14 exon files were summed but have nothing to be compared with, except for the 3 pilot projects (right). The 20 SRA projects of `15_list_samples` added after 2020 were not streamed (2.1 GB).
      * **Gene files** (2026-12-23): the `G026` gene sums of the 8,742 projects of SRA (2020), GTEx and TCGA (25.9 GB streamed, 347,005 samples) are right in all the chromosomes, except for 1 sample. The errors of tranches 4 and 9 are only in the exon files. 9 other samples (5 of GTEx and 4 of SRA) differ by 1 to 14 in one chromosome with a sum above 1.6 billion, which looks like rounding. SRR4343918 (SRP090849) has no per-run file to compare with.
      * **SRR3647494 (SRP076277) has wrong gene sums and a damaged BigWig file**: 118 genes of chr21, chr22 and chrX are too small, and 117 of them are 0. Its per-run exon file is complete, but megadepth can't read parts of its `all.bw` file in these 3 chromosomes (`14_check_bigwig.sh`), and the public file on S3 is the same one (same checksum). Fixed on 2026-12-23: see item 5 of phase 2.
-     * Not checked in every chromosome: the gene sums of the other annotations (`G029`, `F006` and `R109`), and LIBD, ega, ANSWER_ALS, TARGET_ALS and the SRA projects added after 2020.
+     * Not checked in every chromosome here: the gene sums of the other annotations (`G029`, `F006` and `R109`), and LIBD, ega, ANSWER_ALS, TARGET_ALS and the SRA projects added after 2020. `code/final_checks` did it on 2026-12-28, and found no errors.
    * Done on 2026-12-17 for the other 5 annotations (`05_other_annotations.sh` and `.R`, with the 10 exon files of SRP026454 and SRP150244, 70.5 MB): the 6 shifted samples of these projects have the next column's values in their G029, F006, R109 and ERCC exon sums too, on every row where the two columns differ (chrM, and ERCC for SRR924258), while the unaffected sample of SRP150244 (SRR7290300) has its own values. SIRV is all zeros in these samples, so it cannot tell, but it comes from the same table. So all the exon files of the 467 projects are affected, and none of their gene files.
    * Fix (phase 2): remake the exon files of all 6 annotations of the 467 projects with the right columns of the unifier tables (or from the per-run files, which are all at JHPCE and complete), and check them against the per-run files as in `02_compare_chrM.R`. The other tranches' exon files were checked on chrM only, which would show any sample shift like this one.
 4. **Junctions.**
@@ -120,11 +120,11 @@ Each check gets its own script, results folder and commit. Ordered from cheapest
    * Done on 2026-12-17 (`03_scan_merged_table.sh`): the merged 2020 SRA junction table (138 GB, 228,692,736 junctions, 315,479 rail ids) has no malformed rows, no rail twice in a junction, and no sample count or coverage sum that differs from its entries. 47 counts equal a junction coordinate, all small counts (such as 54 or 69) of junctions that start near the beginning of an unplaced contig or of chrEBV, each in a different sample: coincidences, not the mouse problem. There is no merged junction table for GTEx or TCGA at JHPCE.
    * Done on 2026-12-18 (`06_check_large_counts.sh`): **all 8,183 counts of 1 million or more (in 2,070 samples) are right.** Each equals the unique plus multimapping reads of the same junction in the sample's STAR junction file, and none is larger than the sample's input reads (the largest share is 99% of the reads of SRR7540959, a targeted experiment). The largest are at hemoglobin alpha (chr16) and the SMN1/SMN2 region (chr5). So, unlike mouse, the merged human junction table has no bogus counts.
    * Done on 2026-12-16 for SRR6757165 (`code/human/02_junctions/02_cut_sjout_sample.R`, with the 20 MB of SRP133209 junction files): its published junctions are exactly the 50,147 lines of its cut STAR file, all in chr1 to chr7, with counts equal to STAR's unique plus multimapping reads (the glued last line was read correctly, with count 1). The other 35 samples of SRP133209 have 57% to 59% of their junction reads after chr7, and bamcount saw 314,000 reads with junctions there for SRR6757165. So its published junctions miss chr8 to chrM, more than half of them. Its gene and exon sums are not affected. Fix in phase 2: realign SRR6757165 and replace its junctions in the SRP133209 files.
-   * GTEx: the per-run files of all 19,214 recount3 GTEx samples are at JHPCE in `gtex_monorail_output/recount_pump_output`: 9,911 in `gtexv6/82/SRP012682/<last 2>/<run accession>` (SRA layout, including the 146 samples sequenced more than once and the 133 of STUDY_NA) and 9,303 in `gtexv8/v8/gtexv8/<last 2>/<sample id>` (files named `<sample id>!gtexv8!hg38!rsync.*`). The originals at `/dcl02` were moved to JADE under Kasper's dbGaP DUA 8716; the scan reads only the exon count, STAR junction, bamcount AUC and junction files and STAR logs of this copy. `01_scan_runs.sh` and `02_check_sjout_ends.sh` take `SOURCE=gtex` (`00_list_samples_gtex.sh` lists the samples).
+   * GTEx: the per-run files of all 19,214 recount3 GTEx samples are at JHPCE in `gtex_monorail_output/recount_pump_output`: 9,911 in `gtexv6/82/SRP012682/<last 2>/<run accession>` (SRA layout, including the 146 samples sequenced more than once and the 133 of STUDY_NA) and 9,303 in `gtexv8/v8/gtexv8/<last 2>/<sample id>` (files named `<sample id>!gtexv8!hg38!rsync.*`). They are controlled-access data: the scan reads only the exon count, STAR junction, bamcount AUC and junction files and STAR logs of this copy. `01_scan_runs.sh` and `02_check_sjout_ends.sh` take `SOURCE=gtex` (`00_list_samples_gtex.sh` lists the samples).
    * Done on 2026-12-16 for GTEx (summary in `processed-data/human/03_per_run/05_summarize_scan_gtex`): all 19,214 samples are complete. 40 runs have a second done marker without a directory, and none of the 96 STAR junction files that end before the unplaced contigs is flagged by the mouse rule.
    * TCGA: the per-run files of all 11,348 recount3 TCGA samples are at JHPCE in `tcga_monorail_output/recount_pump_output/ga/tcga/<last 2>/<GDC file id>` (files named `<id>!tcga!hg38!gdc.*`, 7.0 TB), plus 25 folders of samples that are not in recount3. `00_list_samples_tcga.sh` lists the samples from the TCGA metadata (0.3 MB), and the scripts take `SOURCE=tcga`.
    * Done on 2026-12-17 for TCGA (summary in `processed-data/human/03_per_run/05_summarize_scan_tcga`): all 11,348 samples are complete, each with one finished attempt, and none of their STAR junction files ends before the unplaced contigs.
-5. **Sources without files at JHPCE** (LIBD, ega, ANSWER_ALS, TARGET_ALS). Checks 1.1 and 1.3 still work with the remote BigWig files. Ask Chris where their per-run files are.
+5. **Sources without files at JHPCE** (LIBD, ega, ANSWER_ALS, TARGET_ALS). Checks 1.1 and 1.3 still work with the remote BigWig files. Done on 2026-12-28: their published counts are those of the new annotations, made from their BigWig files, in all the genes and exons in both (`code/final_checks`, set `newer`).
 
 Then a summary of what is wrong, if anything, before deciding on any fix.
 
@@ -162,9 +162,9 @@ Phase 1 found 4 problems to fix (the other checks found nothing wrong). Gene sum
 
 Done on 2026-12-28, except for the upload: see [`release/README.md`](release/README.md). The `recount_qc` file of SRP133209 also needed the junction totals of the realigned SRR6757165 (`code/human/07_realign/07_fix_qc.R`), for example a `junction_count` of 123,612 instead of 50,147.
 
-The release takes the files of the 1,159 projects of `processed-data/chr_sums/11_remake/release` (human and mouse), and not those of `processed-data/human/05_fix_exons/02_make_exon_sums/release`. The email sent to Chris on 2026-12-18 says that the 15,472 samples of tranche 4 have all the exon sums of another sample and that the 2020 unifier table is right, which needs a correction. Decided on 2026-12-23: the correction email goes after the GENCODE v50, RefSeq and M25 counts of `gencode_latest_counts_plan.md` are finished.
+The release takes the files of the 1,159 projects of `processed-data/chr_sums/11_remake/release` (human and mouse), and not those of `processed-data/human/05_fix_exons/02_make_exon_sums/release`. The files of `05_fix_exons` assumed that the 2020 unifier table was right and that the 15,472 samples of tranche 4 had all the exon sums of another sample, which was not the case.
 
-Final check, release manifest and md5 sums, and an email to Chris et al., like for mouse. Human files would go to `release/human/...`, next to the mouse ones.
+The human files are next to the mouse ones, in `release/files/human`.
 
 ## Rough costs
 
@@ -177,8 +177,8 @@ Final check, release manifest and md5 sums, and an email to Chris et al., like f
 | 1.4 | One 138 GB local file, plus the flagged projects' junction files | Hours |
 | 2 | Exon files: 3 passes over the 57 GB unifier table, 70 GB downloaded and 59 GB written (done on 2026-12-21); the rest is small | A few days |
 
-## Decisions needed
+## Decisions that were needed at the start
 
 * The repository layout: the full mouse/human split (recommended) or human next to the current mouse layout.
 * Whether to check the 4 large annotations in full (1.3), or G026 in full plus a random set of projects for the others (proposed).
-* Whether to ask Chris now about the per-run files of TCGA and the sources added after the original release.
+* Whether to look now for the per-run files of TCGA and the sources added after the original release.

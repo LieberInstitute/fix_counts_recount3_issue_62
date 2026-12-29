@@ -1,6 +1,6 @@
 # Mouse
 
-Re-compute the gene and exon counts of the recount3 mouse projects affected by [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), where the published counts of some samples belong to other samples. The list of the 1,843 affected projects is at [`recount3/inst/extdata/wrong_counts_projects.csv`](https://github.com/LieberInstitute/recount3/blob/devel/inst/extdata/wrong_counts_projects.csv), and the recount3 documentation explains the issue at <https://rna.recount.bio/docs/raw-files.html#wrong-counts>.
+Re-compute the gene and exon counts of the recount3 mouse projects affected by [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), where the published counts of some samples belong to other samples. The list of the 1,843 affected projects is at [`wrong_counts_projects.csv`](https://github.com/LieberInstitute/recount3/blob/b0c443f/inst/extdata/wrong_counts_projects.csv), and the recount3 documentation explains the issue at <https://rna.recount.bio/docs/raw-files.html#wrong-counts>.
 
 The approach follows the suggestions from Chris Wilks: re-run the latest Monorail unifier ([recount-unify](https://github.com/langmead-lab/recount-unify)) with the latest annotation files, one project at a time, starting from the per-run [recount-pump](https://github.com/langmead-lab/recount-pump) outputs. Then re-order the rows of the new files to match the published recount3 files.
 
@@ -174,7 +174,7 @@ So [`04_realign_runs.sh`](06_realign/04_realign_runs.sh) realigned the 29 runs l
 
 ## Are the published counts inflated or scrambled?
 
-Andrew Jaffe asked whether the published counts of the affected genes are uniformly inflated, so that log fold changes would be the same as with the correct counts, or scrambled. [`code/mouse/04_explore/01_published_vs_new.R`](04_explore/01_published_vs_new.R) compares the published and new gene counts of SRP170963 for its 368 published samples. They are scrambled:
+If the published counts of the affected genes were uniformly inflated, log fold changes would be the same as with the correct counts. Or are they scrambled? [`code/mouse/04_explore/01_published_vs_new.R`](04_explore/01_published_vs_new.R) compares the published and new gene counts of SRP170963 for its 368 published samples. They are scrambled:
 
 * 31,857 of the 55,421 genes have different counts in at least one sample, all of them on chr16 to chr19, chr2 to chr9, chrM, chrX and chrY.
 * For these genes, the Spearman correlation between the published and new counts across samples has a median of -0.032 to -0.003 depending on the chromosome, instead of 1, and the standard deviation of log2(published / new) across samples has a median of 0.6 (chrY) to 5.4 (chrM), instead of 0 (`per_chromosome.tsv`). So the ratio between the published and the correct counts is not the same across samples.
@@ -207,6 +207,10 @@ All 1,843 affected projects and the 2 pilot controls were unified and synced on 
   They were made again from the per-run files on 2026-12-23 (`code/chr_sums/11_remake.sh`). Only chrY changed, in the 9,468 samples, and all the sums by chromosome are now right. The 708 new files are in `processed-data/chr_sums/11_remake/release/mouse` (not in git), and have to be released with those of the 1,843 projects.
 * The published values of SRR6329241 (SRP120006) are right: this run was processed twice, and they are those of its other copy, in tranche 6.
 * The other 7891 projects are right, and 5 could not be compared, because none of their samples have per-run files at JHPCE.
+
+## SRR6040024 (SRP117703)
+
+The scan of the STAR junction files of all the projects, on 2026-12-28 (`code/final_checks`), found one more that was cut off, in a project that issue 62 does not affect: SRR6040024 ends in chr11, and lacks 62,354 reads with junctions in later chromosomes. It was aligned again: its 72,468 published junctions have the same counts, and it has 43,705 more (116,173). The other 31 samples of the project do not change. The new junction and `recount_qc` files are in the release.
 
 ## Damaged BigWig files and QC values
 

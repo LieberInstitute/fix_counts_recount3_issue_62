@@ -1,6 +1,6 @@
-# Plan: gene and exon counts for the latest GENCODE releases
+# Gene and exon counts for the latest GENCODE releases
 
-Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The realignment of the 237 mouse samples with broken BigWig files finished on the same day, and the pilot (phase 2) on 2026-12-23. The full run (phase 3) started on 2026-12-24.
+Status: proposed on 2026-12-21. Phase 1 and the timing of megadepth (part of step 2.2) ran on 2026-12-22. The realignment of the 237 mouse samples with broken BigWig files finished on the same day, and the pilot (phase 2) on 2026-12-23. The full run (phase 3) finished on 2026-12-25. The LIBD project DGGCL was added on 2026-12-29. For a summary of all the checks, see [`CHECKS.md`](CHECKS.md).
 
 Decided on 2026-12-21: GENCODE M25 for mouse; the GTEx and TCGA BigWig files at JHPCE can be used, as the same files are public on the recount3 mirrors; the BigWig files of samples without files at JHPCE (human and mouse) can be downloaded to JHPCE; no newer RefSeq or FANTOM annotations for now.
 
@@ -8,7 +8,7 @@ Decided on 2026-12-22: add the latest human RefSeq (`GCF_000001405.40-RS_2026_11
 
 ## Why
 
-recount3's human gene and exon counts use GENCODE v26 (`G026`, 2017) and v29 (`G029`, 2018), and its mouse counts use GENCODE M23 (`M023`, 2019). GENCODE has grown a lot since then, mostly in the last 2 years. In human, v47 added 15,638 genes, 15,624 of them long noncoding RNA genes, for 78,733 genes in v50. From v46 to v50 the number of transcripts rose from 254,070 to 644,292 (GENCODE human release statistics). As Andrew Jaffe noted, the recount3 gene and exon count files have not been updated in a long time.
+recount3's human gene and exon counts use GENCODE v26 (`G026`, 2017) and v29 (`G029`, 2018), and its mouse counts use GENCODE M23 (`M023`, 2019). GENCODE has grown a lot since then, mostly in the last 2 years. In human, v47 added 15,638 genes, 15,624 of them long noncoding RNA genes, for 78,733 genes in v50. From v46 to v50 the number of transcripts rose from 254,070 to 644,292 (GENCODE human release statistics). The recount3 gene and exon count files have not been updated in a long time.
 
 ## Goal
 
@@ -80,7 +80,7 @@ Folders: 1,493 human SRA samples and 40 GTEx samples have their files in a diffe
      | human ega | 8,783 | 59.9 | 0 |
      | mouse sra | 639 (14 projects) | 34.8 | 705 (23 projects) |
 
-   * All the SRA projects that are not on S3 were added to recount3 after 2020: the 105 human projects are among the 125 above, and the files of the 23 mouse projects were made from 2021 to 2025. IDIES has less data than S3, and the per-run files of the samples processed at Neumora after 2020 were not kept (Chris Wilks, 2026-12-18), so we don't expect to find these 12,145 files. The only way to include these samples would be to align them again.
+   * All the SRA projects that are not on S3 were added to recount3 after 2020: the 105 human projects are among the 125 above, and the files of the 23 mouse projects were made from 2021 to 2025. IDIES has less data than S3, and the per-run files of the samples processed after 2020 were not kept, so we don't expect to find these 12,145 files. The only way to include these samples would be to align them again.
    * Downloaded on 2026-12-22 (`10_download_bigwigs.sh` and `11_check_downloads.sh`), with checks of the size, the S3 checksum and the BigWig magic number: 14,708 of the 14,945 files are complete (1.28 TB), including all the human ones.
    * **The other 237 files are broken on S3 too**: they are all zeros, or empty (`10_download_bigwigs/not_ok.tsv`). They are exactly the 232 zeroed and 5 empty mouse files at JHPCE, from 9 projects (SRP002888, SRP011988, SRP019988, SRP031888, SRP049508, SRP164888, SRP165908, SRP188988 and SRP223888), so the BigWig files that recount3 serves for these samples have been unusable since they were uploaded. They need to be realigned, both for `M025` and to replace the public files: started on 2026-12-22 with `code/mouse/06_realign/04_realign_runs.sh` (runs of `10_list_broken_bigwigs.sh`, 355 GB of `.sra` files), checked against their other 2020 files with `11_check_rebuilt_bigwigs.sh`. All 237 have the same exon sums, junctions and AUC file as in 2020, and a BigWig file with the same total coverage (19 differ by 1 to 5 bases out of 409 million or more, from float rounding).
    * In total, 361,310 of the 372,750 human samples and 417,024 of the 417,966 mouse samples now have a BigWig file at JHPCE. Without one: 11,440 human samples (10,609 SRA and 831 ANSWER_ALS) and 942 mouse samples (705 not on S3 and the 237 broken ones).
@@ -199,30 +199,27 @@ Before the full run, the total coverage of the BigWig files of all 778,571 sampl
 * Finished on 2026-12-25: 654 tasks, 5,382 core hours, no failures. The new files take 738 GB.
 * Checks after the run:
   * `31_compare_pilot.sh all`: all 146 files of the pilot are the same.
-  * `33_check_samples.sh`: every project has all its files, with the samples of its published `recount_qc` file. It found 38 mouse samples of 28 projects that were not in the sample list, because the overall list of mouse samples of recount3 (`sra.recount_project.MD.gz`) does not have them. They are the samples that the mouse fixes add back to the published files. `15_list_samples.sh` now adds them, and the 28 projects (8,939 samples) were counted again on 2026-12-28. **The new files have 778,553 samples of 18,869 projects.** The only published samples of these projects that they do not have are 665 of ANSWER_ALS_V5, which have no BigWig files. They are part of the 12,145 samples of recount3 without BigWig files (11,440 human and 705 mouse, see phase 1.2), which are not in the new files.
+  * `33_check_samples.sh`: every project has all its files, with the samples of its published `recount_qc` file. It found 38 mouse samples of 28 projects that were not in the sample list, because the overall list of mouse samples of recount3 (`sra.recount_project.MD.gz`) does not have them. They are the samples that the mouse fixes add back to the published files. `15_list_samples.sh` now adds them, and the 28 projects (8,939 samples) were counted again on 2026-12-28. **The new files had 778,553 samples of 18,869 projects** (778,816 of 18,870 with DGGCL, see below). The only published samples of these projects that they do not have are 665 of ANSWER_ALS_V5, which have no BigWig files. They are part of the 12,145 samples of recount3 without BigWig files (11,440 human and 705 mouse, see phase 1.2), which are not in the new files.
   * `36_added_auc.sh`: the BigWig files of the 38 samples can be read without errors.
   * `32_check_totals.sh`: no sample has more counts than its total coverage. The exons have 87.0% of the human coverage and 82.5% of the mouse coverage. 16 samples with very little coverage have 0 counts (11 of SRP041796, 4 of SRP144485 and 1 of SRP144016). The 28 realigned samples were not compared.
   * `35_low_samples.sh`: 778 samples have less than 5% of their coverage on the exons. Of the 772 that could be read, 759 have most of it on ERCC or SIRV spike-ins, which are not in the new annotations.
   * `34_test_create_rse.sh`: `recount3` loads 14 projects, from all the data sources. In the 4 with older counts to compare, the genes with the same exons have the same counts.
 * The published `recount_qc` files have 0 in the intron and junction columns of the 38 samples, and 19 of them also in `bc_auc`, so `transform_counts()` could not scale them. `code/mouse/07_fix_auc/03_fix_added_qc.sh` fills them in, and updates the junction columns of 6 samples whose junctions were repaired. Its 33 files replace those of `01_fix_auc` and `02_fix_intron_name` in the release.
+* **DGGCL**, added on 2026-12-29: this LIBD project (263 samples) has count, metadata and BigWig files on S3, but is missing from the list of LIBD samples of recount3 (`human/data_sources/LIBD/metadata/LIBD.recount_project.MD.gz`), which this plan started from. It was found when comparing all the public files with the lists (`code/final_checks`). Its 263 BigWig files were downloaded (`code/final_checks/13_download_bigwigs.sh`), have the coverage of its `recount_qc` file, and were counted as task 655 (`code/final_checks/14_add_DGGCL.sh`). The checks above were run again with it. The release has its 4 new files, and a list of LIBD samples with it (`code/release/10_libd_project_list.py`).
 
 ## Phase 4: release
 
 * Done on 2026-12-28: the release folder has these files and all the fixes, with a manifest and md5 sums. See [`release/README.md`](release/README.md). It includes the overall `sra.recount_project.MD.gz` of mouse with the 38 samples added (`code/release/01_project_list.py`), which `available_projects()` uses for the number of samples.
-* To do: upload the files (`release/files`). Adding files does not touch any file that users have cached.
-* recount3 R package:
-  * add `gencode_v50 = "G050"` (human) and `gencode_v25 = "M025"` (mouse) to the annotations of the recount3 servers (`.builtin_annotations()` in `R/utils-organisms.R`, which `annotation_options()` lists);
-  * update the documentation, NEWS and tests.
-  * The package only lets users pick the annotations it lists for the recount3 servers, so the new files are only usable with a version that lists them. The change can go to both Bioconductor devel and the current release branch (`RELEASE_3_24`), so users get it with a package update within days of the files being uploaded, without waiting for the next Bioconductor release. The fixes reach the users who had not downloaded the old files as soon as they are replaced. **recount3 does not check if the files in its cache have changed** (`BiocFileCache::bfcrpath()` returns the cached copy), so the others keep the old files until they remove them, for example with `recount3_cache_rm()`, or until a package update does it.
-* Documentation at <https://rna.recount.bio> (the annotations table and the GTF files), and an email draft to Chris et al.
+* To do: upload the files (`release/files`), with the scripts of the `release` folder. Adding files does not touch any file that users have cached.
+* recount3 R package: versions 1.24.23 (Bioconductor 3.24) and 1.25.26 (devel) add `gencode_v50 = "G050"` and `refseq_r202611 = "R202611"` for human, and `gencode_v25 = "M025"` for mouse. They are ready, and will be released after the upload.
+  * The package only lets users pick the annotations it lists for the recount3 servers, so the new files are only usable with a version that lists them. The change can go to both Bioconductor devel and the current release branch (`RELEASE_3_24`), so users get it with a package update within days of the files being uploaded, without waiting for the next Bioconductor release. The fixes reach the users who had not downloaded the old files as soon as they are replaced. The others need 1.24.23 or 1.25.26, which download again the cached files that changed. Older versions do not check it, so their users keep the old files until they remove them, for example with `recount3_cache_rm()`.
+* Documentation at <https://rna.recount.bio> (the annotations table and the GTF files).
 * Pull request to `monorail-external/reannotation` with the aggregation step (and any fixes to the earlier steps that phase 2 finds).
 
-## Open questions
+## Decisions
 
 Decided on 2026-12-21: mouse uses M25; the GTEx and TCGA BigWig files at JHPCE can be used; the BigWig files of samples without files at JHPCE can be downloaded; no newer RefSeq (`R109`) or FANTOM6 (`F006`) annotations for now.
 
 Decided on 2026-12-23: the new RefSeq annotation is `R202611` in recount3.
 
-Still open:
-
-1. Timing: release the fixes of `human_plan.md` and the mouse fix first, or wait and send one update with the fixes and the new annotation? The new annotation adds files and changes none, and the package change can go to `RELEASE_3_24` too (see [Phase 4](#phase-4-release)), so the wait is about compute: megadepth alone needs about 7,000 core hours for the samples at JHPCE (see [step 2.2](#phase-2-checks-of-the-method-on-a-pilot)), plus phase 1 (downloads, annotation files), the pilot checks and the aggregation.
+Decided on 2026-12-28: one update with all the fixes and the new annotations.

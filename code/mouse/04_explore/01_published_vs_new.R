@@ -1,6 +1,6 @@
 ## Are the wrong published counts of SRP170963 uniformly inflated (same
-## log fold changes as the new counts) or scrambled? Andrew Jaffe asked this on
-## 2026-12-15 after seeing https://github.com/LieberInstitute/recount3/issues/62.
+## log fold changes as the new counts) or scrambled? See
+## https://github.com/LieberInstitute/recount3/issues/62.
 ##
 ## We compare the published recount3 gene counts of SRP170963 with the new ones
 ## from code/mouse/03_sync/01_sync_to_recount3.R in 2 ways:

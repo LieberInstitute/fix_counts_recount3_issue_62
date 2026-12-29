@@ -42,7 +42,7 @@ The set `published_genes` has the published gene files of the human projects. `1
 
 `15_download_genes.sh`, `16_gene_maps.R` and `17_remake_genes.sh` remake the gene files of its project.
 
-The results are in `human_plan.md` and `code/mouse/README.md`.
+The results are in [`CHECKS.md`](../../CHECKS.md), `human_plan.md` and `code/mouse/README.md`.
 
 On the files of the pilot of `gencode_latest_counts_plan.md` (set `pilot`), this
 finds the known errors and nothing else.
