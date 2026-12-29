@@ -1,0 +1,92 @@
+organism	source	project	rail_id	problem	sample	junction_count	junction_coverage	mm_junctions	mm_reads
+human	LIBD	BSP2_DLPFC	1660235	other totals				179926	1398281
+human	LIBD	BSP2_DLPFC	1660763	other totals				177052	1403882
+human	LIBD	BSP2_DLPFC	1660995	other totals				156982	1048345
+human	LIBD	BSP2_DLPFC	3317892	other totals				265879	5855423
+human	LIBD	BSP2_DLPFC	3317940	other totals				377070	20998308
+human	LIBD	BSP2_DLPFC	3317941	other totals				252869	7007235
+human	LIBD	BSP2_DLPFC	3318453	other totals				260634	7111868
+human	LIBD	BSP2_DLPFC	3318973	other totals				231883	6816667
+human	LIBD	BSP2_DLPFC	3319428	other totals				207488	2586568
+human	LIBD	BSP2_DLPFC	3319989	other totals				271128	7500482
+human	LIBD	BSP2_DLPFC	3319990	other totals				172541	1146751
+human	LIBD	BSP2_DLPFC	3320453	other totals				253776	6754085
+human	LIBD	BSP2_DLPFC	3320516	other totals				221633	3527684
+human	LIBD	BSP2_DLPFC	3320972	other totals				252699	7689495
+human	LIBD	BSP2_DLPFC	3320990	other totals				179562	1703920
+human	LIBD	BSP2_DLPFC	3320996	other totals				216360	4228656
+human	LIBD	BSP2_DLPFC	3320997	other totals				196866	2232195
+human	LIBD	BSP2_DLPFC	3320998	other totals				264237	6802307
+human	LIBD	BSP2_DLPFC	3321004	other totals				259280	6866599
+human	LIBD	BSP2_DLPFC	3321005	other totals				233513	5490860
+human	LIBD	BSP2_DLPFC	3321988	other totals				220965	5718776
+human	LIBD	BSP2_DLPFC	6643064	other totals				243001	5137434
+human	LIBD	BSP2_HIPPO	1658947	other totals				273649	6864372
+human	LIBD	BSP2_HIPPO	1659235	other totals				273171	7025660
+human	LIBD	BSP2_HIPPO	1659239	other totals				283708	10085354
+human	LIBD	BSP2_HIPPO	1659458	other totals				253623	6653443
+human	LIBD	BSP2_HIPPO	1659459	other totals				265789	6069726
+human	LIBD	BSP2_HIPPO	1659714	other totals				261657	5142315
+human	LIBD	BSP2_HIPPO	1661023	other totals				263606	5988252
+human	LIBD	BSP2_HIPPO	3318469	other totals				262859	4978874
+human	LIBD	BSP2_HIPPO	3320509	other totals				252307	6368333
+human	LIBD	BSP2_HIPPO	3320516	other totals				300363	9166963
+mouse	sra	SRP150473	6066475	without junctions	SRR7324244	0	0		
+mouse	sra	SRP150473	6066799	without junctions	SRR7324249	0	0		
+mouse	sra	SRP150473	6067248	without junctions	SRR7324250	0	0		
+mouse	sra	SRP150473	6067310	without junctions	SRR7324251	0	0		
+mouse	sra	SRP150473	6067437	without junctions	SRR7324253	0	0		
+mouse	sra	SRP150473	6067503	without junctions	SRR7324254	0	0		
+mouse	sra	SRP150473	6067566	without junctions	SRR7324255	0	0		
+mouse	sra	SRP150473	6067691	without junctions	SRR7324257	0	0		
+mouse	sra	SRP150473	6068336	without junctions	SRR7324261	0	0		
+mouse	sra	SRP150473	6068593	without junctions	SRR7324265	0	0		
+mouse	sra	SRP150473	6068657	without junctions	SRR7324266	0	0		
+mouse	sra	SRP150473	6068848	without junctions	SRR7324269	0	0		
+mouse	sra	SRP150473	6069298	without junctions	SRR7324270	0	0		
+mouse	sra	SRP150473	6069426	without junctions	SRR7324272	0	0		
+mouse	sra	SRP150473	6069491	without junctions	SRR7324273	0	0		
+mouse	sra	SRP150473	6069616	without junctions	SRR7324275	0	0		
+mouse	sra	SRP150473	6069680	without junctions	SRR7324276	0	0		
+mouse	sra	SRP150473	6069806	without junctions	SRR7324278	0	0		
+mouse	sra	SRP150473	6069867	without junctions	SRR7324279	0	0		
+mouse	sra	SRP150473	6070380	without junctions	SRR7324281	0	0		
+mouse	sra	SRP150473	6070444	without junctions	SRR7324282	0	0		
+mouse	sra	SRP150473	6070510	without junctions	SRR7324283	0	0		
+mouse	sra	SRP150473	6070574	without junctions	SRR7324284	0	0		
+mouse	sra	SRP150473	6070763	without junctions	SRR7324287	0	0		
+mouse	sra	SRP150473	6070828	without junctions	SRR7324288	0	0		
+mouse	sra	SRP150473	6111348	without junctions	SRR7323501	0	0		
+mouse	sra	SRP150473	6111858	without junctions	SRR7323509	0	0		
+mouse	sra	SRP150473	6112369	without junctions	SRR7323511	0	0		
+mouse	sra	SRP150473	6113333	without junctions	SRR7323520	0	0		
+mouse	sra	SRP150473	6113462	without junctions	SRR7323522	0	0		
+mouse	sra	SRP150473	6113525	without junctions	SRR7323523	0	0		
+mouse	sra	SRP150473	6113589	without junctions	SRR7323524	0	0		
+mouse	sra	SRP150473	6114424	without junctions	SRR7323531	0	0		
+mouse	sra	SRP150473	6114550	without junctions	SRR7323533	0	0		
+mouse	sra	SRP150473	6114610	without junctions	SRR7323534	0	0		
+mouse	sra	SRP150473	6114739	without junctions	SRR7323536	0	0		
+mouse	sra	SRP150473	6115704	without junctions	SRR7323545	0	0		
+mouse	sra	SRP165933	6148542	without junctions	SRR8066746	0	0		
+mouse	sra	SRP170963	12204364	without junctions	SRR8249472	0	0		
+mouse	sra	SRP170963	12204997	without junctions	SRR8249477	0	0		
+mouse	sra	SRP170963	12208714	without junctions	SRR8249494	0	0		
+mouse	sra	SRP170963	12224581	without junctions	SRR8249510	0	0		
+mouse	sra	SRP216863	12094657	without junctions	SRR9864119	0	0		
+mouse	sra	SRP216863	12098508	without junctions	SRR9864137	0	0		
+mouse	sra	SRP216863	12102470	without junctions	SRR9864156	0	0		
+mouse	sra	SRP216863	12104641	without junctions	SRR9864167	0	0		
+mouse	sra	SRP216863	12124484	without junctions	SRR9864202	0	0		
+mouse	sra	SRP216863	12134472	without junctions	SRR9864250	0	0		
+mouse	sra	SRP216863	12143682	without junctions	SRR9864298	0	0		
+mouse	sra	SRP216863	12229707	without junctions	SRR9864538	0	0		
+mouse	sra	SRP216863	12263623	without junctions	SRR9864641	0	0		
+mouse	sra	SRP216863	12328004	without junctions	SRR9864838	0	0		
+mouse	sra	SRP216863	12328132	without junctions	SRR9864839	0	0		
+mouse	sra	SRP216863	12339655	without junctions	SRR9863893	0	0		
+mouse	sra	SRP216863	6053054	without junctions	SRR9864172	0	0		
+mouse	sra	SRP216863	6179318	without junctions	SRR9863927	0	0		
+mouse	sra	SRP216863	6179449	without junctions	SRR9863929	0	0		
+mouse	sra	SRP216863	6182520	without junctions	SRR9863959	0	0		
+mouse	sra	SRP216863	6183292	without junctions	SRR9863965	0	0		

@@ -1,0 +1,28 @@
+organism	source	result	n
+human	ANSWER_ALS	projects	4
+human	ANSWER_ALS	same totals	2229
+human	ANSWER_ALS	samples	2229
+human	LIBD	projects	4
+human	LIBD	projects with problems	3
+human	LIBD	same totals	263
+human	LIBD	samples	263
+human	TARGET_ALS	projects	5
+human	TARGET_ALS	same totals	683
+human	TARGET_ALS	samples	683
+human	ega	projects	3
+human	ega	same totals	8783
+human	ega	samples	8783
+human	gtex	projects	32
+human	gtex	same totals	19214
+human	gtex	samples	19214
+human	sra	missing, without junctions	698
+human	sra	projects	8787
+human	sra	same totals	328285
+human	sra	samples	328285
+human	tcga	projects	33
+human	tcga	same totals	11348
+human	tcga	samples	11348
+mouse	sra	missing, without junctions	1762
+mouse	sra	projects	10081
+mouse	sra	same totals	378479
+mouse	sra	samples	378479
