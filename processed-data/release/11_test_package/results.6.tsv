@@ -1,0 +1,5 @@
+project	annotation	type	rows	samples	qc_samples	dropped	not_in_pred	result
+ANSWER_ALS_V5	gencode_v50	gene	78941	452	1117	665	0	right
+ANSWER_ALS_V5	gencode_v50	exon	1122047	452	1117	665	0	right
+ANSWER_ALS_V5	refseq_r202611	gene	59274	452	1117	665	0	right
+ANSWER_ALS_V5	refseq_r202611	exon	388596	452	1117	665	0	right

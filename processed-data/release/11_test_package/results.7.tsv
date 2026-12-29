@@ -1,0 +1,5 @@
+project	annotation	type	rows	samples	qc_samples	dropped	not_in_pred	result
+ANSWER_ALS	gencode_v50	gene	0	0	166	166	NA	error, as expected
+ANSWER_ALS	gencode_v50	exon	0	0	166	166	NA	error, as expected
+ANSWER_ALS	refseq_r202611	gene	0	0	166	166	NA	error, as expected
+ANSWER_ALS	refseq_r202611	exon	0	0	166	166	NA	error, as expected

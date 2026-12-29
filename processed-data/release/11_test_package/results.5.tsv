@@ -1,0 +1,5 @@
+project	annotation	type	rows	samples	qc_samples	dropped	not_in_pred	result
+DGGCL	gencode_v50	gene	78941	263	263	0	0	right
+DGGCL	gencode_v50	exon	1122047	263	263	0	0	right
+DGGCL	refseq_r202611	gene	59274	263	263	0	0	right
+DGGCL	refseq_r202611	exon	388596	263	263	0	0	right

@@ -1,0 +1,5 @@
+project	annotation	type	rows	samples	qc_samples	dropped	not_in_pred	result
+SRP009615	gencode_v50	gene	78941	12	12	0	0	right
+SRP009615	gencode_v50	exon	1122047	12	12	0	0	right
+SRP009615	refseq_r202611	gene	59274	12	12	0	0	right
+SRP009615	refseq_r202611	exon	388596	12	12	0	0	right
