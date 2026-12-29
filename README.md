@@ -31,6 +31,10 @@ Each organism has its own folders, with numbered steps:
 
 `/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62`
 
+## License
+
+[MIT](LICENSE). `run_recount_unify.sh` and `get_unify_refs.sh`, in [`processed-data/mouse/01_setup`](processed-data/mouse/01_setup), are unchanged copies from [langmead-lab/monorail-external](https://github.com/langmead-lab/monorail-external), which also has an [MIT license](processed-data/mouse/01_setup/LICENSE.monorail-external).
+
 ## Internal
 
 * JHPCE permissions: `lieber_lcolladotor` and `recount3` have read, write and execute access (with inherited NFSv4 ACLs) to `/dcs07/lieber/lcolladotor/recount3_LIBD001`. After copying files in with `rsync -a`, `cp -p` or Cyberduck, re-run `bash /dcs07/lieber/lcolladotor/recount3_LIBD001/update_permissions.sh /dcs07/lieber/lcolladotor/recount3_LIBD001` from a compute node.
