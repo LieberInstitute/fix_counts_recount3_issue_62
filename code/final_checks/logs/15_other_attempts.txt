@@ -1,0 +1,11 @@
+Tue Dec 29 01:32:45 AM EST 2026
+763550 BigWig files of the backups
+212 projects in more than 1 tranche
+6622 runs to compare: Counter({('human', 'sra'): 4450, ('mouse', 'sra'): 2132, ('human', 'gtex'): 40})
+0 without a public file of that name []
+human	gtex	same file	40
+human	sra	other size	2
+human	sra	same file	4448
+mouse	sra	other size	5
+mouse	sra	same file	2127
+Tue Dec 29 01:49:47 AM EST 2026
