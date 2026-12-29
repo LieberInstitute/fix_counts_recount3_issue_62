@@ -1,0 +1,86 @@
+Tue Dec 29 02:13:16 AM EST 2026
+set	organism	source	type	annotation	files	result	samples
+exons	human	sra	exon	F006	200	same	7452
+exons	human	sra	exon	F006	200	same (no counts)	11
+exons	human	sra	exon	G026	199	same	7451
+exons	human	sra	exon	G026	199	same (no counts)	11
+exons	human	sra	exon	G029	199	same	7451
+exons	human	sra	exon	G029	199	same (no counts)	11
+exons	human	sra	exon	R109	200	same	7452
+exons	human	sra	exon	R109	200	same (no counts)	11
+genes	human	gtex	exon	ERCC	32	same	19214
+genes	human	gtex	exon	SIRV	32	same	19214
+genes	human	gtex	gene	ERCC	32	same	19214
+genes	human	gtex	gene	F006	32	same	19214
+genes	human	gtex	gene	G029	32	different	5
+genes	human	gtex	gene	G029	32	same	19209
+genes	human	gtex	gene	R109	32	same	19214
+genes	human	gtex	gene	SIRV	32	same	19214
+genes	human	sra	exon	ERCC	8677	no per-run file	1
+genes	human	sra	exon	ERCC	8677	same	316301
+genes	human	sra	exon	ERCC	8677	same (no counts)	141
+genes	human	sra	exon	SIRV	8677	no per-run file	1
+genes	human	sra	exon	SIRV	8677	same	316301
+genes	human	sra	exon	SIRV	8677	same (no counts)	141
+genes	human	sra	gene	ERCC	8677	no per-run file	1
+genes	human	sra	gene	ERCC	8677	same	316301
+genes	human	sra	gene	ERCC	8677	same (no counts)	141
+genes	human	sra	gene	F006	8676	no per-run file	1
+genes	human	sra	gene	F006	8676	same	316273
+genes	human	sra	gene	F006	8676	same (no counts)	141
+genes	human	sra	gene	G029	8676	different	2
+genes	human	sra	gene	G029	8676	no per-run file	1
+genes	human	sra	gene	G029	8676	same	316271
+genes	human	sra	gene	G029	8676	same (no counts)	141
+genes	human	sra	gene	R109	8676	different	2
+genes	human	sra	gene	R109	8676	no per-run file	1
+genes	human	sra	gene	R109	8676	same	316271
+genes	human	sra	gene	R109	8676	same (no counts)	141
+genes	human	sra	gene	SIRV	8677	no per-run file	1
+genes	human	sra	gene	SIRV	8677	same	316301
+genes	human	sra	gene	SIRV	8677	same (no counts)	141
+genes	human	tcga	exon	ERCC	33	same	11348
+genes	human	tcga	exon	SIRV	33	same	11348
+genes	human	tcga	gene	ERCC	33	same	11348
+genes	human	tcga	gene	F006	33	same	11348
+genes	human	tcga	gene	G029	33	same	11348
+genes	human	tcga	gene	R109	33	same	11348
+genes	human	tcga	gene	SIRV	33	same	11348
+genes	mouse	sra	exon	ERCC	10060	same	407629
+genes	mouse	sra	exon	ERCC	10060	same (no counts)	273
+genes	mouse	sra	exon	SIRV	10060	same	407629
+genes	mouse	sra	exon	SIRV	10060	same (no counts)	273
+genes	mouse	sra	gene	ERCC	10060	same	407629
+genes	mouse	sra	gene	ERCC	10060	same (no counts)	273
+genes	mouse	sra	gene	SIRV	10060	same	407629
+genes	mouse	sra	gene	SIRV	10060	same (no counts)	273
+newer	human	ANSWER_ALS	exon	G026	4	new annotation: same	1398
+newer	human	ANSWER_ALS	exon	G026	4	without new counts	831
+newer	human	ANSWER_ALS	gene	G026	4	genes with 1 exon segment: same	2229
+newer	human	ANSWER_ALS	gene	G026	4	new annotation: same	1398
+newer	human	ANSWER_ALS	gene	G026	4	without new counts	831
+newer	human	LIBD	exon	G026	4	new annotation: same	1466
+newer	human	LIBD	gene	G026	4	genes with 1 exon segment: same	1466
+newer	human	LIBD	gene	G026	4	new annotation: same	1466
+newer	human	TARGET_ALS	exon	G026	5	new annotation: same	683
+newer	human	TARGET_ALS	gene	G026	5	genes with 1 exon segment: same	683
+newer	human	TARGET_ALS	gene	G026	5	new annotation: same	683
+newer	human	ega	exon	G026	3	new annotation: same	8783
+newer	human	ega	gene	G026	3	genes with 1 exon segment: same	8783
+newer	human	ega	gene	G026	3	new annotation: same	8783
+newer	human	sra	exon	G026	125	new annotation: same	2238
+newer	human	sra	exon	G026	125	without new counts	10609
+newer	human	sra	gene	G026	125	genes with 1 exon segment: same	12847
+newer	human	sra	gene	G026	125	new annotation: same	2238
+newer	human	sra	gene	G026	125	without new counts	10609
+newer	human	tcga	gene	G026	1	without new counts	25
+newer	mouse	sra	exon	M023	28	new annotation: same	402
+newer	mouse	sra	exon	M023	28	without new counts	705
+newer	mouse	sra	gene	M023	28	genes with 1 exon segment: same	1107
+newer	mouse	sra	gene	M023	28	new annotation: same	402
+newer	mouse	sra	gene	M023	28	without new counts	705
+
+Errors:
+0
+Different: 9 Counter({('genes', 'human', 'gtex', 'gene', 'G029'): 5, ('genes', 'human', 'sra', 'gene', 'R109'): 2, ('genes', 'human', 'sra', 'gene', 'G029'): 2})
+Tue Dec 29 02:14:07 AM EST 2026

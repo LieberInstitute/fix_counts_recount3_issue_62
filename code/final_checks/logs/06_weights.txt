@@ -1,0 +1,36 @@
+Mon Dec 28 10:07:51 PM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+human: 29466 genes
+mouse: 55266 genes
+mouse gene 55266 in both annotations
+mouse exon 447280 in both annotations
+mouse 22189 genes with one exon segment
+human gene 29466 in both annotations
+human exon 502864 in both annotations
+human 24757 genes with one exon segment
+human gene G026: 63856 rows
+human gene G029: 64837 rows
+human gene F006: 124047 rows
+human gene R109: 54042 rows
+human gene ERCC: 92 rows
+human gene SIRV: 7 rows
+human exon G026: 1299686 rows
+human exon G029: 1377601 rows
+human exon F006: 4304591 rows
+human exon R109: 1947096 rows
+human exon ERCC: 92 rows
+human exon SIRV: 357 rows
+mouse gene M023: 55421 rows
+mouse gene ERCC: 92 rows
+mouse gene SIRV: 7 rows
+mouse exon M023: 841916 rows
+mouse exon ERCC: 92 rows
+mouse exon SIRV: 357 rows
+Mon Dec 28 10:08:32 PM EST 2026
