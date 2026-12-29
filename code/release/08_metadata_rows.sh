@@ -9,8 +9,10 @@
 
 ## recount3::read_metadata() merges the metadata files of a project, and only keeps the
 ## samples that are in all of them. Lists the SRA samples of the recount_qc files that
-## are not in the public recount_pred or recount_seq_qc files, so create_rse() drops
-## them. Not every project has these 2 files. They are small (about 0.5 KB each).
+## are not in the public recount_pred or recount_seq_qc files. If other samples of the
+## project are, create_rse() drops them (1,754 samples of 59 projects, until recount3
+## 1.24.22 and 1.25.25). If the file has no samples, it ignores the file (11,383 samples of
+## 364 projects). Not every project has these 2 files. They are small (about 0.5 KB each).
 ##
 ## Writes processed-data/release/08_metadata_rows/missing.tsv: organism, project,
 ## sample, and file without it
