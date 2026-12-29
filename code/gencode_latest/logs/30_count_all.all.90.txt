@@ -1,0 +1,47 @@
+**** Job starts ****
+Thu Dec 24 07:09:13 AM EST 2026
+compute-099.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38628463
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 07:09:15.883145 task 90: 30 human projects, 810 samples, 8 cores
+30 projects to do
+2026-12-24 07:12:44.468911 done: SRP030401, 27 samples
+2026-12-24 07:15:48.406588 done: SRP032743, 27 samples
+2026-12-24 07:16:16.719977 done: SRP037722, 27 samples
+2026-12-24 07:19:39.245526 done: SRP043960, 27 samples
+2026-12-24 07:22:44.17083 done: SRP044766, 27 samples
+2026-12-24 07:26:01.141489 done: SRP044917, 27 samples
+2026-12-24 07:29:18.345072 done: SRP053186, 27 samples
+2026-12-24 07:32:36.889317 done: SRP058310, 27 samples
+2026-12-24 07:35:46.839228 done: SRP058414, 27 samples
+2026-12-24 07:39:00.85498 done: SRP063500, 27 samples
+2026-12-24 07:42:21.940582 done: SRP067516, 27 samples
+2026-12-24 07:45:39.830293 done: SRP070828, 27 samples
+2026-12-24 07:48:56.296418 done: SRP072528, 27 samples
+2026-12-24 07:52:11.648011 done: SRP072825, 27 samples
+2026-12-24 07:55:25.732889 done: SRP074344, 27 samples
+2026-12-24 07:58:24.450453 done: SRP076032, 27 samples
+2026-12-24 08:01:51.950075 done: SRP081272, 27 samples
+2026-12-24 08:05:04.619316 done: SRP083768, 27 samples
+2026-12-24 08:08:18.53442 done: SRP092501, 27 samples
+2026-12-24 08:11:31.334897 done: SRP092641, 27 samples
+2026-12-24 08:14:50.504535 done: SRP096982, 27 samples
+2026-12-24 08:18:04.408551 done: SRP105329, 27 samples
+2026-12-24 08:21:04.18964 done: SRP113796, 27 samples
+2026-12-24 08:24:18.781432 done: SRP114792, 27 samples
+2026-12-24 08:27:23.847842 done: SRP115192, 27 samples
+2026-12-24 08:30:28.789576 done: SRP115217, 27 samples
+2026-12-24 08:33:50.108816 done: SRP125179, 27 samples
+2026-12-24 08:37:01.024454 done: SRP126189, 27 samples
+2026-12-24 08:40:10.042686 done: SRP126844, 27 samples
+2026-12-24 08:43:30.34237 done: SRP127181, 27 samples
+2026-12-24 08:43:30.34713 30 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 08:43:30 AM EST 2026

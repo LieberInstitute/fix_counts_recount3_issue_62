@@ -1,0 +1,35 @@
+**** Job starts ****
+Fri Dec 25 01:11:37 AM EST 2026
+compute-168.cm.cluster
+Temporary files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/30_count_all/tmp/all.38643702
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-25 01:11:37.89093 task 531: 3 mouse projects, 1273 samples, 8 cores
+3 projects to do
+2026-12-25 01:15:15.115034 SRP217525 chunk 1 of 5
+2026-12-25 01:18:46.438862 SRP217525 chunk 2 of 5
+2026-12-25 01:22:18.273046 SRP217525 chunk 3 of 5
+2026-12-25 01:25:46.832802 SRP217525 chunk 4 of 5
+2026-12-25 01:26:49.477963 SRP217525 chunk 5 of 5
+2026-12-25 01:27:03.36833 done: SRP217525, 428 samples
+2026-12-25 01:30:37.661275 SRP066963 chunk 1 of 5
+2026-12-25 01:34:29.833886 SRP066963 chunk 2 of 5
+2026-12-25 01:38:27.163517 SRP066963 chunk 3 of 5
+2026-12-25 01:42:41.041855 SRP066963 chunk 4 of 5
+2026-12-25 01:44:05.139793 SRP066963 chunk 5 of 5
+2026-12-25 01:44:19.901879 done: SRP066963, 425 samples
+2026-12-25 01:48:29.443053 SRP045775 chunk 1 of 5
+2026-12-25 01:52:21.956681 SRP045775 chunk 2 of 5
+2026-12-25 01:56:13.865702 SRP045775 chunk 3 of 5
+2026-12-25 01:59:58.282192 SRP045775 chunk 4 of 5
+2026-12-25 02:00:46.390896 SRP045775 chunk 5 of 5
+2026-12-25 02:00:52.469339 done: SRP045775, 420 samples
+2026-12-25 02:00:52.473372 3 projects done, 0 failed
+**** Job ends ****
+Fri Dec 25 02:00:52 AM EST 2026

@@ -1,0 +1,41 @@
+**** Job starts ****
+Thu Dec 24 10:30:53 PM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38641797
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 22:30:54.74949 task 458: 8 mouse projects, 1456 samples, 8 cores
+8 projects to do
+2026-12-24 22:34:49.363087 ERP015330 chunk 1 of 2
+2026-12-24 22:38:22.106266 ERP015330 chunk 2 of 2
+2026-12-24 22:38:29.985959 done: ERP015330, 184 samples
+2026-12-24 22:41:27.951871 SRP090754 chunk 1 of 2
+2026-12-24 22:43:59.69363 SRP090754 chunk 2 of 2
+2026-12-24 22:44:04.679831 done: SRP090754, 184 samples
+2026-12-24 22:46:59.231392 SRP215924 chunk 1 of 2
+2026-12-24 22:49:29.895138 SRP215924 chunk 2 of 2
+2026-12-24 22:49:34.600902 done: SRP215924, 184 samples
+2026-12-24 22:53:41.776837 ERP107948 chunk 1 of 2
+2026-12-24 22:57:16.437114 ERP107948 chunk 2 of 2
+2026-12-24 22:57:25.671235 done: ERP107948, 183 samples
+2026-12-24 23:01:48.493391 SRP033021 chunk 1 of 2
+2026-12-24 23:05:31.55787 SRP033021 chunk 2 of 2
+2026-12-24 23:05:40.780164 done: SRP033021, 181 samples
+2026-12-24 23:09:19.348185 ERP005289 chunk 1 of 2
+2026-12-24 23:12:16.695787 ERP005289 chunk 2 of 2
+2026-12-24 23:12:24.285196 done: ERP005289, 180 samples
+2026-12-24 23:16:00.940144 SRP095191 chunk 1 of 2
+2026-12-24 23:18:57.910358 SRP095191 chunk 2 of 2
+2026-12-24 23:19:05.189114 done: SRP095191, 180 samples
+2026-12-24 23:22:35.511388 SRP148968 chunk 1 of 2
+2026-12-24 23:25:20.581089 SRP148968 chunk 2 of 2
+2026-12-24 23:25:25.223225 done: SRP148968, 180 samples
+2026-12-24 23:25:25.26053 8 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 11:25:25 PM EST 2026

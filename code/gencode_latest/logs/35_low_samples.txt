@@ -1,0 +1,54 @@
+Mon Dec 28 12:56:01 PM EST 2026
+778 /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/35_low_samples/list.tsv
+     92 ERCC
+    208 SIRV
+772 samples, 759 with most of the coverage on spike-ins, 6 not read (only as .zst)
+human ERP007170	4 samples	exons 0.014	spike-ins 0.954	not mostly spike-ins: 0
+human ERP104512	16 samples	exons 0.009	spike-ins 0.935	not mostly spike-ins: 0
+human ERP108653	18 samples	exons 0.004	spike-ins 0.947	not mostly spike-ins: 0
+human ERP114425	6 samples	exons 0.004	spike-ins 0.994	not mostly spike-ins: 0
+human SRP017352	8 samples	exons 0.002	spike-ins 0.995	not mostly spike-ins: 0
+human SRP025982	28 samples	exons 0.001	spike-ins 0.999	not mostly spike-ins: 0
+human SRP066781	3 samples	exons 0.014	spike-ins 0.982	not mostly spike-ins: 0
+human SRP067502	2 samples	exons 0.012	spike-ins 0.973	not mostly spike-ins: 0
+human SRP068609	7 samples	exons 0.029	spike-ins 0.937	not mostly spike-ins: 0
+human SRP079058	2 samples	exons 0.015	spike-ins 0.958	not mostly spike-ins: 0
+human SRP099258	11 samples	exons 0.003	spike-ins 0.997	not mostly spike-ins: 0
+human SRP100157	9 samples	exons 0.006	spike-ins 0.993	not mostly spike-ins: 0
+human SRP110699	8 samples	exons 0.036	spike-ins 0.947	not mostly spike-ins: 0
+human SRP113436	3 samples	exons 0.028	spike-ins 0.885	not mostly spike-ins: 0
+human SRP117061	35 samples	exons 0.001	spike-ins 0.997	not mostly spike-ins: 0
+human SRP149711	262 samples	exons 0.004	spike-ins 0.983	not mostly spike-ins: 0
+human SRP155363	16 samples	exons 0.014	spike-ins 0.938	not mostly spike-ins: 0
+human SRP162300	10 samples	exons 0.007	spike-ins 0.951	not mostly spike-ins: 0
+human SRP170038	7 samples	exons 0.020	spike-ins 0.978	not mostly spike-ins: 0
+human SRP183515	5 samples	exons 0.026	spike-ins 0.847	not mostly spike-ins: 0
+human SRP215251	1 samples	exons 0.010	spike-ins 0.966	not mostly spike-ins: 0
+human YOUNG_MICROGLIA_SC	75 samples	exons 0.037	spike-ins 0.937	not mostly spike-ins: 0
+mouse ERP011804	24 samples	exons 0.003	spike-ins 0.993	not mostly spike-ins: 0
+mouse ERP015781	20 samples	exons 0.011	spike-ins 1.020	not mostly spike-ins: 0
+mouse ERP022096	3 samples	exons 0.002	spike-ins 1.033	not mostly spike-ins: 0
+mouse ERP022251	20 samples	exons 0.011	spike-ins 1.020	not mostly spike-ins: 0
+mouse ERP109227	1 samples	exons 0.035	spike-ins 0.833	not mostly spike-ins: 0
+mouse ERP116381	18 samples	exons 0.002	spike-ins 0.998	not mostly spike-ins: 0
+mouse SRP068706	19 samples	exons 0.017	spike-ins 0.921	not mostly spike-ins: 0
+mouse SRP075720	4 samples	exons 0.002	spike-ins 0.982	not mostly spike-ins: 0
+mouse SRP079690	4 samples	exons 0.003	spike-ins 0.996	not mostly spike-ins: 0
+mouse SRP090854	3 samples	exons 0.029	spike-ins 0.949	not mostly spike-ins: 0
+mouse SRP092523	3 samples	exons 0.005	spike-ins 0.990	not mostly spike-ins: 0
+mouse SRP106662	6 samples	exons 0.011	spike-ins 0.957	not mostly spike-ins: 0
+mouse SRP148573	51 samples	exons 0.001	spike-ins 0.999	not mostly spike-ins: 0
+mouse SRP149711	29 samples	exons 0.002	spike-ins 0.996	not mostly spike-ins: 0
+mouse SRP176417	7 samples	exons 0.012	spike-ins 0.982	not mostly spike-ins: 0
+mouse SRP218553	3 samples	exons 0.021	spike-ins 0.970	not mostly spike-ins: 0
+human SRP064802	1 samples	exons 0.043	spike-ins 0.000	not mostly spike-ins: 1
+human SRP194241	8 samples	exons 0.013	spike-ins 0.878	not mostly spike-ins: 1
+mouse SRP004912	1 samples	exons 0.005	spike-ins 0.000	not mostly spike-ins: 1
+mouse SRP111136	1 samples	exons 0.018	spike-ins 0.000	not mostly spike-ins: 1
+mouse SRP126213	1 samples	exons 0.019	spike-ins 0.178	not mostly spike-ins: 1
+mouse SRP126788	2 samples	exons 0.024	spike-ins 0.540	not mostly spike-ins: 1
+mouse SRP137060	1 samples	exons 0.039	spike-ins 0.000	not mostly spike-ins: 1
+mouse SRP193944	1 samples	exons 0.032	spike-ins 0.000	not mostly spike-ins: 1
+mouse SRP094047	2 samples	exons 0.046	spike-ins 0.000	not mostly spike-ins: 2
+mouse ERP110252	3 samples	exons 0.047	spike-ins 0.000	not mostly spike-ins: 3
+Mon Dec 28 12:56:34 PM EST 2026

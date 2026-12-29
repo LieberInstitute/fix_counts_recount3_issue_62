@@ -1,0 +1,41 @@
+**** Job starts ****
+Thu Dec 24 08:36:10 AM EST 2026
+compute-099.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38628892
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 08:36:11.234726 task 129: 8 human projects, 818 samples, 8 cores
+8 projects to do
+2026-12-24 08:47:25.032074 SRP102542 chunk 1 of 2
+2026-12-24 08:48:10.360298 SRP102542 chunk 2 of 2
+2026-12-24 08:48:31.935233 done: SRP102542, 103 samples
+2026-12-24 08:59:41.386769 SRP111343 chunk 1 of 2
+2026-12-24 09:00:27.856448 SRP111343 chunk 2 of 2
+2026-12-24 09:00:50.552319 done: SRP111343, 103 samples
+2026-12-24 09:11:31.401128 SRP220251 chunk 1 of 2
+2026-12-24 09:12:16.092858 SRP220251 chunk 2 of 2
+2026-12-24 09:12:40.203058 done: SRP220251, 103 samples
+2026-12-24 09:22:54.94136 ERP003917 chunk 1 of 2
+2026-12-24 09:23:39.673312 ERP003917 chunk 2 of 2
+2026-12-24 09:23:58.626367 done: ERP003917, 102 samples
+2026-12-24 09:34:49.994584 ERP013498 chunk 1 of 2
+2026-12-24 09:35:35.917319 ERP013498 chunk 2 of 2
+2026-12-24 09:35:58.564885 done: ERP013498, 102 samples
+2026-12-24 09:46:29.948193 SRP065273 chunk 1 of 2
+2026-12-24 09:47:13.751789 SRP065273 chunk 2 of 2
+2026-12-24 09:47:33.754169 done: SRP065273, 102 samples
+2026-12-24 09:58:14.49546 YOUNG_MICROGLIA_BULK chunk 1 of 2
+2026-12-24 09:59:00.400578 YOUNG_MICROGLIA_BULK chunk 2 of 2
+2026-12-24 09:59:25.189207 done: YOUNG_MICROGLIA_BULK, 102 samples
+2026-12-24 10:10:48.903547 SRP072920 chunk 1 of 2
+2026-12-24 10:11:36.135128 SRP072920 chunk 2 of 2
+2026-12-24 10:12:04.989434 done: SRP072920, 101 samples
+2026-12-24 10:12:04.992484 8 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 10:12:05 AM EST 2026

@@ -1,0 +1,45 @@
+**** Job starts ****
+Thu Dec 24 05:43:27 PM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38636860
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 17:43:27.979118 task 333: 28 human projects, 786 samples, 8 cores
+28 projects to do
+2026-12-24 17:45:11.864594 done: SRP182032, 29 samples
+2026-12-24 17:47:08.060126 done: SRP223534, 29 samples
+2026-12-24 17:48:49.230424 done: ERP021298, 28 samples
+2026-12-24 17:51:00.963645 done: ERP110099, 28 samples
+2026-12-24 17:53:09.689428 done: SRP026600, 28 samples
+2026-12-24 17:55:02.593019 done: SRP042153, 28 samples
+2026-12-24 17:57:02.521747 done: SRP042282, 28 samples
+2026-12-24 17:58:51.852072 done: SRP044181, 28 samples
+2026-12-24 18:00:35.242361 done: SRP045222, 28 samples
+2026-12-24 18:02:33.307005 done: SRP050134, 28 samples
+2026-12-24 18:04:27.568572 done: SRP050193, 28 samples
+2026-12-24 18:06:16.45306 done: SRP051320, 28 samples
+2026-12-24 18:08:12.829065 done: SRP053791, 28 samples
+2026-12-24 18:10:04.771743 done: SRP057087, 28 samples
+2026-12-24 18:11:55.499847 done: SRP061639, 28 samples
+2026-12-24 18:13:43.647875 done: SRP062203, 28 samples
+2026-12-24 18:15:50.664787 done: SRP070710, 28 samples
+2026-12-24 18:17:33.81642 done: SRP070776, 28 samples
+2026-12-24 18:19:11.905377 done: SRP072804, 28 samples
+2026-12-24 18:21:11.396322 done: SRP075717, 28 samples
+2026-12-24 18:22:50.925485 done: SRP076222, 28 samples
+2026-12-24 18:24:28.069915 done: SRP076277, 28 samples
+2026-12-24 18:26:00.473178 done: SRP092010, 28 samples
+2026-12-24 18:27:35.900538 done: SRP098484, 28 samples
+2026-12-24 18:29:51.160105 done: SRP098555, 28 samples
+2026-12-24 18:31:37.320387 done: SRP098683, 28 samples
+2026-12-24 18:33:26.736221 done: SRP099137, 28 samples
+2026-12-24 18:35:19.178728 done: SRP107366, 28 samples
+2026-12-24 18:35:19.30268 28 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 06:35:19 PM EST 2026

@@ -1,0 +1,25 @@
+**** Job starts ****
+Fri Dec 25 02:59:45 AM EST 2026
+compute-169.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38645776
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-25 02:59:46.230164 task 586: 2 human projects, 557 samples, 8 cores
+2 projects to do
+2026-12-25 03:05:40.383815 SRP274326 chunk 1 of 3
+2026-12-25 03:11:29.574392 SRP274326 chunk 2 of 3
+2026-12-25 03:16:09.828675 SRP274326 chunk 3 of 3
+2026-12-25 03:16:44.941787 done: SRP274326, 279 samples
+2026-12-25 03:21:58.055854 SRP068609 chunk 1 of 3
+2026-12-25 03:27:28.725566 SRP068609 chunk 2 of 3
+2026-12-25 03:31:22.011716 SRP068609 chunk 3 of 3
+2026-12-25 03:31:44.417161 done: SRP068609, 278 samples
+2026-12-25 03:31:44.438522 2 projects done, 0 failed
+**** Job ends ****
+Fri Dec 25 03:31:44 AM EST 2026

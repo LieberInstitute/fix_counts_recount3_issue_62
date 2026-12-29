@@ -1,0 +1,47 @@
+**** Job starts ****
+Thu Dec 24 01:18:00 PM EST 2026
+compute-099.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38630568
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 13:18:02.079779 task 237: 30 human projects, 802 samples, 8 cores
+30 projects to do
+2026-12-24 13:21:26.296516 done: SRP128653, 27 samples
+2026-12-24 13:24:26.544028 done: SRP131025, 27 samples
+2026-12-24 13:27:41.321584 done: SRP131337, 27 samples
+2026-12-24 13:30:40.615029 done: SRP131419, 27 samples
+2026-12-24 13:33:51.299973 done: SRP139860, 27 samples
+2026-12-24 13:37:05.096449 done: SRP141411, 27 samples
+2026-12-24 13:40:11.823459 done: SRP143362, 27 samples
+2026-12-24 13:42:41.946332 done: SRP144499, 27 samples
+2026-12-24 13:45:57.08545 done: SRP151170, 27 samples
+2026-12-24 13:49:13.461722 done: SRP151606, 27 samples
+2026-12-24 13:52:46.023447 done: SRP152557, 27 samples
+2026-12-24 13:55:50.478384 done: SRP153410, 27 samples
+2026-12-24 13:59:08.720581 done: SRP155230, 27 samples
+2026-12-24 14:02:26.69993 done: SRP156963, 27 samples
+2026-12-24 14:05:39.011536 done: SRP158622, 27 samples
+2026-12-24 14:08:53.794554 done: SRP165725, 27 samples
+2026-12-24 14:12:19.188785 done: SRP178454, 27 samples
+2026-12-24 14:15:42.182947 done: SRP187527, 27 samples
+2026-12-24 14:19:01.38499 done: SRP189352, 27 samples
+2026-12-24 14:22:13.763798 done: SRP200094, 27 samples
+2026-12-24 14:25:19.375901 done: SRP217483, 27 samples
+2026-12-24 14:28:38.579156 done: SRP218354, 27 samples
+2026-12-24 14:32:49.616552 done: DRP001919, 26 samples
+2026-12-24 14:36:00.685901 done: DRP003868, 26 samples
+2026-12-24 14:39:18.415009 done: ERP015474, 26 samples
+2026-12-24 14:42:29.187015 done: ERP105014, 26 samples
+2026-12-24 14:45:33.507624 done: ERP109693, 26 samples
+2026-12-24 14:48:41.432592 done: SRP018218, 26 samples
+2026-12-24 14:51:42.990083 done: SRP022913, 26 samples
+2026-12-24 14:53:34.46003 done: SRP028887, 26 samples
+2026-12-24 14:53:34.465232 30 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 02:53:34 PM EST 2026

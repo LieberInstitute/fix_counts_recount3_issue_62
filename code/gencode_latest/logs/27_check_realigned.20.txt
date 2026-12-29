@@ -1,0 +1,14 @@
+mouse	SRP150473	SRR7319707	all.exon_bw_count	identical (710078 lines, 0 differ)
+mouse	SRP150473	SRR7319707	unique.exon_bw_count	identical (710078 lines, 0 differ)
+mouse	SRP150473	SRR7319707	all.gene_fc_count	identical (1282 lines, 0 differ)
+mouse	SRP150473	SRR7319707	unique.gene_fc_count	identical (1050 lines, 0 differ)
+mouse	SRP150473	SRR7319707	all.exon_fc_count	identical (5104 lines, 0 differ)
+mouse	SRP150473	SRR7319707	unique.exon_fc_count	identical (5104 lines, 0 differ)
+mouse	SRP150473	SRR7319707	sjout	identical (658 lines, 0 differ)
+mouse	SRP150473	SRR7319707	bamcount_auc.tsv	identical
+mouse	SRP150473	SRR7319707	bamcount_frag.tsv (sorted)	identical
+mouse	SRP150473	SRR7319707	align.log statistics	identical
+mouse	SRP150473	SRR7319707	original all.bw	exit status 0, 5879 megadepth errors; 421 of 710078 exons differ (by up to 157839); total coverage 119058253, expected 123392232
+mouse	SRP150473	SRR7319707	original unique.bw	exit status 0, 0 megadepth errors; 0 of 710078 exons differ (by up to 0); total coverage 85700978, expected 85700978
+mouse	SRP150473	SRR7319707	new all.bw	exit status 0, 0 megadepth errors; 0 of 710078 exons differ (by up to 0); total coverage 123392232, expected 123392232
+mouse	SRP150473	SRR7319707	new unique.bw	exit status 0, 0 megadepth errors; 0 of 710078 exons differ (by up to 0); total coverage 85700978, expected 85700978

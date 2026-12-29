@@ -1,0 +1,15 @@
+/var/spool/slurm/d/job38621973/slurm_script: line 48: 1385430 Segmentation fault      (core dumped) singularity exec -B "${dir}" "${SIF}" /recount-unify/rejoin/megadepth120 "${dir}/${P}.${type}.bw" 2> "${id}.log2" < /dev/null
+mouse	SRP170013	SRR8225116	all.exon_bw_count	identical (710078 lines, 0 differ)
+mouse	SRP170013	SRR8225116	unique.exon_bw_count	identical (710078 lines, 0 differ)
+mouse	SRP170013	SRR8225116	all.gene_fc_count	identical (20888 lines, 0 differ)
+mouse	SRP170013	SRR8225116	unique.gene_fc_count	identical (19875 lines, 0 differ)
+mouse	SRP170013	SRR8225116	all.exon_fc_count	identical (508996 lines, 0 differ)
+mouse	SRP170013	SRR8225116	unique.exon_fc_count	identical (508996 lines, 0 differ)
+mouse	SRP170013	SRR8225116	sjout	identical (121542 lines, 0 differ)
+mouse	SRP170013	SRR8225116	bamcount_auc.tsv	identical
+mouse	SRP170013	SRR8225116	bamcount_frag.tsv (sorted)	identical
+mouse	SRP170013	SRR8225116	align.log statistics	identical
+mouse	SRP170013	SRR8225116	original all.bw	exit status 0, 610 megadepth errors; 489 of 710078 exons differ (by up to 32108); total coverage NA, expected 408546567
+mouse	SRP170013	SRR8225116	original unique.bw	exit status 0, 0 megadepth errors; 0 of 710078 exons differ (by up to 0); total coverage 357838202, expected 357838202
+mouse	SRP170013	SRR8225116	new all.bw	exit status 0, 0 megadepth errors; 0 of 710078 exons differ (by up to 0); total coverage 408546567, expected 408546567
+mouse	SRP170013	SRR8225116	new unique.bw	exit status 0, 0 megadepth errors; 0 of 710078 exons differ (by up to 0); total coverage 357838202, expected 357838202

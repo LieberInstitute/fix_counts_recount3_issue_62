@@ -1,0 +1,44 @@
+**** Job starts ****
+Thu Dec 24 01:49:29 PM EST 2026
+compute-094.cm.cluster
+Temporary files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/30_count_all/tmp/all.38630770
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 13:49:37.602271 task 246: 27 human projects, 802 samples, 8 cores
+27 projects to do
+2026-12-24 13:53:16.306917 done: SRP165233, 30 samples
+2026-12-24 13:56:45.3015 done: SRP165866, 30 samples
+2026-12-24 14:00:08.526546 done: SRP168244, 30 samples
+2026-12-24 14:03:34.322043 done: SRP168357, 30 samples
+2026-12-24 14:07:04.200721 done: SRP171066, 30 samples
+2026-12-24 14:10:37.843856 done: SRP171145, 30 samples
+2026-12-24 14:14:14.990021 done: SRP173049, 30 samples
+2026-12-24 14:17:59.335413 done: SRP174367, 30 samples
+2026-12-24 14:21:26.606839 done: SRP181859, 30 samples
+2026-12-24 14:24:48.066668 done: SRP183467, 30 samples
+2026-12-24 14:28:14.030453 done: SRP186927, 30 samples
+2026-12-24 14:31:48.463876 done: SRP188994, 30 samples
+2026-12-24 14:35:09.648987 done: SRP189867, 30 samples
+2026-12-24 14:38:48.169039 done: SRP194000, 30 samples
+2026-12-24 14:42:32.162932 done: SRP198222, 30 samples
+2026-12-24 14:46:02.862825 done: SRP217300, 30 samples
+2026-12-24 14:49:32.385316 done: SRP217545, 30 samples
+2026-12-24 14:52:38.264264 done: SRP221943, 30 samples
+2026-12-24 14:56:20.092503 done: SRP288163, 30 samples
+2026-12-24 14:59:53.113585 done: ERP006650, 29 samples
+2026-12-24 15:03:28.115138 done: ERP022968, 29 samples
+2026-12-24 15:06:51.450451 done: ERP107744, 29 samples
+2026-12-24 15:10:10.639863 done: SRP011924, 29 samples
+2026-12-24 15:13:47.75899 done: SRP016568, 29 samples
+2026-12-24 15:17:00.380246 done: SRP018861, 29 samples
+2026-12-24 15:20:17.973986 done: SRP033119, 29 samples
+2026-12-24 15:24:09.486241 done: SRP049068, 29 samples
+2026-12-24 15:24:09.521112 27 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 03:24:10 PM EST 2026

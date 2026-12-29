@@ -1,0 +1,32 @@
+**** Job starts ****
+Thu Dec 24 10:44:06 PM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38641921
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 22:44:07.449025 task 462: 5 human projects, 743 samples, 8 cores
+5 projects to do
+2026-12-24 22:49:23.962972 SRP057793 chunk 1 of 2
+2026-12-24 22:52:12.644995 SRP057793 chunk 2 of 2
+2026-12-24 22:52:36.821371 done: SRP057793, 149 samples
+2026-12-24 22:58:39.034036 SRP183532 chunk 1 of 2
+2026-12-24 23:01:46.469348 SRP183532 chunk 2 of 2
+2026-12-24 23:02:08.753891 done: SRP183532, 149 samples
+2026-12-24 23:08:16.096301 TALS_Cortex_Motor_Lateral chunk 1 of 2
+2026-12-24 23:11:29.556737 TALS_Cortex_Motor_Lateral chunk 2 of 2
+2026-12-24 23:11:56.573576 done: TALS_Cortex_Motor_Lateral, 149 samples
+2026-12-24 23:16:55.540999 ERP011411 chunk 1 of 2
+2026-12-24 23:19:17.766323 ERP011411 chunk 2 of 2
+2026-12-24 23:19:30.658454 done: ERP011411, 148 samples
+2026-12-24 23:25:40.59053 TALS_Cortex_Motor_Medial chunk 1 of 2
+2026-12-24 23:28:25.513221 TALS_Cortex_Motor_Medial chunk 2 of 2
+2026-12-24 23:28:52.869465 done: TALS_Cortex_Motor_Medial, 148 samples
+2026-12-24 23:28:52.894377 5 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 11:28:53 PM EST 2026

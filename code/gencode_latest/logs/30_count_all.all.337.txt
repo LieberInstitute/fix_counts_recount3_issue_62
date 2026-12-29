@@ -1,0 +1,46 @@
+**** Job starts ****
+Thu Dec 24 05:52:11 PM EST 2026
+compute-100.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38636985
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 17:52:13.649966 task 337: 29 mouse projects, 1539 samples, 8 cores
+29 projects to do
+2026-12-24 17:55:51.619053 done: SRP109774, 54 samples
+2026-12-24 17:59:21.817155 done: SRP119321, 54 samples
+2026-12-24 18:02:52.758438 done: SRP146069, 54 samples
+2026-12-24 18:06:37.874321 done: SRP153814, 54 samples
+2026-12-24 18:10:05.885194 done: SRP160894, 54 samples
+2026-12-24 18:13:38.801381 done: SRP162527, 54 samples
+2026-12-24 18:17:02.487393 done: SRP171933, 54 samples
+2026-12-24 18:20:32.711203 done: SRP172565, 54 samples
+2026-12-24 18:24:05.347267 done: SRP180017, 54 samples
+2026-12-24 18:27:13.853567 done: SRP182078, 54 samples
+2026-12-24 18:30:41.241942 done: SRP201470, 54 samples
+2026-12-24 18:34:10.959697 done: SRP221514, 54 samples
+2026-12-24 18:37:46.934897 done: SRP026048, 53 samples
+2026-12-24 18:41:44.567527 done: SRP059415, 53 samples
+2026-12-24 18:45:19.380879 done: SRP075541, 53 samples
+2026-12-24 18:48:39.854692 done: SRP094587, 53 samples
+2026-12-24 18:52:47.847824 done: SRP126545, 53 samples
+2026-12-24 18:56:20.798346 done: SRP153157, 53 samples
+2026-12-24 19:00:14.107874 done: SRP229489, 53 samples
+2026-12-24 19:03:34.619994 done: ERP111552, 52 samples
+2026-12-24 19:07:09.541198 done: SRP029933, 52 samples
+2026-12-24 19:10:30.575933 done: SRP044222, 52 samples
+2026-12-24 19:13:51.052394 done: SRP069966, 52 samples
+2026-12-24 19:17:50.648553 done: SRP073194, 52 samples
+2026-12-24 19:21:17.859414 done: SRP099677, 52 samples
+2026-12-24 19:24:36.975536 done: SRP106751, 52 samples
+2026-12-24 19:28:17.396129 done: SRP108291, 52 samples
+2026-12-24 19:31:52.837149 done: SRP116923, 52 samples
+2026-12-24 19:35:22.579578 done: SRP129020, 52 samples
+2026-12-24 19:35:22.648598 29 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 07:35:22 PM EST 2026

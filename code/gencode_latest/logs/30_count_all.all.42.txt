@@ -1,0 +1,31 @@
+**** Job starts ****
+Thu Dec 24 04:40:33 AM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38627919
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 04:40:34.028563 task 42: 1 human projects, 1293 samples, 8 cores
+1 projects to do
+2026-12-24 04:45:56.507527 ADIPOSE_TISSUE chunk 1 of 13
+2026-12-24 04:51:04.862354 ADIPOSE_TISSUE chunk 2 of 13
+2026-12-24 04:55:56.291624 ADIPOSE_TISSUE chunk 3 of 13
+2026-12-24 05:00:55.314811 ADIPOSE_TISSUE chunk 4 of 13
+2026-12-24 05:05:58.12071 ADIPOSE_TISSUE chunk 5 of 13
+2026-12-24 05:10:53.649651 ADIPOSE_TISSUE chunk 6 of 13
+2026-12-24 05:15:45.701383 ADIPOSE_TISSUE chunk 7 of 13
+2026-12-24 05:20:34.056441 ADIPOSE_TISSUE chunk 8 of 13
+2026-12-24 05:25:24.351259 ADIPOSE_TISSUE chunk 9 of 13
+2026-12-24 05:30:15.428937 ADIPOSE_TISSUE chunk 10 of 13
+2026-12-24 05:35:10.234002 ADIPOSE_TISSUE chunk 11 of 13
+2026-12-24 05:40:30.790359 ADIPOSE_TISSUE chunk 12 of 13
+2026-12-24 05:46:11.611409 ADIPOSE_TISSUE chunk 13 of 13
+2026-12-24 05:49:25.197786 done: ADIPOSE_TISSUE, 1293 samples
+2026-12-24 05:49:25.200532 1 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 05:49:25 AM EST 2026

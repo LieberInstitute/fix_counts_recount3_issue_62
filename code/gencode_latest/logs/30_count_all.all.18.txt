@@ -1,0 +1,38 @@
+**** Job starts ****
+Thu Dec 24 01:52:08 AM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38627604
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 01:52:09.131177 task 18: 1 human projects, 1940 samples, 8 cores
+1 projects to do
+2026-12-24 01:58:18.122912 SKIN chunk 1 of 20
+2026-12-24 02:04:23.588168 SKIN chunk 2 of 20
+2026-12-24 02:10:29.827801 SKIN chunk 3 of 20
+2026-12-24 02:16:43.475523 SKIN chunk 4 of 20
+2026-12-24 02:22:54.939409 SKIN chunk 5 of 20
+2026-12-24 02:29:11.259835 SKIN chunk 6 of 20
+2026-12-24 02:35:31.065783 SKIN chunk 7 of 20
+2026-12-24 02:41:51.490033 SKIN chunk 8 of 20
+2026-12-24 02:48:03.010078 SKIN chunk 9 of 20
+2026-12-24 02:54:08.559038 SKIN chunk 10 of 20
+2026-12-24 03:00:02.305538 SKIN chunk 11 of 20
+2026-12-24 03:05:57.02092 SKIN chunk 12 of 20
+2026-12-24 03:11:58.543833 SKIN chunk 13 of 20
+2026-12-24 03:17:59.416019 SKIN chunk 14 of 20
+2026-12-24 03:23:58.116051 SKIN chunk 15 of 20
+2026-12-24 03:30:01.308278 SKIN chunk 16 of 20
+2026-12-24 03:36:09.422217 SKIN chunk 17 of 20
+2026-12-24 03:42:03.748999 SKIN chunk 18 of 20
+2026-12-24 03:47:56.863742 SKIN chunk 19 of 20
+2026-12-24 03:50:26.768884 SKIN chunk 20 of 20
+2026-12-24 03:54:54.17451 done: SKIN, 1940 samples
+2026-12-24 03:54:54.178167 1 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 03:54:54 AM EST 2026

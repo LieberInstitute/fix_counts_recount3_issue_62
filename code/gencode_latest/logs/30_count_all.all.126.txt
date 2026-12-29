@@ -1,0 +1,44 @@
+**** Job starts ****
+Thu Dec 24 08:33:02 AM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38628886
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 08:33:03.405784 task 126: 27 human projects, 810 samples, 8 cores
+27 projects to do
+2026-12-24 08:34:45.703062 done: SRP111640, 30 samples
+2026-12-24 08:36:25.999403 done: SRP114413, 30 samples
+2026-12-24 08:38:05.536024 done: SRP114864, 30 samples
+2026-12-24 08:39:59.025268 done: SRP115446, 30 samples
+2026-12-24 08:41:34.675182 done: SRP117905, 30 samples
+2026-12-24 08:43:17.053743 done: SRP118721, 30 samples
+2026-12-24 08:45:01.790221 done: SRP119561, 30 samples
+2026-12-24 08:46:51.103757 done: SRP119952, 30 samples
+2026-12-24 08:48:46.703142 done: SRP126165, 30 samples
+2026-12-24 08:50:58.164964 done: SRP126925, 30 samples
+2026-12-24 08:52:48.990607 done: SRP127563, 30 samples
+2026-12-24 08:54:47.512794 done: SRP131125, 30 samples
+2026-12-24 08:56:37.779577 done: SRP131246, 30 samples
+2026-12-24 08:58:24.442557 done: SRP131480, 30 samples
+2026-12-24 09:00:12.821263 done: SRP132699, 30 samples
+2026-12-24 09:02:01.315211 done: SRP136132, 30 samples
+2026-12-24 09:03:49.444608 done: SRP144725, 30 samples
+2026-12-24 09:05:42.843292 done: SRP148277, 30 samples
+2026-12-24 09:07:36.05163 done: SRP148443, 30 samples
+2026-12-24 09:09:26.058434 done: SRP150416, 30 samples
+2026-12-24 09:11:15.57647 done: SRP151537, 30 samples
+2026-12-24 09:12:54.965475 done: SRP152983, 30 samples
+2026-12-24 09:14:43.402725 done: SRP154216, 30 samples
+2026-12-24 09:16:46.778857 done: SRP156394, 30 samples
+2026-12-24 09:18:19.021164 done: SRP156403, 30 samples
+2026-12-24 09:19:55.217952 done: SRP157585, 30 samples
+2026-12-24 09:21:32.805886 done: SRP163478, 30 samples
+2026-12-24 09:21:32.808707 27 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 09:21:32 AM EST 2026

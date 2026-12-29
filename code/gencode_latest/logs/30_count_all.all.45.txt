@@ -1,0 +1,31 @@
+**** Job starts ****
+Thu Dec 24 04:49:11 AM EST 2026
+compute-176.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38627932
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 04:49:12.219975 task 45: 1 human projects, 1256 samples, 8 cores
+1 projects to do
+2026-12-24 04:55:19.689637 BRCA chunk 1 of 13
+2026-12-24 05:01:15.943833 BRCA chunk 2 of 13
+2026-12-24 05:07:16.497278 BRCA chunk 3 of 13
+2026-12-24 05:13:22.035407 BRCA chunk 4 of 13
+2026-12-24 05:19:26.747571 BRCA chunk 5 of 13
+2026-12-24 05:25:37.84486 BRCA chunk 6 of 13
+2026-12-24 05:31:38.546221 BRCA chunk 7 of 13
+2026-12-24 05:38:10.860623 BRCA chunk 8 of 13
+2026-12-24 05:44:52.110426 BRCA chunk 9 of 13
+2026-12-24 05:51:10.264222 BRCA chunk 10 of 13
+2026-12-24 05:57:18.450536 BRCA chunk 11 of 13
+2026-12-24 06:03:45.79828 BRCA chunk 12 of 13
+2026-12-24 06:07:28.454199 BRCA chunk 13 of 13
+2026-12-24 06:10:37.698659 done: BRCA, 1256 samples
+2026-12-24 06:10:37.7009 1 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 06:10:37 AM EST 2026

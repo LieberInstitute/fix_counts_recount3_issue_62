@@ -1,0 +1,32 @@
+**** Job starts ****
+Thu Dec 24 04:13:00 AM EST 2026
+compute-168.cm.cluster
+Temporary files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/30_count_all/tmp/all.38627882
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 04:13:01.590014 task 39: 1 human projects, 1398 samples, 8 cores
+1 projects to do
+2026-12-24 04:18:44.791566 BLOOD_VESSEL chunk 1 of 14
+2026-12-24 04:24:20.23192 BLOOD_VESSEL chunk 2 of 14
+2026-12-24 04:29:56.922422 BLOOD_VESSEL chunk 3 of 14
+2026-12-24 04:35:37.743061 BLOOD_VESSEL chunk 4 of 14
+2026-12-24 04:41:28.491099 BLOOD_VESSEL chunk 5 of 14
+2026-12-24 04:47:04.151728 BLOOD_VESSEL chunk 6 of 14
+2026-12-24 04:52:35.51467 BLOOD_VESSEL chunk 7 of 14
+2026-12-24 04:58:08.360565 BLOOD_VESSEL chunk 8 of 14
+2026-12-24 05:03:31.5619 BLOOD_VESSEL chunk 9 of 14
+2026-12-24 05:08:42.866761 BLOOD_VESSEL chunk 10 of 14
+2026-12-24 05:13:53.902384 BLOOD_VESSEL chunk 11 of 14
+2026-12-24 05:19:02.873304 BLOOD_VESSEL chunk 12 of 14
+2026-12-24 05:24:06.164588 BLOOD_VESSEL chunk 13 of 14
+2026-12-24 05:29:15.630478 BLOOD_VESSEL chunk 14 of 14
+2026-12-24 05:32:12.306737 done: BLOOD_VESSEL, 1398 samples
+2026-12-24 05:32:12.311045 1 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 05:32:12 AM EST 2026

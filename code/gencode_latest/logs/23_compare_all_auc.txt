@@ -1,0 +1,189 @@
+Wed Dec 23 09:04:30 PM EST 2026
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+400 files with total coverages
+778571 samples of 18579 projects, 779 core hours
+Projects without recount_qc: 0
+Key: <organism, source, from>
+    organism     source      from  equal no recount_qc not read by megadepth
+      <char>     <char>    <char>  <int>         <int>                 <int>
+ 1:    human ANSWER_ALS  download   1398             0                     0
+ 2:    human       LIBD  download   1203             0                     0
+ 3:    human TARGET_ALS  download    683             0                     0
+ 4:    human        ega  download   8783             0                     0
+ 5:    human       gtex    backup  19214             0                     0
+ 6:    human        sra    backup 315687             0                    14
+ 7:    human        sra  download   2237             0                     0
+ 8:    human        sra realigned      1             0                     0
+ 9:    human       tcga    backup  11348             0                     0
+10:    mouse        sra    backup 416205            56                    14
+11:    mouse        sra  download    402             0                     0
+12:    mouse        sra realigned    218             0                     0
+    recount_qc is 0 rounding
+              <int>    <int>
+ 1:               0        0
+ 2:               0        0
+ 3:               0        0
+ 4:               0        0
+ 5:               0        0
+ 6:               1      739
+ 7:               0        2
+ 8:               0        0
+ 9:               0        0
+10:               1      346
+11:               0        0
+12:               0       19
+1192 samples that are not equal, in 275 projects:
+   organism source                result samples projects median_rel_diff
+     <char> <char>                <char>   <int>    <int>           <num>
+1:    human    sra              rounding     741      132    1.086763e-09
+2:    human    sra not read by megadepth      14        2              NA
+3:    human    sra       recount_qc is 0       1        1    1.000000e+00
+4:    mouse    sra              rounding     365      133    8.849587e-10
+5:    mouse    sra not read by megadepth      14        7              NA
+6:    mouse    sra         no recount_qc      56        1              NA
+7:    mouse    sra       recount_qc is 0       1        1    1.000000e+00
+   max_rel_diff
+          <num>
+1: 3.690021e-08
+2:           NA
+3: 1.000000e+00
+4: 5.439080e-07
+5:           NA
+6:           NA
+7: 1.000000e+00
+    organism   project     sample        run   from                result
+      <char>    <char>     <char>     <char> <char>                <char>
+ 1:    mouse SRP150473 SRR7311608 SRR7311608 backup         no recount_qc
+ 2:    mouse SRP150473 SRR7311936 SRR7311936 backup         no recount_qc
+ 3:    mouse SRP150473 SRR7312820 SRR7312820 backup         no recount_qc
+ 4:    mouse SRP150473 SRR7313282 SRR7313282 backup         no recount_qc
+ 5:    mouse SRP150473 SRR7313768 SRR7313768 backup         no recount_qc
+ 6:    mouse SRP150473 SRR7314194 SRR7314194 backup         no recount_qc
+ 7:    mouse SRP150473 SRR7314522 SRR7314522 backup         no recount_qc
+ 8:    mouse SRP150473 SRR7316041 SRR7316041 backup         no recount_qc
+ 9:    mouse SRP150473 SRR7317038 SRR7317038 backup         no recount_qc
+10:    mouse SRP150473 SRR7317242 SRR7317242 backup         no recount_qc
+11:    mouse SRP150473 SRR7317424 SRR7317424 backup         no recount_qc
+12:    mouse SRP150473 SRR7317632 SRR7317632 backup         no recount_qc
+13:    mouse SRP150473 SRR7318081 SRR7318081 backup         no recount_qc
+14:    mouse SRP150473 SRR7318717 SRR7318717 backup         no recount_qc
+15:    mouse SRP150473 SRR7318754 SRR7318754 backup         no recount_qc
+16:    mouse SRP150473 SRR7321109 SRR7321109 backup         no recount_qc
+17:    mouse SRP150473 SRR7321552 SRR7321552 backup         no recount_qc
+18:    mouse SRP150473 SRR7321906 SRR7321906 backup         no recount_qc
+19:    mouse SRP150473 SRR7323737 SRR7323737 backup         no recount_qc
+20:    mouse SRP150473 SRR7323895 SRR7323895 backup         no recount_qc
+21:    mouse SRP150473 SRR7324856 SRR7324856 backup         no recount_qc
+22:    mouse SRP150473 SRR7324971 SRR7324971 backup         no recount_qc
+23:    mouse SRP150473 SRR7325023 SRR7325023 backup         no recount_qc
+24:    mouse SRP150473 SRR7325635 SRR7325635 backup         no recount_qc
+25:    mouse SRP150473 SRR7325653 SRR7325653 backup         no recount_qc
+26:    mouse SRP150473 SRR7326505 SRR7326505 backup         no recount_qc
+27:    mouse SRP150473 SRR7328068 SRR7328068 backup         no recount_qc
+28:    mouse SRP150473 SRR7328332 SRR7328332 backup         no recount_qc
+29:    mouse SRP150473 SRR7328455 SRR7328455 backup         no recount_qc
+30:    mouse SRP150473 SRR7328583 SRR7328583 backup         no recount_qc
+31:    mouse SRP150473 SRR7329047 SRR7329047 backup         no recount_qc
+32:    mouse SRP150473 SRR7329318 SRR7329318 backup         no recount_qc
+33:    mouse SRP150473 SRR7329387 SRR7329387 backup         no recount_qc
+34:    mouse SRP150473 SRR7329901 SRR7329901 backup         no recount_qc
+35:    mouse SRP150473 SRR7329991 SRR7329991 backup         no recount_qc
+36:    mouse SRP150473 SRR7330307 SRR7330307 backup         no recount_qc
+37:    mouse SRP150473 SRR7331396 SRR7331396 backup         no recount_qc
+38:    mouse SRP150473 SRR7331801 SRR7331801 backup         no recount_qc
+39:    mouse SRP150473 SRR7332305 SRR7332305 backup         no recount_qc
+40:    mouse SRP150473 SRR7332849 SRR7332849 backup         no recount_qc
+41:    mouse SRP150473 SRR7333015 SRR7333015 backup         no recount_qc
+42:    mouse SRP150473 SRR7334022 SRR7334022 backup         no recount_qc
+43:    mouse SRP150473 SRR7334135 SRR7334135 backup         no recount_qc
+44:    mouse SRP150473 SRR7334324 SRR7334324 backup         no recount_qc
+45:    mouse SRP150473 SRR7335354 SRR7335354 backup         no recount_qc
+46:    mouse SRP150473 SRR7335460 SRR7335460 backup         no recount_qc
+47:    mouse SRP150473 SRR7335777 SRR7335777 backup         no recount_qc
+48:    mouse SRP150473 SRR7336029 SRR7336029 backup         no recount_qc
+49:    mouse SRP150473 SRR7336038 SRR7336038 backup         no recount_qc
+50:    mouse SRP150473 SRR7336414 SRR7336414 backup         no recount_qc
+51:    mouse SRP150473 SRR7336657 SRR7336657 backup         no recount_qc
+52:    mouse SRP150473 SRR7337484 SRR7337484 backup         no recount_qc
+53:    mouse SRP150473 SRR7337497 SRR7337497 backup         no recount_qc
+54:    mouse SRP150473 SRR7337835 SRR7337835 backup         no recount_qc
+55:    mouse SRP150473 SRR7338145 SRR7338145 backup         no recount_qc
+56:    mouse SRP150473 SRR7338947 SRR7338947 backup         no recount_qc
+57:    human ERP104464 ERR2136250 ERR2136250 backup not read by megadepth
+58:    human SRP090849 SRR4343894 SRR4343894 backup not read by megadepth
+59:    human SRP090849 SRR4343940 SRR4343940 backup not read by megadepth
+60:    human SRP090849 SRR4343945 SRR4343945 backup not read by megadepth
+    organism   project     sample        run   from                result
+      <char>    <char>     <char>     <char> <char>                <char>
+          auc         qc rel_diff errors status
+        <num>      <num>    <num>  <num>  <num>
+ 1: 247530494         NA       NA      0      0
+ 2: 219109909         NA       NA      0      0
+ 3: 256190634         NA       NA      0      0
+ 4: 207854959         NA       NA      0      0
+ 5: 262394213         NA       NA      0      0
+ 6: 217216370         NA       NA      0      0
+ 7: 221412845         NA       NA      0      0
+ 8: 127665780         NA       NA      0      0
+ 9: 209668205         NA       NA      0      0
+10: 284788024         NA       NA      0      0
+11: 124774533         NA       NA      0      0
+12: 241838901         NA       NA      0      0
+13: 238876788         NA       NA      0      0
+14: 250721380         NA       NA      0      0
+15: 240273313         NA       NA      0      0
+16: 207820220         NA       NA      0      0
+17: 306975637         NA       NA      0      0
+18: 105483899         NA       NA      0      0
+19:    253068         NA       NA      0      0
+20:   1008802         NA       NA      0      0
+21: 235858943         NA       NA      0      0
+22: 263517037         NA       NA      0      0
+23: 201281055         NA       NA      0      0
+24:         0         NA       NA      0      0
+25: 237387117         NA       NA      0      0
+26: 142342596         NA       NA      0      0
+27: 232700840         NA       NA      0      0
+28: 251109181         NA       NA      0      0
+29: 261352726         NA       NA      0      0
+30: 116514931         NA       NA      0      0
+31: 223990435         NA       NA      0      0
+32:  66503671         NA       NA      0      0
+33: 192329683         NA       NA      0      0
+34: 124429770         NA       NA      0      0
+35: 107883217         NA       NA      0      0
+36: 273672336         NA       NA      0      0
+37: 234405875         NA       NA      0      0
+38: 226395635         NA       NA      0      0
+39: 175443602         NA       NA      0      0
+40: 242665412         NA       NA      0      0
+41: 229177924         NA       NA      0      0
+42:  77321169         NA       NA      0      0
+43: 246307677         NA       NA      0      0
+44: 218699680         NA       NA      0      0
+45: 152007474         NA       NA      0      0
+46: 212312661         NA       NA      0      0
+47: 189027724         NA       NA      0      0
+48: 193186587         NA       NA      0      0
+49: 216266671         NA       NA      0      0
+50: 278658910         NA       NA      0      0
+51: 237716363         NA       NA      0      0
+52: 231932547         NA       NA      0      0
+53: 300029775         NA       NA      0      0
+54: 262826057         NA       NA      0      0
+55: 255326159         NA       NA      0      0
+56: 216692488         NA       NA      0      0
+57:  63704114   71938317 0.114462     22      0
+58:        NA 1516166175       NA      1    139
+59:        NA 1159629022       NA      1    139
+60:        NA 1193787392       NA      1    139
+          auc         qc rel_diff errors status
+        <num>      <num>    <num>  <num>  <num>
+Wed Dec 23 09:05:33 PM EST 2026

@@ -1,0 +1,45 @@
+**** Job starts ****
+Thu Dec 24 11:14:31 AM EST 2026
+compute-178.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38629495
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 11:14:52.505307 task 199: 28 mouse projects, 1581 samples, 8 cores
+28 projects to do
+2026-12-24 11:16:59.833758 done: SRP075814, 58 samples
+2026-12-24 11:19:50.07215 done: SRP154146, 58 samples
+2026-12-24 11:22:48.257236 done: SRP166456, 58 samples
+2026-12-24 11:25:11.096634 done: SRP218239, 58 samples
+2026-12-24 11:29:35.840836 done: SRP032926, 57 samples
+2026-12-24 11:31:47.520195 done: SRP094779, 57 samples
+2026-12-24 11:34:12.198044 done: SRP110015, 57 samples
+2026-12-24 11:36:26.815227 done: SRP122515, 57 samples
+2026-12-24 11:41:38.458652 done: SRP125705, 57 samples
+2026-12-24 11:43:49.841931 done: ERP022096, 56 samples
+2026-12-24 11:46:04.565467 done: SRP041618, 56 samples
+2026-12-24 11:49:04.374188 done: SRP049630, 56 samples
+2026-12-24 11:50:21.827667 done: SRP056576, 56 samples
+2026-12-24 11:53:15.062539 done: SRP083914, 56 samples
+2026-12-24 11:56:10.954663 done: SRP096946, 56 samples
+2026-12-24 11:58:41.970436 done: SRP114779, 56 samples
+2026-12-24 12:01:26.339901 done: SRP117739, 56 samples
+2026-12-24 12:04:08.579402 done: SRP131038, 56 samples
+2026-12-24 12:06:48.721823 done: SRP132313, 56 samples
+2026-12-24 12:09:26.258341 done: SRP134017, 56 samples
+2026-12-24 12:11:59.401066 done: SRP143477, 56 samples
+2026-12-24 12:14:22.095648 done: SRP145350, 56 samples
+2026-12-24 12:16:49.894204 done: SRP159121, 56 samples
+2026-12-24 12:19:10.594454 done: SRP162444, 56 samples
+2026-12-24 12:21:14.451784 done: SRP167390, 56 samples
+2026-12-24 12:23:12.139071 done: SRP176476, 56 samples
+2026-12-24 12:25:20.549699 done: SRP193449, 56 samples
+2026-12-24 12:27:52.423966 done: SRP196460, 56 samples
+2026-12-24 12:27:52.427077 28 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 12:27:52 PM EST 2026

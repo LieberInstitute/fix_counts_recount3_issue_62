@@ -1,0 +1,35 @@
+**** Job starts ****
+Thu Dec 24 11:04:41 PM EST 2026
+compute-168.cm.cluster
+Temporary files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/30_count_all/tmp/all.38642196
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 23:04:42.430106 task 472: 6 human projects, 733 samples, 8 cores
+6 projects to do
+2026-12-24 23:10:00.805726 SRP195777 chunk 1 of 2
+2026-12-24 23:11:07.550371 SRP195777 chunk 2 of 2
+2026-12-24 23:11:14.938554 done: SRP195777, 124 samples
+2026-12-24 23:16:09.426219 SRP090472 chunk 1 of 2
+2026-12-24 23:17:22.750226 SRP090472 chunk 2 of 2
+2026-12-24 23:17:33.750362 done: SRP090472, 123 samples
+2026-12-24 23:23:49.942606 SRP089788 chunk 1 of 2
+2026-12-24 23:25:25.490418 SRP089788 chunk 2 of 2
+2026-12-24 23:25:43.851655 done: SRP089788, 122 samples
+2026-12-24 23:32:28.582607 THYM chunk 1 of 2
+2026-12-24 23:34:50.115364 THYM chunk 2 of 2
+2026-12-24 23:35:20.851177 done: THYM, 122 samples
+2026-12-24 23:44:51.550203 SRP014174 chunk 1 of 2
+2026-12-24 23:47:24.625477 SRP014174 chunk 2 of 2
+2026-12-24 23:47:51.246815 done: SRP014174, 121 samples
+2026-12-24 23:55:15.975367 SRP106627 chunk 1 of 2
+2026-12-24 23:56:51.687501 SRP106627 chunk 2 of 2
+2026-12-24 23:56:58.70392 done: SRP106627, 121 samples
+2026-12-24 23:56:58.74382 6 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 11:56:58 PM EST 2026

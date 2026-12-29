@@ -1,0 +1,42 @@
+**** Job starts ****
+Thu Dec 24 04:53:51 AM EST 2026
+compute-168.cm.cluster
+Temporary files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/30_count_all/tmp/all.38627946
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 04:53:52.224515 task 48: 1 mouse projects, 2312 samples, 8 cores
+1 projects to do
+2026-12-24 04:57:19.989157 ERP104512 chunk 1 of 24
+2026-12-24 05:00:38.694195 ERP104512 chunk 2 of 24
+2026-12-24 05:03:58.141391 ERP104512 chunk 3 of 24
+2026-12-24 05:07:09.490573 ERP104512 chunk 4 of 24
+2026-12-24 05:09:58.097378 ERP104512 chunk 5 of 24
+2026-12-24 05:13:13.152359 ERP104512 chunk 6 of 24
+2026-12-24 05:16:26.069252 ERP104512 chunk 7 of 24
+2026-12-24 05:19:46.348715 ERP104512 chunk 8 of 24
+2026-12-24 05:22:56.716179 ERP104512 chunk 9 of 24
+2026-12-24 05:25:59.762227 ERP104512 chunk 10 of 24
+2026-12-24 05:29:07.430731 ERP104512 chunk 11 of 24
+2026-12-24 05:32:16.698656 ERP104512 chunk 12 of 24
+2026-12-24 05:34:51.925498 ERP104512 chunk 13 of 24
+2026-12-24 05:37:27.730263 ERP104512 chunk 14 of 24
+2026-12-24 05:39:50.244614 ERP104512 chunk 15 of 24
+2026-12-24 05:41:03.497408 ERP104512 chunk 16 of 24
+2026-12-24 05:43:21.405494 ERP104512 chunk 17 of 24
+2026-12-24 05:45:53.32628 ERP104512 chunk 18 of 24
+2026-12-24 05:48:26.433949 ERP104512 chunk 19 of 24
+2026-12-24 05:50:55.284803 ERP104512 chunk 20 of 24
+2026-12-24 05:53:29.164696 ERP104512 chunk 21 of 24
+2026-12-24 05:55:58.986541 ERP104512 chunk 22 of 24
+2026-12-24 05:58:13.372382 ERP104512 chunk 23 of 24
+2026-12-24 05:58:34.959031 ERP104512 chunk 24 of 24
+2026-12-24 05:58:50.966203 done: ERP104512, 2312 samples
+2026-12-24 05:58:50.971685 1 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 05:58:51 AM EST 2026

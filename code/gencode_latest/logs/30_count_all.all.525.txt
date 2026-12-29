@@ -1,0 +1,25 @@
+**** Job starts ****
+Fri Dec 25 12:58:31 AM EST 2026
+compute-175.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38643654
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-25 00:58:32.152566 task 525: 1 human projects, 659 samples, 8 cores
+1 projects to do
+2026-12-25 01:05:53.919653 NERVE chunk 1 of 7
+2026-12-25 01:13:09.818662 NERVE chunk 2 of 7
+2026-12-25 01:20:49.498336 NERVE chunk 3 of 7
+2026-12-25 01:28:56.411623 NERVE chunk 4 of 7
+2026-12-25 01:37:36.204548 NERVE chunk 5 of 7
+2026-12-25 01:46:03.964954 NERVE chunk 6 of 7
+2026-12-25 01:51:10.792597 NERVE chunk 7 of 7
+2026-12-25 01:53:11.253586 done: NERVE, 659 samples
+2026-12-25 01:53:11.25588 1 projects done, 0 failed
+**** Job ends ****
+Fri Dec 25 01:53:11 AM EST 2026

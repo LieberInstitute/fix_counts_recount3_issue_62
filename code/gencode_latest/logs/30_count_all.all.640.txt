@@ -1,0 +1,23 @@
+**** Job starts ****
+Fri Dec 25 04:10:14 AM EST 2026
+compute-168.cm.cluster
+Temporary files: /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/30_count_all/tmp/all.38647184
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-25 04:10:15.185174 task 640: 1 human projects, 436 samples, 8 cores
+1 projects to do
+2026-12-25 04:15:18.338506 SRP120158 chunk 1 of 5
+2026-12-25 04:20:23.562201 SRP120158 chunk 2 of 5
+2026-12-25 04:25:41.730693 SRP120158 chunk 3 of 5
+2026-12-25 04:30:51.706999 SRP120158 chunk 4 of 5
+2026-12-25 04:32:50.595276 SRP120158 chunk 5 of 5
+2026-12-25 04:33:26.215401 done: SRP120158, 436 samples
+2026-12-25 04:33:26.224972 1 projects done, 0 failed
+**** Job ends ****
+Fri Dec 25 04:33:26 AM EST 2026

@@ -1,0 +1,16 @@
+/var/spool/slurm/d/job38619311/slurm_script: line 48: 3253312 Segmentation fault      (core dumped) singularity exec -B "${dir}" "${SIF}" /recount-unify/rejoin/megadepth120 "${dir}/${P}.${type}.bw" 2> "${id}.log2" < /dev/null
+/var/spool/slurm/d/job38619311/slurm_script: line 48: 3255469 Segmentation fault      (core dumped) singularity exec -B "${dir}" "${SIF}" /recount-unify/rejoin/megadepth120 "${dir}/${P}.${type}.bw" 2> "${id}.log2" < /dev/null
+human	SRP090849	SRR4344045	all.exon_bw_count	identical (2158139 lines, 0 differ)
+human	SRP090849	SRR4344045	unique.exon_bw_count	identical (2158139 lines, 0 differ)
+human	SRP090849	SRR4344045	all.gene_fc_count	identical (30334 lines, 0 differ)
+human	SRP090849	SRR4344045	unique.gene_fc_count	identical (29690 lines, 0 differ)
+human	SRP090849	SRR4344045	all.exon_fc_count	identical (962679 lines, 0 differ)
+human	SRP090849	SRR4344045	unique.exon_fc_count	identical (962679 lines, 0 differ)
+human	SRP090849	SRR4344045	sjout	identical (242414 lines, 0 differ)
+human	SRP090849	SRR4344045	bamcount_auc.tsv	identical
+human	SRP090849	SRR4344045	bamcount_frag.tsv (sorted)	identical
+human	SRP090849	SRR4344045	align.log statistics	identical
+human	SRP090849	SRR4344045	original all.bw	exit status 0, 229705 megadepth errors; 128948 of 2158139 exons differ (by up to 40782688); total coverage NA, expected 4219250669
+human	SRP090849	SRR4344045	original unique.bw	exit status 0, 138688 megadepth errors; 72123 of 2158139 exons differ (by up to 1287574); total coverage NA, expected 4060736683
+human	SRP090849	SRR4344045	new all.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 4219250669, expected 4219250669
+human	SRP090849	SRR4344045	new unique.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 4060736683, expected 4060736683

@@ -1,0 +1,28 @@
+**** Job starts ****
+Thu Dec 24 06:10:41 AM EST 2026
+compute-176.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38628108
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 06:10:42.552953 task 71: 1 human projects, 942 samples, 8 cores
+1 projects to do
+2026-12-24 06:16:45.001116 HEART chunk 1 of 10
+2026-12-24 06:22:47.406067 HEART chunk 2 of 10
+2026-12-24 06:28:51.578624 HEART chunk 3 of 10
+2026-12-24 06:34:57.223305 HEART chunk 4 of 10
+2026-12-24 06:40:53.339641 HEART chunk 5 of 10
+2026-12-24 06:46:41.298063 HEART chunk 6 of 10
+2026-12-24 06:52:32.581924 HEART chunk 7 of 10
+2026-12-24 06:58:18.739168 HEART chunk 8 of 10
+2026-12-24 07:04:13.801812 HEART chunk 9 of 10
+2026-12-24 07:06:55.631671 HEART chunk 10 of 10
+2026-12-24 07:09:10.597821 done: HEART, 942 samples
+2026-12-24 07:09:10.600017 1 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 07:09:10 AM EST 2026

@@ -1,0 +1,7 @@
+**** Job starts ****
+Wed Dec 23 04:52:48 PM EST 2026
+compute-168.cm.cluster
+environment: line 1: 1710077 Segmentation fault      (core dumped) singularity exec -B "${TMP}" -B "$(dirname "${f}")" "${SIF}" /recount-unify/rejoin/megadepth120 "${f}" > "${id}.out" 2> "${id}.log" < /dev/null
+1947 /dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_62/processed-data/gencode_latest/21_all_auc/auc.109.tsv
+**** Job ends ****
+Wed Dec 23 05:29:45 PM EST 2026

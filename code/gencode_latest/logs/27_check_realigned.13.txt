@@ -1,0 +1,14 @@
+human	ERP104464	ERR2136250	all.exon_bw_count	identical (2158139 lines, 0 differ)
+human	ERP104464	ERR2136250	unique.exon_bw_count	identical (2158139 lines, 0 differ)
+human	ERP104464	ERR2136250	all.gene_fc_count	identical (3501 lines, 0 differ)
+human	ERP104464	ERR2136250	unique.gene_fc_count	identical (3212 lines, 0 differ)
+human	ERP104464	ERR2136250	all.exon_fc_count	identical (25655 lines, 0 differ)
+human	ERP104464	ERR2136250	unique.exon_fc_count	identical (25655 lines, 0 differ)
+human	ERP104464	ERR2136250	sjout	identical (1014 lines, 0 differ)
+human	ERP104464	ERR2136250	bamcount_auc.tsv	identical
+human	ERP104464	ERR2136250	bamcount_frag.tsv (sorted)	identical
+human	ERP104464	ERR2136250	align.log statistics	identical
+human	ERP104464	ERR2136250	original all.bw	exit status 0, 34 megadepth errors; 34 of 2158139 exons differ (by up to 1048630); total coverage 63704114, expected 71938317
+human	ERP104464	ERR2136250	original unique.bw	exit status 0, 34 megadepth errors; 34 of 2158139 exons differ (by up to 1048466); total coverage 62274917, expected 69728792
+human	ERP104464	ERR2136250	new all.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 71938317, expected 71938317
+human	ERP104464	ERR2136250	new unique.bw	exit status 0, 0 megadepth errors; 0 of 2158139 exons differ (by up to 0); total coverage 69728792, expected 69728792

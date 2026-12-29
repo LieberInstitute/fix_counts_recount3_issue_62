@@ -1,0 +1,59 @@
+**** Job starts ****
+Thu Dec 24 03:08:52 PM EST 2026
+compute-099.cm.cluster
+Temporary files: /tmp/lcollado.30_count_all.all.38632160
+Loading conda_R/4.6
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:base’:
+
+    %notin%
+
+2026-12-24 15:08:53.662506 task 276: 42 human projects, 791 samples, 8 cores
+42 projects to do
+2026-12-24 15:20:45.756773 done: SRP064313, 19 samples
+2026-12-24 15:23:23.582778 done: SRP079879, 19 samples
+2026-12-24 15:23:53.256241 done: SRP095403, 19 samples
+2026-12-24 15:23:53.303426 done: SRP062973, 19 samples
+2026-12-24 15:23:58.548344 done: SRP117287, 19 samples
+2026-12-24 15:23:58.80158 done: SRP115481, 19 samples
+2026-12-24 15:24:24.791558 done: SRP080850, 19 samples
+2026-12-24 15:24:52.669183 done: SRP082143, 19 samples
+2026-12-24 15:36:23.699428 done: SRP119679, 19 samples
+2026-12-24 15:37:16.220612 done: SRP124834, 19 samples
+2026-12-24 15:39:01.129449 done: SRP123728, 19 samples
+2026-12-24 15:39:16.462803 done: SRP132792, 19 samples
+2026-12-24 15:39:26.584211 done: SRP126923, 19 samples
+2026-12-24 15:39:29.943293 done: SRP131347, 19 samples
+2026-12-24 15:39:54.62457 done: SRP133128, 19 samples
+2026-12-24 15:40:28.805944 done: SRP126664, 19 samples
+2026-12-24 15:51:09.466982 done: SRP134014, 19 samples
+2026-12-24 15:53:20.462389 done: SRP144316, 19 samples
+2026-12-24 15:54:18.567592 done: SRP155381, 19 samples
+2026-12-24 15:54:23.362853 done: SRP155358, 19 samples
+2026-12-24 15:54:24.371303 done: SRP149119, 19 samples
+2026-12-24 15:55:42.141253 done: SRP149373, 19 samples
+2026-12-24 15:56:29.461944 done: SRP158794, 19 samples
+2026-12-24 15:56:31.081601 done: SRP156289, 19 samples
+2026-12-24 16:03:28.501936 done: SRP170234, 19 samples
+2026-12-24 16:06:35.046928 done: SRP161956, 19 samples
+2026-12-24 16:08:11.253232 done: SRP162358, 19 samples
+2026-12-24 16:10:00.065272 done: SRP173379, 19 samples
+2026-12-24 16:10:37.694232 done: SRP163222, 19 samples
+2026-12-24 16:11:31.040951 done: SRP188088, 19 samples
+2026-12-24 16:11:47.531383 done: SRP189204, 19 samples
+2026-12-24 16:15:21.428198 done: SRP173667, 19 samples
+2026-12-24 16:17:47.367967 done: SRP199466, 19 samples
+2026-12-24 16:23:01.830956 done: SRP201769, 19 samples
+2026-12-24 16:23:34.144436 done: ERP000992, 18 samples
+2026-12-24 16:24:50.50468 done: ERP001304, 18 samples
+2026-12-24 16:25:26.051587 done: SRP211963, 19 samples
+2026-12-24 16:25:51.340227 done: ERP003467, 18 samples
+2026-12-24 16:27:04.966577 done: ERP003536, 18 samples
+2026-12-24 16:29:09.463712 done: ERP005953, 18 samples
+2026-12-24 16:31:50.336954 done: ERP008445, 18 samples
+2026-12-24 16:36:37.236917 done: ERP009282, 18 samples
+2026-12-24 16:36:37.274434 42 projects done, 0 failed
+**** Job ends ****
+Thu Dec 24 04:36:37 PM EST 2026
