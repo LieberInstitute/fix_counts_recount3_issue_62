@@ -96,7 +96,12 @@ if [[ -d "${REFSEQ}" ]]; then
     echo "Copied $(ls "${REFSEQ}" | wc -l) reference sequences from ${REFSEQ}"
 fi
 mkdir -p "${SCRATCH}/sra"
-curl -sSfL --retry 5 -o "${SCRATCH}/sra/${RUN}.sra" "https://sra-pub-run-odp.s3.amazonaws.com/sra/${RUN}/${RUN}"
+## SRA_DIR: a folder with the .sra file, when it was downloaded before
+if [[ -n "${SRA_DIR}" ]]; then
+    cp "${SRA_DIR}/${RUN}.sra" "${SCRATCH}/sra/"
+else
+    curl -sSfL --retry 5 -o "${SCRATCH}/sra/${RUN}.sra" "https://sra-pub-run-odp.s3.amazonaws.com/sra/${RUN}/${RUN}"
+fi
 echo "Downloaded ${RUN}.sra: $(stat -c %s "${SCRATCH}/sra/${RUN}.sra") bytes, md5 $(md5sum < "${SCRATCH}/sra/${RUN}.sra" | cut -d ' ' -f 1)"
 singularity exec -B "${SCRATCH}" --pwd "${FQDIR}" "${SIF}" /bin/bash -c "source activate recount && \
     parallel-fastq-dump --sra-id ${SCRATCH}/sra/${RUN}.sra --threads ${SLURM_CPUS_PER_TASK} --tmpdir ${SCRATCH}/sra -L info --split-3 --skip-technical --outdir ." \
