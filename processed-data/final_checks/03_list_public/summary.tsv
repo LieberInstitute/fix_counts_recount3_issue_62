@@ -1,0 +1,245 @@
+organism	source	type	annotation	files	GB
+				1	0.00
+human				2	0.00
+human		annotations		2	0.61
+human		annotations/exon_sums		6	0.18
+human		annotations/gene_sums		6	0.01
+human		data_sources/gtex		2	0.00
+human		data_sources/tcga		4	0.00
+human		new_annotations/exon_sums		6	0.13
+human		new_annotations/gene_sums		6	0.01
+human	ANSWER_ALS	base_sums		1850	540.16
+human	ANSWER_ALS	exon_sums	ERCC	4	0.00
+human	ANSWER_ALS	exon_sums	F006	4	6.61
+human	ANSWER_ALS	exon_sums	G026	4	2.84
+human	ANSWER_ALS	exon_sums	G029	4	2.92
+human	ANSWER_ALS	exon_sums	L01K	1	0.00
+human	ANSWER_ALS	exon_sums	R109	4	2.16
+human	ANSWER_ALS	exon_sums	SIRV	4	0.00
+human	ANSWER_ALS	gene_sums	ERCC	4	0.00
+human	ANSWER_ALS	gene_sums	F006	4	0.52
+human	ANSWER_ALS	gene_sums	G026	4	0.26
+human	ANSWER_ALS	gene_sums	G029	4	0.26
+human	ANSWER_ALS	gene_sums	L01K	1	0.00
+human	ANSWER_ALS	gene_sums	R109	4	0.22
+human	ANSWER_ALS	gene_sums	SIRV	4	0.00
+human	ANSWER_ALS	junctions	ALL.ID	4	0.00
+human	ANSWER_ALS	junctions	ALL.MM	4	2.66
+human	ANSWER_ALS	junctions	ALL.RR	4	0.37
+human	ANSWER_ALS	junctions	UNIQUE.ID	4	0.00
+human	ANSWER_ALS	junctions	UNIQUE.MM	4	2.64
+human	ANSWER_ALS	junctions	UNIQUE.RR	4	0.37
+human	ANSWER_ALS	metadata		13	0.00
+human	LIBD	base_sums		1710	517.01
+human	LIBD	exon_sums	ERCC	4	0.00
+human	LIBD	exon_sums	F006	4	4.18
+human	LIBD	exon_sums	G026	4	1.85
+human	LIBD	exon_sums	G029	4	1.90
+human	LIBD	exon_sums	R109	4	1.36
+human	LIBD	exon_sums	SIRV	4	0.00
+human	LIBD	gene_sums	ERCC	4	0.00
+human	LIBD	gene_sums	F006	4	0.35
+human	LIBD	gene_sums	G026	4	0.17
+human	LIBD	gene_sums	G029	4	0.17
+human	LIBD	gene_sums	R109	4	0.15
+human	LIBD	gene_sums	SIRV	4	0.00
+human	LIBD	junctions	ALL.ID	4	0.00
+human	LIBD	junctions	ALL.MM	4	1.64
+human	LIBD	junctions	ALL.RR	4	0.27
+human	LIBD	junctions	UNIQUE.ID	4	0.00
+human	LIBD	junctions	UNIQUE.MM	4	1.63
+human	LIBD	junctions	UNIQUE.RR	4	0.27
+human	LIBD	metadata		13	0.00
+human	TARGET_ALS	base_sums		683	228.78
+human	TARGET_ALS	exon_sums	ERCC	5	0.00
+human	TARGET_ALS	exon_sums	F006	5	2.08
+human	TARGET_ALS	exon_sums	G026	5	0.92
+human	TARGET_ALS	exon_sums	G029	5	0.95
+human	TARGET_ALS	exon_sums	R109	5	0.68
+human	TARGET_ALS	exon_sums	SIRV	5	0.00
+human	TARGET_ALS	gene_sums	ERCC	5	0.00
+human	TARGET_ALS	gene_sums	F006	5	0.17
+human	TARGET_ALS	gene_sums	G026	5	0.08
+human	TARGET_ALS	gene_sums	G029	5	0.08
+human	TARGET_ALS	gene_sums	R109	5	0.07
+human	TARGET_ALS	gene_sums	SIRV	5	0.00
+human	TARGET_ALS	junctions	ALL.ID	5	0.00
+human	TARGET_ALS	junctions	ALL.MM	5	0.73
+human	TARGET_ALS	junctions	ALL.RR	5	0.17
+human	TARGET_ALS	junctions	UNIQUE.ID	5	0.00
+human	TARGET_ALS	junctions	UNIQUE.MM	5	0.73
+human	TARGET_ALS	junctions	UNIQUE.RR	5	0.17
+human	TARGET_ALS	metadata		16	0.00
+human	ega	base_sums		8783	59.86
+human	ega	exon_sums	ERCC	3	0.00
+human	ega	exon_sums	F006	3	2.54
+human	ega	exon_sums	G026	3	0.99
+human	ega	exon_sums	G029	3	1.03
+human	ega	exon_sums	R109	3	0.94
+human	ega	exon_sums	SIRV	3	0.00
+human	ega	gene_sums	ERCC	3	0.00
+human	ega	gene_sums	F006	3	0.19
+human	ega	gene_sums	G026	3	0.10
+human	ega	gene_sums	G029	3	0.11
+human	ega	gene_sums	R109	3	0.09
+human	ega	gene_sums	SIRV	3	0.00
+human	ega	junctions	ALL.ID	3	0.00
+human	ega	junctions	ALL.MM	3	0.28
+human	ega	junctions	ALL.RR	3	0.07
+human	ega	junctions	UNIQUE.ID	3	0.00
+human	ega	junctions	UNIQUE.MM	3	0.27
+human	ega	junctions	UNIQUE.RR	3	0.07
+human	ega	metadata		10	0.00
+human	gtex	base_sums		19219	2808.38
+human	gtex	exon_sums	ERCC	32	0.00
+human	gtex	exon_sums	F006	32	52.54
+human	gtex	exon_sums	G026	32	22.64
+human	gtex	exon_sums	G029	32	23.30
+human	gtex	exon_sums	R109	32	17.96
+human	gtex	exon_sums	SIRV	32	0.00
+human	gtex	gene_sums	ERCC	32	0.00
+human	gtex	gene_sums	F006	32	3.42
+human	gtex	gene_sums	G026	32	1.93
+human	gtex	gene_sums	G029	32	1.95
+human	gtex	gene_sums	R109	32	1.72
+human	gtex	gene_sums	SIRV	32	0.00
+human	gtex	junctions	ALL.ID	32	0.00
+human	gtex	junctions	ALL.MM	32	18.42
+human	gtex	junctions	ALL.RR	32	1.45
+human	gtex	junctions	UNIQUE.ID	32	0.00
+human	gtex	junctions	UNIQUE.MM	32	18.25
+human	gtex	junctions	UNIQUE.RR	32	1.45
+human	gtex	metadata		129	0.01
+human	sra	base_sums		318909	17419.98
+human	sra	exon_sums		7	0.01
+human	sra	exon_sums	ERCC	8802	0.02
+human	sra	exon_sums	F006	8802	586.43
+human	sra	exon_sums	G026	8802	270.53
+human	sra	exon_sums	G029	8802	277.88
+human	sra	exon_sums	R109	8802	206.56
+human	sra	exon_sums	SIRV	8802	0.02
+human	sra	exon_sums	annotations	1	0.00
+human	sra	exon_sums	c	1	0.00
+human	sra	exon_sums	gz	4	0.00
+human	sra	exon_sums	missing	1	0.00
+human	sra	exon_sums	most_partial	3	0.00
+human	sra	exon_sums	studies	2	0.00
+human	sra	gene_sums	ERCC	8802	0.01
+human	sra	gene_sums	F006	8802	41.95
+human	sra	gene_sums	G026	8802	24.00
+human	sra	gene_sums	G029	8802	24.26
+human	sra	gene_sums	R109	8802	19.96
+human	sra	gene_sums	SIRV	8802	0.00
+human	sra	junctions		25	0.00
+human	sra	junctions	ALL.ID	8788	0.00
+human	sra	junctions	ALL.MM	8788	133.45
+human	sra	junctions	ALL.RR	8788	67.11
+human	sra	junctions	UNIQUE.ID	125	0.00
+human	sra	junctions	UNIQUE.MM	125	9.19
+human	sra	junctions	UNIQUE.RR	125	2.00
+human	sra	metadata		43763	0.14
+human	tcga	base_sums		11401	1923.37
+human	tcga	exon_sums	ERCC	33	0.00
+human	tcga	exon_sums	F006	33	29.09
+human	tcga	exon_sums	G026	33	13.37
+human	tcga	exon_sums	G029	33	13.72
+human	tcga	exon_sums	R109	33	9.74
+human	tcga	exon_sums	SIRV	33	0.00
+human	tcga	gene_sums	ERCC	33	0.00
+human	tcga	gene_sums	F006	34	2.08
+human	tcga	gene_sums	G026	34	1.18
+human	tcga	gene_sums	G029	34	1.20
+human	tcga	gene_sums	R109	34	1.05
+human	tcga	gene_sums	SIRV	33	0.00
+human	tcga	junctions	ALL.ID	33	0.00
+human	tcga	junctions	ALL.MM	33	9.67
+human	tcga	junctions	ALL.RR	33	1.22
+human	tcga	junctions	UNIQUE.ID	33	0.00
+human	tcga	junctions	UNIQUE.MM	33	9.58
+human	tcga	junctions	UNIQUE.RR	33	1.22
+human	tcga	metadata		133	0.02
+mouse				2	0.00
+mouse		annotations		5	1.76
+mouse		annotations/exon_sums		3	0.03
+mouse		annotations/gene_sums		3	0.00
+mouse		new_annotations/exon_sums		10	1.34
+mouse		new_annotations/gene_sums		5	0.01
+mouse	sra	base_sums		417382	15860.51
+mouse	sra	exon_sums	ERCC	10116	0.02
+mouse	sra	exon_sums	M023	10116	232.69
+mouse	sra	exon_sums	SIRV	10116	0.02
+mouse	sra	gene_sums		1	0.00
+mouse	sra	gene_sums	ERCC	10116	0.02
+mouse	sra	gene_sums	M023	10116	23.84
+mouse	sra	gene_sums	SIRV	10116	0.00
+mouse	sra	junctions		12	0.00
+mouse	sra	junctions	ALL.ID	10114	0.00
+mouse	sra	junctions	ALL.MM	10114	114.80
+mouse	sra	junctions	ALL.RR	10114	58.35
+mouse	sra	junctions	UNIQUE.ID	28	0.00
+mouse	sra	junctions	UNIQUE.MM	28	0.53
+mouse	sra	junctions	UNIQUE.RR	28	0.23
+mouse	sra	metadata		50525	0.17
+mouse	sra_ascot	exon_sums	ERCC	25	0.00
+mouse	sra_ascot	exon_sums	M023	25	1.99
+mouse	sra_ascot	exon_sums	SIRV	25	0.00
+mouse	sra_ascot	gene_sums	ERCC	25	0.00
+mouse	sra_ascot	gene_sums	M023	25	0.36
+mouse	sra_ascot	gene_sums	SIRV	25	0.00
+mouse	sra_ascot	junctions	all.ID	25	0.00
+mouse	sra_ascot	junctions	all.MM	25	0.52
+mouse	sra_ascot	junctions	all.RR	25	0.15
+mouse	sra_ascot	junctions	unique.ID	25	0.00
+mouse	sra_ascot	junctions	unique.MM	25	0.52
+mouse	sra_ascot	junctions	unique.RR	25	0.15
+pig				1	0.00
+pig		annotations/exon_sums		3	0.01
+pig		annotations/gene_sums		3	0.00
+pig	sra	base_sums		245	53.23
+pig	sra	exon_sums	ERCC	2	0.00
+pig	sra	exon_sums	MP11	2	0.17
+pig	sra	exon_sums	SIRV	2	0.00
+pig	sra	gene_sums	ERCC	2	0.00
+pig	sra	gene_sums	MP11	2	0.02
+pig	sra	gene_sums	SIRV	2	0.00
+pig	sra	junctions	ALL.ID	2	0.00
+pig	sra	junctions	ALL.MM	2	0.26
+pig	sra	junctions	ALL.RR	2	0.04
+pig	sra	junctions	UNIQUE.ID	2	0.00
+pig	sra	junctions	UNIQUE.MM	2	0.26
+pig	sra	junctions	UNIQUE.RR	2	0.04
+pig	sra	metadata		9	0.00
+rabbit				1	0.00
+rabbit		annotations/exon_sums		3	0.01
+rabbit		annotations/gene_sums		3	0.00
+rabbit	sra	base_sums		563	49.02
+rabbit	sra	exon_sums	ERCC	3	0.00
+rabbit	sra	exon_sums	MR20	3	0.21
+rabbit	sra	exon_sums	SIRV	3	0.00
+rabbit	sra	gene_sums	ERCC	3	0.00
+rabbit	sra	gene_sums	MR20	3	0.02
+rabbit	sra	gene_sums	SIRV	3	0.00
+rabbit	sra	junctions	ALL.ID	3	0.00
+rabbit	sra	junctions	ALL.MM	3	0.44
+rabbit	sra	junctions	ALL.RR	3	0.06
+rabbit	sra	junctions	UNIQUE.ID	3	0.00
+rabbit	sra	junctions	UNIQUE.MM	3	0.44
+rabbit	sra	junctions	UNIQUE.RR	3	0.06
+rabbit	sra	metadata		13	0.00
+rat				1	0.00
+rat		annotations/exon_sums		3	0.01
+rat		annotations/gene_sums		3	0.00
+rat	sra	base_sums		320	51.37
+rat	sra	exon_sums	ERCC	1	0.00
+rat	sra	exon_sums	M105	1	0.16
+rat	sra	exon_sums	SIRV	1	0.00
+rat	sra	gene_sums	ERCC	1	0.00
+rat	sra	gene_sums	M105	1	0.02
+rat	sra	gene_sums	SIRV	1	0.00
+rat	sra	junctions	ALL.ID	1	0.00
+rat	sra	junctions	ALL.MM	1	0.16
+rat	sra	junctions	ALL.RR	1	0.02
+rat	sra	junctions	UNIQUE.ID	1	0.00
+rat	sra	junctions	UNIQUE.MM	1	0.16
+rat	sra	junctions	UNIQUE.RR	1	0.02
+rat	sra	metadata		5	0.00
