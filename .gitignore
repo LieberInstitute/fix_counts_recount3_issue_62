@@ -123,3 +123,25 @@ processed-data/release/05_public_files/
 processed-data/human/07_realign/07_fix_qc/release/
 processed-data/release/07_test_release/tmp/
 release/md5sums.txt.gz
+
+## code/final_checks
+processed-data/final_checks/01_scan_sjout/
+processed-data/final_checks/03_list_public/public.tsv.gz
+processed-data/final_checks/04_list_files/
+processed-data/final_checks/05_download/
+processed-data/final_checks/06_weights/
+processed-data/final_checks/07_per_run/
+processed-data/final_checks/08_read_public/
+processed-data/final_checks/02_compare_junctions/by_chromosome.tsv.gz
+processed-data/final_checks/09_realign_SRR6040024/*.sra*
+processed-data/final_checks/11_get_recount_qc/
+processed-data/final_checks/13_download_bigwigs/
+processed-data/final_checks/09_realign_SRR6040024/release/
+processed-data/release/10_libd_project_list/release/
+processed-data/final_checks/16_copy_bigwigs/
+## Outputs of the scripts of the release folder
+release/verify.*.tsv
+release/check.diff.txt
+release/dryrun.*.txt
+release/upload_to_s3.*.txt
+release/idies.*
