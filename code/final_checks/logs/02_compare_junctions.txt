@@ -1,0 +1,19 @@
+organism	source	result	samples
+human	gtex	scanned	19214
+human	gtex	reads in later chromosomes	21
+human	gtex	small share of the splices	2
+human	gtex	unordered lines	117
+human	sra	scanned	316442
+human	sra	malformed lines	1
+human	sra	other totals in recount_qc	1
+human	sra	reads in later chromosomes	319
+human	sra	small share of the splices	953
+human	sra	unordered lines	5114
+human	tcga	scanned	11348
+mouse	sra	scanned	416841
+mouse	sra	malformed lines	1
+mouse	sra	other totals in recount_qc	44
+mouse	sra	reads in later chromosomes	54
+mouse	sra	small share of the splices	1109
+mouse	sra	unordered lines	1992
+
