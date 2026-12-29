@@ -36,6 +36,8 @@ human sra SRP079879 exon
 human sra SRP076277 gene
 human sra SRP133209 jxn
 human LIBD BSP2_HIPPO jxn
+human LIBD DGGCL gene,exon,jxn
+mouse sra SRP117703 jxn
 ")
 task <- as.integer(Sys.getenv("SLURM_ARRAY_TASK_ID"))
 stopifnot(task %in% seq_len(nrow(tests)))

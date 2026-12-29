@@ -1,4 +1,4 @@
-Mon Dec 28 03:15:58 PM EST 2026
+Tue Dec 29 01:58:33 AM EST 2026
 Loading conda_R/4.6
 Loading required package: SummarizedExperiment
 Loading required package: MatrixGenerics
@@ -84,10 +84,20 @@ The following objects are masked from ‘package:matrixStats’:
 
     anyMissing, rowMedians
 
+public: mouse/homes_index
+public: mouse/data_sources/sra/metadata/98/SRP048898/sra.sra.SRP048898.MD.gz
+public: mouse/data_sources/sra/metadata/98/SRP048898/sra.recount_project.SRP048898.MD.gz
+release: mouse/data_sources/sra/metadata/98/SRP048898/sra.recount_qc.SRP048898.MD.gz
+public: mouse/data_sources/sra/metadata/98/SRP048898/sra.recount_seq_qc.SRP048898.MD.gz
+public: mouse/data_sources/sra/metadata/98/SRP048898/sra.recount_pred.SRP048898.MD.gz
+release: mouse/data_sources/sra/gene_sums/98/SRP048898/sra.gene_sums.SRP048898.M023.gz
+published copy: mouse/annotations/gene_sums/mouse.gene_sums.M023.gtf.gz
   organism source   project type  rows samples metadata_samples na zero_samples
 1    mouse    sra SRP048898 gene 55421      14               14  0            0
   dropped_by_metadata compared differ max_difference
 1                   0    55272      0              0
+release: mouse/data_sources/sra/exon_sums/98/SRP048898/sra.exon_sums.SRP048898.M023.gz
+published copy: mouse/annotations/exon_sums/mouse.exon_sums.M023.gtf.gz
   organism source   project type   rows samples metadata_samples na
 1    mouse    sra SRP048898 exon 841916      14               14  0
   zero_samples dropped_by_metadata compared differ max_difference
@@ -102,7 +112,7 @@ The following objects are masked from ‘package:matrixStats’:
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       US/Eastern
- date     2026-12-28
+ date     2026-12-29
  pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
  quarto   NA
 
@@ -182,4 +192,4 @@ The following objects are masked from ‘package:matrixStats’:
  * ── Packages attached to the search path.
 
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Mon Dec 28 03:16:52 PM EST 2026
+Tue Dec 29 01:59:31 AM EST 2026

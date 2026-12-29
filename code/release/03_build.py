@@ -48,7 +48,10 @@ def table(f, header=None):
 # Mouse: issue 62, and the junction files of the 33 projects with samples added or replaced
 root = P / "mouse/03_sync/01_sync_to_recount3/release"
 for x in tree(root):
-    add(x, "mouse_issue62_junctions" if "/junctions/" in x else "mouse_issue62_counts", root / x)
+    if "/SRP117703/" in x:  # SRR6040024, whose STAR junction file was cut off (code/final_checks)
+        add(x, "mouse_SRP117703_junctions", root / x)
+    else:
+        add(x, "mouse_issue62_junctions" if "/junctions/" in x else "mouse_issue62_counts", root / x)
 # Projects made again from the per-run files, and the genes of SRP076277
 root = P / "chr_sums/11_remake"
 name = {"tranche4": "human_tranche4_exons", "tranche9": "human_tranche9_exons", "mouse8": "mouse_tranche8_counts"}
@@ -84,6 +87,13 @@ for x in tree(root):
 root = P / "mouse/07_fix_auc/03_fix_added_qc/release"
 for x in tree(root):
     add("mouse/data_sources/" + x, "mouse_qc", root / x, replace=True)
+root = P / "final_checks/09_realign_SRR6040024/release"
+for x in tree(root):
+    add("mouse/data_sources/" + x, "mouse_qc", root / x, replace=True)
+# List of all the LIBD samples
+root = P / "release/10_libd_project_list/release"
+for x in tree(root):
+    add(x, "human_project_list", root / x)
 # List of all the mouse samples
 root = P / "release/01_project_list/release"
 for x in tree(root):
@@ -92,6 +102,10 @@ for x in tree(root):
 for x in table(P / "release/02_bigwigs/bigwigs.tsv"):
     if x["same_as_public"] == "False":
         add(x["path"], "bigwigs", main / x["file"])
+# BigWig files of another alignment than the counts
+root = P / "final_checks/16_copy_bigwigs/release"
+for x in tree(root):
+    add(x, "bigwigs", root / x)
 # New annotations
 root = P / "gencode_latest/13_unique_exons/release"
 for x in tree(root):

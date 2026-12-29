@@ -1,0 +1,4 @@
+organism	source	project	type	rows	samples	metadata_samples	na	zero_samples	dropped_by_metadata	compared	differ	max_difference
+human	LIBD	DGGCL	gene	63856	263	263	0	0	0	29493	0	0
+human	LIBD	DGGCL	exon	1299686	263	263	0	0	0	502864	0	0
+human	LIBD	DGGCL	jxn	3878666	263	263	0	0	NA	263	0	NA

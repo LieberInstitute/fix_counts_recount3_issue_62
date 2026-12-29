@@ -4,7 +4,7 @@
 #SBATCH --job-name=07_test_release
 #SBATCH -c 2
 #SBATCH -t 0-02:00:00
-#SBATCH --array=1-8
+#SBATCH --array=1-10
 #SBATCH -o logs/07_test_release.%a.txt
 #SBATCH -e logs/07_test_release.%a.txt
 

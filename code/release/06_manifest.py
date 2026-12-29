@@ -105,12 +105,14 @@ for p in ("BSP1_DLPFC", "BSP2_DLPFC", "BSP2_HIPPO"):
     for x in table(P / f"gencode_latest/22_get_recount_qc/human/LIBD.recount_qc.{p}.MD.gz"):
         s.add(("human", "LIBD", p, x["external_id"], "junctions", "corrected"))
 qc = {("mouse", x["project"], x["run"]) for x in table(P / "mouse/07_fix_auc/03_fix_added_qc/values.tsv")}
-qc |= {("mouse", "SRP150473", "SRR7334195"), ("human", "SRP131037", "SRR6496905"), ("human", "SRP133209", "SRR6757165")}
+qc |= {("mouse", "SRP150473", "SRR7334195"), ("human", "SRP131037", "SRR6496905"), ("human", "SRP133209", "SRR6757165"), ("mouse", "SRP117703", "SRR6040024")}
 for o, p, r in qc:
     s.add((o, "sra", p, r, "recount_qc", "corrected"))
 for x in table(P / "release/02_bigwigs/bigwigs.tsv"):
     if x["same_as_public"] == "False":
         s.add((x["organism"], "sra", x["project"], x["run"], "BigWig", "corrected"))
+for x in table(P / "final_checks/15_other_attempts/different.tsv"):
+    s.add((x["organism"], x["source"], x["project"], x["run"], "BigWig", "corrected"))
 # One row for the genes and exons of a sample
 by = defaultdict(set)
 for o, src, p, r, what, how in s:

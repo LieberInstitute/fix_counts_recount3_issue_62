@@ -1,4 +1,4 @@
-Mon Dec 28 03:15:58 PM EST 2026
+Tue Dec 29 01:58:33 AM EST 2026
 Loading conda_R/4.6
 Loading required package: SummarizedExperiment
 Loading required package: MatrixGenerics
@@ -84,6 +84,15 @@ The following objects are masked from ‘package:matrixStats’:
 
     anyMissing, rowMedians
 
+public: human/homes_index
+public: human/data_sources/sra/metadata/09/SRP133209/sra.sra.SRP133209.MD.gz
+public: human/data_sources/sra/metadata/09/SRP133209/sra.recount_project.SRP133209.MD.gz
+release: human/data_sources/sra/metadata/09/SRP133209/sra.recount_qc.SRP133209.MD.gz
+public: human/data_sources/sra/metadata/09/SRP133209/sra.recount_seq_qc.SRP133209.MD.gz
+public: human/data_sources/sra/metadata/09/SRP133209/sra.recount_pred.SRP133209.MD.gz
+release: human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.MM.gz
+release: human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.RR.gz
+release: human/data_sources/sra/junctions/09/SRP133209/sra.junctions.SRP133209.ALL.ID.gz
   organism source   project type   rows samples metadata_samples na
 1    human    sra SRP133209  jxn 380546      36               36  0
   zero_samples dropped_by_metadata compared differ max_difference
@@ -98,7 +107,7 @@ The following objects are masked from ‘package:matrixStats’:
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       US/Eastern
- date     2026-12-28
+ date     2026-12-29
  pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
  quarto   NA
 
@@ -178,4 +187,4 @@ The following objects are masked from ‘package:matrixStats’:
  * ── Packages attached to the search path.
 
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Mon Dec 28 03:16:16 PM EST 2026
+Tue Dec 29 01:58:52 AM EST 2026

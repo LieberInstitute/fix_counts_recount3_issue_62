@@ -1,4 +1,4 @@
-Mon Dec 28 03:15:58 PM EST 2026
+Tue Dec 29 01:58:33 AM EST 2026
 Loading conda_R/4.6
 Loading required package: SummarizedExperiment
 Loading required package: MatrixGenerics
@@ -84,6 +84,10 @@ The following objects are masked from ‘package:matrixStats’:
 
     anyMissing, rowMedians
 
+public: human/homes_index
+public: human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.LIBD.BSP2_HIPPO.MD.gz
+published copy: human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.recount_project.BSP2_HIPPO.MD.gz
+published copy: human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.recount_qc.BSP2_HIPPO.MD.gz
 public: human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.recount_seq_qc.BSP2_HIPPO.MD.gz
 public: human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.recount_pred.BSP2_HIPPO.MD.gz
 Warning messages:
@@ -91,6 +95,9 @@ Warning messages:
   cannot open URL 'https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.recount_seq_qc.BSP2_HIPPO.MD.gz': HTTP status was '404 Not Found'
 2: In utils::download.file(file.path(s3, path), to, quiet = TRUE, mode = "wb") :
   cannot open URL 'https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/LIBD/metadata/PO/BSP2_HIPPO/LIBD.recount_pred.BSP2_HIPPO.MD.gz': HTTP status was '404 Not Found'
+release: human/data_sources/LIBD/junctions/PO/BSP2_HIPPO/LIBD.junctions.BSP2_HIPPO.ALL.MM.gz
+published copy: human/data_sources/LIBD/junctions/PO/BSP2_HIPPO/LIBD.junctions.BSP2_HIPPO.ALL.RR.gz
+published copy: human/data_sources/LIBD/junctions/PO/BSP2_HIPPO/LIBD.junctions.BSP2_HIPPO.ALL.ID.gz
   organism source    project type    rows samples metadata_samples na
 1    human   LIBD BSP2_HIPPO  jxn 5262465     396              396  0
   zero_samples dropped_by_metadata compared differ max_difference
@@ -105,7 +112,7 @@ Warning messages:
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       US/Eastern
- date     2026-12-28
+ date     2026-12-29
  pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
  quarto   NA
 
@@ -185,4 +192,4 @@ Warning messages:
  * ── Packages attached to the search path.
 
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Mon Dec 28 03:17:58 PM EST 2026
+Tue Dec 29 02:00:42 AM EST 2026

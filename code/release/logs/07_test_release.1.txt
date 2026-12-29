@@ -1,4 +1,4 @@
-Mon Dec 28 03:15:58 PM EST 2026
+Tue Dec 29 01:58:33 AM EST 2026
 Loading conda_R/4.6
 Loading required package: SummarizedExperiment
 Loading required package: MatrixGenerics
@@ -84,14 +84,27 @@ The following objects are masked from ‘package:matrixStats’:
 
     anyMissing, rowMedians
 
+public: mouse/homes_index
+public: mouse/data_sources/sra/metadata/33/SRP126833/sra.sra.SRP126833.MD.gz
+public: mouse/data_sources/sra/metadata/33/SRP126833/sra.recount_project.SRP126833.MD.gz
+release: mouse/data_sources/sra/metadata/33/SRP126833/sra.recount_qc.SRP126833.MD.gz
+public: mouse/data_sources/sra/metadata/33/SRP126833/sra.recount_seq_qc.SRP126833.MD.gz
+public: mouse/data_sources/sra/metadata/33/SRP126833/sra.recount_pred.SRP126833.MD.gz
+release: mouse/data_sources/sra/gene_sums/33/SRP126833/sra.gene_sums.SRP126833.M023.gz
+published copy: mouse/annotations/gene_sums/mouse.gene_sums.M023.gtf.gz
   organism source   project type  rows samples metadata_samples na zero_samples
 1    mouse    sra SRP126833 gene 55421     530              530  0            0
   dropped_by_metadata compared differ max_difference
 1                   0    55272      0              0
+release: mouse/data_sources/sra/exon_sums/33/SRP126833/sra.exon_sums.SRP126833.M023.gz
+published copy: mouse/annotations/exon_sums/mouse.exon_sums.M023.gtf.gz
   organism source   project type   rows samples metadata_samples na
 1    mouse    sra SRP126833 exon 841916     530              530  0
   zero_samples dropped_by_metadata compared differ max_difference
 1            0                   0   447280      0              0
+release: mouse/data_sources/sra/junctions/33/SRP126833/sra.junctions.SRP126833.ALL.MM.gz
+release: mouse/data_sources/sra/junctions/33/SRP126833/sra.junctions.SRP126833.ALL.RR.gz
+release: mouse/data_sources/sra/junctions/33/SRP126833/sra.junctions.SRP126833.ALL.ID.gz
   organism source   project type    rows samples metadata_samples na
 1    mouse    sra SRP126833  jxn 2620138     530              530  0
   zero_samples dropped_by_metadata compared differ max_difference
@@ -111,6 +124,7 @@ genes in the recount3 files.
   recount3 mouse SRA projects with IDs ending in 3 or 5.
 ℹ See <https://github.com/LieberInstitute/recount3/issues/62> for the details
   and any updates. 
+release: mouse/data_sources/sra/metadata/sra.recount_project.MD.gz
        project organism file_source     project_home project_type n_samples
 1    SRP170963    mouse         sra data_sources/sra data_sources       369
 5716 SRP126833    mouse         sra data_sources/sra data_sources       530
@@ -125,7 +139,7 @@ genes in the recount3 files.
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       US/Eastern
- date     2026-12-28
+ date     2026-12-29
  pandoc   3.10.2 @ /jhpce/shared/community/core/conda_R/4.6/bin/pandoc
  quarto   NA
 
@@ -205,4 +219,4 @@ genes in the recount3 files.
  * ── Packages attached to the search path.
 
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Mon Dec 28 03:18:28 PM EST 2026
+Tue Dec 29 02:01:10 AM EST 2026

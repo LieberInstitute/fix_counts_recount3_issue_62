@@ -32,7 +32,7 @@ with open(G / "04_list_missing_urls/wanted.tsv", newline="") as fh:
 samples = {x for x in samples if x[0] != "mouse" or x[2:] in listed}
 total = Counter(x[0] for x in samples)
 res = [x for x in samples if (x[0], *x[2:]) not in have]
-assert n == 778553 and len(res) == 12145, (n, len(res), total)
+assert n == 778816 and len(res) == 12145, (n, len(res), total)
 with gzip.open(main / "release/samples_without_new_counts.tsv.gz", "wt") as fh:
     print("organism", "source", "project", "external_id", sep="\t", file=fh)
     for x in sorted(res):
