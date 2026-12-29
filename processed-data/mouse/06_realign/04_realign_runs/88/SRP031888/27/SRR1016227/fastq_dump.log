@@ -1,0 +1,29 @@
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:30:56 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:30:59 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:31:00 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:31:01 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+Read 3480913 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480913 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:31:02 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480913 spots
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:31:02 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:31:02 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+Read 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+Written 3480912 spots for /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra
+2026-12-23T00:31:03 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra 3480912 spots
+SRR ids: ['/tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_SRR1016227_CBmwUq/sra/pfd_geohwget
+/tmp/lcollado_pump_SRR1016227_CBmwUq/sra/SRR1016227.sra spots: 27847297
+blocks: [[1, 3480912], [3480913, 6961824], [6961825, 10442736], [10442737, 13923648], [13923649, 17404560], [17404561, 20885472], [20885473, 24366384], [24366385, 27847297]]

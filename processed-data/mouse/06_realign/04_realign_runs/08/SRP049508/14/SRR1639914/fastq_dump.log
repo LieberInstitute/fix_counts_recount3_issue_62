@@ -1,0 +1,29 @@
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:10 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+2026-12-23T01:14:10 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+Read 612662 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612662 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:10 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612662 spots
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:10 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:10 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:10 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:11 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+Read 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+Written 612660 spots for /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra
+2026-12-23T01:14:11 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra 612660 spots
+SRR ids: ['/tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_SRR1639914_OhMQsH/sra/pfd_0mxwu5j9
+/tmp/lcollado_pump_SRR1639914_OhMQsH/sra/SRR1639914.sra spots: 4901282
+blocks: [[1, 612660], [612661, 1225320], [1225321, 1837980], [1837981, 2450640], [2450641, 3063300], [3063301, 3675960], [3675961, 4288620], [4288621, 4901282]]

@@ -1,0 +1,959 @@
++ source activate recount
+++ _CONDA_ROOT=/opt/conda
+++ . /opt/conda/etc/profile.d/conda.sh
++++ _CONDA_EXE=/opt/conda/bin/conda
++++ _CONDA_ROOT=/opt/conda
++++ _conda_set_vars
++++ '[' -n x ']'
++++ _CONDA_SHELL_FLAVOR=bash
++++ '[' -z x ']'
++++ '[' -z '' ']'
++++ PS1=
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
+++ _conda_activate recount
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ /opt/conda/bin/conda shell.posix activate recount
+++ ask_conda='PS1='\''(recount) '\''
+\export CONDA_DEFAULT_ENV='\''recount'\''
+\export CONDA_EXE='\''/opt/conda/bin/conda'\''
+\export CONDA_PREFIX='\''/opt/conda/envs/recount'\''
+\export CONDA_PROMPT_MODIFIER='\''(recount) '\''
+\export CONDA_PYTHON_EXE='\''/opt/conda/bin/python'\''
+\export CONDA_SHLVL='\''1'\''
+\export PATH='\''/opt/conda/envs/recount/bin:/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\'''
+++ eval 'PS1='\''(recount) '\''
+\export CONDA_DEFAULT_ENV='\''recount'\''
+\export CONDA_EXE='\''/opt/conda/bin/conda'\''
+\export CONDA_PREFIX='\''/opt/conda/envs/recount'\''
+\export CONDA_PROMPT_MODIFIER='\''(recount) '\''
+\export CONDA_PYTHON_EXE='\''/opt/conda/bin/python'\''
+\export CONDA_SHLVL='\''1'\''
+\export PATH='\''/opt/conda/envs/recount/bin:/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\'''
++++ PS1='(recount) '
++++ export CONDA_DEFAULT_ENV=recount
++++ CONDA_DEFAULT_ENV=recount
++++ export CONDA_EXE=/opt/conda/bin/conda
++++ CONDA_EXE=/opt/conda/bin/conda
++++ export CONDA_PREFIX=/opt/conda/envs/recount
++++ CONDA_PREFIX=/opt/conda/envs/recount
++++ export 'CONDA_PROMPT_MODIFIER=(recount) '
++++ CONDA_PROMPT_MODIFIER='(recount) '
++++ export CONDA_PYTHON_EXE=/opt/conda/bin/python
++++ CONDA_PYTHON_EXE=/opt/conda/bin/python
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export PATH=/opt/conda/envs/recount/bin:/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/conda/envs/recount/bin:/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ _conda_hashr
+++ case "$_CONDA_SHELL_FLAVOR" in
+++ hash -r
++ /startup.sh
++ /workflow.bash
++ echo 'Input dir: /container-mounts/recount/input'
+Input dir: /container-mounts/recount/input
++ test -n /container-mounts/recount/input
++ test -d /container-mounts/recount/input
++ echo 'Output dir: /container-mounts/recount/output'
+Output dir: /container-mounts/recount/output
++ test -n /container-mounts/recount/output
++ test -d /container-mounts/recount/output
++ echo 'Ref dir: /container-mounts/recount/ref'
+Ref dir: /container-mounts/recount/ref
++ test -n /container-mounts/recount/ref
++ test -d /container-mounts/recount/ref
++ echo 'Temp dir: /container-mounts/recount/temp'
+Temp dir: /container-mounts/recount/temp
++ test -n /container-mounts/recount/temp
++ test -d /container-mounts/recount/temp
++ echo 'CPUs: 8'
+CPUs: 8
++ test -n 8
+++ ls /container-mounts/recount/input
++ echo 'Inputs: accession.txt'
+Inputs: accession.txt
+++ ls /container-mounts/recount/ref
++ echo 'Refs: LICENSE
+README.md
+feeder.py
+get_human_ref_indexes.sh
+get_human_ref_indexes.sh.run
+get_mouse_ref_indexes.sh
+get_mouse_ref_indexes.sh.run
+get_unify_refs.sh
+get_unify_refs.sh.hg38.run
+grcm38
+grcm38_unify
+hg38
+hg38_unify
+singularity'
+Refs: LICENSE
+README.md
+feeder.py
+get_human_ref_indexes.sh
+get_human_ref_indexes.sh.run
+get_mouse_ref_indexes.sh
+get_mouse_ref_indexes.sh.run
+get_unify_refs.sh
+get_unify_refs.sh.hg38.run
+grcm38
+grcm38_unify
+hg38
+hg38_unify
+singularity
+++ ls /container-mounts/recount/temp
++ echo 'Temp: input'
+Temp: input
+++ ls /container-mounts/recount/input/accession.txt
++ INPUT_FILES=/container-mounts/recount/input/accession.txt
++ test -n /container-mounts/recount/input/accession.txt
++ [[ -f /workflow.nf ]]
++ [[ -f /Snakefile ]]
++ mkdir -p /container-mounts/recount/temp/snakemake-wd
++ pushd /container-mounts/recount/temp/snakemake-wd
+/container-mounts/recount/temp/snakemake-wd /tmp/lcollado_pump_SRR8065350_Uu7k6X
++ CONFIGFILE=
++ [[ -f /container-mounts/recount/temp/config.json ]]
++ tee /container-mounts/recount/output/std.out
++ snakemake --snakefile /Snakefile --stats /container-mounts/recount/output/stats.json -j 8 --config input=/container-mounts/recount/input/accession.txt output=/container-mounts/recount/output ref=/container-mounts/recount/ref temp=/container-mounts/recount/temp
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job counts:
+	count	jobs
+	1	align
+	1	align_unmapped
+	1	all
+	1	bamcount
+	1	bamcount_unmapped
+	1	download
+	1	exon_fc_count_all
+	1	exon_fc_count_unique
+	2	extract_jx
+	1	fastq_check
+	1	gene_fc_count_all
+	1	gene_fc_count_unique
+	1	make_manifest
+	1	salmon
+	2	sort
+	17
+
+[Tue Dec 22 20:41:18 2026]
+rule download:
+    input: /download.sh, /bamcount/bamcount
+    output: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.fastq
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.download.log
+    jobid: 16
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
++ export srr=SRR8065350
++ srr=SRR8065350
++ export study=SRP165908
++ study=SRP165908
++ export 'quad=SRR8065350!SRP165908!grcm38!local'
++ quad='SRR8065350!SRP165908!grcm38!local'
++ export method=local
++ method=local
++ export num_urls=2
++ num_urls=2
++ export retries=2
++ retries=2
++ export threads=4
++ threads=4
++ export temp=/container-mounts/recount/temp
++ temp=/container-mounts/recount/temp
++ export is_gzipped=0
++ is_gzipped=0
++ export is_zstded=0
++ is_zstded=0
++ export 'prefetch_args=--max-size 200G -L info'
++ prefetch_args='--max-size 200G -L info'
++ export fd_args=
++ fd_args=
++ export url0=None
++ url0=None
++ export url1=/container-mounts/recount/temp/input/SRR8065350_1.fastq
++ url1=/container-mounts/recount/temp/input/SRR8065350_1.fastq
++ export url2=/container-mounts/recount/temp/input/SRR8065350_2.fastq
++ url2=/container-mounts/recount/temp/input/SRR8065350_2.fastq
++ export gdc_token=
++ gdc_token=
++ export reads_in_bam=0
++ reads_in_bam=0
++ export bam2fastq=/bamcount/bamcount
++ bam2fastq=/bamcount/bamcount
++ /bin/bash -x /download.sh 'SRR8065350!SRP165908!grcm38!local' SRR8065350 local 2 4 2 /container-mounts/recount/temp '/container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.download.log'
++ set -xeo pipefail
++ quad='SRR8065350!SRP165908!grcm38!local'
++ srr=SRR8065350
++ method=local
++ num_urls=2
++ threads=4
++ retries=2
++ temp=/container-mounts/recount/temp
++ log='/container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.download.log'
++ SUCCESS=0
++ TIMEOUT=10
++ GDC_TIMEOUT=30
++ PARAMS=
++ TMP=/container-mounts/recount/temp/dl-SRR8065350
++ test -d /container-mounts/recount/temp/dl-SRR8065350
++ [[ local == \s\r\a ]]
++ [[ local == \g\d\c ]]
++ [[ local == \u\r\l ]]
++ [[ local == \l\o\c\a\l ]]
++ additional_cmd=cat
++ [[ 0 == \1 ]]
++ [[ 0 == \1 ]]
++ for i in { 1..${retries} }
++ cat /container-mounts/recount/temp/input/SRR8065350_1.fastq
++ SUCCESS=1
++ break
++ ((  1 == 1  ))
++ [[ 2 -gt 1 ]]
++ SUCCESS=0
++ for i in { 1..${retries} }
++ cat /container-mounts/recount/temp/input/SRR8065350_2.fastq
+
+real	0m2.615s
+user	0m0.007s
+sys	0m1.871s
++ SUCCESS=1
++ mv SRR8065350_0.fastq SRR8065350_1.fastq
++ break
++ ((  1 == 1  ))
++ [[ 2 -gt 2 ]]
++ ((  1 == 0  ))
++ size=0
++ for i in {0..2}
++ fn=SRR8065350_0.fastq
++ [[ -f SRR8065350_0.fastq ]]
++ touch SRR8065350_0.fastq
+++ wc -c
++ size=0
++ mv SRR8065350_0.fastq '/container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.fastq'
++ for i in {0..2}
++ fn=SRR8065350_1.fastq
++ [[ -f SRR8065350_1.fastq ]]
++ echo 'COUNT_FilesDownloaded 1'
+COUNT_FilesDownloaded 1
+++ wc -c
++ size=5423003548
++ mv SRR8065350_1.fastq '/container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.fastq'
++ for i in {0..2}
++ fn=SRR8065350_2.fastq
++ [[ -f SRR8065350_2.fastq ]]
++ echo 'COUNT_FilesDownloaded 1'
+COUNT_FilesDownloaded 1
+++ wc -c
++ size=10846007096
++ mv SRR8065350_2.fastq '/container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.fastq'
++ echo 'COUNT_BytesDownloaded 10846007096'
+COUNT_BytesDownloaded 10846007096
++ echo 'COUNT_DownloadComplete 1'
+COUNT_DownloadComplete 1
+[Tue Dec 22 20:41:23 2026]
+Finished job 16.
+1 of 17 steps (6%) done
+
+[Tue Dec 22 20:41:23 2026]
+rule align:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.fastq, /container-mounts/recount/ref/grcm38/star_idx/SAindex, /container-mounts/recount/ref/grcm38/star_idx/SA
+    output: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sjout.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.junction.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.sam.zst, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.unmappedfastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.unmappedfastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.unmappedfastq
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.align.log
+    jobid: 1
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 8
+
+Dec 22 20:41:23 ..... started STAR run
+Dec 22 20:41:23 ..... loading genome
+Dec 22 20:41:35 ..... started mapping
+Dec 22 20:43:19 ..... finished mapping
+Dec 22 20:43:19 ..... finished successfully
+1 other job(s) are attached to the shared memory segment, will not remove it.
+
+real	1m56.718s
+user	12m26.207s
+sys	0m20.276s
+                                                                               SJ.out.tab           : 29.45%   (6113959 => 1800502 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sjout.zst) 
+
+real	0m0.048s
+user	0m0.040s
+sys	0m0.007s
+COUNT_CompressedJxBytes 1800502
+                                                                               Chimeric.out.junction.sorted : 34.55%   (11652923 => 4025874 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.junction.zst) 
+
+real	0m0.084s
+user	0m0.079s
+sys	0m0.006s
+COUNT_ChimericBytes 4025874
+Read : 25 / 50 MB ==> 29.54%Read : 50 / 50 MB ==> 29.53%                                                                               Chimeric.out.sam     : 29.53%   (52960862 => 15637570 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.sam.zst) 
+
+real	0m0.338s
+user	0m0.318s
+sys	0m0.020s
+COUNT_ChimericSAMBytes 15637570
+COUNT_BAMBytes 2079923110
+COUNT_AlignComplete 1
+[Tue Dec 22 20:43:21 2026]
+Finished job 1.
+2 of 17 steps (12%) done
+
+[Tue Dec 22 20:43:21 2026]
+rule salmon:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.fastq, /container-mounts/recount/ref/grcm38/salmon_index/hash.bin, /container-mounts/recount/ref/grcm38/salmon_index/sa.bin
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon_split3.tsv.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.log
+    jobid: 10
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 8
+
+Version Info: Could not resolve upgrade information in the alotted time.
+Check for upgrades manually at https://combine-lab.github.io/salmon
+
+real	0m48.437s
+user	5m38.493s
+sys	0m5.981s
+COUNT_SalmonSuccess 1
+                                                                               salmon_quant/quant.sf : 24.41%   (6956294 => 1697965 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.tsv.zst) 
+
+real	0m0.040s
+user	0m0.035s
+sys	0m0.006s
+COUNT_SalmonQuantBytes 1697965
+COUNT_SalmonComplete 1
+[Tue Dec 22 20:44:09 2026]
+Finished job 10.
+3 of 17 steps (18%) done
+
+[Tue Dec 22 20:44:09 2026]
+rule gene_fc_count_all:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam, /container-mounts/recount/ref/grcm38/gtf/genes.gtf
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.summary
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.gene_fc_count_all.log
+    jobid: 6
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
+
+[Tue Dec 22 20:44:09 2026]
+rule fastq_check:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.fastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.fastq
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.tsv.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.log
+    jobid: 2
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v1.6.3
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                           P SRR8065350!SRP165908!grcm38!local.bam          ||
+||                                                                            ||
+||             Output file : SRR8065350.gene_fc_count_all.tsv                 ||
+||                 Summary : SRR8065350.gene_fc_count_all.tsv.summary         ||
+||              Annotation : genes.gtf (GTF)                                  ||
+||      Dir for temp files : /container-mounts/recount/temp                   ||
+||                                                                            ||
+||                 Threads : 4                                                ||
+||                   Level : meta-feature level                               ||
+||              Paired-end : yes                                              ||
+||      Multimapping reads : counted                                          ||
+||     Multiple alignments : primary alignment only                           ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+||          Chimeric reads : counted                                          ||
+||        Both ends mapped : not required                                     ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file genes.gtf ...                                         ||
+||    Features : 842365                                                       ||
+||    Meta-features : 55520                                                   ||
+||    Chromosomes/contigs : 144                                               ||
+||                                                                            ||
+|| Process BAM file SRR8065350!SRP165908!grcm38!local.bam...                  ||
+||    Paired-end reads are included.                                          ||
+||    Assign alignments (paired-end) to features...                           ||
+
+real	0m8.479s
+user	0m7.730s
+sys	0m0.731s
+||    Total alignments : 21366185                                             ||
+||    Successfully assigned alignments : 16355453 (76.5%)                     ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/container-mounts/recou  ||
+|| nt/temp/SRR8065350.gene_fc_count_all.tsv.summary"                          ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+
+real	0m14.159s
+user	0m46.443s
+sys	0m0.620s
+                                                                               /container-mounts/recount/temp/SRR8065350.all.gene_count : 15.25%   (17579072 => 2681348 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.zst) 
+
+real	0m0.072s
+user	0m0.066s
+sys	0m0.005s
+COUNT_FcCountBytes 2681348
+COUNT_GeneFcCountAllComplete 1
+[Tue Dec 22 20:44:24 2026]
+Finished job 6.
+4 of 17 steps (24%) done
+
+[Tue Dec 22 20:44:24 2026]
+rule gene_fc_count_unique:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam, /container-mounts/recount/ref/grcm38/gtf/genes.gtf
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.summary
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.gene_fc_count_unique.log
+    jobid: 7
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v1.6.3
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                           P SRR8065350!SRP165908!grcm38!local.bam          ||
+||                                                                            ||
+||             Output file : SRR8065350.gene_fc_count_unique.tsv              ||
+||                 Summary : SRR8065350.gene_fc_count_unique.tsv.summary      ||
+||              Annotation : genes.gtf (GTF)                                  ||
+||      Dir for temp files : /container-mounts/recount/temp                   ||
+||                                                                            ||
+||                 Threads : 4                                                ||
+||                   Level : meta-feature level                               ||
+||              Paired-end : yes                                              ||
+||      Multimapping reads : counted                                          ||
+||     Multiple alignments : primary alignment only                           ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+||          Chimeric reads : counted                                          ||
+||        Both ends mapped : not required                                     ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file genes.gtf ...                                         ||
+||    Features : 842365                                                       ||
+
+real	0m8.396s
+user	0m7.706s
+sys	0m0.671s
+                                                                               /container-mounts/recount/temp/fastq_check-SRR8065350.tsv : 23.51%   ( 36809 =>   8653 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.tsv.zst) 
+
+real	0m0.002s
+user	0m0.001s
+sys	0m0.003s
+COUNT_FastqCheckBytes 8653
+COUNT_FastqCheckComplete 1
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.fastq.
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.fastq.
+||    Meta-features : 55520                                                   ||
+||    Chromosomes/contigs : 144                                               ||
+||                                                                            ||
+|| Process BAM file SRR8065350!SRP165908!grcm38!local.bam...                  ||
+||    Paired-end reads are included.                                          ||
+||    Assign alignments (paired-end) to features...                           ||
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.fastq.
+[Tue Dec 22 20:44:27 2026]
+Finished job 2.
+5 of 17 steps (29%) done
+||    Total alignments : 21366185                                             ||
+||    Successfully assigned alignments : 14971511 (70.1%)                     ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/container-mounts/recou  ||
+|| nt/temp/SRR8065350.gene_fc_count_unique.tsv.summary"                       ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+
+real	0m13.987s
+user	0m45.671s
+sys	0m0.638s
+                                                                               /container-mounts/recount/temp/SRR8065350.unique.gene_count : 15.18%   (17476759 => 2653292 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.zst) 
+
+real	0m0.068s
+user	0m0.059s
+sys	0m0.008s
+COUNT_FcCountBytes 2653292
+COUNT_GeneFcCountUniqueComplete 1
+[Tue Dec 22 20:44:38 2026]
+Finished job 7.
+6 of 17 steps (35%) done
+
+[Tue Dec 22 20:44:38 2026]
+rule sort:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam.bai, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.idxstats
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sort.log
+    jobid: 13
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 8
+
+[bam_sort_core] merging from 128 files and 8 in-memory blocks...
+
+real	0m53.235s
+user	4m5.597s
+sys	0m4.122s
+COUNT_SortedBAMBytes 841484189
+
+real	0m2.700s
+user	0m15.945s
+sys	0m0.931s
+COUNT_idxstatsBytes 3545
+COUNT_SortComplete 1
+[Tue Dec 22 20:45:34 2026]
+Finished job 13.
+7 of 17 steps (41%) done
+
+[Tue Dec 22 20:45:34 2026]
+rule exon_fc_count_all:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam.bai, /container-mounts/recount/ref/grcm38/gtf/genes.gtf
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.summary
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.exon_fc_count_all.log
+    jobid: 8
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
+
+[Tue Dec 22 20:45:34 2026]
+rule exon_fc_count_unique:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam.bai, /container-mounts/recount/ref/grcm38/gtf/genes.gtf
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.summary
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.exon_fc_count_unique.log
+    jobid: 9
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v1.6.3
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                           P SRR8065350!SRP165908!grcm38!local.bam          ||
+||                                                                            ||
+||             Output file : SRR8065350.exon_fc_count_all.tsv                 ||
+||                 Summary : SRR8065350.exon_fc_count_all.tsv.summary         ||
+||              Annotation : genes.gtf (GTF)                                  ||
+||      Dir for temp files : /container-mounts/recount/temp                   ||
+||                                                                            ||
+||                 Threads : 4                                                ||
+||                   Level : feature level                                    ||
+||              Paired-end : yes                                              ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+||          Chimeric reads : counted                                          ||
+||        Both ends mapped : not required                                     ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file genes.gtf ...                                         ||
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v1.6.3
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                           P SRR8065350!SRP165908!grcm38!local.bam          ||
+||                                                                            ||
+||             Output file : SRR8065350.exon_fc_count_unique.tsv              ||
+||                 Summary : SRR8065350.exon_fc_count_unique.tsv.summary      ||
+||              Annotation : genes.gtf (GTF)                                  ||
+||      Dir for temp files : /container-mounts/recount/temp                   ||
+||                                                                            ||
+||                 Threads : 4                                                ||
+||                   Level : feature level                                    ||
+||              Paired-end : yes                                              ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+||          Chimeric reads : counted                                          ||
+||        Both ends mapped : not required                                     ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file genes.gtf ...                                         ||
+||    Features : 842365                                                       ||
+||    Features : 842365                                                       ||
+||    Meta-features : 55520                                                   ||
+||    Chromosomes/contigs : 144                                               ||
+||                                                                            ||
+|| Process BAM file SRR8065350!SRP165908!grcm38!local.bam...                  ||
+||    Paired-end reads are included.                                          ||
+||    Assign alignments (paired-end) to features...                           ||
+||    Meta-features : 55520                                                   ||
+||    Chromosomes/contigs : 144                                               ||
+||                                                                            ||
+|| Process BAM file SRR8065350!SRP165908!grcm38!local.bam...                  ||
+||    Paired-end reads are included.                                          ||
+||    Assign alignments (paired-end) to features...                           ||
+||    Total alignments : 21366185                                             ||
+||    Successfully assigned alignments : 15518605 (72.6%)                     ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+||    Total alignments : 21366185                                             ||
+||    Successfully assigned alignments : 15518605 (72.6%)                     ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/container-mounts/recou  ||
+|| nt/temp/SRR8065350.exon_fc_count_all.tsv.summary"                          ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+
+real	0m14.436s
+user	0m47.721s
+sys	0m0.592s
+||                                                                            ||
+|| Summary of counting results can be found in file "/container-mounts/recou  ||
+|| nt/temp/SRR8065350.exon_fc_count_unique.tsv.summary"                       ||
+||                                                                            ||
+\\===================== http://subread.sourceforge.net/ ======================//
+
+
+real	0m14.469s
+user	0m47.626s
+sys	0m0.584s
+                                                                               /container-mounts/recount/temp/SRR8065350.all.exon_count : 10.57%   (34936046 => 3692836 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.zst) 
+
+real	0m0.101s
+user	0m0.093s
+sys	0m0.008s
+COUNT_FcCountBytes 3692836
+COUNT_ExonFcCountAllComplete 1
+[Tue Dec 22 20:45:48 2026]
+Finished job 8.
+8 of 17 steps (47%) done
+
+[Tue Dec 22 20:45:48 2026]
+rule extract_jx:
+    input: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam.bai, /container-mounts/recount/ref/grcm38/fasta/genome.fa, /container-mounts/recount/ref/grcm38/gtf/genes.gtf
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.jx_bed.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.extract_jx.log
+    jobid: 11
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+
+nrecs=10
+
+Program:	regtools
+Version:	0.5.0
+Minimum junction anchor length: 1
+Minimum intron length: 20
+Maximum intron length: 500000
+Alignment: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam
+Output file: /container-mounts/recount/temp/extract_jx.SRR8065350.jx_tmp
+
+                                                                               /container-mounts/recount/temp/SRR8065350.unique.exon_count : 10.57%   (34936046 => 3692836 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.zst) 
+
+real	0m0.102s
+user	0m0.091s
+sys	0m0.011s
+COUNT_FcCountBytes 3692836
+COUNT_ExonFcCountUniqueComplete 1
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.bam.
+[Tue Dec 22 20:45:49 2026]
+Finished job 9.
+9 of 17 steps (53%) done
+
+[Tue Dec 22 20:45:49 2026]
+rule bamcount:
+    input: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam.bai, /bamcount/bamcount, /container-mounts/recount/ref/grcm38/gtf/exons.bed
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_nonref.csv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_auc.tsv, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_frag.tsv, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_bw_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_bw_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_jx.tsv.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount.log
+    jobid: 4
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
+Processing "/container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam"
+building whole annotation region map done
+144 chromosomes for annotated regions read
+
+real	0m32.997s
+user	0m32.535s
+sys	0m0.381s
+                                                                               /container-mounts/recount/temp/extract_jx.SRR8065350.jx_tmp : 24.82%   (24587432 => 6103540 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.jx_bed.zst) 
+
+real	0m0.132s
+user	0m0.123s
+sys	0m0.009s
+COUNT_ExtractJxBytes 6103540
+COUNT_ExtractJxComplete 1
+[Tue Dec 22 20:46:22 2026]
+Finished job 11.
+10 of 17 steps (59%) done
+Read 42732370 records
+Read : 47 / 61 MB ==> 14.99%                                                                               /container-mounts/recount/temp/SRR8065350_bamcount.alts.tsv : 15.09%   (64202586 => 9687531 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_nonref.csv.zst) 
+
+real	0m0.218s
+user	0m0.202s
+sys	0m0.015s
+COUNT_NonrefSize 9687531
+COUNT_AucSize 142
+COUNT_FragDistSize 423210
+Read : 67 / 72 MB ==> 97.22%                                                                               /container-mounts/recount/temp/SRR8065350_bamcount.all.bw : 96.81%   (76490185 => 74050711 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.bw.zst) 
+
+real	0m0.197s
+user	0m0.163s
+sys	0m0.033s
+COUNT_BwSize 74050711
+Read : 66 / 69 MB ==> 95.98%                                                                               /container-mounts/recount/temp/SRR8065350_bamcount.unique.bw : 95.16%   (72469884 => 68961493 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.bw.zst) 
+
+real	0m0.188s
+user	0m0.160s
+sys	0m0.028s
+COUNT_BwSize 68961493
+Read : 42 / 106 MB ==> 17.34%Read : 83 / 106 MB ==> 17.44%                                                                               /container-mounts/recount/temp/SRR8065350_bamcount.jxs.tsv : 17.43%   (111850451 => 19491927 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_jx.tsv.zst) 
+
+real	0m0.427s
+user	0m0.403s
+sys	0m0.022s
+COUNT_CoJxSize 19491927
+                                                                               /container-mounts/recount/temp/SRR8065350_bamcount.all.tsv : 28.99%   (19246201 => 5579253 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_bw_count.zst) 
+
+real	0m0.128s
+user	0m0.117s
+sys	0m0.010s
+COUNT_BwQuantSize 5579253
+                                                                               /container-mounts/recount/temp/SRR8065350_bamcount.unique.tsv : 28.95%   (19235242 => 5568143 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_bw_count.zst) 
+
+real	0m0.126s
+user	0m0.119s
+sys	0m0.006s
+COUNT_BwQuantSize 5568143
+COUNT_BamcountComplete 1
+[Tue Dec 22 20:47:18 2026]
+Finished job 4.
+11 of 17 steps (65%) done
+
+[Tue Dec 22 20:47:18 2026]
+rule align_unmapped:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.unmappedfastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.unmappedfastq, /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.unmappedfastq, /container-mounts/recount/ref/grcm38/unmapped_hisat2_idx/genome.1.ht2
+    output: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.unmapped.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.fastq.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_split3.fastq.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.align_unmapped.log
+    jobid: 3
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 8
+
+Time loading forward index: 00:00:00
+Time loading reference: 00:00:00
+Multiseed full-index search: 00:00:04
+406466 reads; of these:
+  406466 (100.00%) were paired; of these:
+    355793 (87.53%) aligned concordantly 0 times
+    50673 (12.47%) aligned concordantly exactly 1 time
+    0 (0.00%) aligned concordantly >1 times
+    ----
+    355793 pairs aligned concordantly 0 times; of these:
+      1424 (0.40%) aligned discordantly 1 time
+    ----
+    354369 pairs aligned 0 times concordantly or discordantly; of these:
+      708738 mates make up the pairs; of these:
+        706416 (99.67%) aligned 0 times
+        2240 (0.32%) aligned exactly 1 time
+        82 (0.01%) aligned >1 times
+13.10% overall alignment rate
+Time searching: 00:00:04
+Overall time: 00:00:04
+
+real	0m4.546s
+user	0m22.854s
+sys	0m14.390s
+
+real	0m1.140s
+user	0m1.093s
+sys	0m0.034s
+Read : 27 / 32 MB ==> 28.39%                                                                               /container-mounts/recount/temp/align_unmapped_temp.SRR8065350.samp.fastq : 28.44%   (34483152 => 9806220 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.fastq.zst) 
+
+real	0m0.204s
+user	0m0.191s
+sys	0m0.013s
+COUNT_UnmappedSampleBytes 9806220
+COUNT_UnmappedBamBytes 7817227
+COUNT_AlignUnmappedComplete 1
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_0.unmappedfastq.
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_1.unmappedfastq.
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local_2.unmappedfastq.
+[Tue Dec 22 20:47:24 2026]
+Finished job 3.
+12 of 17 steps (71%) done
+
+[Tue Dec 22 20:47:24 2026]
+rule sort:
+    input: /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.unmapped.bam
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam.bai, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.idxstats
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.sort.log
+    jobid: 14
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local.unmapped
+    threads: 8
+
+[bam_sort_core] merging from 0 files and 8 in-memory blocks...
+
+real	0m0.139s
+user	0m0.865s
+sys	0m0.044s
+COUNT_SortedBAMBytes 6115376
+
+real	0m0.013s
+user	0m0.090s
+sys	0m0.007s
+COUNT_idxstatsBytes 515
+COUNT_SortComplete 1
+Removing temporary output file /container-mounts/recount/temp/SRR8065350!SRP165908!grcm38!local.unmapped.bam.
+[Tue Dec 22 20:47:24 2026]
+Finished job 14.
+13 of 17 steps (76%) done
+
+[Tue Dec 22 20:47:24 2026]
+rule extract_jx:
+    input: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam.bai, /container-mounts/recount/ref/grcm38/fasta/genome.fa, /container-mounts/recount/ref/grcm38/gtf/genes.gtf
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.jx_bed.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.extract_jx.log
+    jobid: 12
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local.unmapped
+
+
+[Tue Dec 22 20:47:24 2026]
+rule bamcount_unmapped:
+    input: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam.bai, /bamcount/bamcount
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_nonref.csv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_all.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_unique.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_jx.tsv.zst
+    log: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped.log
+    jobid: 5
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+    threads: 4
+
+nrecs=10
+
+Program:	regtools
+Version:	0.5.0
+Minimum junction anchor length: 1
+Minimum intron length: 20
+Maximum intron length: 500000
+Alignment: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam
+Output file: /container-mounts/recount/temp/extract_jx.SRR8065350.jx_tmp
+
+Processing "/container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam"
+Read 106709 records
+                                                                               /container-mounts/recount/temp/SRR8065350_bamcount_unmapped.alts.tsv : 15.44%   (207567 =>  32055 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_nonref.csv.zst) 
+
+real	0m0.002s
+user	0m0.002s
+sys	0m0.000s
+COUNT_NonrefUnmappedSize 32055
+                                                                               /container-mounts/recount/temp/SRR8065350_bamcount_unmapped.all.bw : 96.58%   ( 28182 =>  27218 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_all.bw.zst) 
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s
+COUNT_BwUnmappedSize 27218
+                                                                               /container-mounts/recount/temp/SRR8065350_bamcount_unmapped.unique.bw : 95.11%   ( 28009 =>  26638 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_unique.bw.zst) 
+
+real	0m0.001s
+user	0m0.000s
+sys	0m0.001s
+COUNT_BwUnmappedSize 26638
+                                                                               /container-mounts/recount/temp/SRR8065350_bamcount_unmapped.jxs.tsv :1300.00%   (     0 =>     13 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_jx.tsv.zst) 
+
+real	0m0.001s
+user	0m0.000s
+sys	0m0.001s
+COUNT_CoJxUnmappedSize 13
+COUNT_BamcountComplete 1
+[Tue Dec 22 20:47:24 2026]
+Finished job 5.
+14 of 17 steps (82%) done
+
+real	0m0.082s
+user	0m0.080s
+sys	0m0.002s
+                                                                               /container-mounts/recount/temp/extract_jx.SRR8065350.jx_tmp :1300.00%   (     0 =>     13 bytes, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.jx_bed.zst) 
+
+real	0m0.002s
+user	0m0.001s
+sys	0m0.001s
+COUNT_ExtractJxBytes 13
+COUNT_ExtractJxComplete 1
+[Tue Dec 22 20:47:24 2026]
+Finished job 12.
+15 of 17 steps (88%) done
+
+[Tue Dec 22 20:47:24 2026]
+rule make_manifest:
+    input: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local~sorted.bam.bai, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam.bai, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.idxstats, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.idxstats, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon_split3.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sjout.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.jx_bed.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.jx_bed.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.junction.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.sam.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.fastq.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_split3.fastq.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_nonref.csv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_auc.tsv, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_frag.tsv, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_nonref.csv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_all.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_unique.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_bw_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_bw_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.align.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.extract_jx.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_jx.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.align_unmapped.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.download.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sort.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.gene_fc_count_all.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.gene_fc_count_unique.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.exon_fc_count_all.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.exon_fc_count_unique.log
+    output: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.manifest
+    jobid: 15
+    wildcards: quad=SRR8065350!SRP165908!grcm38!local
+
+[33mJob counts:
+	count	jobs
+	1	make_manifest
+	1[0m
+[Tue Dec 22 20:47:25 2026]
+Finished job 15.
+16 of 17 steps (94%) done
+
+[Tue Dec 22 20:47:25 2026]
+localrule all:
+    input: /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sjout.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.fastq.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_split3.fastq.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_nonref.csv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_auc.tsv, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_frag.tsv, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_jx.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_jx.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped_nonref.csv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_all.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped_unique.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.junction.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.gene_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.gene_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_fc_count.summary, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.Chimeric.out.sam.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.exon_bw_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.exon_bw_count.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.all.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unique.bw.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon_split3.tsv.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.jx_bed.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.jx_bed.zst, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.idxstats, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped.idxstats, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.unmapped~sorted.bam.bai, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.manifest, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.download.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.fastq_check.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.align.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.sort.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.bamcount_unmapped.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.salmon.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.align_unmapped.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.extract_jx.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.gene_fc_count_all.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.gene_fc_count_unique.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.exon_fc_count_all.log, /container-mounts/recount/output/SRR8065350!SRP165908!grcm38!local.exon_fc_count_unique.log
+    jobid: 0
+
+[Tue Dec 22 20:47:25 2026]
+Finished job 0.
+17 of 17 steps (100%) done
+Complete log: /container-mounts/recount/temp/snakemake-wd/.snakemake/log/2026-12-22T204118.798626.snakemake.log
++ popd
+/tmp/lcollado_pump_SRR8065350_Uu7k6X
++ echo SUCCESS
+SUCCESS

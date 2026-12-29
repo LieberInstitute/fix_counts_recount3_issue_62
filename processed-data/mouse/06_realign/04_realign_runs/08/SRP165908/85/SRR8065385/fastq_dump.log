@@ -1,0 +1,29 @@
+Read 4212018 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212018 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:09 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212018 spots
+2026-12-23T01:59:09 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:09 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:09 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:09 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:09 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:23 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+Read 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+Written 4212011 spots for /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra
+2026-12-23T01:59:23 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra 4212011 spots
+SRR ids: ['/tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_SRR8065385_iiiTeX/sra/pfd_x0551roq
+/tmp/lcollado_pump_SRR8065385_iiiTeX/sra/SRR8065385.sra spots: 33696095
+blocks: [[1, 4212011], [4212012, 8424022], [8424023, 12636033], [12636034, 16848044], [16848045, 21060055], [21060056, 25272066], [25272067, 29484077], [29484078, 33696095]]

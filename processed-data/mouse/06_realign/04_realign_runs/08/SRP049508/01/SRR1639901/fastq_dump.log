@@ -1,0 +1,29 @@
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+Read 59 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 59 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 59 spots
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Read 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+Written 53 spots for /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+2026-12-23T01:11:33 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra 53 spots
+SRR ids: ['/tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_SRR1639901_ziakRA/sra/pfd_85jx_7kr
+/tmp/lcollado_pump_SRR1639901_ziakRA/sra/SRR1639901.sra spots: 430
+blocks: [[1, 53], [54, 106], [107, 159], [160, 212], [213, 265], [266, 318], [319, 371], [372, 430]]

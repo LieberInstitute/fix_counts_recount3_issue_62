@@ -1,0 +1,29 @@
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:36 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Read 1601369 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601369 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601369 spots
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+Read 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+Written 1601363 spots for /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra
+2026-12-23T01:14:37 fastq-dump.2.9.1 info: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra 1601363 spots
+SRR ids: ['/tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra']
+extra args: ['-L', 'info', '--split-3', '--skip-technical']
+tempdir: /tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/pfd_dd9i1npd
+/tmp/lcollado_pump_SRR1639913_2yM9Fs/sra/SRR1639913.sra spots: 12810910
+blocks: [[1, 1601363], [1601364, 3202726], [3202727, 4804089], [4804090, 6405452], [6405453, 8006815], [8006816, 9608178], [9608179, 11209541], [11209542, 12810910]]
