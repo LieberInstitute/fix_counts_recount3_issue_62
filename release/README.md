@@ -1,6 +1,6 @@
 # New files for recount3 (December 2026)
 
-All the files to add or replace in the recount3 mirrors: the fixes for [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), the other errors that we found while checking everything, and gene and exon counts for 3 new annotations. **73,498 files, 968.1 GB**, in the layout of `recount3/release`. Status: ready, not uploaded yet (2026-12-29).
+All the files to add or replace in the recount3 mirrors: the fixes for [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), the other errors that we found while checking everything, and gene and exon counts for 3 new annotations. **73,498 files, 968.1 GB**, in the layout of `recount3/release`. Status: on S3 since 2026-12-29, not at IDIES yet (2026-12-30).
 
 How we checked that these files, and all the others of recount3, are right: [`CHECKS.md`](../CHECKS.md).
 
@@ -70,7 +70,7 @@ They were counted from the BigWig files of each sample. Differences with the old
 | Corrected files, without old copies in the cache | Any | Any |
 | Junctions of projects where some samples have no junctions. Older versions stop with an error | 1.24.9 | 1.25.12 |
 
-**1.24.23 and 1.25.26 are ready, but have to be released after the upload to S3**: they offer the new annotations, and an example of `create_rse()` loads all of them, so it fails until they are public. Users with older versions can remove the old copies with `recount3_cache_rm()`, which removes all the files of recount3.
+1.24.23 and 1.25.26 need the files on S3, as they offer the new annotations. Both pass `R CMD check` with the public files (2026-12-30). Users with older versions can remove the old copies with `recount3_cache_rm()`, which removes all the files of recount3.
 
 ## Uploading
 
@@ -104,10 +104,11 @@ The files in `files/` are hard links to the outputs of the scripts of this repos
 ## Checks
 
 * Every file was read completely for its md5 sum, and all the gzip files decompress without errors ([`04_md5.py`](../code/release/04_md5.py)).
-* Compared with the list of the public files ([`06_manifest.py`](../code/release/06_manifest.py)): the 55,300 files of the new annotations are not public yet, and the other 18,198 replace public files that are different.
+* Compared with the list of the public files ([`06_manifest.py`](../code/release/06_manifest.py)): before the upload, the 55,300 files of the new annotations were not public, and the other 18,198 replaced public files that were different.
 * The 1,618 files that were made again without changes (1,612 of them `ERCC` and `SIRV`) have the same counts as the public ones, and are not included ([`03_build.py`](../code/release/03_build.py)).
 * recount3 1.24.22 loads 10 projects from this folder, at least one for each type of change in the counts and junctions ([`07_test_release.R`](../code/release/07_test_release.R)). The exons that are in both the corrected and the new annotations have the same counts in both, and so do the genes with the same exons. The junction totals of every sample are those of its `recount_qc`.
 * recount3 1.25.26 loads the genes and exons of the new annotations in 8 projects, also when some samples do not have them, or are not in `recount_pred`, and stops with a clear error for ANSWER_ALS, where no sample has them ([`11_test_package.R`](../code/release/11_test_package.R)).
 * The upload scripts were tested without uploading anything: `upload_to_s3.sh dryrun` would upload the 18,198 corrected and 55,300 new files, and `s3_to_idies.sh` was used with a small folder.
+* After the upload to S3, the 73,498 public files are identical to these ([`12_verify_s3.sh`](../code/release/12_verify_s3.sh)), and recount3 1.24.23 replaces the old files of a user's cache with them ([`13_test_old_cache.R`](../code/release/13_test_old_cache.R)).
 
 All the checks, also those of the files that did not change: [`CHECKS.md`](../CHECKS.md). How each file was made: [`code/mouse/README.md`](../code/mouse/README.md), [`human_plan.md`](../human_plan.md), [`code/chr_sums/README.md`](../code/chr_sums/README.md) and [`gencode_latest_counts_plan.md`](../gencode_latest_counts_plan.md).

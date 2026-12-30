@@ -4,15 +4,15 @@ Fix the recount3 files affected by [LieberInstitute/recount3#62](https://github.
 
 ## Release
 
-All the new files are ready to upload, but not uploaded yet (2026-12-29). [`release/README.md`](release/README.md) explains everything that is new, with a list of the files and of the samples that change, and the versions of the recount3 R package they need. The scripts are in [`code/release`](code/release).
+All the new files have been on S3 since 2026-12-29, and are identical to ours ([check 11](CHECKS.md#11-the-public-files-after-the-upload)). The copy at IDIES is not updated yet (2026-12-30). [`release/README.md`](release/README.md) explains everything that is new, with a list of the files and of the samples that change, and the versions of the recount3 R package they need. The scripts are in [`code/release`](code/release).
 
 ## Are the files right now?
 
-Yes, with the release, as far as we can tell: [`CHECKS.md`](CHECKS.md) has all the checks, what they found, how sure we are about each type of file, and what we could not check.
+Yes, on S3 and as far as we can tell: [`CHECKS.md`](CHECKS.md) has all the checks, what they found, how sure we are about each type of file, and what we could not check.
 
 ## Organisms
 
-* Mouse: done. The gene, exon and junction files of the 1,843 affected projects were remade on 2026-12-15 and 16, and are ready to upload. See [`code/mouse/README.md`](code/mouse/README.md).
+* Mouse: done. The gene, exon and junction files of the 1,843 affected projects were remade on 2026-12-15 and 16, and are part of the release. See [`code/mouse/README.md`](code/mouse/README.md).
 * Human: done. The checks, what they found and the fixes, step by step, are in [`human_plan.md`](human_plan.md).
 
 Counts for GENCODE v50, RefSeq R202611 (human) and GENCODE M25 (mouse), from the BigWig files of every sample: done, see [`gencode_latest_counts_plan.md`](gencode_latest_counts_plan.md).
