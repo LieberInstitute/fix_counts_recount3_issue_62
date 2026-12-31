@@ -1,6 +1,6 @@
 # New files for recount3 (December 2026)
 
-All the files to add or replace in the recount3 mirrors: the fixes for [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), the other errors that we found while checking everything, and gene and exon counts for 3 new annotations. **73,498 files, 968.1 GB**, in the layout of `recount3/release`. Status: on S3 since 2026-12-29, not at IDIES yet (2026-12-30).
+All the files to add or replace in the recount3 mirrors: the fixes for [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), the other errors that we found while checking everything, and gene and exon counts for 3 new annotations. **73,498 files, 968.1 GB**, in the layout of `recount3/release`. Status: on S3 since 2026-12-29, and at IDIES since 2026-12-30 for the projects that it has.
 
 How we checked that these files, and all the others of recount3, are right: [`CHECKS.md`](../CHECKS.md).
 
@@ -17,6 +17,7 @@ At JHPCE: `/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_
 | [`summary.tsv`](summary.tsv) | Files, projects and size of each change |
 | `md5sums.txt.gz` | The md5 sums of the manifest, for `md5sum -c` (only at JHPCE) |
 | [`upload_to_s3.sh`](upload_to_s3.sh), [`s3_to_idies.sh`](s3_to_idies.sh), [`verify_upload.py`](verify_upload.py) | Scripts to upload the files and check them, see [Uploading](#uploading) |
+| [`idies_mouse_list/`](idies_mouse_list) | The list of mouse samples for IDIES only, see [Uploading](#uploading) |
 | `files/` | The files to upload (only at JHPCE) |
 
 ## Files that replace public ones
@@ -70,7 +71,7 @@ They were counted from the BigWig files of each sample. Differences with the old
 | Corrected files, without old copies in the cache | Any | Any |
 | Junctions of projects where some samples have no junctions. Older versions stop with an error | 1.24.9 | 1.25.12 |
 
-1.24.23 and 1.25.26 need the files on S3, as they offer the new annotations. Both pass `R CMD check` with the public files (2026-12-30). Users with older versions can remove the old copies with `recount3_cache_rm()`, which removes all the files of recount3.
+1.24.23 and 1.25.26 need the files on S3, as they offer the new annotations. Both passed `R CMD check` with the public files on 2026-12-30, before the copy at IDIES changed. 1.24.24 and 1.25.27 only update a test, which expected the old number of mouse projects at IDIES. Users with older versions can remove the old copies with `recount3_cache_rm()`, which removes all the files of recount3.
 
 ## Uploading
 
@@ -98,6 +99,10 @@ bash s3_to_idies.sh list
 bash s3_to_idies.sh copy
 python3 verify_upload.py <the folder of IDIES>
 ```
+
+Chris Wilks ran the steps for S3 on 2026-12-29 ([logs](../code/release/logs), `upload_to_s3.*.txt`) and those for IDIES on 2026-12-30.
+
+**The list of mouse samples at IDIES has to be replaced** by [`idies_mouse_list/sra.recount_project.MD.gz`](idies_mouse_list), in `mouse/data_sources/sra/metadata/`. `s3_to_idies.sh` copied the one of S3, which has 28 projects that IDIES does not have, so recount3 lists them there but can't load them. The list for IDIES is the same without them ([`14_idies_mouse_list.py`](../code/release/14_idies_mouse_list.py)). The script now skips this file. After replacing it, `verify_upload.py` will say that this file has another size, which is expected.
 
 The files in `files/` are hard links to the outputs of the scripts of this repository, so they do not use more space, but editing a file here changes the original.
 

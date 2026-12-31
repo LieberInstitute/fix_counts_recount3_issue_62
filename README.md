@@ -4,7 +4,7 @@ Fix the recount3 files affected by [LieberInstitute/recount3#62](https://github.
 
 ## Release
 
-All the new files have been on S3 since 2026-12-29, and are identical to ours ([check 11](CHECKS.md#11-the-public-files-after-the-upload)). The copy at IDIES is not updated yet (2026-12-30). [`release/README.md`](release/README.md) explains everything that is new, with a list of the files and of the samples that change, and the versions of the recount3 R package they need. The scripts are in [`code/release`](code/release).
+All the new files have been on S3 since 2026-12-29, and are identical to ours ([check 11](CHECKS.md#11-the-public-files-after-the-upload)). The copy at IDIES was updated on 2026-12-30 for the projects that it has ([check 12](CHECKS.md#12-the-copy-at-idies)). [`release/README.md`](release/README.md) explains everything that is new, with a list of the files and of the samples that change, and the versions of the recount3 R package they need. The scripts are in [`code/release`](code/release).
 
 ## Are the files right now?
 

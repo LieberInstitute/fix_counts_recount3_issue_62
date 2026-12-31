@@ -2,7 +2,7 @@
 
 This page lists every check of the human and mouse recount3 files that we ran while fixing [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), from 2026-12-14 to 2026-12-30: what each one compared, what it found, and what it cannot tell. The corrected files, the new ones and how to use them are in [`release/README.md`](release/README.md).
 
-Everything here is about the files **with the release applied**: the public files, after replacing those in `release/files`. The release has been on S3 since 2026-12-29, where [all its files are identical to ours](#11-the-public-files-after-the-upload). The copy at IDIES still has the errors in [What was wrong](#what-was-wrong) until it is updated.
+Everything here is about the files **with the release applied**: the public files, after replacing those in `release/files`. The release has been on S3 since 2026-12-29, where [all its files are identical to ours](#11-the-public-files-after-the-upload). The copy at IDIES has had the [corrected files of its projects](#12-the-copy-at-idies) since 2026-12-30.
 
 ## Summary
 
@@ -153,7 +153,16 @@ Chris Wilks uploaded the release to S3 on 2026-12-29. On 2026-12-30:
 * **All the 73,498 files on S3 are identical to those of the release.** 49,076 have the same md5 sum, and the 24,422 that were uploaded in parts have the same checksum of their parts, calculated again from our files: [`12_verify_s3.sh`](code/release/12_verify_s3.sh), [log](code/release/logs/12_verify_s3.txt).
 * **recount3 1.24.23 and 1.25.26 pass `R CMD check` with the public files**, with no errors, warnings or notes. This runs the examples, tests and vignettes, with the default address of the package (`duffel`). 1.24.23 started with an empty cache. The 7 files of the release that each check downloaded, with the gene counts of SRP009615 for GENCODE v50 and RefSeq `R202611`, have the md5 sums of the manifest. Both were checked with R 4.6.2 and Bioconductor 3.24, not with Bioconductor devel.
 * **recount3 1.24.23 replaces the old files of a user's cache.** With the old gene counts, `recount_qc` file and list of projects of mouse, downloaded between 2026-12-12 and 15, it downloaded the 3 files again and they are the corrected ones. The next time it didn't download them. The sums of the gene counts of the 2 samples of SRP001983 went from 1,035,640,990 and 969,229,599 to 46,594,415 and 17,599,410. The new GENCODE M25 counts, made from the BigWig files, have nearly the same sums: 46,584,647 and 17,580,468. See [`13_test_old_cache.R`](code/release/13_test_old_cache.R).
+* The logs of the upload are in [`code/release/logs`](code/release/logs) (`upload_to_s3.*.txt`).
 * The exon counts of the new annotations were not loaded from the public files, only from the release folder (check 10), which has the same files.
+
+### 12. The copy at IDIES
+
+IDIES only has the projects of the original recount3 release. Chris Wilks copied the release from S3 on 2026-12-30, and compared it with the manifest with `verify_upload.py`:
+
+* **The 73,341 files of the release that IDIES has are identical to ours:** they have the md5 sums of the manifest, 18,191 corrected and 55,150 new ones.
+* **The other 157 files are not there, as expected.** They are all the files of the release of the 169 human and mouse projects that IDIES does not have: 80 of human SRA, 23 of LIBD, 20 of TARGET_ALS, 12 of ANSWER_ALS, 12 of ega and 10 of mouse SRA. We checked that none of them is at IDIES.
+* **The list of mouse samples has 28 projects that IDIES does not have.** It is the one of S3, so recount3 lists these projects at IDIES, but can't load them. The projects that IDIES has are not affected. The list for IDIES is ready, but not there yet (2026-12-30): [`release/README.md`](release/README.md#uploading).
 
 ## Known differences that we kept
 
@@ -169,7 +178,7 @@ Chris Wilks uploaded the release to S3 on 2026-12-29. On 2026-12-30:
 * **The alignments.** We checked that the public files have the results of the pipeline, not the results themselves. We aligned 303 runs again, with the software of 2020, because some of their files were damaged. The parts of their old files that recount3 uses and that were not damaged are the same in the new ones.
 * **Sample metadata from other sources**, like the SRA metadata, the predictions (`recount_pred`) and the sequencing quality files (`recount_seq_qc`).
 * **Rat, pig and rabbit**, and the additional human annotations and collections.
-* **The copies on IDIES.** We compared with the files on S3. IDIES has fewer projects. The copy at IDIES has to be compared with the manifest once it is updated: [`release/README.md`](release/README.md#uploading).
+* **The files at IDIES that did not change.** We compared with the files on S3, and at IDIES only the files of the release were compared with the manifest.
 
 ## Where the results are
 
