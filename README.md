@@ -1,5 +1,7 @@
 # fix_counts_recount3_issue_62
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25820933.svg)](https://doi.org/10.5281/zenodo.25820933)
+
 Fix the recount3 files affected by [LieberInstitute/recount3#62](https://github.com/LieberInstitute/recount3/issues/62), where the published counts of some samples belong to other samples, and all the other errors that we found when checking every human and mouse project. The recount3 documentation explains the issue at <https://rna.recount.bio/docs/raw-files.html#wrong-counts>. While fixing it, we also found samples missing from the published files and exon-exon junction counts made from incomplete per-run files.
 
 ## Release
