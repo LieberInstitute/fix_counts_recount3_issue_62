@@ -1,0 +1,10 @@
+Loading LIBD SLURM module for aws cli
+aws cli is invoked with the command 'aws'.
+Tue Dec 29 10:00:48 PM EST 2026
+35281 new files: same md5 sum
+20019 new files: same size (uploaded in parts)
+13795 corrected files: same md5 sum
+4403 corrected files: same size (uploaded in parts)
+73498 files in the manifest, 0 with problems
+Done: verify
+Tue Dec 29 10:02:24 PM EST 2026

@@ -1,0 +1,10 @@
+Loading LIBD SLURM module for aws cli
+aws cli is invoked with the command 'aws'.
+Tue Dec 29 01:20:43 PM EST 2026
+replace: 18198 files, 178.3 GB
+add: 55300 files, 789.8 GB
+In the manifest: 18198 corrected and 55300 new files
+Would be uploaded: 18198 corrected and 55300 new files
+The numbers have to be the same, before uploading anything.
+Done: dryrun
+Tue Dec 29 01:55:05 PM EST 2026
