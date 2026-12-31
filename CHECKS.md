@@ -128,7 +128,7 @@ GENCODE v50 and RefSeq `R202611` for human, and GENCODE M25 for mouse, made from
 * **The method gives the published counts.** With the old annotations, in 46 projects and 4,080 samples, all the genes and exons had the published counts, except for rounding, Qser1, and the errors that we corrected. This is how we found the errors at the end of chrY.
 * **The new files agree with the old ones.** For the 14,970 samples without per-run files, and for the 8 projects loaded with recount3, the genes with the same exons in both annotations (29,466 in human and 55,266 in mouse), and the exons in both (502,864 and 447,280), have the same counts.
 * megadepth does not always report a damaged file, so the total coverage of each file was checked, not only its messages.
-* The sums over the exons of a sample are never larger than its total coverage.
+* The sum over the disjoint exons of a sample, where each base counts only once, is never larger than its total coverage. The total of its gene or exon counts can be larger, as genes and exons overlap. This is expected, see [the recount3 documentation](https://rna.recount.bio/docs/raw-files.html#overlapping-genes).
 * Code: [`code/gencode_latest`](code/gencode_latest).
 
 ### 9. Sources without per-run files
