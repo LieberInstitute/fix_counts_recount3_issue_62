@@ -145,3 +145,4 @@ release/check.diff.txt
 release/dryrun.*.txt
 release/upload_to_s3.*.txt
 release/idies.*
+release/s3_only.*

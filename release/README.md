@@ -17,6 +17,7 @@ At JHPCE: `/dcs07/lieber/lcolladotor/recount3_LIBD001/fix_counts_recount3_issue_
 | [`summary.tsv`](summary.tsv) | Files, projects and size of each change |
 | `md5sums.txt.gz` | The md5 sums of the manifest, for `md5sum -c` (only at JHPCE) |
 | [`upload_to_s3.sh`](upload_to_s3.sh), [`s3_to_idies.sh`](s3_to_idies.sh), [`verify_upload.py`](verify_upload.py) | Scripts to upload the files and check them, see [Uploading](#uploading) |
+| [`s3_only_to_idies.py`](s3_only_to_idies.py) | Copies to IDIES the projects that are only on S3, see [Projects that are only on S3](#projects-that-are-only-on-s3) |
 | [`idies_mouse_list/`](idies_mouse_list) | The list of mouse samples for IDIES only, see [Uploading](#uploading) |
 | `files/` | The files to upload (only at JHPCE) |
 
@@ -104,6 +105,25 @@ Chris Wilks ran the steps for S3 on 2026-12-29 ([logs](../code/release/logs), `u
 
 **IDIES has its own list of mouse samples**, [`idies_mouse_list/sra.recount_project.MD.gz`](idies_mouse_list), in `mouse/data_sources/sra/metadata/`. `s3_to_idies.sh` first copied the one of S3, which has 28 projects that IDIES does not have, so recount3 listed them there but could not load them. Chris Wilks replaced it on 2026-12-31. The list for IDIES is the same without them ([`14_idies_mouse_list.py`](../code/release/14_idies_mouse_list.py)). The script now skips this file. `verify_upload.py` now says that this file has another size, which is expected.
 
+### Projects that are only on S3
+
+IDIES has the projects of the original recount3 release. S3 also has 169 human and mouse projects added later (`LIBD`, `ANSWER_ALS`, `TARGET_ALS`, `ega` and more from SRA), and all the rat, pig and rabbit data: 20,451 files, 1.9 TB on 2026-12-31. [`s3_only_to_idies.py`](s3_only_to_idies.py) copies them to IDIES, so it has everything that S3 has. It is a single file that only needs `python3` (3.6 or newer) and `curl`, on a computer that can write to the folder of IDIES:
+
+```bash
+python3 s3_only_to_idies.py list <the folder of IDIES>    # what is missing: changes nothing
+python3 s3_only_to_idies.py copy <the folder of IDIES>    # copies it, 8 files at the same time
+python3 s3_only_to_idies.py lists <the folder of IDIES>   # makes the new projects visible
+python3 verify_upload.py <the folder of IDIES>
+```
+
+* `list` compares all the files on S3 with the folder, so it does not depend on our list. We expect 20,441 files to copy (1,896 GB), and 13 lists of projects: 10 new ones, and those of human (`homes_index` and `sra`) and mouse (`sra`), which IDIES has without the new projects. It also reports, without changing them, the files with another size at IDIES.
+* `copy` compares each file with the checksum of S3 before giving it its name. If it stops, run it again.
+* `lists` goes last, and only works if no file is missing, so recount3 never lists a project at IDIES that it can't load. It saves the old lists in `s3_only.old_lists/`.
+* The mouse list of [`idies_mouse_list/`](idies_mouse_list) is no longer needed after this, and `verify_upload.py` will find the 73,498 files of the release.
+* To try it first with something small, such as rat (52 GB): `ONLY=rat/ python3 s3_only_to_idies.py list <the folder of IDIES>`, and the same for the other steps.
+
+Before IDIES has the new lists, recount3 needs version 1.24.27 (Bioconductor 3.24) or 1.25.30 (devel), because a test of the previous ones expects IDIES to only have the original human data sources. The functions of the package are not affected.
+
 The files in `files/` are hard links to the outputs of the scripts of this repository, so they do not use more space, but editing a file here changes the original.
 
 ## Checks
@@ -113,6 +133,7 @@ The files in `files/` are hard links to the outputs of the scripts of this repos
 * The 1,618 files that were made again without changes (1,612 of them `ERCC` and `SIRV`) have the same counts as the public ones, and are not included ([`03_build.py`](../code/release/03_build.py)).
 * recount3 1.24.22 loads 10 projects from this folder, at least one for each type of change in the counts and junctions ([`07_test_release.R`](../code/release/07_test_release.R)). The exons that are in both the corrected and the new annotations have the same counts in both, and so do the genes with the same exons. The junction totals of every sample are those of its `recount_qc`.
 * recount3 1.25.26 loads the genes and exons of the new annotations in 8 projects, also when some samples do not have them, or are not in `recount_pred`, and stops with a clear error for ANSWER_ALS, where no sample has them ([`11_test_package.R`](../code/release/11_test_package.R)).
+* `s3_only_to_idies.py` was tested with the list of all the files on S3 (1,156,453) and a simulated copy of IDIES, where it found the 20,451 files; with a real copy of the rat annotations; and with wrong checksums, a file that does not exist, and an interrupted copy. The folders missing at its public website are the same 20,451 files, and 2,500 random folders of the projects that IDIES has were complete.
 * The upload scripts were tested without uploading anything: `upload_to_s3.sh dryrun` would upload the 18,198 corrected and 55,300 new files, and `s3_to_idies.sh` was used with a small folder.
 * After the upload to S3, the 73,498 public files are identical to these ([`12_verify_s3.sh`](../code/release/12_verify_s3.sh)), and recount3 1.24.23 replaces the old files of a user's cache with them ([`13_test_old_cache.R`](../code/release/13_test_old_cache.R)).
 
