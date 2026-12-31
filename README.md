@@ -27,6 +27,7 @@ Each organism has its own folders, with numbered steps:
 * `processed-data/<organism>/<step>/<script>`: their outputs.
 * `plots/<organism>/<step>/<script>`: their plots.
 * [`raw-data`](raw-data): a link to the recount3 files at JHPCE, used by both organisms.
+* [`code/reproduce_SRP170963.R`](code/reproduce_SRP170963.R): repeats the checks of issue 62 for SRP170963 with the corrected public files, using only `recount3` and ENA.
 * [`code/update_style.R`](code/update_style.R): styles all the R code.
 
 ## JHPCE location
