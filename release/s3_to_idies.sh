@@ -32,6 +32,10 @@ cd "$(dirname "$0")"
 list() { # path, bytes and md5 of the files to copy
     gzip -dc manifest.tsv.gz | tail -n +2 | awk -F'\t' -v OFS='\t' '{ print $1, $2, $3, $7, $8 }' | while IFS=$'\t' read -r path action change bytes md5; do
         if [[ ${ALL} != 1 ]]; then
+            ## It has 28 projects that IDIES does not have: use the one in idies_mouse_list/
+            if [[ ${path} == mouse/data_sources/sra/metadata/sra.recount_project.MD.gz ]]; then
+                continue
+            fi
             if [[ ${action} == replace ]]; then
                 [[ -e ${DEST}/${path} ]] || continue
             elif [[ ${change} != new_annotations ]]; then
