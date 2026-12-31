@@ -158,11 +158,12 @@ Chris Wilks uploaded the release to S3 on 2026-12-29. On 2026-12-30:
 
 ### 12. The copy at IDIES
 
-IDIES only has the projects of the original recount3 release. Chris Wilks copied the release from S3 on 2026-12-30, and compared it with the manifest with `verify_upload.py`:
+IDIES only has the projects of the original recount3 release. Chris Wilks copied the release from S3 on 2026-12-30, and compared it with the manifest with `verify_upload.py` ([result](code/release/logs/s3_to_idies.verify.tsv)):
 
 * **The 73,341 files of the release that IDIES has are identical to ours:** they have the md5 sums of the manifest, 18,191 corrected and 55,150 new ones.
 * **The other 157 files are not there, as expected.** They are all the files of the release of the 169 human and mouse projects that IDIES does not have: 80 of human SRA, 23 of LIBD, 20 of TARGET_ALS, 12 of ANSWER_ALS, 12 of ega and 10 of mouse SRA. We checked that none of them is at IDIES.
-* **The list of mouse samples has 28 projects that IDIES does not have.** It is the one of S3, so recount3 lists these projects at IDIES, but can't load them. The projects that IDIES has are not affected. The list for IDIES is ready, but not there yet (2026-12-30): [`release/README.md`](release/README.md#uploading).
+* **The list of mouse samples was replaced on 2026-12-31.** The copy had the one of S3, with 28 projects that IDIES does not have, so recount3 listed them there, but could not load them. IDIES now has [its own list](release/README.md#uploading), identical to ours (md5 sum `89f4f61238737717db2a42a604e42ad4`), with its 10,088 projects.
+* **recount3 1.24.26 loads the new files from IDIES.** It lists 10,088 mouse projects (416,841 samples) and 8,742 human ones (347,005 samples), and loads SRP170963 with `M023` and `M025`, where SRR8249477 has a total of 878, like on S3.
 
 ## Known differences that we kept
 

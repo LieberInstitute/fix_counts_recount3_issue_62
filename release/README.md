@@ -100,9 +100,9 @@ bash s3_to_idies.sh copy
 python3 verify_upload.py <the folder of IDIES>
 ```
 
-Chris Wilks ran the steps for S3 on 2026-12-29 ([logs](../code/release/logs), `upload_to_s3.*.txt`) and those for IDIES on 2026-12-30.
+Chris Wilks ran the steps for S3 on 2026-12-29 ([logs](../code/release/logs), `upload_to_s3.*.txt`) and those for IDIES on 2026-12-30 ([result of `verify_upload.py`](../code/release/logs/s3_to_idies.verify.tsv)).
 
-**The list of mouse samples at IDIES has to be replaced** by [`idies_mouse_list/sra.recount_project.MD.gz`](idies_mouse_list), in `mouse/data_sources/sra/metadata/`. `s3_to_idies.sh` copied the one of S3, which has 28 projects that IDIES does not have, so recount3 lists them there but can't load them. The list for IDIES is the same without them ([`14_idies_mouse_list.py`](../code/release/14_idies_mouse_list.py)). The script now skips this file. After replacing it, `verify_upload.py` will say that this file has another size, which is expected.
+**IDIES has its own list of mouse samples**, [`idies_mouse_list/sra.recount_project.MD.gz`](idies_mouse_list), in `mouse/data_sources/sra/metadata/`. `s3_to_idies.sh` first copied the one of S3, which has 28 projects that IDIES does not have, so recount3 listed them there but could not load them. Chris Wilks replaced it on 2026-12-31. The list for IDIES is the same without them ([`14_idies_mouse_list.py`](../code/release/14_idies_mouse_list.py)). The script now skips this file. `verify_upload.py` now says that this file has another size, which is expected.
 
 The files in `files/` are hard links to the outputs of the scripts of this repository, so they do not use more space, but editing a file here changes the original.
 
